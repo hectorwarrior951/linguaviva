@@ -1,0 +1,370 @@
+330|Ti è sfuggita. Domani ce n'è un'altra|Se t'a escapat. Deman n'i a ua auta|Se t'ha escapat. Demà n'hi ha una altra|Se t'ha escapau. Manyana en i hai unatra
+331|Sei tentativi per trovarla. Cambia ogni giorno e in ogni lingua|Sies assagi entà trapar-la. Cambie cada dia e en cada lengua|Sis intents per trobar-la. Canvia cada dia i en cada llengua|Seis intentos ta trobar-la. Cambia cada día y en cada luenga|Sis intents per a trobar-la. Canvia cada dia i en cada llengua
+332|indovinata|endonviada|encertada|encertada
+333|indovinate|endonviades|encertades|encertadas
+334|Non giocato|Sense jogar|Sense jugar|Sin chugar
+335|Al tuo ritmo|Ath tòn ritme|Al teu ritme|A lo tuyo ritmo
+336|Conversazioni in scena|Convèrses en scèna|Converses en escena|Conversacions en escena
+337|{0} di 20 recitate|{0} de 20 representades|{0} de 20 representades|{0} de 20 representadas
+338|Suono e lettera|Son e letra|So i lletra|Son y letra
+339|Abbina la fonetica alla parola|Relaciona era fonetica damb era paraula|Relaciona la fonètica amb la paraula|Relaciona la fonetica con a parola
+340|Registrati leggendo la fonetica|Grava-te en tot liéger era fonetica|Grava't llegint la fonètica|Grava-te leyendo la fonetica|Grava't llegint la fonètica
+341|{0} di {1} viste|{0} de {1} vistes|{0} de {1} vistes|{0} de {1} vistas
+342|Parole|Paraules|Paraules|Parolas
+343|Frasi utili|Frases utiles|Frases útils|Frases utils
+344|{0} di {1} viste in {2}.|{0} de {1} vistes en {2}.|{0} de {1} vistes en {2}.|{0} de {1} vistas en {2}.
+345|{0} perché la forma in {1} è ancora da rivedere.|{0} pr'amor qu'era sua forma en {1} ei pendenta de revision.|{0} perquè la seva forma en {1} està pendent de revisió.|{0} porque la suya forma en {1} ye pendient de revisión.
+346|voce non compare|entrada non apareish|entrada no apareix|entrada no amaneix
+347|voci non compaiono|entrades non apareishen|entrades no apareixen|entradas no amaneixen
+348|Esercitati con i suoni|Practicar sons|Practica els sons|Practicar sons
+349|Registrami|Gravar-me|Grava'm|Gravar-me
+350|Trascrizione indicativa in alfabeto fonetico internazionale.|Transcripcion orientativa en alfabet fonetic internacionau.|Transcripció orientativa en l'alfabet fonètic internacional.|Transcripción orientativa en l'alfabeto fonetico internacional.
+351|Nessuna parola corrisponde a «{0}».|Cap paraula coïncidís damb «{0}».|Cap paraula coincideix amb «{0}».|Garra parola coincide con «{0}».|Cap paraula coincidix amb «{0}».
+352|Confronto|Comparason|Comparació|Comparación
+353|non verificato|sense verificar|sense verificar|sin verificar
+354|Cerca in qualsiasi lingua|Cèrca en quinsevolh lengua|Busca en qualsevol llengua|Busca en cualsiquier luenga
+355|Cerca nelle cinque lingue|Cercar enes cinc lengües|Busca en les cinc llengües|Buscar en as cinco luengas
+356|Tema|Tèma|Tema|Tema
+357|Gioca a «Che lingua è?»|Jogar a «De quina lengua ei?»|Juga a «De quina llengua és?»|Chugar a «De qué luenga ye?»
+358|Temi del corso|Tèmes deth cors|Temes del curs|Temas d'o curso
+359|Esci|Gésser|Surt|Salir|Ix
+360|Nuovo record|Nau recòrd|Nou rècord|Nueva marca
+361|Ancora|Un aute viatge|Una altra vegada|Unatra vegada
+362|Tempo|Temps|Temps|Tiempo
+363|{0} di {1} in un minuto.|{0} de {1} en ua menuta.|{0} de {1} en un minut.|{0} de {1} en un menuto.
+364|risposta giusta|corrècta|encert|correcta
+365|risposte giuste|corrèctes|encerts|correctas
+366|risposta|responsa|resposta|respuesta
+367|risposte|responses|respostes|respuestas
+368|vita|vida|vida|vida
+369|vite|vides|vides|vidas
+370|Nessuna parola|Sense paraules|Sense paraules|Sin parolas
+371|Non ci sono abbastanza parole in questa selezione.|Non i a pro paraules en aguesta seleccion.|No hi ha prou paraules en aquesta selecció.|No i hai prou parolas en ista selección.
+372|Fin qui|Enquiara ací|Fins aquí|Dica aquí
+373|Hai resistito {0}. L'ultima era «{1}».|As tengut {0}. Era darrèra ère «{1}».|Has aguantat {0}. L'última era «{1}».|Has aguantau {0}. La zaguera yera «{1}».
+374|Mazzo terminato|Pila acabada|Pila acabada|Pila rematada
+375|Ne sapevi {0} su {1}.|En sabies {0} de {1}.|En sabies {0} de {1}.|En sabebas {0} de {1}.
+376|Vedi la parola|Veir era paraula|Mostra la paraula|Veyer la parola
+377|Vedi il significato|Veir eth significat|Mostra el significat|Veyer lo significau
+378|Tocca per girarla|Tòca entà virar-la|Toca per girar-la|Toca ta chirar-la|Toca per a girar-la
+379|Non la sapevo|Non la sabia|No la sabia|No la sabeba
+380|La sapevo|La sabia|La sabia|La sabeba
+381|Gira|Virar|Gira-la|Chirar
+382|{0} turni|{0} torns|{0} torns|{0} turnos
+383|Trova le coppie|Trapa es parelhes|Troba les parelles|Troba las parellas
+384|Carta {0}, coperta|Carta {0}, tapada|Carta {0}, tapada|Carta {0}, tapada
+385|turno|torn|torn|turno
+386|turni|torns|torns|turnos
+387|Sei coppie|Sies parelhes|Sis parelles|Seis parellas
+388|Le hai trovate in {0} turni.|Les as trapades en {0} torns.|Les has trobades en {0} torns.|Las has trobadas en {0} turnos.
+389|Orecchio da poliglotta|Aurelha de poliglòta|Oïda de poliglot|Orella de poliglota|Oïda de poliglot
+390|Ne hai riconosciute {0} su {1}.|N'as arreconeishut {0} de {1}.|N'has reconegut {0} de {1}.|N'has reconoixiu {0} de {1}.
+391|È {0}|Ei {0}|És {0}|Ye {0}
+392|Buon allenamento|Bona practica|Bona pràctica|Buena practica
+393|Hai detto {0} ad alta voce.|As dit {0} en votz nauta.|Has dit {0} en veu alta.|Has dito {0} en voz alta.
+394|Dillo ad alta voce|Ditz-ac en votz nauta|Digues-ho en veu alta|Di-lo en voz alta
+395|accento: {0}|accent: {0}|accent: {0}|accento: {0}
+396|Registra|Gravar|Grava|Gravar
+397|Tocca per registrarti|Tòca entà gravar-te|Toca per gravar-te|Toca ta gravar-te|Toca per a gravar-te
+398|La registrazione resta su questo dispositivo e si cancella quando passi a un'altra parola.|Era gravacion se quede en aguest dispositiu e s'esfàce en passar de paraula.|La gravació es queda en aquest dispositiu i s'esborra en passar de paraula.|La gravación se queda en iste dispositivo y se borra en pasar de parola.
+399|Questo browser non permette di registrare. Ascolta il modello e ripetilo ad alta voce.|Aguest navegador non permet gravar. Escota eth modèl e repetís-lo en votz nauta.|Aquest navegador no permet gravar. Escolta el model i repeteix-lo en veu alta.|Iste navegador no permite gravar. Ascuita lo modelo y repite-lo en voz alta.|Este navegador no permet gravar. Escolta el model i repetix-lo en veu alta.
+400|Verifica la mia pronuncia|Verificar era mia prononciacion|Comprova la meva pronunciació|Comprebar la mía pronunciación
+401|Verifica se si capisce|Verificar se se compren|Comprova si s'entén|Comprebar si s'entiende
+402|In {0} non c'è una voce modello. Fatti guidare dalla fonetica.|En {0} non i a votz modèl. Guida-te pera fonetica.|En {0} no hi ha veu model. Guia't per la fonètica.|En {0} no i hai voz modelo. Guía-te por a fonetica.
+403|Da ripassare|Repassar-la|Repassa-la|Repasar-la
+404|Mi è venuta bene|M'a gessut ben|M'ha sortit bé|M'ha saliu bien|M'ha eixit bé
+405|Nessun accesso al microfono. Attivalo nei permessi del browser per registrarti.|Sense accès ath microfòn. Active-lo enes permisi deth navegador entà gravar-te.|Sense accés al micròfon. Activa'l als permisos del navegador per gravar-te.|Sin acceso a lo microfono. Activa-lo en os permisos d'o navegador ta gravar-te.|Sense accés al micròfon. Activa'l en els permisos del navegador per a gravar-te.
+406|Registra di nuovo|Tornar a gravar|Torna a gravar|Tornar a gravar
+407|La tua voce|Era tua votz|La teva veu|La tuya voz
+408|Ferma|Arturar|Atura|Aturar|Para
+409|Sto registrando. Tocca per fermare.|Gravant. Tòca entà arturar.|S'està gravant. Toca per aturar.|Gravando. Toca ta aturar.|S'està gravant. Toca per a parar.
+410|Comincia da {0}|Comence en {0}|Comença a {0}|Empieza en {0}|Comença en {0}
+411|Ne hai indovinate {0} su {1}. {2}|As responut ben {0} de {1}. {2}|N'has encertat {0} de {1}. {2}|N'has encertau {0} de {1}. {2}
+412|Si aprono i tratti prima di {0}, così entri dove vuoi.|Se daurissen es trams anteriors a {0} entà qu'entres a on volgues.|S'obren els trams anteriors a {0} perquè entris on vulguis.|S'ubren los tramos anteriors a {0} ta que dentres an que quieras.|S'obrin els trams anteriors a {0} perquè entres on vulgues.
+413|Il meglio è cominciare dalla sorgente del fiume.|Çò de melhor ei començar peth neishement der arriu.|El millor és començar pel naixement del riu.|Lo millor ye empezar por o naiximiento d'o río.
+414|È un consiglio. Il livello si ottiene solo superando il suo esame.|Ei ua recomanacion. Eth nivèu sonque s'artenh en tot aprovar eth sòn examen.|És una recomanació. El nivell només s'aconsegueix aprovant el seu examen.|Ye una recomendación. Lo nivel nomás se consigue aprebando lo suyo examen.|És una recomanació. El nivell només s'aconseguix aprovant el seu examen.
+415|Inizia da A1|Començar des d'A1|Comença des d'A1|Empezar dende A1
+416|Inizia da {0}|Començar en {0}|Comença a {0}|Empezar en {0}|Comença en {0}
+417|di «{0}», {1}|de «{0}», {1}|de «{0}», {1}|de «{0}», {1}
+418|forma di «{0}»|forma de «{0}»|forma de «{0}»|forma de «{0}»
+419|della famiglia di «{0}», {1}|dera familha de «{0}», {1}|de la família de «{0}», {1}|d'a familia de «{0}», {1}
+420|In questa frase:|En aguesta frasa:|En aquesta frase:|En ista frase:
+421|È in questa frase:|Ei en aguesta frasa:|És en aquesta frase:|Ye en ista frase:|Està en esta frase:
+422|Comincia per «{0}»|Comence per «{0}»|Comença per «{0}»|Empieza por «{0}»
+423|Parola, tema, lettura|Paraula, tèma, lectura|Paraula, tema, lectura|Parola, tema, lectura
+424|Cerca in tutto il corso|Cercar en tot eth cors|Busca en tot el curs|Buscar en tot lo curso
+425|Cerca in {0} o in spagnolo. Trova anche grammatica, letture, unità e cultura.|Cèrca en {0} o en castelhan. Tanben trape gramatica, lectures, unitats e cultura.|Busca en {0} o en castellà. També troba gramàtica, lectures, unitats i cultura.|Busca en {0} u en castellano. Tamién troba gramatica, lecturas, unidaz y cultura.
+426|Tema {0}, livello {1}|Tèma {0}, nivèu {1}|Tema {0}, nivell {1}|Tema {0}, nivel {1}
+427|Unità|Unitats|Unitats|Unidaz
+428|Unità {0}, livello {1}|Unitat {0}, nivèu {1}|Unitat {0}, nivell {1}|Unidat {0}, nivel {1}
+429|Basi|Basics|Bàsics|Basicos
+430|Letture|Lectures|Lectures|Lecturas
+431|Lettura {0}|Lectura de {0}|Lectura de {0}|Lectura de {0}
+432|Questa lettura si apre al livello {0}.|Aguesta lectura se daurís en {0}.|Aquesta lectura s'obre a {0}.|Ista lectura s'ubre en {0}.|Esta lectura s'obri en {0}.
+433|Si apre in {0}|Se daurís en {0}|S'obre a {0}|S'ubre en {0}|S'obri en {0}
+434|Cultura|Cultura|Cultura|Cultura
+435|Niente corrisponde a «{0}».|Arren coïncidís damb «{0}».|Res coincideix amb «{0}».|Cosa coincide con «{0}».|Res coincidix amb «{0}».
+436|{0}, livello {1}|{0}, nivèu {1}|{0}, nivell {1}|{0}, nivel {1}
+437|{0} ha superato l'esame con il {1} %.|{0} a superat er examen damb un {1} %.|{0} ha superat l'examen amb un {1} %.|{0} ha superau l'examen con un {1} %.
+438|Esame superato con il {0} %.|Examen superat damb un {0} %.|Examen superat amb un {0} %.|Examen superau con un {0} %.
+439|{0}. Diploma personale di LinguaViva, senza valore ufficiale.|{0}. Diplòma personau de LinguaViva, sense validesa oficiau.|{0}. Diploma personal de LinguaViva, sense validesa oficial.|{0}. Diploma personal de LinguaViva, sin validez oficial.
+440|Diploma salvato nei tuoi download.|Diplòma sauvat enes tues descargues.|Diploma desat a les teves descàrregues.|Diploma alzau en as tuyas descargas.|Diploma guardat en les teues descàrregues.
+441|SUMMARY:Studiare su LinguaViva|SUMMARY:Estudiar en LinguaViva|SUMMARY:Estudiar a LinguaViva|SUMMARY:Estudiar en LinguaViva|SUMMARY:Estudiar en LinguaViva
+442|DESCRIPTION:Studiare su LinguaViva|DESCRIPTION:Estudiar en LinguaViva|DESCRIPTION:Estudiar a LinguaViva|DESCRIPTION:Estudiar en LinguaViva|DESCRIPTION:Estudiar en LinguaViva
+443|Apri il file scaricato per aggiungerlo al tuo calendario.|Daurís er archiu descargat entà ahíger-lo ath tòn calendari.|Obre el fitxer descarregat per afegir-lo al teu calendari.|Ubre l'archivo descargau ta anyadir-lo a lo tuyo calandario.|Obri el fitxer descarregat per a afegir-lo al teu calendari.
+444|Guarda la scena intera, con o senza traduzione|Guarda era scèna sancera, damb o sense traduccion|Mira l'escena sencera, amb traducció o sense|Mira la escena entera, con u sin traducción
+445|Recita una parte|Hèr un papèr|Fes un paper|Fer un papel
+446|Tocca a te rispondere: scegli la frase adatta|Te tòque respóner: escuelh era frasa adequada|Et toca respondre: tria la frase adequada|Te toca responder: triga la frase adecuada
+447|A memoria|De memòria|De memòria|De memoria
+448|Scrivi la tua parte senza vederla|Escriu eth tòn papèr sense veder-lo|Escriu el teu paper sense veure'l|Escribe lo tuyo papel sin veyer-lo|Escriu el teu paper sense vore'l
+449|Unità {0}|Unitat {0}|Unitat {0}|Unidat {0}
+450|Conversazione di livello {0}, {1} frasi.{2}|Convèrsa de nivèu {0}, {1} frases.{2}|Conversa de nivell {0}, {1} frases.{2}|Conversación de nivel {0}, {1} frases.{2}
+451|L'hai già fatta{0}.|Ja l'as hèta{0}.|Ja l'has feta{0}.|Ya l'has feita{0}.
+452|a memoria|de memòria|de memòria|de memoria
+453|Leggi la scena|Liéger era scèna|Llegeix l'escena|Leyer la escena|Llig l'escena
+454|La tua parte|Eth tòn papèr|El teu paper|Lo tuyo papel
+455|Chi risponde|Qui respon|Qui respon|Qui responde
+456|Chi comincia|Qui comence|Qui comença|Qui empieza
+457|Che cosa rispondi?|Qué respones?|Què respons?|Qué respondes?
+458|Cominci tu. Di': «{0}»|Comences tu. Ditz-li: «{0}»|Comences tu. Digues-li: «{0}»|Empiezas tu. Di-le: «{0}»
+459|Tocca a te: «{0}»|Te tòque: «{0}»|Et toca: «{0}»|Te toca: «{0}»
+460|Vedi la frase|Veir era frasa|Mostra la frase|Veyer la frase
+461|Dilla|Díder-la|Digues-la|Decir-la
+462|Senza traduzione|Sense traduccion|Sense traducció|Sin traducción
+463|Con traduzione|Damb traduccion|Amb traducció|Con traducción
+464|Termina|Acabar|Acaba|Rematar
+465|Continua|Seguir|Continua|Seguir
+466|Quello che è stato detto finora|Çò que s'a dit enquia ara|El que s'ha dit fins ara|Lo que s'ha dito dica agora
+467|Cala il sipario|S'acabe era scèna|Cau el teló|Se zarra lo telón
+468|Ora prova a recitare tu una delle parti.|Ara saja de hèr tu un des papèrs.|Ara prova de fer tu un dels papers.|Agora preba de fer tu un d'os papels.
+469|Hai recitato la tua parte con {0}.|As representat eth tòn papèr damb {0}.|Has representat el teu paper amb {0}.|Has representau lo tuyo papel con {0}.
+470|inciampo|error|entrebanc|error
+471|inciampi|errors|entrebancs|errors
+472|Hai recitato la tua parte senza nemmeno un inciampo.|As representat eth tòn papèr sense cap error.|Has representat el teu paper sense cap entrebanc.|Has representau lo tuyo papel sin garra error.
+473|Questo significa: «{0}». {1}|Aquerò significa: «{0}». {1}|Això vol dir: «{0}». {1}|Ixo significa: «{0}». {1}|Això significa: «{0}». {1}
+474|Non risponde a quello che ti hanno detto.|Non respon a çò que t'an dit.|No respon al que t'han dit.|No responde a lo que t'han dito.
+475|Non è quello che volevi dire.|Non ei çò que volies díder.|No és el que volies dir.|No ye lo que querebas decir.
+476|Tastiera|Teclat|Teclat|Teclau
+477|, al suo posto|, en sòn lòc|, al seu lloc|, en o suyo puesto|, en el seu lloc
+478|, in un altro posto|, en un aute lòc|, en un altre lloc|, en atro puesto
+479|, non c'è|, non i ei|, no hi és|, no i ye
+480|Cancella|Esfaçar|Esborra|Borrar
+481|{0} di 6|{0} de 6|{0} de 6|{0} de 6
+482|Significa «{0}».|Significa «{0}».|Vol dir «{0}».|Significa «{0}».|Significa «{0}».
+483|Tema: {0}. È {1}.|Tèma: {0}. Ei {1}.|Tema: {0}. És {1}.|Tema: {0}. Ye {1}.
+484|un sostantivo|un substantiu|un substantiu|un substantivo
+485|un verbo|un vèrb|un verb|un verbo
+486|un aggettivo|un adjectiu|un adjectiu|un adchectivo
+487|un avverbio|un advèrbi|un adverbi|un adverbio
+488|un'espressione|ua expression|una expressió|una expresión
+489|{0} lettere, accenti esclusi. Ci sono indizi al secondo e al quarto errore.|{0} letres, sense compdar accents. I a pistes ath dusau e ath quatau error.|{0} lletres, sense comptar accents. Hi ha pistes al segon error i al quart.|{0} letras, sin contar accentos. I hai pistas a lo segundo y a lo cuatreno error.
+490|Parola nascosta|Paraula amagada|Paraula amagada|Parola amagada
+491|Parola nascosta di oggi in {0}|Paraula amagada d'aué en {0}|Paraula amagada d'avui en {0}|Parola amagada de hue en {0}
+492|Mancano lettere: sono {0}.|Manquen letres: ne son {0}.|Falten lletres: són {0}.|Faltan letras: en son {0}.
+493|{0} su {1}. Giorni di fila: {2}. Domani c'è un'altra parola.|{0} de {1}. Dies seguidi: {2}. Deman i a ua auta paraula.|{0} de {1}. Dies seguits: {2}. Demà hi ha una altra paraula.|{0} de {1}. Días seguius: {2}. Manyana i hai unatra parola.
+494|Condividi il risultato|Compartir eth resultat|Comparteix el resultat|Compartir lo resultau|Compartix el resultat
+495|Gioca un'altra che non conta|Jogar ua auta que non compde|Juga'n una altra que no compta|Chugar unatra que no cuenta
+496|L'hai già scoperta|Ja l'as descubèrta|Ja l'has descoberta|Ya l'has descubierta
+497|Oggi ti è sfuggita|Aué se t'a escapat|Avui se t'ha escapat|Hue se t'ha escapau
+498|L'hai scoperta|L'as descubèrta|L'has descoberta|L'has descubierta
+499|Ti è sfuggita|Se t'a escapat|Se t'ha escapat|Se t'ha escapau
+500|In {0}.|En {0}.|En {0}.|En {0}.
+501|Ora sai una parola in più.|Ara ja sabes ua paraula mès.|Ara ja saps una paraula més.|Agora ya sabes una parola mas.
+502|LinguaViva, parola nascosta in {0}, {1}: {2}/6\n{3}|LinguaViva, paraula amagada en {0}, {1}: {2}/6\n{3}|LinguaViva, paraula amagada en {0}, {1}: {2}/6\n{3}|LinguaViva, parola amagada en {0}, {1}: {2}/6\n{3}
+503|Risultato copiato. Incollalo dove vuoi.|Resultat copiat. Mete-lo a on volgues.|Resultat copiat. Enganxa'l on vulguis.|Resultau copiau. Apega-lo an que quieras.|Resultat copiat. Apega'l on vulgues.
+504|Il tuo risultato|Eth tòn resultat|El teu resultat|Lo tuyo resultau
+505|Non ci sono abbastanza parole per un cruciverba.|Non i a pro paraules entà uns mots crotzadi.|No hi ha prou paraules per a uns mots encreuats.|No i hai prou parolas ta unas parolas cruzadas.
+506|Orizzontali|Orizontaus|Horitzontals|Horizontals
+507|Verticali|Verticaus|Verticals|Verticals
+508|0 di {0}|0 de {0}|0 de {0}|0 de {0}
+509|Cruciverba in {0}|Mots crotzadi en {0}|Mots encreuats en {0}|Parolas cruzadas en {0}
+510|Indizio precedente|Pista anteriora|Pista anterior|Pista anterior
+511|Scopri una lettera|Descurbir ua letra|Descobreix una lletra|Descubrir una letra|Descobrix una lletra
+512|Indizio successivo|Pista seguenta|Pista següent|Pista siguient
+513|Casella{0}|Quadre{0}|Casella{0}|Casella{0}
+514|vuota|ueda|buida|vueda
+515|{0} in {1} min {2} s{3}.|{0} en {1} min {2} s{3}.|{0} en {1} min {2} s{3}.|{0} en {1} min {2} s{3}.
+516|, con {0}|, damb {0}|, amb {0}|, con {0}
+517|aiuto|ajuda|ajuda|aduya
+518|aiuti|ajudes|ajudes|aduyas
+519|e senza aiuti|e sense ajuda|i sense ajuda|y sin aduya
+520|pescate|pescades|pescades|pescadas
+521|Pesca «{0}»|Pesca «{0}»|Pesca «{0}»|Pesca «{0}»
+522|Ritiri le reti|Arrecuelhes es hilats|Reculls les xarxes|Replegas los rez|Arreplegues les xarxes
+523|Hai pescato {0}. L'ultima era «{1}».|As pescat {0}. Era darrèra ère «{1}».|Has pescat {0}. L'última era «{1}».|Has pescau {0}. La zaguera yera «{1}».
+524|Precedente|Anterior|Anterior|Anterior
+525|Pausa|Pausa|Pausa|Pausa
+526|Successivo|Següent|Següent|Siguient
+527|Leggi anche la traduzione|Díder tanben era traduccion|Digues també la traducció|Decir tamién la traducción
+528|Due volte la parola e una l'esempio, con pause perché tu li ripeta. Puoi lasciare il telefono da parte.|Dus viatges era paraula e un er exemple, damb pauses entà que les repetisques. Pòs deishar eth mobil a costat.|Dues vegades la paraula i una l'exemple, amb pauses perquè els repeteixis. Pots deixar el mòbil de banda.|Dos vegadas la parola y una l'eixemplo, con pausas ta que los repitas. Puez deixar lo mobil a un costau.|Dos vegades la paraula i una l'exemple, amb pauses perquè els repetisques. Pots deixar el mòbil a un costat.
+529|LinguaViva, {0}|LinguaViva, {0}|LinguaViva, {0}|LinguaViva, {0}
+530|Buona passeggiata|Bon passeg|Bon passeig|Buen paseo
+531|Hai ascoltato {0} con i loro esempi.|As escotat {0} damb es sòns exemples.|Has escoltat {0} amb els seus exemples.|Has ascuitau {0} con os suyos eixemplos.
+532|Ti ascolto.|T'escoti.|T'escolto.|T'ascuito.|T'escolte.
+533|Si è capito «{0}».|S'a comprenut «{0}».|S'ha entès «{0}».|S'ha entendiu «{0}».
+534|{0}Il browser ha capito «|{0}Eth navegador a comprenut «|{0}El navegador ha entès «|{0}Lo navegador ha entendiu «
+535|Quasi.|Lèu.|Quasi.|Cuasi.
+536|Nessun accesso al microfono. Attivalo nei permessi del browser.|Sense accès ath microfòn. Active-lo enes permisi deth navegador.|Sense accés al micròfon. Activa'l als permisos del navegador.|Sin acceso a lo microfono. Activa-lo en os permisos d'o navegador.|Sense accés al micròfon. Activa'l en els permisos del navegador.
+537|Il riconoscimento vocale ha bisogno di connessione.|Er arreconeishement de votz a besonh de connexion.|El reconeixement de veu necessita connexió.|Lo reconoiximiento de voz precisa connexión.
+538|Questo browser non riconosce il {0}.|Aguest navegador non arreconeish eth {0}.|Aquest navegador no reconeix el {0}.|Iste navegador no reconoix lo {0}.
+539|Non ti ho sentito bene. Riprova.|Non t'è entenut ben. Torna a sajar.|No t'he sentit bé. Torna-ho a provar.|No t'he sentiu bien. Torna a prebar.
+540|Non ti ho sentito. Riprova.|Non t'è entenut. Torna a sajar.|No t'he sentit. Torna-ho a provar.|No t'he sentiu. Torna a prebar.
+541|domenica|dimenge|diumenge|domingo
+542|lunedì|deluns|dilluns|luns
+543|martedì|dimars|dimarts|martes
+544|mercoledì|dimèrcles|dimecres|mierques
+545|giovedì|dijaus|dijous|chueves
+546|venerdì|diuendres|divendres|viernes
+547|sabato|dissabte|dissabte|sabado
+548|Sette giorni su sette|Sèt dies de sèt|Set dies de set|Siet días de siet
+549|Hai remato {0}|As remat {0}|Has remat {0}|Has remau {0}
+550|giorno|dia|dia|día
+551|giorni|dies|dies|días
+552|Questa settimana il fiume è calmo|Aguesta setmana er arriu va en cauma|Aquesta setmana el riu va en calma|Ista semana lo río va en calma
+553|Il tuo giorno migliore è stato {0}, con {1} punti.|Eth tòn melhor dia siguec eth {0}, damb {1} punts.|El teu millor dia va ser {0}, amb {1} punts.|Lo tuyo millor día estió lo {0}, con {1} puntos.
+554|Basta una lezione breve per rimetterlo in moto.|I a pro damb ua leçon cuerta entà tornar a botjar-lo.|N'hi ha prou amb una lliçó curta per tornar a moure'l.|I hai prou con una lición curta ta tornar a mover-lo.|Hi ha prou amb una lliçó curta per a tornar a moure'l.
+555|Punti della settimana|Punts dera setmana|Punts de la setmana|Puntos d'a semana
+556|La settimana prossima potrai confrontarla con questa.|Era setmana que ven la poiràs comparar damb aguesta.|La setmana que ve la podràs comparar amb aquesta.|La semana que viene podrás comparar-la con ista.
+557|Sono {0} in più della settimana scorsa.|Son {0} mès qu'era setmana anteriora.|Són {0} més que la setmana anterior.|Son {0} mas que la semana anterior.
+558|La settimana scorsa erano {0}.|Era setmana anteriora sigueren {0}.|La setmana anterior van ser {0}.|La semana anterior estioron {0}.
+559|Gli stessi della settimana scorsa.|Es madeishi qu'era setmana anteriora.|Els mateixos que la setmana anterior.|Los mesmos que la semana anterior.
+560|{0} di questi sette giorni. In {1} ora ne ricordi circa {2}.|{0} d'aguesti sèt dies. En {1} te'n rebrembes ara d'ues {2}.|{0} d'aquests set dies. En {1} ara en recordes unes {2}.|{0} d'istos siet días. En {1} agora en recuerdas unas {2}.
+561|È la parola nuova|Ei era paraula naua|És la paraula nova|Ye la parola nueva
+562|Sono le parole nuove|Son es paraules naues|Són les paraules noves|Son las parolas nuevas
+563|Quello che ti riesce meglio|Çò que se te da melhor|El que se't dona millor|Lo que millor se te da
+564|Rispondi bene al {0} % in {1}.{2}|Respones ben eth {0} % en {1}.{2}|Encertes el {0} % en {1}.{2}|Encertas lo {0} % en {1}.{2}
+565|Questa settimana hai studiato {0}.|Aguesta setmana as estudiat {0}.|Aquesta setmana has estudiat {0}.|Ista semana has estudiau {0}.
+566|Le più ribelli|Es mès rebèls|Les més rebels|Las mas rebels
+567|Torneranno più spesso nei ripassi finché non si arrendono.|Gesseràn mès soent enes repassi enquia que s'arrenen.|Sortiran més sovint als repassos fins que es rendeixin.|Saldrán mas a ormino en os repasos dica que se rindan.|Eixiran més sovint en els repassos fins que es rendisquen.
+568|Ci vediamo al fiume|Mos vedem en arriu|Ens veiem al riu|Nos veyemos en o río|Ens veem al riu
+569|Serie attuale: {0}.|Seguida actuau: {0}.|Ratxa actual: {0}.|Serie actual: {0}.
+570|Pagina {0} di {1}|Plana {0} de {1}|Pàgina {0} de {1}|Pachina {0} de {1}
+571|Chiudi|Barrar|Tanca|Zarrar
+572|Indietro|Entà darrèr|Enrere|Enta zaga|Arrere
+573|Condividi|Compartir|Comparteix|Compartir|Compartix
+574|La mia settimana su LinguaViva|Era mia setmana en LinguaViva|La meva setmana a LinguaViva|La mía semana en LinguaViva|La meua setmana en LinguaViva
+575|parola nuova|paraula naua|paraula nova|parola nueva
+576|parole nuove|paraules naues|paraules noves|parolas nuevas
+577|Studio {0}|Estudii {0}|Estudio {0}|Estudio {0}|Estudie {0}
+578|Immagine salvata nei tuoi download.|Imatge sauvada enes tues descargues.|Imatge desada a les teves descàrregues.|Imachen alzada en as tuyas descargas.|Imatge guardada en les teues descàrregues.
+579|Leggero|Doç|Suau|Suau
+580|Circa 5 minuti al giorno|Ues 5 menutes ath dia|Uns 5 minuts al dia|Uns 5 menutos a lo día
+581|Costante|Constant|Constant|Constant
+582|Circa 10 minuti al giorno|Ues 10 menutes ath dia|Uns 10 minuts al dia|Uns 10 menutos a lo día
+583|Intenso|Intens|Intens|Intenso
+584|Circa 20 minuti al giorno|Ues 20 menutes ath dia|Uns 20 minuts al dia|Uns 20 menutos a lo día
+585|Al massimo|A tot|A tot drap|A tot
+586|Mezz'ora o più|Mieja ora o mès|Mitja hora o més|Meya hora u mas
+587|Passo {0} di 3|Pas {0} de 3|Pas {0} de 3|Paso {0} de 3
+588|Questo è «{0}» in {1}. Quanto vuoi remare ogni giorno?|Aquerò ei «{0}» en {1}. Guaire vòs remar cada dia?|Això és «{0}» en {1}. Quant vols remar cada dia?|Ixo ye «{0}» en {1}. Cuánto quiers remar cada día?
+589|Scegli un'altra lingua|Escuélher ua auta lengua|Tria una altra llengua|Trigar unatra luenga
+590|Come ti chiami?|Com te digui?|Com et dic?|Cómo te clamo?
+591|Serve per salutarti e per i tuoi diplomi. Non esce da questo dispositivo.|Ei entà saludar-te e entàs tòns diplòmes. Non ges d'aguest dispositiu.|És per saludar-te i per als teus diplomes. No surt d'aquest dispositiu.|Ye ta saludar-te y ta los tuyos diplomas. No sale d'iste dispositivo.|És per a saludar-te i per als teus diplomes. No ix d'este dispositiu.
+592|Il tuo nome, se vuoi|Eth tòn nòm, se vòs|El teu nom, si vols|Lo tuyo nombre, si quiers
+593|Chiaro o scuro|Clar o escur|Clar o fosc|Claro u fosco
+594|Chiaro|Clar|Clar|Claro
+595|Scuro|Escur|Fosc|Fosco
+596|Automatico|Automatic|Automàtic|Automatico
+597|Tutto pronto, {0}|Tot a punt, {0}|Tot a punt, {0}|Tot presto, {0}
+598|Tutto pronto|Tot a punt|Tot a punt|Tot presto
+599|Scendi {0} dalla sorgente al mare. Da dove cominciamo?|Baishes {0} des deth neishement enquiara mar. Per a on comencem?|Baixes {0} des del naixement fins al mar. Per on comencem?|Baixas {0} dende lo naiximiento dica la mar. Por án empezamos?
+600|Da zero|Des de zèro|Des de zero|Dende zero
+601|Otto parole in circa 5 minuti|Ueit paraules en ues 5 menutes|Vuit paraules en uns 5 minuts|Ueito parolas en uns 5 menutos|Huit paraules en uns 5 minuts
+602|So già qualcosa|Ja sè quauquarren|Ja en sé una mica|Ya sé bella cosa|Ja en sé un poc
+603|Test di livello, da 2 a 12 minuti|Pròva de nivèu, de 2 a 12 menutes|Prova de nivell, de 2 a 12 minuts|Preba de nivel, de 2 a 12 menutos
+604|Dare un'occhiata|Hèr un còp de uelh|Fer una ullada|Fer una güellada|Pegar una ullada
+605|Entra senza iniziare niente|Entrar sense començar arren|Entrar sense començar res|Dentrar sin empezar cosa
+606|Soluzioni|Solucions|Solucions|Solucions
+607|Fatto con LinguaViva|Hèt damb LinguaViva|Fet amb LinguaViva|Feito con LinguaViva
+608|Fonetica|Fonetica|Fonètica|Fonetica
+609|Correggi: {0}|Corregís: {0}|Corregeix: {0}|Correche: {0}|Corregix: {0}
+610|Grammatica, tema {0}, livello {1}|Gramatica, tèma {0}, nivèu {1}|Gramàtica, tema {0}, nivell {1}|Gramatica, tema {0}, nivel {1}
+611|Esercizi|Exercicis|Exercicis|Exercicios
+612|Unità {0}, livello {1}. {2}|Unitat {0}, nivèu {1}. {2}|Unitat {0}, nivell {1}. {2}|Unidat {0}, nivel {1}. {2}
+613|Traduci|Tradusís|Tradueix|Traduce|Traduïx
+614|Metti in ordine|Ordena|Ordena|Ordena
+615|Non ci sono parole in questa lista.|Non i a paraules en aguesta lista.|No hi ha paraules en aquesta llista.|No i hai parolas en ista lista.
+616|{0} del tuo vocabolario|{0} deth tòn vocabulari|{0} del teu vocabulari|{0} d'o tuyo vocabulario
+617|voce|entrada|entrada|entrada
+618|voci|entrades|entrades|entradas
+619|Modalità chiara|Mòde clar|Mode clar|Modo claro
+620|Modalità scura|Mòde escur|Mode fosc|Modo fosco
+621|Passa alla modalità chiara|Cambiar a mòde clar|Canvia al mode clar|Cambiar a modo claro
+622|Passa alla modalità scura|Cambiar a mòde escur|Canvia al mode fosc|Cambiar a modo fosco
+623|Passa alla modalità {0}|Cambiar a mòde {0}|Canvia al mode {0}|Cambiar a modo {0}
+624|Modalità {0}|Mòde {0}|Mode {0}|Modo {0}
+625|Impostazioni|Opcions|Configuració|Achustes
+626|LinguaViva, vai all'Inizio|LinguaViva, anar a Inici|LinguaViva, ves a Inici|LinguaViva, ir a Inicio|LinguaViva, anar a Inici
+627|Come il dispositivo|Coma eth dispositiu|Com el dispositiu|Como lo dispositivo
+628|A orario|Per orari|Per horari|Por horario
+629|Cambia i menu, i pulsanti e gli avvisi. Il tuo corso e i tuoi progressi restano uguali.|Cambie es menús, es botons e es avisi. Eth tòn cors e eth tòn progrès se queden parièr.|Canvia els menús, els botons i els avisos. El teu curs i el teu progrés es queden igual.|Cambia los menús, los botons y los avisos. Lo tuyo curso y lo tuyo progreso se quedan igual.
+630|I significati, le spiegazioni di grammatica, le letture e la cultura restano in spagnolo.|Es significats, es explicacions de gramatica, es lectures e era cultura seguissen en castelhan.|Els significats, les explicacions de gramàtica, les lectures i la cultura continuen en castellà.|Los significaus, las explicacions de gramatica, las lecturas y la cultura siguen en castellano.
+631|Scuro dalle|Escur des des|Fosc des de|Fosco dende
+632|Alle|Enquia|Fins a|Dica
+633|Puoi cambiarla anche con il sole o la luna in alto.|Tanben ac pòs cambiar damb eth solei o era lua dera part de dessús.|També ho pots canviar amb el sol o la lluna de la part de dalt.|Tamién lo puez cambiar con o sol u la luna d'a parte d'alto.
+634|Lettura e schermo|Lectura e pantalha|Lectura i pantalla|Lectura y pantalla
+635|Dimensione del testo|Grandor dera letra|Mida de la lletra|Grandaria d'a letra|Grandària de la lletra
+636|Normale|Normau|Normal|Normal
+637|Grande|Grana|Gran|Gran
+638|Molto grande|Fòrça grana|Molt gran|Muit gran
+639|Più contrasto|Mès contrast|Més contrast|Mas contraste
+640|Togli le animazioni|Trèir es animacions|Treu les animacions|Sacar las animacions|Lleva les animacions
+641|Mostra la fonetica|Mostrar era fonetica|Mostra la fonètica|Amostrar la fonetica
+642|Mostra le altre lingue in ogni parola|Mostrar es autes lengües en cada paraula|Mostra les altres llengües a cada paraula|Amostrar las atras luengas en cada parola|Mostra les altres llengües en cada paraula
+643|Studio|Estudi|Estudi|Estudio
+644|Il tuo nome|Eth tòn nòm|El teu nom|Lo tuyo nombre
+645|Facoltativo|Opcionau|Opcional|Opcional
+646|Obiettivo del giorno|Objectiu deth dia|Objectiu diari|Obchectivo d'o día
+647|Leggero, 20 punti|Doç, 20 punts|Suau, 20 punts|Suau, 20 puntos
+648|Normale, 50 punti|Normau, 50 punts|Normal, 50 punts|Normal, 50 puntos
+649|Intenso, 100 punti|Intens, 100 punts|Intens, 100 punts|Intenso, 100 puntos
+650|Molto intenso, 150 punti|Fòrça intens, 150 punts|Molt intens, 150 punts|Muit intenso, 150 puntos
+651|Parole in ogni ripasso|Paraules en cada repàs|Paraules a cada repàs|Parolas en cada repaso|Paraules en cada repàs
+652|Quanto vuoi ricordare|Guaire te'n vòs rebrembar|Quant vols recordar|Cuánto quiers recordar
+653|85 %, meno ripassi|85 %, mens repassi|85 %, menys repassos|85 %, menos repasos
+654|90 %, equilibrato|90 %, equilibrat|90 %, equilibrat|90 %, equilibrau
+655|95 %, più ripassi|95 %, mès repassi|95 %, més repassos|95 %, mas repasos
+656|Ogni parola torna appena prima di scendere sotto quel ricordo. Il cambiamento si nota nei prossimi ripassi.|Cada paraula torne just abans que baishe d'aqueth percentatge. Eth cambi se nòte enes repassi que venguen.|Cada paraula torna just abans que baixi d'aquest record. El canvi es nota en els repassos següents.|Cada parola torna chusto antes que baixe d'ixe porcentache. Lo cambio se nota en os repasos siguients.|Cada paraula torna just abans que baixe d'este record. El canvi es nota en els repassos següents.
+657|Vai avanti da solo quando è giusto|Passar solet en respóner ben|Passa sol quan encertis|Pasar solo en encertar|Passa sol quan encertes
+658|Offri indizi|Aufrir pistes|Ofereix pistes|Ofrir pistas|Oferix pistes
+659|Esigi gli accenti|Exigir es accents|Exigeix els accents|Exichir los accentos|Exigix els accents
+660|Il gatto mi accompagna|Qu'eth gat m'acompanhe|Que el gat m'acompanyi|Que lo gato m'acompanye|Que el gat m'acompanye
+661|Gocce colorate quando è giusto|Gotes de colors en respóner ben|Gotes de colors en encertar|Gotas de colors en encertar
+662|Se esigi gli accenti, uno sbagliato conta come errore.|Damb es accents exigidi, un de mau metut compde coma error.|Amb els accents exigits, un de mal posat compta com a error.|Con os accentos exichius, un mal meso cuenta como error.
+663|Suono|Son|So|Son
+664|Volume|Volum|Volum|Volumen
+665|Velocità della voce|Velocitat dera votz|Velocitat de la veu|Velocidat d'a voz
+666|Lenta|Lenta|Lenta|Lenta
+667|Un po' lenta|Un shinhau lenta|Una mica lenta|Un poquet lenta|Un poc lenta
+668|Veloce|Rapida|Ràpida|Rapida
+669|Leggi le parole nuove ad alta voce|Liéger es paraules naues en votz nauta|Llegeix les paraules noves en veu alta|Leyer las parolas nuevas en voz alta|Llig les paraules noves en veu alta
+670|Suoni di risposta giusta e sbagliata|Sons de responsa corrècta e d'error|Sons d'encert i d'error|Sons de respuesta correcta y d'error
+671|Vibra quando sbagli|Vibrar en cas d'error|Vibra en fallar|Vibrar en errar
+672|Prova il suono|Provar eth son|Prova el so|Prebar lo son
+673|Su iPhone e iPad il volume della voce si cambia con i tasti del dispositivo.|En iPhone e iPad eth volum dera votz se cambie damb es botons der aparelh.|En iPhone i iPad el volum de la veu es canvia amb els botons de l'aparell.|En iPhone y iPad lo volumen d'a voz se cambia con os botons de l'aparato.
+674|Verifica se mi si capisce|Verificar se se me compren|Comprova si se m'entén|Comprebar si se m'entiende
+675|In «Pronunciare» compare un pulsante che ascolta la tua parola e ti dice che cosa ha capito. Funziona in italiano e catalano.|En «Prononciar» apareish un boton qu'escote era tua paraula e te ditz qué a comprenut. Foncione en italian e catalan.|A «Pronunciar» apareix un botó que escolta la teva paraula i et diu què ha entès. Funciona en italià i català.|En «Pronunciar» amaneix un botón que ascuita la tuya parola y te diz qué ha entendiu. Funciona en italiano y catalán.|En «Pronunciar» apareix un botó que escolta la teua paraula i et diu què ha entés. Funciona en italià i català.
+676|Lo fa il riconoscimento vocale del browser, che può inviare la tua voce all'azienda che lo produce. Per questo è spento. Registrarti e riascoltarti non richiede questo e resta sul tuo dispositivo.|Ac hè er arreconeishement de votz deth navegador, que pòt enviar era tua votz ara empresa que lo fabrique. Per açò ven amortat. Gravar-te e escotar-te non a besonh d'aquerò e se quede en tòn dispositiu.|Ho fa el reconeixement de veu del navegador, que pot enviar la teva veu a l'empresa que el fabrica. Per això ve apagat. Gravar-te i escoltar-te no necessita això i es queda al teu dispositiu.|Lo fa lo reconoiximiento de voz d'o navegador, que puet ninviar la tuya voz a la interpresa que lo fabrica. Por ixo viene amortau. Gravar-te y ascuitar-te no precisa ixo y se queda en o tuyo dispositivo.|Ho fa el reconeixement de veu del navegador, que pot enviar la teua veu a l'empresa que el fabrica. Per això ve apagat. Gravar-te i escoltar-te no necessita això i es queda en el teu dispositiu.
+677|Questo browser non ha il riconoscimento vocale. Puoi registrarti e confrontarti in «Pronunciare».|Aguest navegador non a arreconeishement de votz. Te pòs gravar e comparar en «Prononciar».|Aquest navegador no té reconeixement de veu. Et pots gravar i comparar a «Pronunciar».|Iste navegador no tiene reconoiximiento de voz. Te puez gravar y comparar en «Pronunciar».|Este navegador no té reconeixement de veu. Et pots gravar i comparar en «Pronunciar».
+678|Promemoria|Avís|Recordatori|Aviso
+679|Scarica un avviso per il calendario del tuo telefono o computer.|Descarga un avís entath calendari deth tòn mobil o ordinador.|Descarrega un avís per al calendari del teu mòbil o ordinador.|Descarga un aviso ta lo calandario d'o tuyo mobil u ordinador.
+680|Ora|Ora|Hora|Hora
+681|Giorni|Dies|Dies|Días
+682|Tutti i giorni|Toti es dies|Tots els dies|Toz los días
+683|Dal lunedì al venerdì|De deluns a diuendres|De dilluns a divendres|De luns a viernes
+684|Fine settimana|Fins de setmana|Caps de setmana|Fins de semana
+685|Scarica il promemoria|Descargar er avís|Descarrega el recordatori|Descargar l'aviso
+686|Senza connessione|Sense connexion|Sense connexió|Sin connexión
+687|Le lezioni funzionano già senza internet. L'audio si scarica a parte.|Es leçons ja foncionen sense internet. Er audio se descargue a despart.|Les lliçons ja funcionen sense internet. L'àudio es descarrega a part.|Las licions ya funcionan sin internet. L'audio se descarga aparte.
+688|Apri il sito dal suo indirizzo internet per poterlo installare e usare senza connessione.|Daurís era web des dera sua adreça d'internet entà poder-la installar e emplegar sense connexion.|Obre el web des de la seva adreça d'internet per poder-lo instal·lar i fer servir sense connexió.|Ubre la web dende la suya adreza d'internet ta poder-la instalar y fer servir sin connexión.|Obri el web des de la seua adreça d'internet per a poder instal·lar-lo i usar-lo sense connexió.
+689|Scarica l'audio in {0}|Descargar er audio de {0}|Descarrega l'àudio de {0}|Descargar l'audio de {0}
+690|Il corso di {0} non ha audio.|Eth cors de {0} non a audio.|El curs de {0} no té àudio.|Lo curso de {0} no tiene audio.
+691|Rimuovi l'audio scaricato|Trèir er audio descargat|Treu l'àudio descarregat|Sacar l'audio descargau|Lleva l'àudio descarregat
+692|Installa LinguaViva|Installar LinguaViva|Instal·la LinguaViva|Instalar LinguaViva
+693|Il tuo corso|Eth tòn cors|El teu curs|Lo tuyo curso
+694|Studi {0}. Ogni lingua conserva i propri progressi.|Estúdies {0}. Cada idiòma sauve eth sòn pròpri progrès.|Estudies {0}. Cada idioma guarda el seu propi progrés.|Estudias {0}. Cada idioma alza lo suyo propio progreso.
+695|Cambia corso|Cambiar de cors|Canvia de curs|Cambiar de curso
+696|Salva le mie parole|Sauvar es mies paraules|Desa les meves paraules|Alzar las mías parolas|Guarda les meues paraules
+697|Le tue parole si salvano in un file che Excel può aprire.|Es tues paraules se sauven en un archiu que daurís Excel.|Les teves paraules es desen en un fitxer que obre Excel.|Las tuyas parolas s'alzan en un archivo que ubre Excel.|Les teues paraules es guarden en un fitxer que obri Excel.
+698|Ricomincia {0} da zero|Començar {0} des de zèro|Comença {0} de zero|Empezar {0} de zero
+699|Copia di sicurezza|Còpia de seguretat|Còpia de seguretat|Copia de seguranza

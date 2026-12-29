@@ -1,0 +1,1147 @@
+0 No se ha podido cargar ese idioma. Comprueba la conexión.
+1 El navegador no deja guardar el progreso. Sal del modo privado o libera espacio.
+2 Idioma de la web
+3 Italiano
+4 italiano
+5 el Arno
+6 Aranés
+7 aranés
+8 el Garona
+9 Catalán
+10 catalán
+11 el Ter
+12 Valenciano
+13 valenciano
+14 el Xúquer
+15 Aragonés
+16 aragonés
+17 el Cinca
+18 Castellano
+19 castellano
+20 Nacimiento
+21 Torrente
+22 Valle
+23 Llanura
+24 Desembocadura
+25 sustantivo
+26 verbo
+27 adjetivo
+28 adverbio
+29 expresión
+30 básico
+31 frase útil
+32 D L M X J V S
+33 ene feb mar abr may jun jul ago sep oct nov dic
+34 Objetivo diario cumplido: ganas 5 cantos
+35 Reto semanal superado: {0}. Ganas 20 cantos
+36 Consigue 300 puntos
+37 Aprende 30 palabras nuevas
+38 Repasa 40 palabras
+39 Termina 5 lecciones
+40 Haz 2 sesiones sin fallos
+41 Completa 3 lecturas o conversaciones
+42 Primera gota
+43 Termina tu primera lección
+44 Tres días seguidos
+45 Llega a una racha de 3 días
+46 Una semana
+47 Llega a una racha de 7 días
+48 Un mes
+49 Llega a una racha de 30 días
+50 50 palabras
+51 Estudia 50 palabras
+52 200 palabras
+53 Estudia 200 palabras
+54 500 palabras
+55 Estudia 500 palabras
+56 Unidad superada
+57 Aprueba la prueba de una unidad
+58 Buen gramático
+59 Domina 5 temas de gramática
+60 Nivel A1
+61 Aprueba un examen de A1
+62 Nivel B1
+63 Aprueba un examen de B1
+64 Hasta el mar
+65 Aprueba un examen de C1
+66 Dos orillas
+67 Estudia dos idiomas
+68 Cinco ríos
+69 Estudia los cinco idiomas
+70 Lector
+71 Completa 10 lecturas de un idioma
+72 Con lo básico
+73 Estudia 5 paquetes de básicos enteros
+74 Aguas rápidas
+75 Acierta 20 en la contrarreloj
+76 Contra corriente
+77 Llega a 30 en supervivencia
+78 Plan redondo
+79 Completa el plan del día 5 veces
+80 En escena
+81 Representa 10 conversaciones de un idioma
+82 Buen olfato
+83 Descubre 7 palabras ocultas
+84 Todo encaja
+85 Completa un crucigrama
+86 5.000 puntos
+87 Suma 5.000 puntos
+88 Medalla nueva: {0}
+89 Palabras, primera parte
+90 Palabras, segunda parte
+91 Gramática y diálogo
+92 Prueba de la unidad
+93 Pendiente
+94 Por repasar
+95 Aprendida
+96 En curso
+97 presente
+98 futuro
+99 imperfecto
+100 pasado simple
+101 subjuntivo presente
+102 condicional
+103 subjuntivo imperfecto
+104 No has escrito nada.
+105 Las palabras son correctas, pero el orden cambia.
+106 Aquí basta con una palabra: «{0}».
+107 La frase se aleja bastante del modelo. Compárala palabra por palabra.
+108 Falta «{0}».
+109 Sobra «{0}», que además es {1}.
+110 Sobra «{0}».
+111 «{0}» y «{1}» son palabras distintas. Aquí va «{2}», con su tilde.
+112 Cambia la tilde o el signo: se escribe «{0}», no «{1}».
+113 El artículo o determinante no concuerda: aquí va «{0}», no «{1}».
+114 «{0}» es {1} de «{2}» ({3}). Aquí hace falta «{4}»: {5}, {6}.
+115 «{0}» es {1}. En {2} se dice «{3}».
+116 Es la palabra adecuada, pero con otra terminación: «{0}», no «{1}».
+117 Falla una letra: «{0}», no «{1}».
+118 Has puesto «{0}» y la palabra es «{1}».
+119 Compara tu respuesta con la solución.
+120 No se ha podido cargar el audio.
+121 Este audio no está descargado. Descárgalo desde Perfil cuando tengas conexión.
+122 Escuchar
+123 Gorro de lana
+124 Sombrero de paja
+125 Boina
+126 Barretina
+127 Gorra de marinero
+128 Corona de flores
+129 Corona
+130 Gafas redondas
+131 Gafas de sol
+132 Bufanda
+133 Pajarita
+134 Pañuelo a cuadros
+135 Cabeza
+136 Cara
+137 Cuello
+138 El armario del gato
+139 Tienes
+140 canto
+141 cantos
+142 del río. Los ganas con el objetivo diario, el plan, los retos y los exámenes. Lo que lleve puesto se ve en toda la web.
+143 Puesto
+144 Ponérselo
+145 {0} cantos
+146 Te faltan {0} cantos.
+147 {0}: ya es del gato
+148 La palabra de esta sesión
+149 Las {0} palabras de esta sesión
+150 Escuchar {0}, {1}. {2}
+151 Acertada
+152 Fallada
+153 ¿Qué significa?
+154 ¿Cómo se dice en {0}?
+155 Escribe en {0}
+156 Traduce al castellano
+157 Traduce la frase al {0}
+158 Traduce la frase al castellano
+159 Completa la frase
+160 Ordena las palabras
+161 Relaciona cada palabra con su significado
+162 en {0} «{1}» es {2}
+163 masculino
+164 femenino
+165 ¿Qué género tiene?
+166 «{0}» es {1} en {2}.
+167 Compara:
+168 Elige la forma correcta
+169 Toca la palabra incorrecta
+170 ¿Qué frase está bien escrita?
+171 Conjuga el verbo «{0}»
+172 Escucha y elige el significado
+173 Escucha y elige lo que oyes
+174 ¿Qué palabra se pronuncia así?
+175 «{0}» se pronuncia [{1}] y significa «{2}».
+176 Escribe lo que oyes
+177 Escribe una frase tuya con esta palabra
+178 Lee el texto y responde
+179 Prueba: {0}
+180 Examen {0}
+181 Vocabulario
+182 Gramática
+183 Comprensión lectora
+184 Comprensión auditiva
+185 Pronunciación y ortografía
+186 Repaso de palabras
+187 Entrena el oído
+188 Sonido y escritura
+189 Escritura
+190 Sonidos y letras
+191 Prueba de nivel
+192 Práctica de verbos
+193 Repaso de tus errores
+194 No hay ejercicios para esta sesión todavía.
+195 Letras especiales
+196 Tu respuesta
+197 Escribe tu respuesta
+198 Escuchar despacio
+199 Toca cualquier palabra para ver qué significa.
+200 Escuchar todo
+201 Mostrar traducción
+202 Opciones
+203 Palabra que falta
+204 Tu frase
+205 Escribe tu frase
+206 Salir de la sesión
+207 Avance
+208 seguidas
+209 Nivel
+210 {0} de {1}
+211 Lee y escucha el diálogo
+212 Lee el texto con calma
+213 Palabra nueva
+214 Dejar en blanco
+215 No lo sé
+216 Pista
+217 Continuar
+218 Revisar
+219 Responder
+220 Comprobar
+221 «{0}» se dice «{1}».
+222 «{0}» significa «{1}».
+223 Has oído: «{0}».
+224 Vuelve al texto y busca la frase que lo dice.
+225 La palabra incorrecta es «{0}».
+226 «{0}» está bien. La incorrecta es «{1}».
+227 Has probado {0} parejas equivocadas. Estas palabras volverán a salir.
+228 Tienes activadas las tildes estrictas.
+229 Tu respuesta es la forma {0}, que también es correcta. En este curso se enseña «{1}».
+230 valenciana
+231 del catalán central
+232 La has dejado sin responder.
+233 «{0}» es {1}, {2}. Se pedía {3}, {4}.
+234 No encuentro «{0}» ni una forma suya en tu frase.
+235 Intenta una frase de tres palabras o más.
+236 «{0}» parece {1}.{2}
+237 En {0} se dice «{1}».
+238 «{0}» no está en el curso, así que no puedo confirmar que esté bien.
+239 Has usado la palabra y conozco todas las demás. No puedo comprobar toda la gramática: compárala con el modelo.
+240 Frases
+241 Oído
+242 Lectura
+243 Buena frase
+244 Revísala
+245 Casi perfecto
+246 Correcto
+247 No es correcto
+248 Modelo
+249 Solución
+250 Ver la regla
+251 La mía también vale
+252 Anotado: esta respuesta no cuenta como fallo.
+253 Lección terminada
+254 Aún no: hace falta un 80 %
+255 Tema dominado
+256 Lectura terminada
+257 Nivel {0} superado
+258 Todavía no
+259 Para aprobar necesitas un 75 % en total y al menos un 50 % en cada parte.
+260 Revisar las respuestas falladas ({0})
+261 Sin respuesta
+262 Ninguna
+263 Sesión terminada
+264 Has acertado {0} de {1}.
+265 puntos
+266 minuto
+267 minutos
+268 día de racha
+269 días de racha
+270 Tienes {0} para repasar.
+271 palabra
+272 palabras
+273 Intentarlo otra vez
+274 Plan de hoy completo: ganas 10 cantos
+275 Las que he estudiado ({0})
+276 Las primeras del curso
+277 Lista: {0} ({1})
+278 Todo el nivel {0}
+279 Repaso inteligente
+280 Tarjetas
+281 Dale la vuelta y di si la sabías
+282 Escribir
+283 Palabras y frases completas
+284 Escucha y escribe lo que oyes
+285 Manos libres
+286 Palabras y ejemplos seguidos, como una radio
+287 Pronunciar
+288 Grábate y compárate
+289 Verbos
+290 Diez formas conjugadas
+291 Crucigrama
+292 Nuevo cada vez, con tus palabras
+293 Mejor: {0}
+294 Pesca
+295 Atrapa la palabra antes de que pase
+296 Récord: {0}
+297 Contrarreloj
+298 60 segundos, todas las que puedas
+299 Supervivencia
+300 Tres vidas y cada vez más difícil
+301 Memoria
+302 Encuentra las seis parejas
+303 Mejor: {0} turnos
+304 ¿De qué lengua es?
+305 Distingue las cinco
+306 Récord: {0} de 10
+307 Secciones de Practicar
+308 Modos
+309 Lo básico
+310 Pronunciación
+311 Comparar lenguas
+312 Números, días, colores y frases para salir del paso.
+313 Cómo se lee el {0}, letra por letra.
+314 La misma palabra en las cinco, lado a lado.
+315 Practicar
+316 Entrena lo que quieras, sin tocar el recorrido.
+317 Mezcla {0}{1} y lo que peor llevas.
+318 que toca repasar
+319 palabras que ya conoces
+320 , tus últimos fallos
+321 Se activa al terminar la primera lección.
+322 Empezar
+323 Solo mis fallos ({0})
+324 Practicar con
+325 Juegos
+326 Palabra oculta de hoy
+327 Descubierta en {0}. Mañana hay otra
+328 intento
+329 intentos
+330 Se te ha escapado. Mañana hay otra
+331 Seis intentos para dar con ella. Cambia cada día y en cada lengua
+332 acertada
+333 acertadas
+334 Sin jugar
+335 A tu ritmo
+336 Conversaciones en escena
+337 {0} de 20 representadas
+338 Sonido y letra
+339 Relaciona la fonética con la palabra
+340 Grábate leyendo la fonética
+341 {0} de {1} vistas
+342 Palabras
+343 Frases útiles
+344 {0} de {1} vistas en {2}.
+345 {0} porque su forma en {1} está pendiente de revisión.
+346 entrada no aparece
+347 entradas no aparecen
+348 Practicar sonidos
+349 Grabarme
+350 Transcripción orientativa en el alfabeto fonético internacional.
+351 Ninguna palabra coincide con «{0}».
+352 Comparación
+353 sin verificar
+354 Busca en cualquier lengua
+355 Buscar en las cinco lenguas
+356 Tema
+357 Jugar a «¿De qué lengua es?»
+358 Temas del curso
+359 Salir
+360 Nuevo récord
+361 Otra vez
+362 Tiempo
+363 {0} de {1} en un minuto.
+364 acierto
+365 aciertos
+366 respuesta
+367 respuestas
+368 vida
+369 vidas
+370 Sin palabras
+371 No hay palabras suficientes en esta selección.
+372 Hasta aquí
+373 Has aguantado {0}. La última era «{1}».
+374 Mazo terminado
+375 Sabías {0} de {1}.
+376 Ver la palabra
+377 Ver el significado
+378 Toca para darle la vuelta
+379 No la sabía
+380 La sabía
+381 Darle la vuelta
+382 {0} turnos
+383 Encuentra las parejas
+384 Carta {0}, tapada
+385 turno
+386 turnos
+387 Seis parejas
+388 Las has encontrado en {0} turnos.
+389 Oído de políglota
+390 Has reconocido {0} de {1}.
+391 Es {0}
+392 Buena práctica
+393 Has dicho {0} en voz alta.
+394 Dilo en voz alta
+395 acento: {0}
+396 Grabar
+397 Toca para grabarte
+398 La grabación se queda en este dispositivo y se borra al pasar de palabra.
+399 Este navegador no permite grabar. Escucha el modelo y repítelo en voz alta.
+400 Comprobar mi pronunciación
+401 Comprobar si se entiende
+402 En {0} no hay voz modelo. Guíate por la fonética.
+403 Repasarla
+404 Me ha salido bien
+405 Sin acceso al micrófono. Actívalo en los permisos del navegador para grabarte.
+406 Grabar otra vez
+407 Tu voz
+408 Parar
+409 Grabando. Toca para parar.
+410 Empieza en {0}
+411 Has acertado {0} de {1}. {2}
+412 Se abren los tramos anteriores a {0} para que entres donde quieras.
+413 Lo mejor es empezar por el nacimiento del río.
+414 Es una recomendación. El nivel solo se consigue aprobando su examen.
+415 Empezar desde A1
+416 Empezar en {0}
+417 de «{0}», {1}
+418 forma de «{0}»
+419 de la familia de «{0}», {1}
+420 En esta frase:
+421 Está en esta frase:
+422 Empieza por «{0}»
+423 Palabra, tema, lectura
+424 Buscar en todo el curso
+425 Busca en {0} o en castellano. También encuentra gramática, lecturas, unidades y cultura.
+426 Tema {0}, nivel {1}
+427 Unidades
+428 Unidad {0}, nivel {1}
+429 Básicos
+430 Lecturas
+431 Lectura de {0}
+432 Esa lectura se abre en {0}.
+433 Se abre en {0}
+434 Cultura
+435 Nada coincide con «{0}».
+436 {0}, nivel {1}
+437 {0} ha superado el examen con un {1} %.
+438 Examen superado con un {0} %.
+439 {0}. Diploma personal de LinguaViva, sin validez oficial.
+440 Diploma guardado en tus descargas.
+441 SUMMARY:Estudiar en LinguaViva
+442 DESCRIPTION:Estudiar en LinguaViva
+443 Abre el archivo descargado para añadirlo a tu calendario.
+444 Mira la escena entera, con o sin traducción
+445 Hacer un papel
+446 Te toca responder: elige la frase adecuada
+447 De memoria
+448 Escribe tu papel sin verlo
+449 Unidad {0}
+450 Conversación de nivel {0}, {1} frases.{2}
+451 Ya la has hecho{0}.
+452 de memoria
+453 Leer la escena
+454 Tu papel
+455 Quien responde
+456 Quien empieza
+457 ¿Qué respondes?
+458 Empiezas tú. Dile: «{0}»
+459 Te toca: «{0}»
+460 Ver la frase
+461 Decirla
+462 Sin traducción
+463 Con traducción
+464 Terminar
+465 Seguir
+466 Lo dicho hasta ahora
+467 Se cierra el telón
+468 Ahora prueba a hacer tú uno de los papeles.
+469 Has representado tu papel con {0}.
+470 tropiezo
+471 tropiezos
+472 Has representado tu papel sin un solo tropiezo.
+473 Eso significa: «{0}». {1}
+474 No responde a lo que te han dicho.
+475 No es lo que querías decir.
+476 Teclado
+477 , en su sitio
+478 , en otro sitio
+479 , no está
+480 Borrar
+481 {0} de 6
+482 Significa «{0}».
+483 Tema: {0}. Es {1}.
+484 un sustantivo
+485 un verbo
+486 un adjetivo
+487 un adverbio
+488 una expresión
+489 {0} letras, sin contar tildes. Hay pistas al segundo y al cuarto fallo.
+490 Palabra oculta
+491 Palabra oculta de hoy en {0}
+492 Faltan letras: son {0}.
+493 {0} de {1}. Días seguidos: {2}. Mañana hay otra palabra.
+494 Compartir el resultado
+495 Jugar otra que no cuenta
+496 Ya la has descubierto
+497 Hoy se te ha escapado
+498 La has descubierto
+499 Se te ha escapado
+500 En {0}.
+501 Ahora ya sabes una palabra más.
+502 LinguaViva, palabra oculta en {0}, {1}: {2}/6\n{3}
+503 Resultado copiado. Pégalo donde quieras.
+504 Tu resultado
+505 No hay palabras suficientes para un crucigrama.
+506 Horizontales
+507 Verticales
+508 0 de {0}
+509 Crucigrama en {0}
+510 Pista anterior
+511 Descubrir una letra
+512 Pista siguiente
+513 Casilla{0}
+514 vacía
+515 {0} en {1} min {2} s{3}.
+516 , con {0}
+517 ayuda
+518 ayudas
+519 y sin ayuda
+520 pescadas
+521 Pesca «{0}»
+522 Recoges las redes
+523 Has pescado {0}. La última era «{1}».
+524 Anterior
+525 Pausa
+526 Siguiente
+527 Decir también la traducción
+528 Dos veces la palabra y una el ejemplo, con pausas para que la repitas. Puedes dejar el móvil a un lado.
+529 LinguaViva, {0}
+530 Buen paseo
+531 Has escuchado {0} con sus ejemplos.
+532 Te escucho.
+533 Se ha entendido «{0}».
+534 {0}El navegador ha entendido «
+535 Casi.
+536 Sin acceso al micrófono. Actívalo en los permisos del navegador.
+537 El reconocimiento de voz necesita conexión.
+538 Este navegador no reconoce el {0}.
+539 No te he oído bien. Prueba otra vez.
+540 No te he oído. Prueba otra vez.
+541 domingo
+542 lunes
+543 martes
+544 miércoles
+545 jueves
+546 viernes
+547 sábado
+548 Siete días de siete
+549 Has remado {0}
+550 día
+551 días
+552 Esta semana el río va en calma
+553 Tu mejor día fue el {0}, con {1} puntos.
+554 Una lección corta basta para volver a moverlo.
+555 Puntos de la semana
+556 La semana que viene podrás compararla con esta.
+557 Son {0} más que la semana anterior.
+558 La semana anterior fueron {0}.
+559 Los mismos que la semana anterior.
+560 {0} de estos siete días. En {1} recuerdas ahora unas {2}.
+561 Es la palabra nueva
+562 Son las palabras nuevas
+563 Lo que mejor se te da
+564 Aciertas el {0} % en {1}.{2}
+565 Esta semana has estudiado {0}.
+566 Las más rebeldes
+567 Saldrán más a menudo en los repasos hasta que se rindan.
+568 Nos vemos en el río
+569 Racha actual: {0}.
+570 Página {0} de {1}
+571 Cerrar
+572 Atrás
+573 Compartir
+574 Mi semana en LinguaViva
+575 palabra nueva
+576 palabras nuevas
+577 Estudio {0}
+578 Imagen guardada en tus descargas.
+579 Suave
+580 Unos 5 minutos al día
+581 Constante
+582 Unos 10 minutos al día
+583 Intenso
+584 Unos 20 minutos al día
+585 A tope
+586 Media hora o más
+587 Paso {0} de 3
+588 Eso es «{0}» en {1}. ¿Cuánto quieres remar cada día?
+589 Elegir otra lengua
+590 ¿Cómo te llamo?
+591 Es para saludarte y para tus diplomas. No sale de este dispositivo.
+592 Tu nombre, si quieres
+593 Claro u oscuro
+594 Claro
+595 Oscuro
+596 Automático
+597 Todo listo, {0}
+598 Todo listo
+599 Bajas {0} desde el nacimiento hasta el mar. ¿Por dónde empezamos?
+600 Desde cero
+601 Ocho palabras en unos 5 minutos
+602 Ya sé algo
+603 Prueba de nivel, de 2 a 12 minutos
+604 Echar un vistazo
+605 Entrar sin empezar nada
+606 Soluciones
+607 Hecho con LinguaViva
+608 Fonética
+609 Corrige: {0}
+610 Gramática, tema {0}, nivel {1}
+611 Ejercicios
+612 Unidad {0}, nivel {1}. {2}
+613 Traduce
+614 Ordena
+615 No hay palabras en esta lista.
+616 {0} de tu vocabulario
+617 entrada
+618 entradas
+619 Modo claro
+620 Modo oscuro
+621 Cambiar a modo claro
+622 Cambiar a modo oscuro
+623 Cambiar a modo {0}
+624 Modo {0}
+625 Ajustes
+626 LinguaViva, ir a Inicio
+627 Como el dispositivo
+628 Por horario
+629 Cambia los menús, los botones y los avisos. Tu curso y tu progreso se quedan igual.
+630 Los significados, las explicaciones de gramática, las lecturas y la cultura siguen en castellano.
+631 Oscuro desde
+632 Hasta
+633 También puedes cambiarlo con el sol o la luna de la parte de arriba.
+634 Lectura y pantalla
+635 Tamaño de letra
+636 Normal
+637 Grande
+638 Muy grande
+639 Más contraste
+640 Quitar animaciones
+641 Mostrar la fonética
+642 Mostrar las otras lenguas en cada palabra
+643 Estudio
+644 Tu nombre
+645 Opcional
+646 Objetivo diario
+647 Suave, 20 puntos
+648 Normal, 50 puntos
+649 Intenso, 100 puntos
+650 Muy intenso, 150 puntos
+651 Palabras en cada repaso
+652 Cuánto quieres recordar
+653 85 %, menos repasos
+654 90 %, equilibrado
+655 95 %, más repasos
+656 Cada palabra vuelve justo antes de que baje de ese recuerdo. El cambio se nota en los próximos repasos.
+657 Pasar solo al acertar
+658 Ofrecer pistas
+659 Exigir las tildes
+660 Que el gato me acompañe
+661 Gotas de colores al acertar
+662 Con las tildes exigidas, una mal puesta cuenta como fallo.
+663 Sonido
+664 Volumen
+665 Velocidad de la voz
+666 Lenta
+667 Algo lenta
+668 Rápida
+669 Leer las palabras nuevas en alto
+670 Sonidos de acierto y fallo
+671 Vibrar al fallar
+672 Probar el sonido
+673 En iPhone y iPad el volumen de la voz se cambia con los botones del aparato.
+674 Comprobar si se me entiende
+675 En «Pronunciar» aparece un botón que escucha tu palabra y te dice qué ha entendido. Funciona en italiano y catalán.
+676 Lo hace el reconocimiento de voz del navegador, que puede enviar tu voz a la empresa que lo fabrica. Por eso viene apagado. Grabarte y escucharte no necesita esto y se queda en tu dispositivo.
+677 Este navegador no tiene reconocimiento de voz. Puedes grabarte y compararte en «Pronunciar».
+678 Recordatorio
+679 Descarga un aviso para el calendario de tu móvil u ordenador.
+680 Hora
+681 Días
+682 Todos los días
+683 De lunes a viernes
+684 Fines de semana
+685 Descargar recordatorio
+686 Sin conexión
+687 Las lecciones ya funcionan sin internet. El audio se descarga aparte.
+688 Abre la web desde su dirección de internet para poder instalarla y usarla sin conexión.
+689 Descargar el audio de {0}
+690 El curso de {0} no tiene audio.
+691 Quitar el audio descargado
+692 Instalar LinguaViva
+693 Tu curso
+694 Estudias {0}. Cada idioma guarda su propio progreso.
+695 Cambiar de curso
+696 Guardar mis palabras
+697 Tus palabras se guardan en un archivo que abre Excel.
+698 Empezar {0} de cero
+699 Copia de seguridad
+700 El progreso se guarda en este dispositivo. Guarda una copia para llevarlo a otro.
+701 Guardar copia
+702 Recuperar copia
+703 Borrar todo el progreso
+704 Ayuda
+705 Atajos de teclado
+706 Restablecer los ajustes
+707 Restablecer los ajustes no toca tu progreso.
+708 Fuentes y licencias
+709 Aranés: Institut d'Estudis Aranesi y corpus del Conselh Generau d'Aran. Aragonés: ortografía de la Academia Aragonesa de la Lengua (2023) y gramática del Estudio de Filolochía Aragonesa. Catalán: Institut d'Estudis Catalans. Valenciano: Acadèmia Valenciana de la Llengua. Italiano: Accademia della Crusca y Università per Stranieri di Siena. Niveles: Marco Común Europeo de Referencia.
+710 Voces: Paola, de Piper, para el italiano; Matxa, del proyecto AINA, para el catalán y el valenciano, de uso no comercial. Repasos: algoritmo FSRS 5. Iconos de Lucide. Letras Andika y Bricolage Grotesque.
+711 Audio guardado en este dispositivo: {0}.
+712 archivo
+713 archivos
+714 Todavía no has estudiado ninguna palabra.
+715 Aciertos
+716 Fallos
+717 Próximo repaso
+718 Favorita
+719 Nota
+720 Sí
+721 {0} en tus descargas.
+722 palabra guardada
+723 palabras guardadas
+724 Libera espacio. Podrás seguir oyéndolo con conexión o volver a descargarlo.
+725 Quitar
+726 Audio quitado de este dispositivo.
+727 Se borran las lecciones, palabras, listas, notas y exámenes de {0}. Los otros idiomas, la racha y las medallas se quedan. No se puede deshacer si no tienes una copia.
+728 Empezar de cero
+729 El curso de {0} empieza de cero.
+730 Vuelven a como estaban el primer día. Tu nombre y tu progreso se quedan.
+731 Restablecer
+732 Ajustes restablecidos.
+733 Abrir el buscador
+734 Intro
+735 Comprobar y continuar
+736 Elegir una opción
+737 Flecha izquierda
+738 Tarjetas: no la sabía
+739 Flecha derecha
+740 Tarjetas: la sabía
+741 Letras y flechas
+742 Palabra oculta y crucigrama
+743 Cerrar una ventana o salir de un juego
+744 Inicio
+745 Aprender
+746 Perfil
+747 Tabla
+748 Compara
+749 Ojo
+750 Voz valenciana sintética
+751 Sin voz fiable en {0}
+752 {0} Toca para saber más.
+753 El audio usa el acento valenciano del proyecto AINA.
+754 No usamos una voz de otra lengua para imitarla.
+755 Buscar
+756 Buscar (Ctrl K)
+757 Cambiar de curso. Ahora: {0}
+758 Has llegado al mar
+759 Todos los niveles aprobados. Mantén el idioma vivo con los repasos.
+760 Repasar palabras
+761 Has terminado las cuatro unidades. El examen abre el siguiente nivel.
+762 Ver el examen
+763 Recorrido completado: {0} %
+764 Una lección
+765 Avanza en el recorrido
+766 El repaso
+767 a punto de olvidarse
+768 Sin palabras pendientes
+769 Un rato de práctica
+770 Un juego, un básico o una lectura
+771 Buenas noches
+772 Buenos días
+773 Buenas tardes
+774 día seguido
+775 días seguidos
+776 Hoy ya has estudiado.
+777 Estudia hoy para no perder la racha.
+778 Una lección al día basta para empezar.
+779 {0}, ahora en {1}
+780 Nivel {0} aprobado
+781 Todavía sin nivel aprobado
+782 Retomar: {0}
+783 Ya sé algo, hacer la prueba de nivel
+784 Descubierta en {0}
+785 Mañana hay otra
+786 Vas por el intento {0}
+787 Seis intentos, una palabra
+788 Tu semana
+789 {0} de 7. Mira el resumen
+790 Plan de hoy
+791 Completo
+792 {0} de 3
+793 Objetivo diario: {0} de {1} puntos
+794 Objetivo de hoy
+795 {0} de {1} puntos
+796 {0}, {1} % de aciertos
+797 ejercicio
+798 ejercicios
+799 Aún no has hecho ejercicios.
+800 Tus idiomas
+801 Nivel {0}
+802 Camino de A1
+803 Sin empezar
+804 Progreso medio de los idiomas que estudias: {0} %
+805 Retos de la semana
+806 Te recomendamos
+807 Palabra del día: {0}
+808 Repasa «{0}»
+809 Has fallado {0} en ese tema.
+810 vez
+811 veces
+812 Lee «{0}»
+813 Un texto corto de nivel {0}.
+814 Conversa: {0}
+815 Una escena en la que haces un papel.
+816 Un minuto de cultura.
+817 Lo básico: {0}
+818 Ocho palabras cada vez.
+819 Secciones de Aprender
+820 Recorrido
+821 Leer y conversar
+822 Textos, escenas y cultura por nivel.
+823 Baja {0} desde el nacimiento hasta el mar.
+824 ¿Ya sabes algo de {0}?
+825 Haz la prueba de nivel. Se para cuando empieza a costarte.
+826 Unidad {0}: {1}. {2}
+827 Superada
+828 {0} de 3 lecciones
+829 Cerrada
+830 Falta la prueba
+831 Aprobado con {0} %
+832 Último resultado: {0} %
+833 Abre el siguiente nivel
+834 Cerrado
+835 El mar
+836 {0}. Gramática: {1}.
+837 Mejor resultado: {0} %
+838 Termina antes las tres lecciones
+839 Necesitas un 80 %
+840 Teoría, diálogo y práctica
+841 8 palabras nuevas
+842 Se abre al superar la unidad anterior.
+843 Se abre al aprobar el examen {0}.
+844 Imprimir la unidad
+845 Leída, {0} %
+846 Texto y tres preguntas
+847 Conversaciones
+848 Hecha de memoria
+849 Hecha
+850 Una escena con dos papeles
+851 Se abre con la primera lección de la unidad
+852 En castellano, un minuto
+853 Ninguna palabra coincide con la búsqueda.
+854 Esta lista está vacía. Abre una palabra y añádela desde su ficha.
+855 Todavía no tienes favoritas. Toca la estrella de una palabra para guardarla aquí.
+856 Nada que repasar por ahora.
+857 Aquí verás las palabras que vayas aprendiendo en las lecciones.
+858 Aquí aparecerán las palabras que más se te resisten.
+859 Ninguna palabra coincide con estos filtros.
+860 Quitar filtros
+861 Favorita: {0}
+862 Todas
+863 Aprendidas
+864 Difíciles
+865 Favoritas
+866 {0} palabras y frases en {1}.
+867 Busca una palabra
+868 Buscar palabra
+869 Todos los temas
+870 Orden
+871 Orden del curso
+872 De la A a la Z
+873 Más falladas primero
+874 Estado y listas
+875 Nueva lista
+876 Repasar {0}
+877 Nada que repasar
+878 Practicar estas
+879 Imprimir
+880 Borrar lista
+881 . {0} y {1}. Próximo repaso: {2}
+882 fallo
+883 fallos
+884 hoy
+885 Probabilidad de que la recuerdes hoy
+886 Mis listas
+887 Mi nota
+888 Un truco para recordarla
+889 Transcripción fonética orientativa{0}.
+890 , hecha con las reglas de la gramática oficial
+891 Secciones de Gramática
+892 Temas
+893 Variedades
+894 Tablas de los verbos que usa el curso.
+895 Cómo cambia el {0} según el lugar.
+896 {0} de 20 temas dominados.
+897 Dominado
+898 Teoría, ejercicios y prueba
+899 Prueba final
+900 Mejor resultado en la prueba final: {0} %.
+901 El tema cuenta como dominado con un 80 % en la prueba final.
+902 Otros temas
+903 Verbo
+904 Practicar 10 formas
+905 Fuentes
+906 Lo que aparece como pendiente de revisión no se ha podido confirmar y no entra en los ejercicios.
+907 Cada cambio se guarda solo.
+908 Nivel de constancia {0}. Te faltan {1} puntos para el {2}.
+909 Secciones de Perfil
+910 Progreso
+911 Medallas y armario
+912 Medallas
+913 Recompensas
+914 del río. Los ganas con el objetivo diario, los retos y los exámenes.
+915 Protector de racha, 30 cantos
+916 Guardados: {0} de 2. Se gasta solo si un día no estudias.
+917 Diplomas
+918 Descarga una imagen por cada nivel aprobado de {0}.
+919 Diploma {0}
+920 Al aprobar un examen podrás descargar aquí tu diploma de {0}.
+921 Es un recuerdo personal, sin validez oficial.
+922 Últimos siete días
+923 Puntos por día: {0}
+924 La línea marca tu objetivo diario de {0} puntos.
+925 Estadísticas
+926 Tiempo de estudio
+927 Sin datos
+928 Racha
+929 Palabras aprendidas
+930 Temas dominados
+931 {0} de 20
+932 Recuerdas ahora
+933 Puntos
+934 Tu actividad
+935 Destrezas en {0}
+936 Aquí verás qué se te da mejor en cuanto hagas unos ejercicios.
+937 Próximos repasos
+938 Progreso por nivel
+939 Idioma
+940 Aprobado
+941 El nivel solo sube al aprobar su examen. Es orientativo: no sustituye a un certificado oficial.
+942 {0} con actividad en total
+943 {0}: {1} puntos
+944 {0}Más intenso cuanto más te acercas al objetivo o lo superas.
+945 {0} con actividad.
+946 Cuando estudies palabras, aquí verás cuántas toca repasar cada día.
+947 Hoy
+948 Mañana
+949 Domingo
+950 Lunes
+951 Martes
+952 Miércoles
+953 Jueves
+954 Viernes
+955 Sábado
+956 Cinco lenguas, cinco ríos
+957 Aprende desde las primeras palabras hasta el nivel C1. Elige por dónde empezar. Puedes cambiar cuando quieras y cada idioma guarda su propio progreso.
+958 Italiano estándar
+959 Occitano de la Val d’Aran
+960 Estándar central, norma del IEC
+961 Norma de la AVL
+962 Ortografía oficial de 2023
+963 Cancelar
+964 en LinguaViva
+965 {0} % del recorrido
+966 Son unas 30 preguntas en cuatro partes: vocabulario, gramática, comprensión lectora y {0}. Verás los fallos al final. Necesitas un 75 % en total y un 50 % en cada parte.{1}
+967 auditiva
+968 pronunciación. No hay una voz fiable en
+969 , así que esa parte sustituye a la auditiva
+970 Aún no has terminado las unidades de este nivel, pero puedes presentarte si ya lo dominas.
+971 Empezar el examen
+972 Seis preguntas por nivel, de A1 en adelante. Se para cuando aciertas menos de cinco, así que puede durar entre 2 y 12 minutos. No necesitas prepararte nada.
+973 Empezar la prueba
+974 Nombre
+975 Crear lista
+976 Ponle un nombre a la lista.
+977 Ya tienes una lista con ese nombre.
+978 Borrar la lista
+979 Se borra «{0}». Las palabras y su progreso se quedan.
+980 Práctica de la lista
+981 Dejar la prueba
+982 Puedes repetirla cuando quieras.
+983 Dejarla
+984 Salir del examen
+985 Se perderán las respuestas de este intento.
+986 Dejar la sesión
+987 Puedes retomarla desde Inicio donde la dejaste.
+988 Ocultar traducción
+989 Copia guardada en tus descargas.
+990 Se borran los cinco idiomas, la racha y las medallas. No se puede deshacer si no tienes una copia.
+991 Borrar todo
+992 La voz del valenciano
+993 El audio se ha generado con Matxa, la voz sintética del proyecto AINA, que incluye un acento valenciano propio. Suena natural, pero es una máquina: puede fallar en alguna palabra.
+994 Aran Informatiu y programas en aranés, en 3Cat
+995 Conselh Generau d’Aran
+996 Academia Aragonesa de la Lengua
+997 Lenguas de Aragón, Gobierno de Aragón
+998 Por qué no hay audio
+999 No hemos encontrado una voz sintética fiable en {0}. Leerlo con una voz {1} te enseñaría una pronunciación falsa.
+1000 francesa, catalana u occitana genérica
+1001 castellana
+1002 En su lugar tienes la transcripción fonética de cada palabra y ejercicios para relacionar sonido y ortografía.
+1003 Para escuchar a hablantes reales
+1004 Este navegador no permite descargar el audio desde aquí.
+1005 Descargando {0} %
+1006 Reintentar la descarga
+1007 Audio descargado
+1008 Han fallado {0}. Vuelve a intentarlo.
+1009 Audio listo para usar sin conexión.
+1010 Ese archivo no es una copia de LinguaViva.
+1011 Recuperar la copia
+1012 Sustituye el progreso que hay ahora en este dispositivo.
+1013 Recuperar
+1014 Progreso recuperado.
+1015 Ventana
+1016 Principal
+1017 Saludos y personas
+1018 Relaciones personales
+1019 La familia
+1020 Familia
+1021 La casa
+1022 Casa
+1023 La comida
+1024 Alimentación
+1025 La ciudad
+1026 Ciudad
+1027 El tiempo
+1028 Tiempo y meteorología
+1029 El cuerpo
+1030 Cuerpo humano
+1031 Los animales
+1032 Animales
+1033 De viaje
+1034 Viajes
+1035 Los transportes
+1036 Transporte
+1037 La naturaleza
+1038 Naturaleza
+1039 La salud
+1040 Salud
+1041 El trabajo
+1042 Trabajo
+1043 Aprender y enseñar
+1044 Educación
+1045 Lo que sentimos
+1046 Sentimientos
+1047 Vida digital
+1048 Tecnología
+1049 Cultura y fiesta
+1050 La vida pública
+1051 Política
+1052 Memoria e historia
+1053 Historia
+1054 Palabras que perduran
+1055 Literatura
+1056 Números
+1057 Días y meses
+1058 Colores
+1059 Preguntar
+1060 El tiempo que pasa
+1061 Dónde está
+1062 Describir
+1063 Cantidades
+1064 Verbos básicos
+1065 La ropa
+1066 En la mesa
+1067 Más de la casa
+1068 Saludar y entenderse
+1069 En el bar y el restaurante
+1070 Moverse
+1071 Pedir ayuda
+1072 Una familia
+1073 El desayuno
+1074 Un día de nieve
+1075 El perro perdido
+1076 El tren de las ocho
+1077 El lago de la montaña
+1078 Trabajar desde el pueblo
+1079 Una carta sincera
+1080 El castillo y la memoria
+1081 Traducir es elegir
+1082 La casa de Ana
+1083 En el mercado
+1084 La tarde de lluvia
+1085 El médico del valle
+1086 La casa de los abuelos
+1087 A la playa en bicicleta
+1088 La escuela del pueblo
+1089 Las fotos perdidas
+1090 El pastor que cantaba
+1091 La noche del teatro
+1092 Los pronombres y «essere»
+1093 Los artículos y «avere»
+1094 Género, número y «c'è / ci sono»
+1095 El presente regular
+1096 Preposiciones simples y articuladas
+1097 El passato prossimo
+1098 Los verbos reflexivos
+1099 El imperfetto
+1100 El futuro
+1101 El condicional
+1102 Pronombres directos, indirectos y partículas
+1103 El imperativo
+1104 El subjuntivo presente
+1105 El subjuntivo pasado y la correlación de tiempos
+1106 Adverbios y comparación
+1107 El subjuntivo imperfecto y las hipótesis
+1108 La voz pasiva y el «si» impersonal
+1109 Conectores y subordinación
+1110 El passato remoto y los relativos
+1111 Modismos y registros
+1112 Los pronombres y «ser / estar»
+1113 Los artículos y «tenir»
+1114 Género, número y «hi ha»
+1115 Preposiciones: a, en, amb, per, per a
+1116 El pasado compuesto
+1117 Los pronombres reflexivos
+1118 El imperfecto
+1119 El pasado perifrástico y el simple
+1120 Los pronombres átonos: el, li, ho, en, hi
+1121 El imperativo y la negación
+1122 El condicional y las hipótesis
+1123 El imperfecto de subjuntivo
+1124 Adverbios, cuantificadores y comparación
+1125 Demostrativos y relativos
+1126 Pasiva, impersonales y perífrasis
+1127 Expresiones, registros y variedades
+1128 Los pronombres y «èster»
+1129 Los artículos y «auer»
+1130 Género, número y contracciones
+1131 Entà, en y las horas
+1132 Verbos pronominales y dolor
+1133 El pasado simple
+1134 Los pronombres átonos
+1135 El «que» enunciativo, modismos y otras variedades
+1136 Los pronombres y «estar» (soi, yes, ye)
+1137 Los artículos y «tener»
+1138 Género, número y «i hai»
+1139 Ta, enta y las contracciones
+1140 El pasado simple y el perifrástico
+1141 Los pronombres átonos, «en/ne» e «i/bi»
+1142 Ortografía oficial, variedades y expresiones
+1143 frase
+1144 frases
+1145 horizontal
+1146 vertical

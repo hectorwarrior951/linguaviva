@@ -1,0 +1,447 @@
+700|I progressi si salvano su questo dispositivo. Salva una copia per portarli su un altro.|Eth progrès se sauve en aguest dispositiu. Sauva ua còpia entà portar-lo en un aute.|El progrés es desa en aquest dispositiu. Desa'n una còpia per dur-lo a un altre.|Lo progreso s'alza en iste dispositivo. Alza una copia ta levar-lo a unatro.|El progrés es guarda en este dispositiu. Guarda'n una còpia per a portar-lo a un altre.
+701|Salva una copia|Sauvar còpia|Desa una còpia|Alzar copia|Guarda una còpia
+702|Recupera una copia|Recuperar còpia|Recupera una còpia|Recuperar copia
+703|Cancella tutti i progressi|Esfaçar tot eth progrès|Esborra tot el progrés|Borrar tot lo progreso
+704|Aiuto|Ajuda|Ajuda|Aduya
+705|Scorciatoie da tastiera|Teclat rapid|Dreceres de teclat|Alcorces de teclau
+706|Ripristina le impostazioni|Restablir es opcions|Restableix la configuració|Restablir los achustes|Restablix la configuració
+707|Ripristinare le impostazioni non tocca i tuoi progressi.|Restablir es opcions non tòque eth tòn progrès.|Restablir la configuració no toca el teu progrés.|Restablir los achustes no toca lo tuyo progreso.
+708|Fonti e licenze|Hònts e licéncies|Fonts i llicències|Fuents y licencias
+709|Aranese: Institut d'Estudis Aranesi e corpus del Conselh Generau d'Aran. Aragonese: ortografia della Academia Aragonesa de la Lengua (2023) e grammatica dell'Estudio de Filolochía Aragonesa. Catalano: Institut d'Estudis Catalans. Valenciano: Acadèmia Valenciana de la Llengua. Italiano: Accademia della Crusca e Università per Stranieri di Siena. Livelli: Quadro comune europeo di riferimento.|Aranés: Institut d'Estudis Aranesi e còrpus deth Conselh Generau d'Aran. Aragonés: ortografia dera Academia Aragonesa de la Lengua (2023) e gramatica der Estudio de Filolochía Aragonesa. Catalan: Institut d'Estudis Catalans. Valencian: Acadèmia Valenciana de la Llengua. Italian: Accademia della Crusca e Università per Stranieri di Siena. Nivèus: Marc Europèu Comun de Referéncia.|Aranès: Institut d'Estudis Aranesi i corpus del Conselh Generau d'Aran. Aragonès: ortografia de l'Academia Aragonesa de la Lengua (2023) i gramàtica de l'Estudio de Filolochía Aragonesa. Català: Institut d'Estudis Catalans. Valencià: Acadèmia Valenciana de la Llengua. Italià: Accademia della Crusca i Università per Stranieri di Siena. Nivells: Marc Europeu Comú de Referència.|Aranés: Institut d'Estudis Aranesi y corpus d'o Conselh Generau d'Aran. Aragonés: ortografía de l'Academia Aragonesa de la Lengua (2023) y gramatica de l'Estudio de Filolochía Aragonesa. Catalán: Institut d'Estudis Catalans. Valenciano: Acadèmia Valenciana de la Llengua. Italiano: Accademia della Crusca y Università per Stranieri di Siena. Nivels: Marco Común Europeu de Referencia.
+710|Voci: Paola, di Piper, per l'italiano; Matxa, del progetto AINA, per il catalano e il valenciano, per uso non commerciale. Ripassi: algoritmo FSRS 5. Icone di Lucide. Caratteri Andika e Bricolage Grotesque.|Votzes: Paola, de Piper, entar italian; Matxa, deth projècte AINA, entath catalan e eth valencian, d'us non comerciau. Repassi: algoritme FSRS 5. Icònes de Lucide. Letres Andika e Bricolage Grotesque.|Veus: Paola, de Piper, per a l'italià; Matxa, del projecte AINA, per al català i el valencià, d'ús no comercial. Repassos: algoritme FSRS 5. Icones de Lucide. Lletres Andika i Bricolage Grotesque.|Voces: Paola, de Piper, ta l'italiano; Matxa, d'o prochecto AINA, ta lo catalán y lo valenciano, d'uso no comercial. Repasos: algoritmo FSRS 5. Iconos de Lucide. Letras Andika y Bricolage Grotesque.
+711|Audio salvato su questo dispositivo: {0}.|Audio sauvat en aguest dispositiu: {0}.|Àudio desat en aquest dispositiu: {0}.|Audio alzau en iste dispositivo: {0}.|Àudio guardat en este dispositiu: {0}.
+712|file|archiu|fitxer|archivo
+713|file|archius|fitxers|archivos
+714|Non hai ancora studiato nessuna parola.|Encara non as estudiat cap paraula.|Encara no has estudiat cap paraula.|Encara no has estudiau garra parola.
+715|Risposte giuste|Corrèctes|Encerts|Correctas
+716|Errori|Errors|Errors|Errors
+717|Prossimo ripasso|Repàs següent|Pròxim repàs|Proximo repaso
+718|Preferita|Favorita|Preferida|Favorita
+719|Nota|Nòta|Nota|Nota
+720|Sì|Òc|Sí|Sí
+721|{0} nei tuoi download.|{0} enes tues descargues.|{0} a les teves descàrregues.|{0} en as tuyas descargas.|{0} en les teues descàrregues.
+722|parola salvata|paraula sauvada|paraula desada|parola alzada|paraula guardada
+723|parole salvate|paraules sauvades|paraules desades|parolas alzadas|paraules guardades
+724|Libera spazio. Potrai continuare ad ascoltarlo con la connessione o scaricarlo di nuovo.|Liure espaci. Ac poiràs seguir entenent damb connexion o tornar a descargar-lo.|Allibera espai. El podràs continuar sentint amb connexió o tornar-lo a descarregar.|Libera espacio. Podrás seguir sentindo-lo con connexión u tornar a descargar-lo.
+725|Rimuovi|Trèir|Treu|Sacar|Lleva
+726|Audio rimosso da questo dispositivo.|Audio trèt d'aguest dispositiu.|Àudio tret d'aquest dispositiu.|Audio sacau d'iste dispositivo.|Àudio llevat d'este dispositiu.
+727|Si cancellano le lezioni, le parole, le liste, le note e gli esami di {0}. Le altre lingue, i giorni di fila e le medaglie restano. Non si può annullare se non hai una copia.|S'esfacen es leçons, paraules, listes, nòtes e examens de {0}. Es auti idiòmes, era seguida e es medalhes se queden. Non se pòt desfèr se non as ua còpia.|S'esborren les lliçons, les paraules, les llistes, les notes i els exàmens de {0}. Els altres idiomes, la ratxa i les medalles es queden. No es pot desfer si no en tens una còpia.|Se borran las licions, parolas, listas, notas y examens de {0}. Los atros idiomas, la serie y las medallas se quedan. No se puede desfer si no tiens una copia.
+728|Ricomincia da zero|Començar de zèro|Comença de zero|Empezar de zero
+729|Il corso di {0} ricomincia da zero.|Eth cors de {0} comence de zèro.|El curs de {0} comença de zero.|Lo curso de {0} empieza de zero.
+730|Tornano com'erano il primo giorno. Il tuo nome e i tuoi progressi restano.|Tornen coma èren eth prumèr dia. Eth tòn nòm e eth tòn progrès se queden.|Tornen a com eren el primer dia. El teu nom i el teu progrés es queden.|Tornan a como yeran lo primer día. Lo tuyo nombre y lo tuyo progreso se quedan.
+731|Ripristina|Restablir|Restableix|Restablir|Restablix
+732|Impostazioni ripristinate.|Opcions restablides.|Configuració restablerta.|Achustes restablius.|Configuració restablida.
+733|Apri la ricerca|Daurir eth cercador|Obre el cercador|Ubrir lo buscador|Obri el buscador
+734|Invio|Intro|Retorn|Intro|Intro
+735|Verifica e continua|Verificar e contunhar|Comprova i continua|Comprebar y continar
+736|Scegli un'opzione|Escuélher ua opcion|Tria una opció|Trigar una opción
+737|Freccia sinistra|Flècha quèrra|Fletxa esquerra|Flecha cucha
+738|Schede: non la sapevo|Targetes: non la sabia|Targetes: no la sabia|Tarchetas: no la sabeba
+739|Freccia destra|Flècha dreta|Fletxa dreta|Flecha dreita
+740|Schede: la sapevo|Targetes: la sabia|Targetes: la sabia|Tarchetas: la sabeba
+741|Lettere e frecce|Letres e flèches|Lletres i fletxes|Letras y flechas
+742|Parola nascosta e cruciverba|Paraula amagada e mots crotzadi|Paraula amagada i mots encreuats|Parola amagada y parolas cruzadas
+743|Chiudi una finestra o esci da un gioco|Barrar ua hièstra o gésser d'un jòc|Tanca una finestra o surt d'un joc|Zarrar una finestra u salir d'un chuego|Tanca una finestra o ix d'un joc
+744|Inizio|Inici|Inici|Inicio
+745|Impara|Apréner|Aprèn|Aprender|Aprén
+746|Profilo|Perfil|Perfil|Perfil
+747|Tabella|Taula|Taula|Tabla
+748|Confronta|Compara|Compara|Compara
+749|Attenzione|Compde|Atenció|Cuenta
+750|Voce valenciana sintetica|Votz valenciana sintetica|Veu valenciana sintètica|Voz valenciana sintetica
+751|Nessuna voce affidabile in {0}|Sense ua votz de confiança en {0}|Sense veu fiable en {0}|Sin voz fiable en {0}
+752|{0} Tocca per saperne di più.|{0} Tòca entà saber-ne mès.|{0} Toca per saber-ne més.|{0} Toca ta saber-ne mas.|{0} Toca per a saber-ne més.
+753|L'audio usa l'accento valenciano del progetto AINA.|Er audio emplegue er accent valencian deth projècte AINA.|L'àudio fa servir l'accent valencià del projecte AINA.|L'audio fa servir l'accento valenciano d'o prochecto AINA.|L'àudio usa l'accent valencià del projecte AINA.
+754|Non usiamo una voce di un'altra lingua per imitarla.|Non emplegam ua votz d'ua auta lengua entà imitar-la.|No fem servir una veu d'una altra llengua per imitar-la.|No femos servir una voz d'unatra luenga ta imitar-la.|No usem una veu d'una altra llengua per a imitar-la.
+755|Cerca|Cercar|Cerca|Buscar|Busca
+756|Cerca (Ctrl K)|Cercar (Ctrl K)|Cerca (Ctrl K)|Buscar (Ctrl K)|Busca (Ctrl K)
+757|Cambia corso. Ora: {0}|Cambiar de cors. Ara: {0}|Canvia de curs. Ara: {0}|Cambiar de curso. Agora: {0}
+758|Sei arrivato al mare|As arribat ara mar|Has arribat al mar|Has plegau a la mar
+759|Tutti i livelli superati. Mantieni viva la lingua con i ripassi.|Toti es nivèus aprovadi. Manten er idiòma viu damb es repassi.|Tots els nivells aprovats. Mantén l'idioma viu amb els repassos.|Toz los nivels aprebaus. Mantién l'idioma vivo con os repasos.
+760|Ripassa le parole|Repassar paraules|Repassa paraules|Repasar parolas
+761|Hai terminato le quattro unità. L'esame apre il livello successivo.|As acabat es quate unitats. Er examen daurís eth nivèu següent.|Has acabat les quatre unitats. L'examen obre el nivell següent.|Has rematau las cuatro unidaz. L'examen ubre lo nivel siguient.|Has acabat les quatre unitats. L'examen obri el nivell següent.
+762|Vedi l'esame|Veir er examen|Mostra l'examen|Veyer l'examen
+763|Percorso completato: {0} %|Recorregut completat: {0} %|Recorregut completat: {0} %|Recorriu completau: {0} %
+764|Una lezione|Ua leçon|Una lliçó|Una lición
+765|Vai avanti nel percorso|Avança en recorregut|Avança en el recorregut|Avanza en o recorriu
+766|Il ripasso|Eth repàs|El repàs|Lo repaso
+767|sul punto di essere dimenticate|a mand de desbrembar-se|a punt d'oblidar-se|a punto d'ixuplidar-se
+768|Nessuna parola in sospeso|Sense paraules pendentes|Sense paraules pendents|Sin parolas pendients
+769|Un po' di pratica|Un moment de practica|Una estona de pràctica|Un rato de practica|Una estona de pràctica
+770|Un gioco, le basi o una lettura|Un jòc, un basic o ua lectura|Un joc, un bàsic o una lectura|Un chuego, un basico u una lectura
+771|Buonasera|Bona net|Bona nit|Buena nueit
+772|Buongiorno|Bon dia|Bon dia|Buen día
+773|Buon pomeriggio|Bona tarde|Bona tarda|Buena tarde|Bona vesprada
+774|giorno di fila|dia seguit|dia seguit|día seguiu
+775|giorni di fila|dies seguidi|dies seguits|días seguius
+776|Oggi hai già studiato.|Aué ja as estudiat.|Avui ja has estudiat.|Hue ya has estudiau.
+777|Studia oggi per non perdere la serie.|Estúdia aué entà non pèrder era seguida.|Estudia avui per no perdre la ratxa.|Estudia hue ta no perder la serie.|Estudia hui per a no perdre la ratxa.
+778|Basta una lezione al giorno per cominciare.|I a pro damb ua leçon ath dia entà començar.|N'hi ha prou amb una lliçó al dia per començar.|I hai prou con una lición a lo día ta empezar.|Hi ha prou amb una lliçó al dia per a començar.
+779|{0}, ora in {1}|{0}, ara en {1}|{0}, ara a {1}|{0}, agora en {1}|{0}, ara en {1}
+780|Livello {0} superato|Nivèu {0} aprovat|Nivell {0} aprovat|Nivel {0} aprebau
+781|Ancora nessun livello superato|Encara sense nivèu aprovat|Encara sense nivell aprovat|Encara sin nivel aprebau
+782|Riprendi: {0}|Tornar a: {0}|Reprèn: {0}|Tornar a: {0}|Reprén: {0}
+783|So già qualcosa, fai il test di livello|Ja sè quauquarren, hèr era pròva de nivèu|Ja en sé una mica, fes la prova de nivell|Ya sé bella cosa, fer la preba de nivel|Ja en sé un poc, fes la prova de nivell
+784|Scoperta in {0}|Descubèrta en {0}|Descoberta en {0}|Descubierta en {0}
+785|Domani ce n'è un'altra|Deman n'i a ua auta|Demà n'hi ha una altra|Manyana en i hai unatra
+786|Sei al tentativo {0}|Vas per assag {0}|Vas per l'intent {0}|Vas por l'intento {0}
+787|Sei tentativi, una parola|Sies assagi, ua paraula|Sis intents, una paraula|Seis intentos, una parola
+788|La tua settimana|Era tua setmana|La teva setmana|La tuya semana
+789|{0} di 7. Guarda il riepilogo|{0} de 7. Guarda eth resumit|{0} de 7. Mira el resum|{0} de 7. Mira lo resumen
+790|Piano di oggi|Plan d'aué|Pla d'avui|Plan de hue
+791|Completo|Complèt|Complet|Completo
+792|{0} di 3|{0} de 3|{0} de 3|{0} de 3
+793|Obiettivo del giorno: {0} di {1} punti|Objectiu deth dia: {0} de {1} punts|Objectiu diari: {0} de {1} punts|Obchectivo d'o día: {0} de {1} puntos
+794|Obiettivo di oggi|Objectiu d'aué|Objectiu d'avui|Obchectivo de hue
+795|{0} di {1} punti|{0} de {1} punts|{0} de {1} punts|{0} de {1} puntos
+796|{0}, {1} % di risposte giuste|{0}, {1} % de corrèctes|{0}, {1} % d'encerts|{0}, {1} % de correctas
+797|esercizio|exercici|exercici|exercicio
+798|esercizi|exercicis|exercicis|exercicios
+799|Non hai ancora fatto esercizi.|Encara non as hèt exercicis.|Encara no has fet exercicis.|Encara no has feito exercicios.
+800|Le tue lingue|Es tòns idiòmes|Els teus idiomes|Los tuyos idiomas
+801|Livello {0}|Nivèu {0}|Nivell {0}|Nivel {0}
+802|Verso A1|Camin d'A1|Camí d'A1|Camín d'A1
+803|Da iniziare|Sense començar|Sense començar|Sin empezar
+804|Progresso medio delle lingue che studi: {0} %|Progrès mejan des idiòmes qu'estúdies: {0} %|Progrés mitjà dels idiomes que estudies: {0} %|Progreso meyo d'os idiomas que estudias: {0} %
+805|Sfide della settimana|Rèptes dera setmana|Reptes de la setmana|Retos d'a semana
+806|Ti consigliamo|Te recomanam|Et recomanem|Te recomendamos
+807|Parola del giorno: {0}|Paraula deth dia: {0}|Paraula del dia: {0}|Parola d'o día: {0}
+808|Ripassa «{0}»|Repassa «{0}»|Repassa «{0}»|Repasa «{0}»
+809|Hai sbagliato {0} in quel tema.|T'as enganhat {0} en aqueth tèma.|Has fallat {0} en aquest tema.|Has errau {0} en ixe tema.
+810|volta|viatge|vegada|vegada
+811|volte|viatges|vegades|vegadas
+812|Leggi «{0}»|Lieg «{0}»|Llegeix «{0}»|Leye «{0}»|Llig «{0}»
+813|Un testo breve di livello {0}.|Un tèxte cuert de nivèu {0}.|Un text curt de nivell {0}.|Un texto curto de nivel {0}.
+814|Conversa: {0}|Convèrsa: {0}|Conversa: {0}|Conversa: {0}
+815|Una scena in cui reciti una parte.|Ua scèna a on hès un papèr.|Una escena en què fas un paper.|Una escena an que fas un papel.
+816|Un minuto di cultura.|Ua menuta de cultura.|Un minut de cultura.|Un menuto de cultura.
+817|Le basi: {0}|Çò de basic: {0}|Els bàsics: {0}|Lo basico: {0}
+818|Otto parole alla volta.|Ueit paraules cada viatge.|Vuit paraules cada vegada.|Ueito parolas cada vegada.|Huit paraules cada vegada.
+819|Sezioni di Impara|Seccions d'Apréner|Seccions d'Aprèn|Seccions d'Aprender|Seccions d'Aprén
+820|Percorso|Recorregut|Recorregut|Recorriu
+821|Leggere e conversare|Liéger e conversar|Llegir i conversar|Leyer y conversar
+822|Testi, scene e cultura per livello.|Tèxtes, scènes e cultura per nivèu.|Textos, escenes i cultura per nivell.|Textos, escenas y cultura por nivel.
+823|Scendi {0} dalla sorgente al mare.|Baisha {0} des deth neishement enquiara mar.|Baixa {0} des del naixement fins al mar.|Baixa {0} dende lo naiximiento dica la mar.
+824|Sai già qualcosa di {0}?|Ja sabes quauquarren de {0}?|Ja saps una mica de {0}?|Ya sabes bella cosa de {0}?|Ja saps un poc de {0}?
+825|Fai il test di livello. Si ferma quando comincia a diventare difficile.|Hè era pròva de nivèu. S'arture quan comence a costar-te.|Fes la prova de nivell. S'atura quan et comença a costar.|Fe la preba de nivel. S'atura cuan empieza a costar-te.|Fes la prova de nivell. Es para quan et comença a costar.
+826|Unità {0}: {1}. {2}|Unitat {0}: {1}. {2}|Unitat {0}: {1}. {2}|Unidat {0}: {1}. {2}
+827|Superata|Superada|Superada|Superada
+828|{0} di 3 lezioni|{0} de 3 leçons|{0} de 3 lliçons|{0} de 3 licions
+829|Chiusa|Barrada|Tancada|Zarrada
+830|Manca la prova|Manque era pròva|Falta la prova|Falta la preba
+831|Superato con il {0} %|Aprovat damb un {0} %|Aprovat amb un {0} %|Aprebau con un {0} %
+832|Ultimo risultato: {0} %|Darrèr resultat: {0} %|Últim resultat: {0} %|Zaguer resultau: {0} %
+833|Apre il livello successivo|Daurís eth nivèu següent|Obre el nivell següent|Ubre lo nivel siguient|Obri el nivell següent
+834|Chiuso|Barrat|Tancat|Zarrau
+835|Il mare|Era mar|El mar|La mar
+836|{0}. Grammatica: {1}.|{0}. Gramatica: {1}.|{0}. Gramàtica: {1}.|{0}. Gramatica: {1}.
+837|Miglior risultato: {0} %|Melhor resultat: {0} %|Millor resultat: {0} %|Millor resultau: {0} %
+838|Prima termina le tre lezioni|Acaba abans es tres leçons|Acaba abans les tres lliçons|Remata antes las tres licions
+839|Ti serve l'80 %|Te cau un 80 %|Necessites un 80 %|Te cal un 80 %
+840|Teoria, dialogo e pratica|Teoria, dialòg e practica|Teoria, diàleg i pràctica|Teoría, dialogo y practica
+841|8 parole nuove|8 paraules naues|8 paraules noves|8 parolas nuevas
+842|Si apre superando l'unità precedente.|Se daurís en superar era unitat anteriora.|S'obre en superar la unitat anterior.|S'ubre en superar la unidat anterior.|S'obri en superar la unitat anterior.
+843|Si apre superando l'esame {0}.|Se daurís en aprovar er examen {0}.|S'obre en aprovar l'examen {0}.|S'ubre en aprebar l'examen {0}.|S'obri en aprovar l'examen {0}.
+844|Stampa l'unità|Imprimir era unitat|Imprimeix la unitat|Imprentar la unidat|Imprimix la unitat
+845|Letta, {0} %|Liejuda, {0} %|Llegida, {0} %|Leyida, {0} %
+846|Testo e tre domande|Tèxte e tres preguntes|Text i tres preguntes|Texto y tres preguntas
+847|Conversazioni|Convèrses|Converses|Conversacions
+848|Fatta a memoria|Hèta de memòria|Feta de memòria|Feita de memoria
+849|Fatta|Hèta|Feta|Feita
+850|Una scena con due parti|Ua scèna damb dus papèrs|Una escena amb dos papers|Una escena con dos papels
+851|Si apre con la prima lezione dell'unità|Se daurís damb era prumèra leçon dera unitat|S'obre amb la primera lliçó de la unitat|S'ubre con a primera lición d'a unidat|S'obri amb la primera lliçó de la unitat
+852|In spagnolo, un minuto|En castelhan, ua menuta|En castellà, un minut|En castellano, un menuto
+853|Nessuna parola corrisponde alla ricerca.|Cap paraula coïncidís damb era recèrca.|Cap paraula coincideix amb la cerca.|Garra parola coincide con a busca.|Cap paraula coincidix amb la busca.
+854|Questa lista è vuota. Apri una parola e aggiungila dalla sua scheda.|Aguesta lista ei ueda. Daurís ua paraula e ahig-la des dera sua ficha.|Aquesta llista és buida. Obre una paraula i afegeix-la des de la seva fitxa.|Ista lista ye vueda. Ubre una parola y anyade-la dende la suya ficha.|Esta llista està buida. Obri una paraula i afig-la des de la seua fitxa.
+855|Non hai ancora preferite. Tocca la stella di una parola per salvarla qui.|Encara non as favorites. Tòca era estela d'ua paraula entà sauvar-la ací.|Encara no tens preferides. Toca l'estrella d'una paraula per desar-la aquí.|Encara no tiens favoritas. Toca la estrela d'una parola ta alzar-la aquí.|Encara no tens preferides. Toca l'estrela d'una paraula per a guardar-la ací.
+856|Niente da ripassare per ora.|Arren entà repassar per ara.|Res per repassar ara com ara.|Cosa ta repasar por agora.|Res per a repassar de moment.
+857|Qui vedrai le parole che impari nelle lezioni.|Ací veiràs es paraules que vages aprenent enes leçons.|Aquí veuràs les paraules que vagis aprenent a les lliçons.|Aquí veyerás las parolas que vaigas aprendendo en as licions.|Ací voràs les paraules que vages aprenent en les lliçons.
+858|Qui compariranno le parole che ti resistono di più.|Ací apareisheràn es paraules que mès se te resistissen.|Aquí apareixeran les paraules que més se't resisteixen.|Aquí amaneixerán las parolas que mas se te resisten.|Ací apareixeran les paraules que més se't resistixen.
+859|Nessuna parola corrisponde a questi filtri.|Cap paraula coïncidís damb aguesti filtres.|Cap paraula coincideix amb aquests filtres.|Garra parola coincide con istos filtros.|Cap paraula coincidix amb estos filtres.
+860|Togli i filtri|Trèir es filtres|Treu els filtres|Sacar los filtros|Lleva els filtres
+861|Preferita: {0}|Favorita: {0}|Preferida: {0}|Favorita: {0}
+862|Tutte|Totes|Totes|Todas
+863|Imparate|Aprenudes|Apreses|Aprendidas
+864|Difficili|Dificiles|Difícils|Dificils
+865|Preferite|Favorites|Preferides|Favoritas
+866|{0} parole e frasi in {1}.|{0} paraules e frases en {1}.|{0} paraules i frases en {1}.|{0} parolas y frases en {1}.
+867|Cerca una parola|Cèrca ua paraula|Busca una paraula|Busca una parola
+868|Cerca parola|Cercar paraula|Busca paraula|Buscar parola
+869|Tutti i temi|Toti es tèmes|Tots els temes|Toz los temas
+870|Ordine|Orde|Ordre|Orden|Orde
+871|Ordine del corso|Orde deth cors|Ordre del curs|Orden d'o curso|Orde del curs
+872|Dalla A alla Z|Dera A ara Z|De la A a la Z|D'a A a la Z
+873|Prima le più sbagliate|Prumèr es de mès errors|Primer les més fallades|Primero las mas erradas
+874|Stato e liste|Estat e listes|Estat i llistes|Estau y listas
+875|Nuova lista|Lista naua|Llista nova|Lista nueva
+876|Ripassa {0}|Repassar {0}|Repassa {0}|Repasar {0}
+877|Niente da ripassare|Arren entà repassar|Res per repassar|Cosa ta repasar
+878|Esercitati con queste|Practicar aguestes|Practica aquestes|Practicar istas
+879|Stampa|Imprimir|Imprimeix|Imprentar|Imprimix
+880|Cancella lista|Esfaçar era lista|Esborra la llista|Borrar lista
+881|. {0} e {1}. Prossimo ripasso: {2}|. {0} e {1}. Repàs següent: {2}|. {0} i {1}. Pròxim repàs: {2}|. {0} y {1}. Proximo repaso: {2}
+882|errore|error|error|error
+883|errori|errors|errors|errors
+884|oggi|aué|avui|hue
+885|Probabilità che tu la ricordi oggi|Probabilitat de que te'n rebrembes aué|Probabilitat que la recordis avui|Probabilidat de que la recuerdes hue|Probabilitat que la recordes hui
+886|Le mie liste|Es mies listes|Les meves llistes|Las mías listas
+887|La mia nota|Era mia nòta|La meva nota|La mía nota
+888|Un trucco per ricordarla|Un truc entà rebrembar-se'n|Un truc per recordar-la|Un truco ta recordar-la|Un truc per a recordar-la
+889|Trascrizione fonetica indicativa{0}.|Transcripcion fonetica orientativa{0}.|Transcripció fonètica orientativa{0}.|Transcripción fonetica orientativa{0}.
+890|, fatta con le regole della grammatica ufficiale|, hèta damb es règles dera gramatica oficiau|, feta amb les regles de la gramàtica oficial|, feita con as reglas d'a gramatica oficial
+891|Sezioni di Grammatica|Seccions de Gramatica|Seccions de Gramàtica|Seccions de Gramatica
+892|Temi|Tèmes|Temes|Temas
+893|Varietà|Varietats|Varietats|Variedaz
+894|Tabelle dei verbi che usa il corso.|Taules des vèrbs qu'emplegue eth cors.|Taules dels verbs que fa servir el curs.|Tablas d'os verbos que fa servir lo curso.|Taules dels verbs que usa el curs.
+895|Come cambia il {0} da un luogo all'altro.|Com cambie eth {0} segontes eth lòc.|Com canvia el {0} segons el lloc.|Cómo cambia lo {0} seguntes lo puesto.
+896|{0} di 20 temi padroneggiati.|{0} de 20 tèmes dominadi.|{0} de 20 temes dominats.|{0} de 20 temas dominaus.
+897|Padroneggiato|Dominat|Dominat|Dominau
+898|Teoria, esercizi e prova|Teoria, exercicis e pròva|Teoria, exercicis i prova|Teoría, exercicios y preba
+899|Prova finale|Pròva finau|Prova final|Preba final
+900|Miglior risultato nella prova finale: {0} %.|Melhor resultat ena pròva finau: {0} %.|Millor resultat a la prova final: {0} %.|Millor resultau en a preba final: {0} %.|Millor resultat en la prova final: {0} %.
+901|Il tema è padroneggiato con l'80 % nella prova finale.|Eth tèma compde coma dominat damb un 80 % ena pròva finau.|El tema compta com a dominat amb un 80 % a la prova final.|Lo tema cuenta como dominau con un 80 % en a preba final.|El tema compta com a dominat amb un 80 % en la prova final.
+902|Altri temi|Auti tèmes|Altres temes|Atros temas
+903|Verbo|Vèrb|Verb|Verbo
+904|Esercitati con 10 forme|Practicar 10 formes|Practica 10 formes|Practicar 10 formas
+905|Fonti|Hònts|Fonts|Fuents
+906|Ciò che risulta da rivedere non è stato confermato e non entra negli esercizi.|Çò qu'apareish coma pendent de revision non s'a pogut confirmar e non entre enes exercicis.|El que apareix com a pendent de revisió no s'ha pogut confirmar i no entra als exercicis.|Lo que amaneix como pendient de revisión no s'ha puesto confirmar y no dentra en os exercicios.|El que apareix com a pendent de revisió no s'ha pogut confirmar i no entra en els exercicis.
+907|Ogni modifica si salva da sola.|Cada cambi se sauve solet.|Cada canvi es desa sol.|Cada cambio s'alza solo.|Cada canvi es guarda sol.
+908|Livello di costanza {0}. Ti mancano {1} punti per il {2}.|Nivèu de constància {0}. Te manquen {1} punts entath {2}.|Nivell de constància {0}. Et falten {1} punts per al {2}.|Nivel de constancia {0}. Te faltan {1} puntos ta lo {2}.
+909|Sezioni di Profilo|Seccions de Perfil|Seccions de Perfil|Seccions de Perfil
+910|Progressi|Progrès|Progrés|Progreso
+911|Medaglie e armadio|Medalhes e armari|Medalles i armari|Medallas y almario
+912|Medaglie|Medalhes|Medalles|Medallas
+913|Ricompense|Recompenses|Recompenses|Recompensas
+914|del fiume. Li guadagni con l'obiettivo del giorno, le sfide e gli esami.|der arriu. Les guanhes damb er objectiu deth dia, es rèptes e es examens.|del riu. Els guanyes amb l'objectiu diari, els reptes i els exàmens.|d'o río. Los ganas con l'obchectivo d'o día, los retos y los examens.
+915|Protezione dei giorni di fila, 30 ciottoli|Protector dera seguida, 30 calhaus|Protector de ratxa, 30 còdols|Protector d'a serie, 30 cantals
+916|Conservate: {0} di 2. Si usa da sola se un giorno non studi.|Sauvadi: {0} de 2. Se gaste solet s'un dia non estúdies.|Guardats: {0} de 2. Es gasta sol si un dia no estudies.|Alzaus: {0} de 2. Se gasta solo si un día no estudias.
+917|Diplomi|Diplòmes|Diplomes|Diplomas
+918|Scarica un'immagine per ogni livello di {0} superato.|Descarga ua imatge per cada nivèu aprovat de {0}.|Descarrega una imatge per cada nivell aprovat de {0}.|Descarga una imachen por cada nivel aprebau de {0}.
+919|Diploma {0}|Diplòma {0}|Diploma {0}|Diploma {0}
+920|Quando supererai un esame potrai scaricare qui il tuo diploma di {0}.|En aprovar un examen poiràs descargar ací eth tòn diplòma de {0}.|Quan aprovis un examen podràs descarregar aquí el teu diploma de {0}.|En aprebar un examen podrás descargar aquí lo tuyo diploma de {0}.|Quan aproves un examen podràs descarregar ací el teu diploma de {0}.
+921|È un ricordo personale, senza valore ufficiale.|Ei un rebrembe personau, sense validesa oficiau.|És un record personal, sense validesa oficial.|Ye un recuerdo personal, sin validez oficial.
+922|Ultimi sette giorni|Darrèri sèt dies|Últims set dies|Zaguers siet días
+923|Punti al giorno: {0}|Punts per dia: {0}|Punts per dia: {0}|Puntos por día: {0}
+924|La linea segna il tuo obiettivo del giorno di {0} punti.|Era linha mèrque eth tòn objectiu deth dia de {0} punts.|La línia marca el teu objectiu diari de {0} punts.|La linia marca lo tuyo obchectivo d'o día de {0} puntos.
+925|Statistiche|Estadistiques|Estadístiques|Estadisticas
+926|Tempo di studio|Temps d'estudi|Temps d'estudi|Tiempo d'estudio
+927|Nessun dato|Sense donades|Sense dades|Sin datos
+928|Giorni di fila|Seguida|Ratxa|Serie
+929|Parole imparate|Paraules aprenudes|Paraules apreses|Parolas aprendidas
+930|Temi padroneggiati|Tèmes dominadi|Temes dominats|Temas dominaus
+931|{0} di 20|{0} de 20|{0} de 20|{0} de 20
+932|Ora ricordi|Te'n rebrembes ara|Recordes ara|Recuerdas agora
+933|Punti|Punts|Punts|Puntos
+934|La tua attività|Era tua activitat|La teva activitat|La tuya actividat
+935|Abilità in {0}|Adreties en {0}|Destreses en {0}|Habilidaz en {0}
+936|Qui vedrai che cosa ti riesce meglio dopo qualche esercizio.|Ací veiràs qué se te da melhor quan ages hèt quauqui exercicis.|Aquí veuràs què se't dona millor quan hagis fet uns quants exercicis.|Aquí veyerás qué se te da millor cuan haigas feito bells exercicios.|Ací voràs què se't dona millor quan hages fet uns quants exercicis.
+937|Prossimi ripassi|Repassi següents|Pròxims repassos|Proximos repasos
+938|Progressi per livello|Progrès per nivèu|Progrés per nivell|Progreso por nivel
+939|Lingua|Idiòma|Idioma|Idioma
+940|Superato|Aprovat|Aprovat|Aprebau
+941|Il livello sale solo superando il suo esame. È indicativo: non sostituisce un certificato ufficiale.|Eth nivèu sonque puge en aprovar eth sòn examen. Ei orientatiu: non substituís a un certificat oficiau.|El nivell només puja en aprovar el seu examen. És orientatiu: no substitueix un certificat oficial.|Lo nivel nomás puya en aprebar lo suyo examen. Ye orientativo: no substituye a un certificau oficial.|El nivell només puja en aprovar el seu examen. És orientatiu: no substituïx un certificat oficial.
+942|{0} con attività in totale|{0} damb activitat en totau|{0} amb activitat en total|{0} con actividat en total
+943|{0}: {1} punti|{0}: {1} punts|{0}: {1} punts|{0}: {1} puntos
+944|{0}Più intenso quanto più ti avvicini all'obiettivo o lo superi.|{0}Mès intens guaire mès t'apròpes ar objectiu o lo superes.|{0}Més intens com més t'acostes a l'objectiu o el superes.|{0}Mas intenso cuanto mas t'amanas a l'obchectivo u lo superas.
+945|{0} con attività.|{0} damb activitat.|{0} amb activitat.|{0} con actividat.
+946|Quando studierai delle parole, qui vedrai quante ne devi ripassare ogni giorno.|Quan estúdies paraules, ací veiràs guaires n'as de repassar cada dia.|Quan estudiïs paraules, aquí veuràs quantes en toca repassar cada dia.|Cuan estudies parolas, aquí veyerás cuántas cal repasar cada día.|Quan estudies paraules, ací voràs quantes en toca repassar cada dia.
+947|Oggi|Aué|Avui|Hue
+948|Domani|Deman|Demà|Manyana
+949|Domenica|Dimenge|Diumenge|Domingo
+950|Lunedì|Deluns|Dilluns|Luns
+951|Martedì|Dimars|Dimarts|Martes
+952|Mercoledì|Dimèrcles|Dimecres|Mierques
+953|Giovedì|Dijaus|Dijous|Chueves
+954|Venerdì|Diuendres|Divendres|Viernes
+955|Sabato|Dissabte|Dissabte|Sabado
+956|Cinque lingue, cinque fiumi|Cinc lengües, cinc arrius|Cinc llengües, cinc rius|Cinco luengas, cinco ríos
+957|Impara dalle prime parole fino al livello C1. Scegli da dove cominciare. Puoi cambiare quando vuoi e ogni lingua conserva i propri progressi.|Apren des des prumères paraules enquiath nivèu C1. Escuelh per a on començar. Pòs cambiar quan volgues e cada idiòma sauve eth sòn pròpri progrès.|Aprèn des de les primeres paraules fins al nivell C1. Tria per on començar. Pots canviar quan vulguis i cada idioma guarda el seu propi progrés.|Aprende dende las primeras parolas dica lo nivel C1. Triga por án empezar. Puez cambiar cuan quieras y cada idioma alza lo suyo propio progreso.|Aprén des de les primeres paraules fins al nivell C1. Tria per on començar. Pots canviar quan vulgues i cada idioma guarda el seu propi progrés.
+958|Italiano standard|Italian estandard|Italià estàndard|Italiano estandar
+959|Occitano della Val d’Aran|Occitan dera Val d’Aran|Occità de la Val d’Aran|Occitano d'a Val d’Aran
+960|Standard centrale, norma dell'IEC|Estandard centrau, nòrma der IEC|Estàndard central, norma de l'IEC|Estandar central, norma de l'IEC
+961|Norma dell'AVL|Nòrma dera AVL|Norma de l'AVL|Norma de l'AVL
+962|Ortografia ufficiale del 2023|Ortografia oficiau de 2023|Ortografia oficial del 2023|Ortografía oficial de 2023|Ortografia oficial de 2023
+963|Annulla|Anullar|Cancel·la|Cancelar
+964|su LinguaViva|en LinguaViva|a LinguaViva|en LinguaViva|en LinguaViva
+965|{0} % del percorso|{0} % deth recorregut|{0} % del recorregut|{0} % d'o recorriu
+966|Sono circa 30 domande in quattro parti: vocabolario, grammatica, comprensione della lettura e {0}. Vedrai gli errori alla fine. Serve il 75 % in totale e il 50 % in ogni parte.{1}|Son ues 30 preguntes en quate parts: vocabulari, gramatica, comprension lectora e {0}. Veiràs es errors ath finau. Te cau un 75 % en totau e un 50 % en cada part.{1}|Són unes 30 preguntes en quatre parts: vocabulari, gramàtica, comprensió lectora i {0}. Veuràs els errors al final. Necessites un 75 % en total i un 50 % a cada part.{1}|Son unas 30 preguntas en cuatro partes: vocabulario, gramatica, comprensión lectora y {0}. Veyerás los errors a la fin. Te cal un 75 % en total y un 50 % en cada parte.{1}|Són unes 30 preguntes en quatre parts: vocabulari, gramàtica, comprensió lectora i {0}. Voràs els errors al final. Necessites un 75 % en total i un 50 % en cada part.{1}
+967|dell'ascolto|auditiva|auditiva|auditiva
+968|pronuncia. Non c'è una voce affidabile in|prononciacion. Non i a ua votz de confiança en|pronunciació. No hi ha una veu fiable en|pronunciación. No i hai una voz fiable en
+969|, quindi questa parte sostituisce quella di ascolto|, atau qu'aguesta part substituís era auditiva|, així que aquesta part substitueix l'auditiva|, asinas que ista parte substituye a l'auditiva|, així que esta part substituïx l'auditiva
+970|Non hai ancora terminato le unità di questo livello, ma puoi presentarti se lo padroneggi già.|Encara non as acabat es unitats d'aguest nivèu, mès te pòs presentar se ja lo domines.|Encara no has acabat les unitats d'aquest nivell, però t'hi pots presentar si ja el domines.|Encara no has rematau las unidaz d'iste nivel, pero te puez presentar si ya lo dominas.
+971|Inizia l'esame|Començar er examen|Comença l'examen|Empezar l'examen
+972|Sei domande per livello, da A1 in su. Si ferma quando ne indovini meno di cinque, quindi può durare tra 2 e 12 minuti. Non devi preparare niente.|Sies preguntes per nivèu, d'A1 en endauant. S'arture quan respones ben mens de cinc, atau que pòt durar entre 2 e 12 menutes. Non te cau premanir arren.|Sis preguntes per nivell, d'A1 endavant. S'atura quan n'encertes menys de cinc, així que pot durar entre 2 i 12 minuts. No cal que et preparis res.|Seis preguntas por nivel, d'A1 enta debant. S'atura cuan n'encertas menos de cinco, asinas que puet durar entre 2 y 12 menutos. No te cal preparar cosa.|Sis preguntes per nivell, d'A1 en avant. Es para quan n'encertes menys de cinc, així que pot durar entre 2 i 12 minuts. No cal que et prepares res.
+973|Inizia il test|Començar era pròva|Comença la prova|Empezar la preba
+974|Nome|Nòm|Nom|Nombre
+975|Crea lista|Crear lista|Crea la llista|Creyar lista
+976|Dai un nome alla lista.|Mete-li un nòm ara lista.|Posa un nom a la llista.|Mete-le un nombre a la lista.
+977|Hai già una lista con questo nome.|Ja as ua lista damb aguest nòm.|Ja tens una llista amb aquest nom.|Ya tiens una lista con ixe nombre.
+978|Cancella la lista|Esfaçar era lista|Esborra la llista|Borrar la lista
+979|Si cancella «{0}». Le parole e i loro progressi restano.|S'esfàce «{0}». Es paraules e eth sòn progrès se queden.|S'esborra «{0}». Les paraules i el seu progrés es queden.|Se borra «{0}». Las parolas y lo suyo progreso se quedan.
+980|Pratica della lista|Practica dera lista|Pràctica de la llista|Practica d'a lista
+981|Lascia il test|Deishar era pròva|Deixa la prova|Deixar la preba
+982|Puoi rifarlo quando vuoi.|La pòs repetir quan volgues.|La pots repetir quan vulguis.|La puez repetir cuan quieras.|La pots repetir quan vulgues.
+983|Lascialo|Deishar-la|Deixa-la|Deixar-la
+984|Esci dall'esame|Gésser der examen|Surt de l'examen|Salir de l'examen|Ix de l'examen
+985|Le risposte di questo tentativo andranno perse.|Se perderàn es responses d'aguest assag.|Es perdran les respostes d'aquest intent.|Se perderán las respuestas d'iste intento.
+986|Lascia la sessione|Deishar era session|Deixa la sessió|Deixar la sesión
+987|Puoi riprenderla da Inizio dove l'hai lasciata.|La pòs tornar a cuélher des d'Inici a on la deishères.|La pots reprendre des d'Inici on la vas deixar.|La puez tornar a prener dende Inicio an que la deixés.
+988|Nascondi traduzione|Amagar era traduccion|Amaga la traducció|Amagar traducción
+989|Copia salvata nei tuoi download.|Còpia sauvada enes tues descargues.|Còpia desada a les teves descàrregues.|Copia alzada en as tuyas descargas.|Còpia guardada en les teues descàrregues.
+990|Si cancellano le cinque lingue, i giorni di fila e le medaglie. Non si può annullare se non hai una copia.|S'esfacen es cinc idiòmes, era seguida e es medalhes. Non se pòt desfèr se non as ua còpia.|S'esborren els cinc idiomes, la ratxa i les medalles. No es pot desfer si no en tens una còpia.|Se borran los cinco idiomas, la serie y las medallas. No se puede desfer si no tiens una copia.
+991|Cancella tutto|Esfaçar tot|Esborra-ho tot|Borrar tot
+992|La voce del valenciano|Era votz deth valencian|La veu del valencià|La voz d'o valenciano
+993|L'audio è stato generato con Matxa, la voce sintetica del progetto AINA, che include un accento valenciano proprio. Suona naturale, ma è una macchina: può sbagliare qualche parola.|Er audio s'a generat damb Matxa, era votz sintetica deth projècte AINA, qu'includís un accent valencian pròpri. Sone naturau, mès ei ua maquina: se pòt enganhar en bèra paraula.|L'àudio s'ha generat amb Matxa, la veu sintètica del projecte AINA, que inclou un accent valencià propi. Sona natural, però és una màquina: pot fallar en alguna paraula.|L'audio s'ha chenerau con Matxa, la voz sintetica d'o prochecto AINA, que incluye un accento valenciano propio. Sona natural, pero ye una maquina: puet fallar en bella parola.
+994|Aran Informatiu e programmi in aranese, su 3Cat|Aran Informatiu e programes en aranés, en 3Cat|Aran Informatiu i programes en aranès, a 3Cat|Aran Informatiu y programas en aranés, en 3Cat|Aran Informatiu i programes en aranés, en 3Cat
+995|Conselh Generau d’Aran|Conselh Generau d’Aran|Conselh Generau d’Aran|Conselh Generau d’Aran
+996|Academia Aragonesa de la Lengua|Academia Aragonesa de la Lengua|Academia Aragonesa de la Lengua|Academia Aragonesa de la Lengua
+997|Lingue d'Aragona, Governo d'Aragona|Lengües d'Aragon, Govèrn d'Aragon|Llengües d'Aragó, Govern d'Aragó|Luengas d'Aragón, Gubierno d'Aragón
+998|Perché non c'è audio|Per qué non i a audio|Per què no hi ha àudio|Per qué no i hai audio
+999|Non abbiamo trovato una voce sintetica affidabile in {0}. Leggerlo con una voce {1} ti insegnerebbe una pronuncia falsa.|Non auem trapat ua votz sintetica de confiança en {0}. Liéger-lo damb ua votz {1} t'ensenharie ua prononciacion faussa.|No hem trobat una veu sintètica fiable en {0}. Llegir-lo amb una veu {1} t'ensenyaria una pronunciació falsa.|No hemos trobau una voz sintetica fiable en {0}. Leyer-lo con una voz {1} t'amostraría una pronunciación falsa.
+1000|francese, catalana o occitana generica|francesa, catalana o occitana generica|francesa, catalana o occitana genèrica|francesa, catalana u occitana chenerica
+1001|spagnola|castelhana|castellana|castellana
+1002|Al suo posto hai la trascrizione fonetica di ogni parola ed esercizi per collegare suono e ortografia.|En sòn lòc as era transcripcion fonetica de cada paraula e exercicis entà relacionar son e ortografia.|En lloc seu tens la transcripció fonètica de cada paraula i exercicis per relacionar so i ortografia.|En o suyo puesto tiens la transcripción fonetica de cada parola y exercicios ta relacionar son y ortografía.|En lloc seu tens la transcripció fonètica de cada paraula i exercicis per a relacionar so i ortografia.
+1003|Per ascoltare parlanti reali|Entà escotar a parlants reaus|Per escoltar parlants reals|Ta ascuitar a charradors reyals|Per a escoltar parlants reals
+1004|Questo browser non permette di scaricare l'audio da qui.|Aguest navegador non permet descargar er audio des d'ací.|Aquest navegador no permet descarregar l'àudio des d'aquí.|Iste navegador no permite descargar l'audio dende aquí.
+1005|Scaricamento {0} %|Descargant {0} %|S'està descarregant {0} %|Descargando {0} %
+1006|Riprova a scaricare|Tornar a sajar era descarga|Reintenta la descàrrega|Tornar a prebar la descarga
+1007|Audio scaricato|Audio descargat|Àudio descarregat|Audio descargau
+1008|Non riusciti: {0}. Riprova.|Non s'an pogut descargar {0}. Torna a sajar.|Han fallat {0}. Torna-ho a provar.|Han fallau {0}. Torna a prebar.
+1009|Audio pronto da usare senza connessione.|Audio a punt entà emplegar sense connexion.|Àudio a punt per fer servir sense connexió.|Audio presto ta fer servir sin connexión.|Àudio a punt per a usar sense connexió.
+1010|Questo file non è una copia di LinguaViva.|Aguest archiu non ei ua còpia de LinguaViva.|Aquest fitxer no és una còpia de LinguaViva.|Ixe archivo no ye una copia de LinguaViva.
+1011|Recupera la copia|Recuperar era còpia|Recupera la còpia|Recuperar la copia
+1012|Sostituisce i progressi che ci sono ora su questo dispositivo.|Substituís eth progrès que i a ara en aguest dispositiu.|Substitueix el progrés que hi ha ara en aquest dispositiu.|Substituye lo progreso que i hai agora en iste dispositivo.|Substituïx el progrés que hi ha ara en este dispositiu.
+1013|Recupera|Recuperar|Recupera|Recuperar
+1014|Progressi recuperati.|Progrès recuperat.|Progrés recuperat.|Progreso recuperau.
+1015|Finestra|Hièstra|Finestra|Finestra
+1016|Principale|Principau|Principal|Principal
+1017|Saluti e persone|Salutacions e persones|Salutacions i persones|Saludos y personas
+1018|Relazioni personali|Relacions personaus|Relacions personals|Relacions personals
+1019|La famiglia|Era familha|La família|La familia
+1020|Famiglia|Familha|Família|Familia
+1021|La casa|Era casa|La casa|La casa
+1022|Casa|Casa|Casa|Casa
+1023|Il cibo|Eth minjar|El menjar|La minchada
+1024|Alimentazione|Alimentacion|Alimentació|Alimentación
+1025|La città|Era ciutat|La ciutat|La ciudat
+1026|Città|Ciutat|Ciutat|Ciudat
+1027|Il tempo|Eth temps|El temps|L'orache
+1028|Tempo e meteorologia|Temps e meteorologia|Temps i meteorologia|Tiempo y meteorolochía
+1029|Il corpo|Eth còs|El cos|Lo cuerpo
+1030|Corpo umano|Còs uman|Cos humà|Cuerpo humano
+1031|Gli animali|Es animaus|Els animals|Los animals
+1032|Animali|Animaus|Animals|Animals
+1033|In viaggio|De viatge|De viatge|De viache
+1034|Viaggi|Viatges|Viatges|Viaches
+1035|I trasporti|Es transpòrts|Els transports|Los transportes
+1036|Trasporto|Transpòrt|Transport|Transporte
+1037|La natura|Era natura|La natura|La naturaleza
+1038|Natura|Natura|Natura|Naturaleza
+1039|La salute|Era salut|La salut|La salut
+1040|Salute|Salut|Salut|Salut
+1041|Il lavoro|Eth trebalh|La feina|Lo treballo|El treball
+1042|Lavoro|Trebalh|Treball|Treballo
+1043|Imparare e insegnare|Apréner e ensenhar|Aprendre i ensenyar|Aprender y amostrar
+1044|Istruzione|Educacion|Educació|Educación
+1045|Quello che sentiamo|Çò que sentem|El que sentim|Lo que sentimos
+1046|Sentimenti|Sentiments|Sentiments|Sentimientos
+1047|Vita digitale|Vida digitau|Vida digital|Vida dichital
+1048|Tecnologia|Tecnologia|Tecnologia|Tecnolochía
+1049|Cultura e festa|Cultura e hèsta|Cultura i festa|Cultura y fiesta
+1050|La vita pubblica|Era vida publica|La vida pública|La vida publica
+1051|Politica|Politica|Política|Politica
+1052|Memoria e storia|Memòria e istòria|Memòria i història|Memoria y historia
+1053|Storia|Istòria|Història|Historia
+1054|Parole che restano|Paraules que duren|Paraules que perduren|Parolas que perduran
+1055|Letteratura|Literatura|Literatura|Literatura
+1056|Numeri|Nombres|Nombres|Numeros
+1057|Giorni e mesi|Dies e mesi|Dies i mesos|Días y meses
+1058|Colori|Colors|Colors|Colors
+1059|Fare domande|Preguntar|Preguntar|Preguntar
+1060|Il tempo che passa|Eth temps que passe|El temps que passa|Lo tiempo que pasa
+1061|Dov'è|A on ei|On és|Án ye|On està
+1062|Descrivere|Descríuer|Descriure|Describir
+1063|Quantità|Quantitats|Quantitats|Cantidaz
+1064|Verbi di base|Vèrbs basics|Verbs bàsics|Verbos basicos
+1065|I vestiti|Era ròba|La roba|La ropa
+1066|A tavola|Ena taula|A taula|En a mesa
+1067|Altro sulla casa|Mès dera casa|Més de la casa|Mas d'a casa
+1068|Salutare e capirsi|Saludar e compréner-se|Saludar i entendre's|Saludar y entender-se
+1069|Al bar e al ristorante|En bar e en restaurant|Al bar i al restaurant|En o bar y en o restaurant
+1070|Spostarsi|Botjar-se|Moure's|Mover-se
+1071|Chiedere aiuto|Demanar ajuda|Demanar ajuda|Demandar aduya
+1072|Una famiglia|Ua familha|Una família|Una familia
+1073|La colazione|Eth dejuni|L'esmorzar|L'almuerzo|El desdejuni
+1074|Un giorno di neve|Un dia de nhèu|Un dia de neu|Un día de nieu
+1075|Il cane smarrito|Eth can perdut|El gos perdut|Lo can perdiu
+1076|Il treno delle otto|Eth tren des ueit|El tren de les vuit|Lo tren d'as ueito|El tren de les huit
+1077|Il lago della montagna|Eth lac dera montanha|El llac de la muntanya|L'ibón d'a montanya
+1078|Lavorare dal paese|Trebalhar des deth pòble|Treballar des del poble|Treballar dende lo lugar
+1079|Una lettera sincera|Ua carta sincèra|Una carta sincera|Una carta sincera
+1080|Il castello e la memoria|Eth castèth e era memòria|El castell i la memòria|Lo castiello y la memoria
+1081|Tradurre è scegliere|Tradusir ei escuélher|Traduir és triar|Traducir ye trigar
+1082|La casa di Ana|Era casa d'Ana|La casa d'Ana|La casa d'Ana
+1083|Al mercato|En mercat|Al mercat|En o mercau
+1084|Il pomeriggio di pioggia|Era tarde de ploja|La tarda de pluja|La tarde de plevia|La vesprada de pluja
+1085|Il medico della valle|Eth mètge dera val|El metge de la vall|Lo medico d'a val
+1086|La casa dei nonni|Era casa des pairs-sénhers|La casa dels avis|La casa d'os lolos|La casa dels iaios
+1087|In spiaggia in bicicletta|Ara plaja en bicicleta|A la platja en bicicleta|A la placha en bicicleta
+1088|La scuola del paese|Era escòla deth pòble|L'escola del poble|La escuela d'o lugar
+1089|Le foto smarrite|Es fòtos perdudes|Les fotos perdudes|Las fotos perdidas
+1090|Il pastore che cantava|Eth pastor que cantaue|El pastor que cantava|Lo pastor que cantaba
+1091|La notte del teatro|Era net deth teatre|La nit del teatre|La nueit d'o teatro
+1092|I pronomi e «essere»|Es pronòms e «essere»|Els pronoms i «essere»|Los pronombres y «essere»
+1093|Gli articoli e «avere»|Es articles e «avere»|Els articles i «avere»|Los articlos y «avere»
+1094|Genere, numero e «c'è / ci sono»|Genre, nombre e «c'è / ci sono»|Gènere, nombre i «c'è / ci sono»|Chenero, numero y «c'è / ci sono»
+1095|Il presente regolare|Eth present regular|El present regular|Lo present regular
+1096|Preposizioni semplici e articolate|Preposicions simples e articulades|Preposicions simples i articulades|Preposicions simples y articuladas
+1097|Il passato prossimo|Eth passato prossimo|El passato prossimo|Lo passato prossimo
+1098|I verbi riflessivi|Es vèrbs reflexius|Els verbs reflexius|Los verbos reflexivos
+1099|L'imperfetto|Er imperfetto|L'imperfetto|L'imperfetto
+1100|Il futuro|Eth futur|El futur|Lo futuro
+1101|Il condizionale|Eth condicionau|El condicional|Lo condicional
+1102|Pronomi diretti, indiretti e particelle|Pronòms dirèctes, indirèctes e particules|Pronoms directes, indirectes i partícules|Pronombres directos, indirectos y particulas
+1103|L'imperativo|Er imperatiu|L'imperatiu|L'imperativo
+1104|Il congiuntivo presente|Eth subjontiu present|El subjuntiu present|Lo subchuntivo present
+1105|Il congiuntivo passato e la concordanza dei tempi|Eth subjontiu passat e era correlacion de temps|El subjuntiu passat i la correlació de temps|Lo subchuntivo pasau y la correlación de tiempos
+1106|Avverbi e comparazione|Advèrbis e comparason|Adverbis i comparació|Adverbios y comparación
+1107|Il congiuntivo imperfetto e le ipotesi|Eth subjontiu imperfècte e es ipotèsis|El subjuntiu imperfet i les hipòtesis|Lo subchuntivo imperfecto y las hipotesis
+1108|La forma passiva e il «si» impersonale|Era votz passiva e eth «si» impersonau|La veu passiva i el «si» impersonal|La voz pasiva y lo «si» impersonal
+1109|Connettivi e subordinazione|Connectors e subordinacion|Connectors i subordinació|Connectors y subordinación
+1110|Il passato remoto e i relativi|Eth passato remoto e es relatius|El passato remoto i els relatius|Lo passato remoto y los relativos
+1111|Modi di dire e registri|Locucions e registres|Modismes i registres|Modismos y rechistros
+1112|I pronomi e «ser / estar»|Es pronòms e «ser / estar»|Els pronoms i «ser / estar»|Los pronombres y «ser / estar»
+1113|Gli articoli e «tenir»|Es articles e «tenir»|Els articles i «tenir»|Los articlos y «tenir»
+1114|Genere, numero e «hi ha»|Genre, nombre e «hi ha»|Gènere, nombre i «hi ha»|Chenero, numero y «hi ha»
+1115|Preposizioni: a, en, amb, per, per a|Preposicions: a, en, amb, per, per a|Preposicions: a, en, amb, per, per a|Preposicions: a, en, amb, per, per a
+1116|Il passato composto|Eth passat compausat|El passat compost|Lo pasau compuesto
+1117|I pronomi riflessivi|Es pronòms reflexius|Els pronoms reflexius|Los pronombres reflexivos
+1118|L'imperfetto|Er imperfècte|L'imperfet|L'imperfecto
+1119|Il passato perifrastico e quello semplice|Eth passat perifrastic e eth simple|El passat perifràstic i el simple|Lo pasau perifrastico y lo simple
+1120|I pronomi atoni: el, li, ho, en, hi|Es pronòms atòns: el, li, ho, en, hi|Els pronoms febles: el, li, ho, en, hi|Los pronombres atonos: el, li, ho, en, hi
+1121|L'imperativo e la negazione|Er imperatiu e era negacion|L'imperatiu i la negació|L'imperativo y la negación
+1122|Il condizionale e le ipotesi|Eth condicionau e es ipotèsis|El condicional i les hipòtesis|Lo condicional y las hipotesis
+1123|Il congiuntivo imperfetto|Er imperfècte de subjontiu|L'imperfet de subjuntiu|L'imperfecto de subchuntivo
+1124|Avverbi, quantificatori e comparazione|Advèrbis, quantificadors e comparason|Adverbis, quantificadors i comparació|Adverbios, cuantificadors y comparación
+1125|Dimostrativi e relativi|Demostratius e relatius|Demostratius i relatius|Demostrativos y relativos
+1126|Passiva, impersonali e perifrasi|Passiva, impersonaus e perifrasis|Passiva, impersonals i perífrasis|Pasiva, impersonals y perifrasis
+1127|Espressioni, registri e varietà|Expressions, registres e varietats|Expressions, registres i varietats|Expresions, rechistros y variedaz
+1128|I pronomi e «èster»|Es pronòms e «èster»|Els pronoms i «èster»|Los pronombres y «èster»
+1129|Gli articoli e «auer»|Es articles e «auer»|Els articles i «auer»|Los articlos y «auer»
+1130|Genere, numero e contrazioni|Genre, nombre e contraccions|Gènere, nombre i contraccions|Chenero, numero y contraccions
+1131|Entà, en e le ore|Entà, en e es ores|Entà, en i les hores|Entà, en y las horas
+1132|Verbi pronominali e dolore|Vèrbs pronominaus e dolor|Verbs pronominals i dolor|Verbos pronominals y dolor
+1133|Il passato semplice|Eth passat simple|El passat simple|Lo pasau simple
+1134|I pronomi atoni|Es pronòms atòns|Els pronoms febles|Los pronombres atonos
+1135|Il «que» enunciativo, i modi di dire e altre varietà|Eth «que» enonciatiu, locucions e autes varietats|El «que» enunciatiu, modismes i altres varietats|Lo «que» enunciativo, modismos y atras variedaz
+1136|I pronomi e «estar» (soi, yes, ye)|Es pronòms e «estar» (soi, yes, ye)|Els pronoms i «estar» (soi, yes, ye)|Los pronombres y «estar» (soi, yes, ye)
+1137|Gli articoli e «tener»|Es articles e «tener»|Els articles i «tener»|Los articlos y «tener»
+1138|Genere, numero e «i hai»|Genre, nombre e «i hai»|Gènere, nombre i «i hai»|Chenero, numero y «i hai»
+1139|Ta, enta e le contrazioni|Ta, enta e es contraccions|Ta, enta i les contraccions|Ta, enta y las contraccions
+1140|Il passato semplice e quello perifrastico|Eth passat simple e eth perifrastic|El passat simple i el perifràstic|Lo pasau simple y lo perifrastico
+1141|I pronomi atoni, «en/ne» e «i/bi»|Es pronòms atòns, «en/ne» e «i/bi»|Els pronoms febles, «en/ne» i «i/bi»|Los pronombres atonos, «en/ne» y «i/bi»
+1142|Ortografia ufficiale, varietà ed espressioni|Ortografia oficiau, varietats e expressions|Ortografia oficial, varietats i expressions|Ortografía oficial, variedaz y expresions
+1143|frase|frasa|frase|frase
+1144|frasi|frases|frases|frases
+1145|orizzontale|orizontau|horitzontal|horizontal
+1146|verticale|verticau|vertical|vertical
