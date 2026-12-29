@@ -1,0 +1,180 @@
+# 1|A1|Una familia
+E Me llamo Marta y vivo en un pueblo pequeño.|Mi chiamo Marta e vivo in un piccolo paese.|Em dic Marta i visc en un poble petit.|Me digui Marta e viui en un petit pòble.|Me clamo Marta y vivo en un lugar chicot.
+E Mi padre es cocinero y mi madre es maestra.|Mio padre è cuoco e mia madre è maestra.|El meu pare és cuiner i la {meva~meua} mare és mestra.|Eth mèn pair ei codinèr e era mia mair ei mèstra.|Lo mío pai ye cocinero y la mía mai ye mayestra.
+E Tengo un hermano y dos primas.|Ho un fratello e due cugine.|Tinc un germà i dues cosines.|È un frair e dues cosines.|Tiengo un chirmán y dos primas.
+E Los abuelos viven cerca de nuestra casa.|I nonni vivono vicino a casa nostra.|Els {avis~iaios} viuen prop de casa nostra.|Es pairins viuen apròp de nòsta casa.|Los lolos viven cerca d'a nuestra casa.
+E En casa también hay un perro viejo.|A casa c'è anche un vecchio cane.|A casa també hi ha un gos vell.|En casa tanben i a un gosset vielh.|En casa tamién i hai un can viello.
+P ¿Dónde vive Marta?|En un pueblo pequeño|En una ciudad grande|En la playa
+P ¿Qué hace su madre?|Es maestra|Es cocinera|Es médica
+P ¿Quién vive cerca?|Los abuelos|Los tíos|Las primas
+# 2|A1|El desayuno
+E Es temprano y la cocina está fría.|È presto e la cucina è fredda.|És {d'hora~prompte} i la cuina està freda.|Ei d'ora e era codina ei hereda.|Ye luego y la cocina ye freda.
+E Ana abre la ventana y mira la calle.|Anna apre la finestra e guarda la strada.|Anna obre la finestra i mira el carrer.~Anna obri la finestra i mira el carrer.|Anna daurís era hièstra e guarde eth carrèr.|Ana ubre la finestra y mira la carrera.
+E Come pan con queso y una manzana.|Mangia pane e formaggio e una mela.|Menja pa amb formatge i una poma.|Minge pan damb hormatge e ua poma.|Mincha pan con queso y una mazana.
+E No bebe leche: bebe agua.|Non beve latte: beve acqua.|No beu llet: beu aigua.|Non beu lèit: beu aigua.|No bebe leit: bebe augua.
+E El gato come pescado al lado de la mesa.|Il gatto mangia il pesce accanto al tavolo.|El gat menja peix al costat de la taula.|Eth gat minge peish ath costat dera taula.|Lo gato mincha peix a lo costau d'a mesa.
+P ¿Qué come Ana?|Pan con queso y una manzana|Pan con carne|Un huevo y fruta
+P ¿Qué bebe?|Agua|Leche|Vino
+P ¿Dónde come el gato?|Al lado de la mesa|En la calle|En la cama
+# 3|A2|Un día de nieve
+E Ayer nevó toda la noche en el valle.|Ieri ha nevicato tutta la notte nella valle.|Ahir va nevar tota la nit a la vall.|Ager nheuèc tota era net ena val.|Ahier nevó toda la nueit en a val.
+E Por la mañana las calles estaban blancas.|La mattina le strade erano bianche.|Al matí els carrers estaven blancs.|Peth maitin es carrèrs èren blanqui.|Por lo maitín las carreras yeran blancas.
+E La escuela estaba cerrada y los niños jugaban en la plaza.|La scuola era chiusa e i bambini giocavano in piazza.|L'escola estava tancada i els {nens~xiquets} jugaven a la plaça.|Era escòla ère barrada e es mainatges jogauen ena plaça.|La escuela yera zarrada y los ninos chugaban en a plaza.
+E Mi abuelo encendió el fuego y todos comimos juntos.|Mio nonno ha acceso il fuoco e abbiamo mangiato tutti insieme.|{El meu avi~El meu iaio} va encendre el foc i tots vam menjar junts.|Eth mèn pairin alugèc eth huec e toti mingèrem amassa.|Lo mío lolo encendió lo fuego y toz minchemos chuntos.
+E Por la tarde salió el sol, pero hacía mucho frío.|Nel pomeriggio è uscito il sole, ma faceva molto freddo.|A la {tarda~vesprada} va {sortir~eixir} el sol, però feia molt fred.|Pera tarde gessec eth solei, mès hège fòrça heired.|Por la tarde salió lo sol, pero feba muito frío.
+P ¿Cuándo nevó?|Durante la noche|Por la mañana|Por la tarde
+P ¿Por qué jugaban los niños en la plaza?|Porque la escuela estaba cerrada|Porque hacía calor|Porque era verano
+P ¿Quién encendió el fuego?|El abuelo|La madre|Los niños
+# 4|A2|El perro perdido
+E Una niña ha perdido su perro cerca del río.|Una bambina ha perso il suo cane vicino al fiume.|Una {nena~xiqueta} ha perdut el seu gos prop del riu.|Ua mainada a perdut eth sòn gosset apròp der arriu.|Una nina ha perdiu lo suyo can cerca d'o río.
+E El perro es negro y tiene las orejas largas.|Il cane è nero e ha le orecchie lunghe.|El gos és negre i té les orelles llargues.|Eth gosset ei nere e a es aurelhes longues.|Lo can ye negro y tiene las orellas largas.
+E Un pastor lo ha visto en el bosque.|Un pastore l'ha visto nel bosco.|Un pastor l'ha vist al bosc.|Un pastor l'a vist en bòsc.|Un pastor l'ha visto en a selva.
+E El perro tenía sed y le dolía un pie.|Il cane aveva sete e gli faceva male una zampa.|El gos tenia set i li feia mal un peu.|Eth gosset auia set e li hège mau un pè.|Lo can teneba set y li feba mal un piet.
+E Ahora duerme en su casa, muy contento.|Adesso dorme a casa sua, molto contento.|Ara dorm a casa seva, molt content.~Ara dorm a casa seua, molt content.|Ara dormís ena sua casa, fòrça content.|Agora duerme en a suya casa, muit contento.
+P ¿Cómo es el perro?|Negro, con las orejas largas|Blanco y pequeño|Negro, con la cola larga
+P ¿Quién lo vio?|Un pastor|Un médico|Una maestra
+P ¿Dónde está ahora?|En casa|En el bosque|En el río
+# 5|B1|El tren de las ocho
+E Mañana cogeremos el tren de las ocho para ir a la playa.|Domani prenderemo il treno delle otto per andare al mare.|Demà agafarem el tren de les {vuit~huit} per a anar a la platja.|Deman agarraram eth tren des ueit entà anar ena plaja.|Manyana pillaremos lo tren d'as ueito ta ir ta la placha.
+E El año pasado llegamos tarde y tuvimos que esperar dos horas.|L'anno scorso siamo arrivati tardi e abbiamo dovuto aspettare due ore.|L'any passat vam arribar tard i vam haver d'esperar dues hores.|Er an passat arribèrem tard e auérem de demorar dues ores.|L'anyo pasau pleguemos tarde y habiemos d'asperar dos horas.
+E Esta vez las maletas ya están al lado de la puerta.|Questa volta le valigie sono già accanto alla porta.|{Aquesta~Esta} vegada les maletes ja {són~estan} al costat de la porta.|Aguest còp es maletes ja son ath costat dera pòrta.|Ista vegada las maletas ya son a lo costau d'a puerta.
+E Mi hermana preferiría ir en coche, pero el tren es más rápido.|Mia sorella preferirebbe andare in macchina, ma il treno è più veloce.|La {meva~meua} germana preferiria anar amb cotxe, però el tren és més ràpid.|Era mia fraia s'estimarie mès anar damb coche, mès eth tren ei mès rapid.|La mía chirmana s'estimaría mas ir en auto, pero lo tren ye mas rapido.
+E Cuando lleguemos, llamaremos a los abuelos.|Quando arriveremo, chiameremo i nonni.|Quan arribem, {trucarem~telefonarem} als {avis~iaios}.|Quan arribem, telefonaram as pairins.|Cuan pleguemos, clamaremos a los lolos.
+P ¿Qué pasó el año pasado?|Llegaron tarde|Perdieron las maletas|Fueron en coche
+P ¿Qué preferiría la hermana?|Ir en coche|Quedarse en casa|Ir en autobús
+P ¿Qué harán al llegar?|Llamar a los abuelos|Comer en la playa|Comprar los billetes
+# 6|B1|El lago de la montaña
+E Hace muchos años, un pastor vivía solo cerca de un lago.|Molti anni fa un pastore viveva da solo vicino a un lago.|Fa molts anys, un pastor vivia sol prop d'un estany.|Hè fòrça ans, un pastor viuie solet apròp d'un estanh.|Fa muitos anyos, un pastor viviba solo cerca d'un ibón.
+E Un día encontró un pájaro herido y lo cuidó durante el invierno.|Un giorno trovò un uccello ferito e lo curò durante l'inverno.|Un dia va trobar un {ocell~pardal} ferit i el va cuidar durant l'hivern.|Un dia trapèc un audèth herit e lo suenhèc pendent er iuèrn.|Un día trobó un paixaro feriu y lo cudió mientres l'hibierno.
+E En primavera el pájaro se fue, y el pastor se quedó triste.|In primavera l'uccello se ne andò e il pastore rimase triste.|A la primavera {l'ocell~el pardal} se'n va anar i el pastor es va quedar trist.|Ena prima er audèth se n'anèc, e eth pastor se demorèc trist.|En a primavera lo paixaro se'n fue, y lo pastor se quedó triste.
+E Pero cada otoño volvía al lago y cantaba al lado de su casa.|Ma ogni autunno tornava al lago e cantava accanto a casa sua.|Però cada tardor tornava a l'estany i cantava al costat de {casa seva~casa seua}.|Mès cada tardor tornaue en estanh e cantaue ath costat dera sua casa.|Pero cada agüerro tornaba ta l'ibón y cantaba a lo costau d'a suya casa.
+E La gente dice que todavía se oye esa canción cuando sopla el viento.|La gente dice che si sente ancora quella canzone quando soffia il vento.|La gent diu que encara se sent {aquella~eixa} cançó quan bufa el vent.|Era gent ditz qu'encara s'enten aquera cançon quan bohe eth vent.|La chent dice que encara se siente ixa canta cuan bufa l'aire.
+P ¿Qué hizo el pastor?|Cuidó un pájaro herido|Pescó en el lago|Construyó una casa
+P ¿Cuándo se fue el pájaro?|En primavera|En invierno|En otoño
+P ¿Qué dice la gente?|Que aún se oye la canción|Que el lago está seco|Que el pastor volvió
+# 7|B2|Trabajar desde el pueblo
+E Muchos jóvenes querrían volver al pueblo si encontraran trabajo.|Molti giovani vorrebbero tornare al paese se trovassero lavoro.|Molts {joves~jóvens} voldrien tornar al poble si {trobessin feina~trobaren treball}.|Fòrça joeni volerien tornar en pòble se trapèssen trabalh.|Muitos chóvens querrían tornar ta lo lugar si trobasen treballo.
+E Hoy es posible trabajar lejos de la oficina, siempre que la red funcione.|Oggi è possibile lavorare lontano dall'ufficio, purché la rete funzioni.|{Avui~Hui} és possible treballar lluny de l'oficina, sempre que la xarxa {funcioni~funcione}.|Aué ei possible trabalhar luenh deth burèu, a condicion qu'eth hilat foncione.|Hue ye posible treballar luen d'a oficina, siempre que la ret funcione.
+E El alcalde quiere que las empresas pequeñas tengan más ayudas.|Il sindaco vuole che le piccole aziende abbiano più aiuti.|L'alcalde vol que les empreses petites {tinguin~tinguen} més ajudes.|Er alcalde vò qu'es petites empreses agen mès ajudes.|L'alcalde quiere que las interpresas chicotas tiengan mas aduyas.
+E Sin embargo, algunos vecinos dudan que eso sea suficiente.|Tuttavia, alcuni vicini dubitano che questo sia sufficiente.|{Tanmateix~No obstant això}, alguns veïns dubten que això {sigui~siga} suficient.|Totun, quauqui vesins dobten qu'aquerò sigue pro.|Manimenos, bells vecinos dubdan que ixo siga prou.
+E Dicen que también hacen falta una escuela, un médico y viviendas.|Dicono che servono anche una scuola, un medico e delle case.|Diuen que també calen una escola, un metge i cases.|Diden que tanben cau ua escòla, un mètge e cases.|Dicen que tamién fan falta una escuela, un medico y casas.
+P ¿Qué condición ponen los jóvenes para volver?|Encontrar trabajo|Tener coche|Que haya fiestas
+P ¿Qué quiere el alcalde?|Más ayudas para las empresas pequeñas|Cerrar la oficina|Una carretera nueva
+P ¿Qué opinan algunos vecinos?|Que no basta con ayudas|Que la red funciona bien|Que hay demasiadas casas
+# 8|B2|Una carta sincera
+E Te escribo porque no quiero que perdamos nuestra amistad.|Ti scrivo perché non voglio che perdiamo la nostra amicizia.|T'escric perquè no vull que perdem la nostra amistat.|T'escrigui pr'amor que non voi que perdam era nòsta amistat.|T'escribo porque no quiero que perdamos la nuestra amistat.
+E Cuando me dijiste la verdad, sentí tristeza y también vergüenza.|Quando mi hai detto la verità, ho provato tristezza e anche vergogna.|Quan em vas dir la veritat, vaig sentir tristesa i també vergonya.|Quan me didères era vertat, sentí tristesa e tanben vergonha.|Cuan me diciés la verdat, sentié tristeza y tamién vergüenya.
+E Si te hubiera escuchado antes, no te habría hecho daño.|Se ti avessi ascoltato prima, non ti avrei fatto male.|Si {t'hagués~t'haguera} escoltat abans, no t'hauria fet mal.|Se t'auessa escotat abans, non t'auria hèt mau.|Si t'hese ascuitau antes, no t'habría feito mal.
+E Espero que me perdones y que volvamos a hablar pronto.|Spero che tu mi perdoni e che torniamo a parlare presto.|{Espero~Espere} que em {perdonis~perdones} i que tornem a parlar {aviat~prompte}.|Demori que me perdones e que tornem a parlar lèu.|Aspero que me perdones y que tornemos a charrar luego.
+E Un amigo que dice la verdad vale más que cualquier regalo.|Un amico che dice la verità vale più di qualsiasi regalo.|Un amic que diu la veritat val més que qualsevol regal.|Un amic que ditz era vertat vau mès que quinsevolh present.|Un amigo que diz la verdat vale mas que cualsiquier regalo.
+P ¿Por qué escribe?|No quiere perder la amistad|Quiere pedir dinero|Va a hacer un viaje
+P ¿Qué sintió al oír la verdad?|Tristeza y vergüenza|Alegría|Miedo y odio
+P ¿Qué espera?|Que lo perdone|Un regalo|Una respuesta de un jefe
+# 9|C1|El castillo y la memoria
+E El castillo, que fue construido en el siglo trece, vigilaba la frontera.|Il castello, costruito nel tredicesimo secolo, sorvegliava la frontiera.|El castell, que va ser construït {al~en el} segle tretze, vigilava la frontera.|Eth castèth, que siguec bastit en sègle tretze, susvelhaue era termièra.|Lo castiello, que estió construyiu en o sieglo tretze, vichilaba la muga.
+E Pocos documentos hablan de él, y los que quedan se contradicen.|Pochi documenti ne parlano, e quelli che restano si contraddicono.|Pocs documents en parlen, i els que queden es contradiuen.|Pòqui documents ne parlen, e es que demoren se contraditzen.|Pocos documentos en charran, y los que quedan se contradicen.
+E Aunque el ejército lo destruyera en parte, la torre sigue en pie.|Sebbene l'esercito lo avesse distrutto in parte, la torre è ancora in piedi.|Encara que l'exèrcit el va destruir en part, la torre continua dreta.|Encara qu'era armada lo destruïc en part, era tor encara ei de pè.|Encara que l'exercito lo destruyó en parte, la torre encara ye en piet.
+E Hay quien preferiría que se convirtiera en un hotel, con tal de salvarlo.|C'è chi preferirebbe che diventasse un albergo, pur di salvarlo.|Hi ha qui preferiria que es {convertís~convertira} en un hotel, si això el {salvés~salvara}.|I a qui s'estimarie mès que venguesse un otèl, s'aquerò lo sauvèsse.|I hai qui s'estimaría mas que se tornase un hotel, si ixo lo salvase.
+E Otros creen que un pueblo que vende su memoria acaba perdiendo su voz.|Altri credono che un popolo che vende la propria memoria finisca per perdere la voce.|Altres creuen que un poble que ven la seva memòria acaba perdent la veu.~Altres creuen que un poble que ven la seua memòria acaba perdent la veu.|D'auti creden qu'un pòble que ven era sua memòria acabe perdent era sua votz.|Atros creyen que un pueblo que vende la suya memoria acaba perdendo la suya voz.
+P ¿Qué problema tienen los documentos?|Son pocos y se contradicen|Están en otra lengua|Son demasiado modernos
+P ¿Qué queda del castillo?|La torre|Nada|La iglesia
+P ¿Qué idea defiende el final del texto?|Vender la memoria hace perder la identidad|Un hotel salvaría el pueblo|La torre debería destruirse
+# 10|C1|Traducir es elegir
+E Se dice que toda traducción es una traición, pero quizá sea una elección.|Si dice che ogni traduzione sia un tradimento, ma forse è una scelta.|Es diu que tota traducció és una traïció, però potser {sigui~siga} una elecció.|Se ditz que tota traduccion ei ua traïson, mès dilhèu ei ua eleccion.|Se diz que toda traducción ye una traición, pero talment siga una elección.
+E El traductor tiene que decidir qué se pierde y qué se salva.|Il traduttore deve decidere che cosa si perde e che cosa si salva.|El traductor ha de decidir què es perd i què se salva.|Eth traductor a de decidir qué se pèrd e qué se sauve.|Lo traductor ha de decidir qué se pierde y qué se salva.
+E Si se mantuviera cada palabra, el poema dejaría de cantar.|Se si mantenesse ogni parola, la poesia smetterebbe di cantare.|Si es {mantingués~mantinguera} cada paraula, el poema deixaria de cantar.|Se se mantenguesse cada paraula, eth poèma deisharie de cantar.|Si se mantenese cada parola, lo poema deixaría de cantar.
+E Por mucho que se respete el sentido, el ritmo cambia de una lengua a otra.|Per quanto si rispetti il senso, il ritmo cambia da una lingua all'altra.|Per més que es {respecti~respecte} el sentit, el ritme canvia d'una llengua a l'altra.|Per mès que se respècte eth sens, eth ritme càmbie d'ua lengua ara auta.|Por mas que se respecte lo sentiu, lo ritmo cambia d'una luenga a l'atra.
+E Sin embargo, sin traductores, cada biblioteca sería una isla.|Eppure, senza traduttori, ogni biblioteca sarebbe un'isola.|{Tanmateix~No obstant això}, sense traductors, cada biblioteca seria una illa.|Totun, sense traductors, cada bibliotèca serie ua isla.|Manimenos, sin traductors, cada biblioteca sería una isla.
+P ¿Qué defiende el autor sobre la traducción?|Que consiste en elegir|Que siempre es un engaño|Que debe ser literal
+P ¿Qué pasaría si se mantuviera cada palabra?|El poema perdería su música|Sería perfecto|Nadie lo leería
+P ¿Qué significa la imagen de la isla?|Que las culturas quedarían aisladas|Que las bibliotecas son bonitas|Que faltan libros de viajes
+# 11|A1|La casa de Ana
+E La casa de Ana es pequeña y tiene tres habitaciones.|La casa di Anna è piccola e ha tre camere.|La casa {de l'Anna~d'Anna} és petita i té tres habitacions.|Era casa d'Anna ei petita e a tres crambes.|La casa d'Ana ye chicota y tiene tres cambras.
+E La cocina está al lado de la puerta.|La cucina è accanto alla porta.|La cuina {és~està} al costat de la porta.|Era codina ei ath costat dera pòrta.|La cocina ye a lo costau d'a puerta.
+E En la mesa hay pan, queso y fruta.|Sul tavolo ci sono pane, formaggio e frutta.|A la taula hi ha pa, formatge i fruita.|Ena taula i a pan, hormatge e fruta.|En a mesa i hai pan, queso y fruita.
+E Su hermano canta y su hermana bebe agua.|Suo fratello canta e sua sorella beve acqua.|El seu germà canta i la {seva~seua} germana beu aigua.|Eth sòn frair cante e era sua fraia beu aigua.|Lo suyo chirmán canta y la suya chirmana bebe augua.
+E Ana abre la ventana y mira el río.|Anna apre la finestra e guarda il fiume.|{L'Anna~Anna} {obre~obri} la finestra i mira el riu.|Anna daurís era hièstra e guarde er arriu.|Ana ubre la finestra y mira lo río.
+P ¿Cuántas habitaciones tiene la casa?|Tres|Dos|Cinco
+P ¿Qué hay en la mesa?|Pan, queso y fruta|Carne y vino|Leche y huevos
+P ¿Quién canta?|Su hermano|Su hermana|Ana
+# 12|A1|En el mercado
+E Hoy voy al mercado con mi madre.|Oggi vado al mercato con mia madre.|{Avui~Hui} vaig al mercat amb la {meva~meua} mare.|Aué vau en mercat damb era mia mair.|Hue voi ta lo mercau con a mía mai.
+E Compramos manzanas, pescado y una cebolla.|Compriamo mele, pesce e una cipolla.|Comprem pomes, peix i una ceba.|Crompam pomes, peish e ua ceba.|Mercamos mazanas, peix y una cebolla.
+E El pan cuesta dos euros.|Il pane costa due euro.|El pa costa dos euros.|Eth pan còste dus èuros.|Lo pan cuesta dos euros.
+E Mi madre habla con una vecina.|Mia madre parla con una vicina.|La {meva~meua} mare parla amb una veïna.|Era mia mair parle damb ua vesia.|La mía mai charra con una vecina.
+E En casa comemos juntos.|A casa mangiamo insieme.|A casa mengem junts.|En casa minjam amassa.|En casa minchamos chuntos.
+P ¿Con quién va al mercado?|Con su madre|Con su padre|Con una vecina
+P ¿Qué compran?|Manzanas, pescado y una cebolla|Carne y arroz|Leche y queso
+P ¿Cuánto cuesta el pan?|Dos euros|Tres euros|Un euro
+# 13|A2|La tarde de lluvia
+E Hoy ha llovido mucho en el pueblo.|Oggi ha piovuto molto in paese.|{Avui~Hui} ha plogut molt al poble.|Aué a ploigut fòrça en pòble.|Hue ha pleviu muito en o lugar.
+E El gato tiene miedo y duerme en mi cama.|Il gatto ha paura e dorme nel mio letto.|El gat té por i dorm al meu llit.|Eth gat a pòur e dormís en mèn lhet.|Lo gato tiene miedo y duerme en a mía cama.
+E Mi padre ha cerrado las ventanas y la puerta.|Mio padre ha chiuso le finestre e la porta.|El meu pare ha tancat les finestres i la porta.|Eth mèn pair a barrat es hièstres e era pòrta.|Lo mío pai ha zarrau las finestras y la puerta.
+E Hace frío, pero tengo un libro nuevo.|Fa freddo, ma ho un libro nuovo.|Fa fred, però tinc un llibre nou.|Hè heired, mès è un libre nau.|Fa frío, pero tiengo un libro nuevo.
+E Mañana iremos al río con el perro.|Domani andremo al fiume con il cane.|Demà anirem al riu amb el gos.|Deman anaram en arriu damb eth gosset.|Manyana iremos ta lo río con o can.
+P ¿Dónde duerme el gato?|En la cama|En la cocina|En la mesa
+P ¿Qué ha cerrado el padre?|Las ventanas y la puerta|La cocina|El libro
+P ¿Adónde irán mañana?|Al río|Al mercado|A la escuela
+# 14|A2|El médico del valle
+E Me duele la cabeza y estoy muy cansado.|Mi fa male la testa e sono molto stanco.|Em fa mal el cap i estic molt cansat.|Me hè mau eth cap e sò fòrça cansat.|Me fa mal la cabeza y soi muit canso.
+E El médico vive lejos, cerca del puente viejo.|Il medico vive lontano, vicino al vecchio ponte.|El metge viu lluny, prop del pont vell.|Eth mètge viu luenh, apròp deth pònt vielh.|Lo medico vive luen, cerca d'o puent viello.
+E Mi abuela me ha dado una sopa y una manzana.|Mia nonna mi ha dato una zuppa e una mela.|La {meva~meua} {àvia~iaia} m'ha donat una sopa i una poma.|Era mia mairia m'a balhat ua sopa e ua poma.|La mía lola m'ha dau una sopa y una mazana.
+E He dormido en el sofá toda la tarde.|Ho dormito sul divano tutto il pomeriggio.|He dormit al sofà tota la {tarda~vesprada}.|È dormit en sofà tota era tarde.|He dormiu en o sofá toda la tarde.
+E Ahora estoy mejor y quiero caminar.|Ora sto meglio e voglio camminare.|Ara estic millor i vull caminar.|Ara sò milhor e voi caminar.|Agora soi millor y quiero caminar.
+P ¿Qué le duele?|La cabeza|La espalda|La garganta
+P ¿Dónde vive el médico?|Cerca del puente viejo|En la plaza|En la playa
+P ¿Quién le ha dado la sopa?|Su abuela|El médico|Su madre
+# 15|B1|La casa de los abuelos
+E Cuando era pequeña, Marta vivía con sus abuelos en la montaña.|Quando era piccola, Marta viveva con i suoi nonni in montagna.|Quan era petita, {la Marta~Marta} vivia amb els seus {avis~iaios} a la muntanya.|Quan ère petita, Marta viuie damb es sòns pairins ena montanha.|Cuan yera chicota, Marta viviba con os suyos lolos en a montanya.
+E Su abuelo tenía ovejas y su abuela hacía queso.|Suo nonno aveva le pecore e sua nonna faceva il formaggio.|El seu {avi~iaio} tenia ovelles i la {seva~seua} {àvia~iaia} feia formatge.|Eth sòn pairin auie oelhes e era sua mairia hège hormatge.|Lo suyo lolo teneba ovellas y la suya lola feba queso.
+E Por la noche contaban historias cerca del fuego.|La sera raccontavano storie vicino al fuoco.|A la nit {explicaven~contaven} històries prop del foc.|Pera net condauen istòries apròp deth huec.|Por la nueit contaban historias cerca d'o fuego.
+E Este verano Marta volverá a aquella casa con sus hijos.|Quest'estate Marta tornerà in quella casa con i suoi figli.|{Aquest~Este} estiu {la Marta~Marta} tornarà a aquella casa amb els seus fills.|Aguest ostiu Marta tornarà en aquera casa damb es sòns hilhs.|Iste verano Marta tornará ta aquella casa con os suyos fillos.
+E La casa es antigua y tiene una chimenea grande.|La casa è antica e ha un grande camino.|La casa és antiga i té una {xemeneia~ximenera} gran.|Era casa ei anciana e a ua humenèja grana.|La casa ye antiga y tiene una chaminera gran.
+P ¿Qué hacía la abuela?|Queso|Pan|Vino
+P ¿Cuándo contaban historias?|Por la noche|Por la mañana|En primavera
+P ¿Con quién volverá Marta?|Con sus hijos|Con sus abuelos|Con una amiga
+# 16|B1|A la playa en bicicleta
+E Mañana iremos a la playa en bicicleta.|Domani andremo in spiaggia in bicicletta.|Demà anirem a la platja amb bicicleta.|Deman anaram ena plaja damb bicicleta.|Manyana iremos ta la placha en bicicleta.
+E El tren sería más rápido, pero no tenemos billetes.|Il treno sarebbe più veloce, ma non abbiamo i biglietti.|El tren seria més ràpid, però no tenim bitllets.|Eth tren serie mès rapid, mès non auem bilhets.|Lo tren sería mas rapido, pero no tenemos billez.
+E Mi hermano preferiría ir a pie.|Mio fratello preferirebbe andare a piedi.|El meu germà s'estimaria més anar a peu.|Eth mèn frair s'estimarie mès anar a pè.|Lo mío chirmán s'estimaría mas ir a piet.
+E El año pasado el viaje fue muy largo.|L'anno scorso il viaggio è stato molto lungo.|L'any passat el viatge va ser molt llarg.|Er an passat eth viatge siguec fòrça long.|L'anyo pasau lo viache estió muit largo.
+E Pasaremos la noche en un hotel cerca del puerto.|Passeremo la notte in un albergo vicino al porto.|Passarem la nit en un hotel prop del port.|Passaram era net en un otèl apròp deth pòrt.|Pasaremos la nueit en un hotel cerca d'o puerto.
+P ¿Cómo irán a la playa?|En bicicleta|En tren|En coche
+P ¿Qué preferiría su hermano?|Ir a pie|Quedarse en casa|Ir en avión
+P ¿Dónde pasarán la noche?|En un hotel|En casa|En el tren
+# 17|B2|La escuela del pueblo
+E Es posible que la escuela del pueblo tenga que cerrar.|È possibile che la scuola del paese debba chiudere.|És possible que l'escola del poble {hagi~haja} de tancar.|Ei possible qu'era escòla deth pòble age de barrar.|Ye posible que la escuela d'o lugar haiga de zarrar.
+E Solo hay quince alumnos y una maestra.|Ci sono solo quindici alunni e una maestra.|Només hi ha quinze alumnes i una mestra.|Sonque i a quinze escolans e ua mèstra.|Nomás i hai quince alumnos y una mayestra.
+E Los vecinos quieren que la escuela esté abierta.|I vicini vogliono che la scuola sia aperta.|Els veïns volen que l'escola {estigui~estiga} oberta.|Es vesins vòlen qu'era escòla siga dubèrta.|Los vecinos quieren que la escuela siga ubierta.
+E Piden ayuda al presidente y quieren una respuesta.|Chiedono aiuto al presidente e vogliono una risposta.|Demanen ajuda al president i volen una resposta.|Demanen ajuda ath president e vòlen ua responsa.|Demandan aduya a lo president y quieren una respuesta.
+E Ojalá haya más niños en el pueblo.|Speriamo che ci siano più bambini in paese.|Tant de bo hi {hagi~haja} més {nens~xiquets} al poble.|Tant de bon que i age mès mainatges en pòble.|Ojalá i haiga mas ninos en o lugar.
+P ¿Cuántos alumnos hay?|Quince|Once|Cinco
+P ¿Qué quieren los vecinos?|Que la escuela esté abierta|Que la escuela cierre|Que venga otra maestra
+P ¿A quién piden ayuda?|Al presidente|A la maestra|A los niños
+# 18|B2|Las fotos perdidas
+E Mi hermana ha perdido el teléfono con todas las fotos.|Mia sorella ha perso il telefono con tutte le foto.|La {meva~meua} germana ha perdut el telèfon amb totes les fotos.|Era mia fraia a perdut eth telefòn damb totes es fòtos.|La mía chirmana ha perdiu lo telefono con todas las fotos.
+E Dudo que lo haya dejado en el autobús.|Dubito che l'abbia lasciato sull'autobus.|{Dubto~Dubte} que {l'hagi~l'haja} deixat a l'autobús.|Dobti que l'age deishat en autobús.|Dubdo que lo haiga deixau en l'autobús.
+E Es triste que perdamos la memoria con una máquina.|È triste che perdiamo la memoria insieme a una macchina.|És trist que perdem la memòria amb una màquina.|Ei trist que perdam era memòria damb ua maquina.|Ye triste que perdamos la memoria con una maquina.
+E Mi abuela tiene las fotos en un cuaderno.|Mia nonna ha le foto in un quaderno.|La {meva~meua} {àvia~iaia} té les fotos en un quadern.|Era mia mairia a es fòtos en un quasèrn.|La mía lola tiene las fotos en un cuaderno.
+E Dice que no las puede borrar nadie.|Dice che nessuno le può cancellare.|Diu que no les pot esborrar ningú.|Ditz que non les pòt esfaçar arrés.|Dice que no las puede borrar dengún.
+P ¿Qué ha perdido la hermana?|El teléfono|Un cuaderno|El billete
+P ¿Dónde tiene las fotos la abuela?|En un cuaderno|En el teléfono|En el ordenador
+P ¿Qué dice la abuela?|Que nadie puede borrarlas|Que son muy viejas|Que las ha perdido
+# 19|C1|El pastor que cantaba
+E El pastor cantaba canciones en una lengua antigua.|Il pastore cantava canzoni in una lingua antica.|El pastor cantava cançons en una llengua antiga.|Eth pastor cantaue cançons en ua lengua anciana.|Lo pastor cantaba cantas en una luenga antiga.
+E Si lo hubiéramos escuchado, hoy sería otra cosa.|Se l'avessimo ascoltato, oggi sarebbe un'altra cosa.|Si {l'haguéssim~l'haguérem} escoltat, {avui~hui} seria una altra cosa.|Se l'auéssem escotat, aué serie ua auta causa.|Si l'hésenos ascuitau, hue sería atra cosa.
+E Después de la guerra, no quedó nadie en el valle.|Dopo la guerra, nella valle non rimase nessuno.|Després de la guerra, no va quedar ningú a la vall.|Dempús dera guèrra, non demorèc arrés ena val.|Dimpués d'a guerra, no quedó dengún en a val.
+E Las palabras del pastor están hoy en un libro.|Le parole del pastore sono oggi in un libro.|Les paraules del pastor {són~estan} {avui~hui} en un llibre.|Es paraules deth pastor son aué en un libre.|Las parolas d'o pastor son hue en un libro.
+E Quizá alguien las cante un día.|Forse qualcuno le canterà un giorno.|Potser algú les {canti~cante} un dia.|Dilhèu quauquarrés les cante un dia.|Talment belún las cante un día.
+P ¿En qué lengua cantaba el pastor?|En una lengua antigua|En italiano|En una lengua extranjera
+P ¿Quién quedó en el valle después de la guerra?|Nadie|Los niños|Muchos pastores
+P ¿Dónde están hoy sus palabras?|En un libro|En una carta|En un museo
+# 20|C1|La noche del teatro
+E El teatro estaba lleno y la gente cantaba.|Il teatro era pieno e la gente cantava.|El teatre estava ple i la gent cantava.|Eth teatre ère plen e era gent cantaue.|Lo teatro yera pleno y la chent cantaba.
+E El autor tenía miedo, aunque la obra era buena.|L'autore aveva paura, anche se l'opera era buona.|L'autor tenia por, encara que l'obra era bona.|Er autor auie pòur, encara qu'era òbra ère bona.|L'autor teneba miedo, encara que la obra yera buena.
+E Dicen que fue la mejor noche de su vida.|Dicono che sia stata la notte migliore della sua vita.|Diuen que va ser la millor nit de la {seva~seua} vida.|Diden que siguec era milhor net dera sua vida.|Dicen que estió la millor nueit d'a suya vida.
+E Sin embargo, no hay ninguna foto de aquella noche.|Tuttavia, non c'è nessuna foto di quella notte.|No obstant això, no hi ha cap foto d'aquella nit.|Totun, non i a cap fòto d'aquera net.|Manimenos, no i hai garra foto d'aquella nueit.
+E Solo queda la memoria de los artistas.|Resta solo la memoria degli artisti.|Només queda la memòria dels artistes.|Sonque i a era memòria des artistes.|Nomás queda la memoria d'os artistas.
+P ¿Cómo estaba el teatro?|Lleno|Vacío|Cerrado
+P ¿Qué sentía el autor?|Miedo|Vergüenza|Alegría
+P ¿Qué falta de aquella noche?|Una foto|El autor|La obra

@@ -1,0 +1,76 @@
+# 15|B2|Lo que sentimos|Sentimientos|💛
+W alegría:n|gioia:f:giòia|alegria:f|alegria:f|goyo:m
+E Me alegra que hayas venido.|È una gioia che tu sia venuto.|M'alegra que {hagis vingut~hages vingut}.|M'alègre qu'ages vengut.|Me fa goyo que haigas veniu.
+W tristeza:n|tristezza:f:tristézza|tristesa:f|tristesa:f|tristeza:f
+E La tristeza pasa con el tiempo.|La tristezza passa con il tempo.|La tristesa passa amb el temps.|Era tristesa passe damb eth temps.|La tristeza pasa con o tiempo.
+W miedo:n|paura:f|por:f|pòur:f|miedo:m
+E Tengo miedo de que se pierda.|Ho paura che si perda.|Tinc por que es {perdi~perda}.|È pòur que se pèrde.|Tiengo miedo que se pierda.
+W amor:n|amore:m:amóre|amor:m|amor:m|amor:m
+E El amor no se puede comprar.|L'amore non si può comprare.|L'amor no es pot comprar.|Er amor non se pòt crompar.|L'amor no se puede mercar.
+W odio:n|odio:m:òdio|odi:m:òdi|òdi:m|odio:m
+E El odio no arregla nada.|L'odio non risolve niente.|L'odi no arregla res.|Er òdi non arrengue arren.|L'odio no apanya cosa.
+W vergüenza:n|vergogna:f:vergógna|vergonya:f|vergonha:f|vergüenya:f
+E No tengas vergüenza de hablar.|Non avere vergogna di parlare.|No {tinguis~tingues} vergonya de parlar.|Non ages vergonha de parlar.|No tiengas vergüenya de charrar.
+W esperanza:n|speranza:f|esperança:f|esperança:f|esperanza:f
+E Mientras haya vida, habrá esperanza.|Finché c'è vita, c'è speranza.|Mentre hi {hagi~haja} vida, hi haurà esperança.|Mentre i age vida, i aurà esperança.|Mientres i haiga vida, i habrá esperanza.
+W confianza:n|fiducia:f|confiança:f|confiança:f|confianza:f
+E Quiero que tengamos confianza.|Voglio che abbiamo fiducia.|Vull que tinguem confiança.|Voi qu'ajam confiança.|Quiero que tiengamos confianza.
+W soledad:n|solitudine:f:solitùdine|{solitud~soledat}:f|solitud:f|soledat:f
+E La soledad puede hacer daño.|La solitudine può far male.|La {solitud~soledat} pot fer mal.|Era solitud pòt hèr mau.|La soledat puede fer mal.
+W amistad:n|amicizia:f|amistat:f|amistat:f|amistat:f
+E Una buena amistad necesita tiempo.|Una buona amicizia ha bisogno di tempo.|Una bona amistat necessita temps.|Ua bona amistat a de besonh temps.|Una buena amistat amenista tiempo.
+W llorar:v|piangere::piàngere|plorar|plorar|plorar
+E No llores, que todo se arreglará.|Non piangere, che tutto si sistemerà.|No {ploris~plores}, que tot s'arreglarà.|Non plores, que tot s'arrengarà.|No plores, que tot s'apanyará.
+W reír:v|ridere::rìdere|riure|arrir|redir
+E Me haces reír.|Mi fai ridere.|Em fas riure.|Me hès a arrir.|Me fas redir.
+W sentir:v|sentire|sentir|sénter|sentir
+E Siento una gran alegría.|Sento una grande gioia.|{Sento~Sent} una gran alegria.|Senti ua grana alegria.|Siento un gran goyo.
+W perdonar:v|perdonare|perdonar|perdonar|perdonar
+E Perdóname, no quería ofenderte.|Perdonami, non volevo offenderti.|Perdona'm, no et volia ofendre.|Perdona-me, non te volia ofensar.|Perdona-me, no te quereba ofender.
+W triste:adj|triste|trist|trist|triste
+E No me gusta que estés triste.|Non mi piace che tu sia triste.|No m'agrada que {estiguis~estigues} trist.|Non m'agrade que sigues trist.|No me fa goyo que sigas triste.
+W beso:n|bacio:m|{petó:m~bes:m}|punet:m|beso:m
+E Dale un beso a la abuela.|Dai un bacio alla nonna.|Fes un {petó~bes} a {l'àvia~la iaia}.|Hè un punet ara mairia.|Fe un beso a la lola.
+D ¿Por qué estás enfadada?|Perché sei arrabbiata?|Per què estàs enfadada?|Perqué ès emmaliciada?|Per qué yes encarranyada?
+D Porque me duele que me mientas.|Perché mi fa male che tu mi menta.|Perquè em dol que em {menteixis~mentisques}.|Pr'amor que me hè dò que me digues mentides.|Porque me fa mal que me digas mentiras.
+D Lo siento. Tenía miedo de decirte la verdad.|Mi dispiace. Avevo paura di dirti la verità.|Ho sento. Tenia por de dir-te la veritat.|Me sap grèu. Auia pòur de dider-te era vertat.|Me sabe mal. Teneba miedo de decir-te la verdat.
+D Prefiero que seas sincero.|Preferisco che tu sia sincero.|{Prefereixo que siguis~Preferisc que sigues} sincer.|M'estimi mès que sigues sincèr.|M'estimo mas que sigas sincero.
+D Tienes razón. No volverá a pasar.|Hai ragione. Non succederà più.|Tens raó. No tornarà a passar.|As rason. Non tornarà a passar.|Tiens razón. No tornará a pasar.
+# 16|B2|Vida digital|Tecnología|💻
+W ordenador:n|computer:m:compiùter|ordinador:m|ordenador:m|ordinador:m
+E Necesito un ordenador que funcione.|Ho bisogno di un computer che funzioni.|{Necessito un ordinador que funcioni~Necessite un ordinador que funcione}.|Me cau un ordenador que foncione.|Me cal un ordinador que funcione.
+W teléfono:n|telefono:m:telèfono|telèfon:m|telefòn:m|telefono:m
+E Apaga el teléfono antes de cenar.|Spegni il telefono prima di cena.|Apaga el telèfon abans de sopar.|Amòrta eth telefòn abans de sopar.|Amorta lo telefono antes de cenar.
+W pantalla:n|schermo:m:schérmo|pantalla:f|pantalha:f|pantalla:f
+E Pasamos demasiado tiempo delante de la pantalla.|Passiamo troppo tempo davanti allo schermo.|Passem massa temps davant de la pantalla.|Passam massa temps dauant dera pantalha.|Pasamos masiau tiempo debant d'a pantalla.
+W red:n|rete:f:réte|xarxa:f|hilat:m|ret:f
+E Las redes sociales han cambiado el mundo.|Le reti sociali hanno cambiato il mondo.|Les xarxes socials han canviat el món.|Es hilats sociaus an cambiat eth mon.|Las rez socials han cambiau lo mundo.
+W correo:n|posta:f:pòsta|correu:m|corrèu:m|correu:m
+E Te enviaré un correo mañana.|Domani ti manderò un'e-mail.|T'enviaré un correu demà.|T'enviarè un corrèu deman.|Te ninviaré un correu manyana.
+W mensaje:n|messaggio:m|missatge:m|messatge:m|mensache:m
+E No he recibido ningún mensaje.|Non ho ricevuto nessun messaggio.|No he rebut cap missatge.|Non è recebut cap messatge.|No he recibiu garra mensache.
+W página:n|pagina:f:pàgina|pàgina:f|pagina:f|pachina:f
+E Esta página está en aranés.|Questa pagina è in aranese.|{Aquesta~Esta} pàgina {és~està} en aranès.|Aguesta pagina ei en aranés.|Ista pachina ye en aranés.
+W máquina:n|macchina:f:màcchina|màquina:f|maquina:f|maquina:f
+E Las máquinas no lo pueden hacer todo.|Le macchine non possono fare tutto.|Les màquines no ho poden fer tot.|Es maquines non ac pòden hèr tot.|Las maquinas no lo pueden fer tot.
+W buscar:v|cercare|{buscar~buscar}|cercar|buscar
+E Buscaba una palabra en el diccionario.|Cercavo una parola nel dizionario.|Buscava una paraula {al~en el} diccionari.|Cercaua ua paraula en diccionari.|Buscaba una parola en o diccionario.
+W enviar:v|inviare|enviar|enviar|ninviar
+E Me pidió que le enviara una foto.|Mi ha chiesto di inviargli una foto.|Em va demanar que li {enviés~enviara} una foto.|Me demanèc que l'envièssa ua fòto.|Me demandó que li ninviase una foto.
+W guardar:v|salvare|{desar~guardar}|sauvar|alzar
+E Guarda el documento antes de cerrar.|Salva il documento prima di chiudere.|{Desa~Guarda} el document abans de tancar.|Sauva eth document abans de barrar.|Alza lo documento antes de zarrar.
+W borrar:v|cancellare|esborrar|esfaçar|borrar
+E Borra las fotos que no quieras.|Cancella le foto che non vuoi.|Esborra les fotos que no {vulguis~vulgues}.|Esfaça es fòtos que non volgues.|Borra las fotos que no quieras.
+W noticia:n|notizia:f|notícia:f|notícia:f|noticia:f
+E No creas todas las noticias.|Non credere a tutte le notizie.|No {et creguis~et cregues} totes les notícies.|Non te creigues totes es notícies.|No te creigas todas las noticias.
+W usuario:n|utente:m:utènte|usuari:m|usatgèr:m|usuario:m
+E Los usuarios piden que se protejan sus datos.|Gli utenti chiedono che si proteggano i loro dati.|Els usuaris demanen que es {protegeixin les seves~protegisquen les seues} dades.|Es usatgèrs demanen que se protegisquen es sues donades.|Los usuarios demandan que se protechan los suyos datos.
+W dato:n|dato:m|{dada~dada}:f|donada:f|dato:m
+E Estos datos no son correctos.|Questi dati non sono corretti.|{Aquestes~Estes} dades no són correctes.|Aguestes donades non son corrèctes.|Istos datos no son correctos.
+W funcionar:v|funzionare|funcionar|foncionar|funcionar
+E Dudo que esto funcione.|Dubito che questo funzioni.|{Dubto que això funcioni~Dubte que açò funcione}.|Dobti qu'açò foncione.|Dubdo que isto funcione.
+D ¿Me puedes ayudar con el ordenador?|Mi puoi aiutare con il computer?|Em pots ajudar amb l'ordinador?|Me pòs ajudar damb er ordenador?|Me puez aduyar con l'ordinador?
+D Claro. ¿Qué pasa?|Certo. Che cosa succede?|És clar. Què passa?|Plan segur. Qué passe?|Prou que sí. Qué pasa?
+D No encuentro el documento que guardé ayer.|Non trovo il documento che ho salvato ieri.|No {trobo~trobe} el document que vaig {desar~guardar} ahir.|Non trapi eth document que sauvè ager.|No trobo lo documento que alcé ahier.
+D Quizá lo hayas borrado sin querer.|Forse l'hai cancellato senza volere.|Potser {l'hagis~l'hages} esborrat sense voler.|Dilhèu l'as esfaçat sense voler.|Talment l'has borrau sin querer.
+D Espero que no. Era muy importante.|Spero di no. Era molto importante.|{Espero~Espere} que no. Era molt important.|Demori que non. Ère fòrça important.|Aspero que no. Yera muit important.

@@ -1,0 +1,54 @@
+{
+ "ca":{"intro":"El curso enseña el estándar general en su realización central. El catalán se reparte en un bloque oriental (central, balear, rosellonés, alguerés) y otro occidental (noroccidental y valenciano). Ninguna variedad es un error: aquí ves qué cambia en cada zona.",
+ "tabla":{"cab":["","Central","Noroccidental","Balear","Rosellonés","Alguerés","Valenciano"],"filas":[
+ ["yo canto","canto","canto","cant","canti","cant","cante"],
+ ["chico","noi","xic","al·lot","?","?","xic"],
+ ["espejo","mirall","espill","mirall","?","?","espill"],
+ ["mía","meva","meua","meva","?","?","meua"],
+ ["el perro","el gos","lo gos","es ca","?","lo ca","el gos"],
+ ["tomate","tomàquet","tomata","tomàtiga","?","?","tomaca"],
+ ["niño","nen","xiquet","nin","?","?","xiquet"]]},
+ "lista":[
+ {"n":"Central","z":"Barcelona, Girona y buena parte de Tarragona","p":["La a y la e átonas suenan igual: una vocal neutra [ə].","La o átona suena [u]: «posar» se oye [puˈza].","La -r final del infinitivo no suena."],"m":["Primera persona en -o: canto.","Posesivos con v: meva, teva, seva.","Artículo personal: el Pere, la Maria."],"l":["noi, noia","mirall","sortir","aviat"]},
+ {"n":"Noroccidental","z":"Lleida, Ponent, Alt Pirineu, Terres de l'Ebre, Franja de Aragón","p":["Distingue a y e átonas, y también o y u.","La e inicial átona puede sonar a: «entendre» como [anˈtendɾe]."],"m":["Artículo masculino lo, los en el habla tradicional: lo pare.","Subjuntivo con o en el habla de Lleida: que jo canto. En la escritura formal se usa «canti»."],"l":["padrí, padrina (abuelos)","bajoca (judía verde)","despús-demà (pasado mañana)"]},
+ {"n":"Balear","z":"Mallorca, Menorca, Ibiza y Formentera","p":["Vocal neutra también en sílaba tónica en buena parte de Mallorca y otras zonas.","Mantiene la distinción entre b y v."],"m":["Primera persona sin vocal: jo cant. Es normativa.","Artículo salat en el habla: es, sa, ses. En textos formales, el, la, els, les.","Formas cantam, cantau para nosaltres y vosaltres, admitidas por la norma."],"l":["al·lot, al·lota","ca (perro)","moix (gato)","horabaixa (tarde)"]},
+ {"n":"Rosellonés o septentrional","z":"Catalunya Nord: Perpiñán, Conflent, Vallespir","p":["La o cerrada tónica suena [u]: «gos» se oye [gus].","Tiende a evitar las esdrújulas: «música» suena [muˈzikə]."],"m":["Primera persona en -i: canti, parli.","Negación solo con pas: menja pas.","Pronombres plenos: me, te, se, nos, vos."],"l":["crompar por comprar (metátesis popular)","llur, llurs siguen vivos"]},
+ {"n":"Alguerés","z":"Ciudad de l'Alguer, en Cerdeña","p":["La d y la l entre vocales pasan a r: «ala» suena [ˈara].","La r final de sílaba pasa a l: «barca» suena [ˈbalka].","Mantiene la distinción entre b y v."],"m":["Artículo lo, los; la, les."],"l":["calça (media)","forqueta (tenedor)","morro (labio)"]}],
+ "fuentes":["Institut d'Estudis Catalans, Gramàtica de la llengua catalana","Consorci per a la Normalització Lingüística, gramàtica en línia","Viquipèdia, artículos sobre cada dialecto (contraste)"]},
+ "va":{"intro":"El curso sigue la norma de la Acadèmia Valenciana de la Llengua. Dentro del territorio valenciano hay hablas distintas. En la escritura formal comparten casi todo; cambian sobre todo la pronunciación, algunas terminaciones y parte del léxico.",
+ "tabla":{"cab":["","Septentrional","Central (apitxat)","Meridional","Alicantino"],"filas":[
+ ["yo canto","canto o cante","cante","cante","cante"],
+ ["si cantara","cantara; -és en parte del norte","cantara","cantara","cantara"],
+ ["pasado habitual","vaig cantar","cantí y vaig cantar","vaig cantar","vaig cantar"],
+ ["-r final","cae en la zona norte","suena","suena","suena"],
+ ["b y v","distinguidas en varias zonas","suenan igual","distinguidas en muchas zonas","distinguidas en parte"]]},
+ "lista":[
+ {"n":"Septentrional o castellonense","z":"Els Ports, Maestrat, Plana, Alcalatén","p":["La -r final cae en buena parte de la zona norte.","Transición gradual hacia el tortosino."],"m":["Primera persona en -o en Els Ports, Maestrat y Alcalatén: jo canto.","Subjuntivos en -és, -às en Els Ports y la costa del Baix Maestrat."],"l":["xiquet, xiqueta"]},
+ {"n":"Central o apitxat","z":"València ciudad, Horta, Camp de Túria, Ribera Alta y comarcas próximas","p":["Ensordecimiento: «casa» suena con s sorda y «gent» con ch.","No distingue b y v."],"m":["Conserva vivo el pasado simple: jo aní, jo cantí."],"l":["hui","eixir"]},
+ {"n":"Meridional","z":"Ribera Baixa, Safor, Marina, Costera, Vall d'Albaida, Alcoià, Comtat","p":["Mantiene las consonantes sonoras: «casa» con s sonora.","Armonía vocálica en muchas localidades: «terra» suena [ˈtɛrɛ], «porta» [ˈpɔrtɔ]."],"m":["Primera persona en -e: jo cante."],"l":["pendiente de revisión: diferencias por comarcas"]},
+ {"n":"Alicantino","z":"Alacantí, Baix Vinalopó, Valls del Vinalopó","p":["Caída muy extendida de la d entre vocales: «cadira» puede sonar [kaˈiɾa]."],"m":["Primera persona en -e: jo cante."],"l":["pendiente de revisión: diferencias por localidades"]},
+ {"n":"Tortosino en tierras valencianas","z":"Extremo norte, en contacto con las Terres de l'Ebre","p":["Comparte rasgos con el catalán noroccidental."],"m":["Primera persona en -o: jo canto.","Demostrativos este, esta."],"l":["xic, xica"]}],
+ "fuentes":["Acadèmia Valenciana de la Llengua, Gramàtica normativa valenciana y Diccionari normatiu valencià","Materiales de dialectología de la XTEC (contraste)"]},
+ "arn":{"intro":"El aranés es la variedad del gascón que se habla en la Val d'Aran. Este curso usa la norma del Institut d'Estudis Aranesi. Dentro del valle hay diferencias pequeñas entre pueblos.",
+ "tabla":{"cab":["","Aranés","Languedociano"],"filas":[["el, la","eth, era","lo, la"],["fiesta","hèsta","fèsta"],["hijo","hilh","filh"],["luna","lua","luna"],["con","damb","amb"],["no hablo","non parli","parli pas"],["bonito","bèth","bèl"]]},
+ "lista":[
+ {"n":"Aranés general","z":"Vielha y el centro del valle","p":["La h aspirada suena en hèsta, hilh, huec.","La o sin tilde suena [u].","La -r del infinitivo no suena."],"m":["Artículos eth, er, era, es.","Plural masculino en -i: polidi, aguesti."],"l":["hemna, mainatge, codina"]},
+ {"n":"Bausen y Canejan","z":"Extremo norte del valle","p":["Pendiente de revisión con grabaciones."],"m":["Usan formas reforzadas de los pronombres, como «em» o «et», según la gramática oficial."],"l":["Pendiente de revisión."]},
+ {"n":"Otras variedades occitanas","z":"Gascón de Francia, languedociano, provenzal, lemosín, auvernés, vivaroalpino","p":["En gascón también hay h por f latina; en languedociano se mantiene la f."],"m":["Languedociano y provenzal niegan con pas detrás del verbo."],"l":["amb, lo filh, la filha en languedociano"]}],
+ "fuentes":["Institut d'Estudis Aranesi, Gramatica der occitan aranés (2020)","Conselh Generau d'Aran"]},
+ "arg":{"intro":"El curso usa la ortografía oficial de 2023 y el nivel neutro que recomienda el Estudio de Filolochía Aragonesa. En los valles viven variedades con formas propias que son correctas allí.",
+ "tabla":{"cab":["","Curso","Variante","Zona"],"filas":[["yo encontraba","trobaba","trobabai","Ansó"],["yo encontraba","trobaba","trobabe","Sobrarbe"],["ir","ir","anar","benasqués"],["gente","chent","gent","benasqués"],["nosotros vamos","imos","vamos","tensino"],["pasado","trobé","va trobar","oriente"],["cantado","cantau","cantato","varias zonas"]]},
+ "lista":[
+ {"n":"Occidental","z":"Ansó, Echo, Aragüés, Aísa","p":["Pendiente de revisión con grabaciones."],"m":["Ansotano: imperfecto en -ai, trobabai, y futuro trobarei.","Cheso: vo, ves, ve, por voi, vas, va."],"l":["Pendiente de revisión."]},
+ {"n":"Central","z":"Valle de Tena, Panticosa, Bielsa, Vio, Puértolas","p":["En parte de la zona se conservan sordas p, t, k entre vocales: participios en -ato."],"m":["Belsetán: se por si; condicional trobarí en Sobrarbe.","Panticosa: condicional trobarba."],"l":["Pendiente de revisión."]},
+ {"n":"Oriental","z":"Chistau, La Fueva, Ribagorza, Benasque","p":["Benasqués: palatal en gent, frente a chent."],"m":["Pasado perifrástico: va trobar.","Chistabín: fom, foz, por femos, fez."],"l":["Pendiente de revisión."]},
+ {"n":"Meridional o somontano","z":"Somontano, Hoya de Huesca","p":["Pendiente de revisión."],"m":["Más influido por el castellano."],"l":["Pendiente de revisión."]}],
+ "fuentes":["Academia Aragonesa de la Lengua, Ortografía (2023)","Estudio de Filolochía Aragonesa, Gramatica Basica de l'Aragonés"]},
+ "it":{"intro":"El curso enseña el italiano estándar. En Italia conviven con él acentos regionales y lenguas propias, como el sardo, el friulano o el napolitano, que no son italiano mal hablado.",
+ "tabla":{"cab":["","Estándar","Uso regional"],"filas":[["pasado de hoy","ho mangiato","passato remoto frecuente en el sur"],["pasado lejano","andai","passato prossimo en el norte: sono andato"],["sandía","anguria (norte) o cocomero (centro)","mellone en zonas del sur"],["c entre vocales","la casa [la ˈkaːsa]","aspirada en Toscana: [la ˈhaːsa]"]]},
+ "lista":[
+ {"n":"Norte","z":"Piamonte, Lombardía, Véneto, Emilia","p":["Las consonantes dobles se oyen menos marcadas."],"m":["El passato prossimo sustituye al remoto al hablar."],"l":["anguria"]},
+ {"n":"Centro","z":"Toscana, Umbría, Roma","p":["La gorgia toscana aspira la c entre vocales."],"m":["Se usan los dos pasados."],"l":["cocomero"]},
+ {"n":"Sur y Sicilia","z":"Campania, Apulia, Calabria, Sicilia","p":["Consonantes dobles muy marcadas, también al inicio de algunas palabras."],"m":["El passato remoto es habitual en Sicilia y Calabria."],"l":["Pendiente de revisión."]}],
+ "fuentes":["Accademia della Crusca","Università per Stranieri di Siena"]}
+}

@@ -1,0 +1,242 @@
+# num|Números|hash
+cero|zero|zero|zèro|zero
+uno|uno|u|un|un
+dos|due|dos|dus|dos
+tres|tre|tres|tres|tres
+cuatro|quattro|quatre|quate|cuatro
+cinco|cinque|cinc|cinc|cinco
+seis|sei|sis|sies|seis
+siete|sette|set|sèt|siet
+ocho|otto|vuit~huit|ueit|ueito
+nueve|nove|nou|nau|nueu
+diez|dieci|deu|dètz|diez
+once|undici|onze|onze|once
+doce|dodici|dotze|dotze|doce
+trece|tredici|tretze|tretze|trece
+catorce|quattordici|catorze|catorze|catorce
+quince|quindici|quinze|quinze|quince
+dieciséis|sedici|setze|setze|deciséis
+diecisiete|diciassette|disset~dèsset|dètz-e-sèt|decisiet
+dieciocho|diciotto|divuit~díhuit|dètz-e-ueit|deciueito
+diecinueve|diciannove|dinou~dènou|dètz-e-nau|decinueu
+veinte|venti|vint|vint|vinte
+treinta|trenta|trenta|trenta|trenta
+cuarenta|quaranta|quaranta|quaranta|cuaranta
+cincuenta|cinquanta|cinquanta|cinquanta|cincuanta
+sesenta|sessanta|seixanta|seishanta|sixanta
+setenta|settanta|setanta|setanta|setanta
+ochenta|ottanta|vuitanta~huitanta|ueitanta|uitanta
+noventa|novanta|noranta|nauanta|novanta
+cien|cento|cent|cent|cient
+mil|mille|mil|mil|mil
+# dias|Días y meses|calendar-days
+lunes|lunedì|dilluns|deluns|luns
+martes|martedì|dimarts|dimars|martes
+miércoles|mercoledì|dimecres|dimèrcles|mierques
+jueves|giovedì|dijous|dijaus|chueves
+viernes|venerdì|divendres|diuendres|viernes
+sábado|sabato|dissabte|dissabte|sabado
+domingo|domenica|diumenge|dimenge|domingo
+enero|gennaio|gener|gèr|chinero
+febrero|febbraio|febrer|hereuèr|febrero
+marzo|marzo|març|març|marzo
+abril|aprile|abril|abriu|abril
+mayo|maggio|maig|mai|mayo
+junio|giugno|juny|junh|chunyo
+julio|luglio|juliol|junhsèga|chulio
+agosto|agosto|agost|agost|agosto
+septiembre|settembre|setembre|seteme|setiembre
+octubre|ottobre|octubre|octobre|octubre
+noviembre|novembre|novembre|noveme|noviembre
+diciembre|dicembre|desembre|deseme|aviento
+# color|Colores|palette
+blanco|bianco|blanc|blanc|blanco
+negro|nero|negre|nere|negro
+rojo|rosso|roig|ròi|royo
+azul|blu|blau|blu|azul
+verde|verde|verd|verd|verde
+amarillo|giallo|groc|auriò|amariello
+gris|grigio|gris|gris|gris
+marrón|marrone|marró|marron|marrón
+naranja|arancione|taronja|iranja|narancha
+rosa|rosa|rosa|ròsa|rosa
+# preg|Preguntar|circle-help
+quién|chi|qui|qui|quí
+qué|che cosa|què|qué|qué
+dónde|dove|on|a on|án
+cuándo|quando|quan|quan|cuán
+cómo|come|com|com|cómo
+cuánto|quanto|quant|guaire|cuánto
+por qué|perché|per què|perqué|per qué
+# temp|El tiempo que pasa|clock
+ahora|adesso|ara|ara|agora
+antes|prima|abans|abans|antes
+después|dopo|després|dempús|dimpués
+siempre|sempre|sempre|tostemp|siempre
+nunca|mai|mai|jamès|nunca
+ayer|ieri|ahir|ager|ahier
+tarde|tardi|tard|tard|tarde
+mediodía|mezzogiorno|migdia|meddia|meyodía
+noche|notte|nit|net|nueit
+hora|ora|hora|ora|hora
+semana|settimana|setmana|setmana|semana
+mes|mese|mes|mes|mes
+año|anno|any|an|anyo
+# lugar|Dónde está|map-pin
+aquí|qui|aquí|aciu|aquí
+allí|lì|allà~allí|aquiu|allí
+cerca|vicino|a prop~prop|apròp|cerca
+delante|davanti|davant|dauant|debant
+detrás|dietro|darrere|darrèr|dezaga
+encima|sopra|a sobre~damunt|dessús|dencima
+debajo|sotto|a sota~davall|dejós|debaixo
+dentro|dentro|dins|laguens|dentro
+fuera|fuori|fora|dehòra|difuera
+derecha|destra|dreta|dreta|dreita
+izquierda|sinistra|esquerra|quèrra|cucha
+# desc|Describir|scan-eye
+grande|grande|gran|gran|gran
+pequeño|piccolo|petit~xicotet|petit|chicot
+nuevo|nuovo|nou|nau|nuevo
+bueno|buono|bo|bon|bueno
+malo|cattivo|dolent|dolent|malo
+bonito|bello|bonic|polit|polido
+feo|brutto|lleig|lèg|fiero
+fácil|facile|fàcil|aisit|fácil
+difícil|difficile|difícil|dificil|difícil
+lleno|pieno|ple|plen|pleno
+vacío|vuoto|buit|uet|vuedo
+fuerte|forte|fort|fòrt|fuerte
+débil|debole|feble|fèble|feble
+largo|lungo|llarg|long|largo
+corto|corto|curt|cuert|curto
+ancho|largo|ample|ample|amplo
+estrecho|stretto|estret|estret|estreito
+abierto|aperto|obert|dubèrt|ubierto
+caliente|caldo|calent|caud|calient
+rico|ricco|ric|arric|rico
+pobre|povero|pobre|praube|pobre
+contento|contento|content|content|contento
+# cant|Cantidades|scale
+muy|molto|molt|fòrça|muit
+mucho|molto|molt|fòrça|muito
+poco|poco|poc|pòc|poco
+bastante|abbastanza|prou|pro|prou
+demasiado|troppo|massa|massa|masiau
+nada|niente|res|arren|cosa
+todo|tutto|tot|tot|tot
+algo|qualcosa|alguna cosa|quauquarren|bella cosa
+alguien|qualcuno|algú|quauquarrés|belún
+nadie|nessuno|ningú|arrés|dengún
+# verb|Verbos básicos|footprints
+tener|avere|tenir|auer|tener
+hacer|fare|fer|hèr|fer
+ir|andare|anar|anar|ir
+venir|venire|venir~vindre|vier|venir
+querer|volere|voler|voler|querer
+poder|potere|poder|poder|poder
+saber|sapere|saber|saber|saber
+ver|vedere|veure|veir|veyer
+decir|dire|dir|díder|decir
+dar|dare|donar|balhar|dar
+trabajar|lavorare|treballar|trabalhar|treballar
+estudiar|studiare|estudiar|estudiar|estudiar
+preguntar|domandare|preguntar|preguntar|preguntar
+ayudar|aiutare|ajudar|ajudar|aduyar
+jugar|giocare|jugar|jogar|chugar
+encontrar|trovare|trobar|trapar|trobar
+perder|perdere|perdre|pèrder|perder
+empezar|iniziare|començar|començar|empezar
+# ropa|La ropa|shirt
+ropa|vestiti|roba|ròba|ropa
+camisa|camicia|camisa|camisa|camisa
+pantalones|pantaloni|pantalons|pantalons|pantalons
+abrigo|cappotto|abric|abric|abrigo
+chaqueta|giacca|jaqueta|giqueta|chaqueta
+vestido|vestito|vestit|vestit|vestiu
+falda|gonna|faldilla~falda|hauda|saya
+zapato|scarpa|sabata|sabata|zapato
+sombrero|cappello|barret|chapèu|chapero
+gafas|occhiali|ulleres|lunetes|gafas
+bolsillo|tasca|butxaca|pòcha|pocha
+# mesa|En la mesa|utensils
+tomate|pomodoro|tomàquet~tomaca|tomata|tomate
+patata|patata|patata~creïlla|truha|trunfa
+cebolla|cipolla|ceba|ceba|cebolla
+ajo|aglio|all|alh|allo
+arroz|riso|arròs|arròs|arroz
+harina|farina|farina|haria|farina
+azúcar|zucchero|sucre|sucre|zucre
+mantequilla|burro|mantega|boder|manteca
+pollo|pollo|pollastre|poret|pollo
+limón|limone|llimona~llima|citron|limón
+naranja|arancia|taronja|iranja|narancha
+uva|uva|raïm|arradim|uga
+café|caffè|cafè|cafè|café
+plato|piatto|plat|plat|plato
+vaso|bicchiere|got|veire|vaso
+botella|bottiglia|ampolla~botella|botelha|botella
+cuchara|cucchiaio|cullera|culhèra|cullara
+cuchillo|coltello|ganivet|guinhauet|cuitiello
+tenedor|forchetta|forquilla~forqueta|forquilha|forqueta
+# casa|Más de la casa|sofa
+pared|parete|paret|paret|paret
+suelo|pavimento|terra|solèr|suelo
+jardín|giardino|jardí|jardin|chardín
+baño|bagno|bany|banh|banyo
+comedor|sala da pranzo|menjador|minjador|comedor
+armario|armadio|armari|armari|armario
+sofá|divano|sofà|sofà|sofá
+lámpara|lampada|llum|lum|lampa
+manta|coperta|manta|-|manta
+jabón|sapone|sabó|sabon|sabón
+ducha|doccia|dutxa|-|ducha
+# sal|Saludar y entenderse|hand|F
+Hola.|Ciao.|Hola.|Hola.|Hola.
+Buenas tardes.|Buon pomeriggio.|Bona tarda.~Bona vesprada.|Bona tarde.|Buenas tardes.
+Buenas noches.|Buonanotte.|Bona nit.|Bona net.|Buena nueit.
+¿Cómo estás?|Come stai?|Com estàs?|Com vas?|Cómo yes?
+Muy bien, gracias. ¿Y tú?|Molto bene, grazie. E tu?|Molt bé, gràcies. I tu?|Fòrça ben, gràcies. E tu?|Muit bien, gracias. Y tu?
+Por favor.|Per favore.|Si us plau.~Per favor.|Se vos platz.|Per favor.
+De nada.|Prego.|De res.|D'arren.|De cosa.
+Lo siento.|Mi dispiace.|Ho sento.~Ho sent.|Me sap grèu.|Lo siento.
+No entiendo.|Non capisco.|No ho entenc.|Non compreni.|No entiendo.
+¿Puedes repetir?|Puoi ripetere?|Pots repetir?|Pòs repetir?|Puedes repetir?
+Más despacio, por favor.|Più piano, per favore.|Més a poc a poc, si us plau.~Més a poc a poc, per favor.|Mès doçament, se vos platz.|Mas a monico, per favor.
+Solo hablo un poco.|Parlo solo un po'.|Només parlo una mica.~Només parle un poc.|Sonque parli un shinhau.|Nomás charro un poquet.
+¿Cuántos años tienes?|Quanti anni hai?|Quants anys tens?|Guairi ans as?|Cuántos anyos tiens?
+Hasta luego.|A dopo.|Fins després.|Enquia dempús.|Dica dimpués.
+# rest|En el bar y el restaurante|coffee|F
+Una mesa para dos, por favor.|Un tavolo per due, per favore.|Una taula per a dos, si us plau.~Una taula per a dos, per favor.|Ua taula entà dus, se vos platz.|Una mesa ta dos, per favor.
+La carta, por favor.|Il menù, per favore.|La carta, si us plau.~La carta, per favor.|Era carta, se vos platz.|La carta, per favor.
+Un café con leche.|Un caffellatte.|Un cafè amb llet.|Un cafè damb lèit.|Un café con leit.
+Una botella de agua.|Una bottiglia d'acqua.|Una ampolla d'aigua.~Una botella d'aigua.|Ua botelha d'aigua.|Una botella d'augua.
+Tengo hambre.|Ho fame.|Tinc gana.~Tinc fam.|È hame.|Tiengo fambre.
+Tengo sed.|Ho sete.|Tinc set.|È set.|Tiengo set.
+Soy vegetariano.|Sono vegetariano.|{Sóc~Soc} vegetarià.|-|-
+Está muy bueno.|È molto buono.|Està molt bo.|Ei fòrça bon.|Ye muit bueno.
+La cuenta, por favor.|Il conto, per favore.|El compte, si us plau.~El compte, per favor.|Eth compde, se vos platz.|La cuenta, per favor.
+¿Cuánto es?|Quant'è?|Quant és?|Guaire ei?|Cuánto ye?
+¿Puedo pagar con tarjeta?|Posso pagare con la carta?|Puc pagar amb targeta?|-|Puedo pagar con tarcheta?
+¿Dónde está el baño?|Dov'è il bagno?|On {és~està} el lavabo?|A on ei eth banh?|Án ye lo banyo?
+# calle|Moverse|signpost|F
+¿Cómo voy a la estación?|Come arrivo alla stazione?|Com vaig a l'estació?|Com vau tara estacion?|Cómo voi ta la estación?
+Todo recto.|Sempre dritto.|Tot recte.|Tot dret.|Tot dreito.
+A la derecha.|A destra.|A la dreta.|Ara dreta.|A la dreita.
+A la izquierda.|A sinistra.|A l'esquerra.|Ara quèrra.|A la cucha.
+¿Está lejos?|È lontano?|{És~Està} lluny?|Ei luenh?|Ye luen?
+Un billete de ida y vuelta.|Un biglietto di andata e ritorno.|Un bitllet d'anada i tornada.|Un bilhet d'anada e tornada.|Un billet d'ida y vuelta.
+¿A qué hora sale el tren?|A che ora parte il treno?|A quina hora {surt~ix} el tren?|A quina ora part eth tren?|A qué hora sale lo tren?
+Busco un hotel.|Cerco un albergo.|{Busco~Busque} un hotel.|Cèrqui un otèl.|Busco un hotel.
+¿Dónde puedo comprar un mapa?|Dove posso comprare una mappa?|On puc comprar un mapa?|A on posqui crompar un mapa?|Án puedo mercar un mapa?
+Me he perdido.|Mi sono perso.|M'he perdut.|M'è perdut.|M'he perdiu.
+# apuro|Pedir ayuda|life-buoy|F
+¡Ayuda!|Aiuto!|Ajuda!|Ajuda!|Aduya!
+Necesito ayuda.|Ho bisogno di aiuto.|{Necessito~Necessite} ajuda.|Me cau ajuda.|Me cal aduya.
+Necesito un médico.|Ho bisogno di un medico.|{Necessito~Necessite} un metge.|Me cau un mètge.|Me cal un medico.
+Me encuentro mal.|Mi sento male.|Em {trobo~trobe} malament.|Me trapi mau.|Me trobo mal.
+He perdido el teléfono.|Ho perso il telefono.|He perdut el telèfon.|È perdut eth telefòn.|He perdiu lo telefono.
+Es urgente.|È urgente.|És urgent.|Ei urgent.|Ye urchent.
+¿Dónde está el hospital?|Dov'è l'ospedale?|On {és~està} l'hospital?|A on ei er espitau?|Án ye l'hespital?
+Soy alérgico a la leche.|Sono allergico al latte.|{Sóc~Soc} al·lèrgic a la llet.|-|-
+¿Habla castellano?|Parla spagnolo?|Parla castellà?|Parlatz castelhan?|Charra castellano?

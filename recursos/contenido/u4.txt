@@ -1,0 +1,76 @@
+# 13|B2|El trabajo|Trabajo|🧑‍🔧
+W trabajo:n|lavoro:m:lavóro|{feina:f~treball:m}|trabalh:m|treballo:m
+E Espero que encuentres trabajo pronto.|Spero che tu trovi presto lavoro.|{Espero que trobis feina aviat~Espere que trobes treball prompte}.|Demori que trapes trabalh lèu.|Aspero que trobes treballo luego.
+W sueldo:n|stipendio:m:stipèndio|sou:m|sòu:m|sueldo:m
+E Quieren que les suban el sueldo.|Vogliono che gli aumentino lo stipendio.|Volen que els {apugin~apugen} el sou.|Vòlen que les pugen eth sòu.|Quieren que les puyen lo sueldo.
+W empresa:n|azienda:f:aziènda|empresa:f|empresa:f|interpresa:f
+E La empresa busca a alguien que hable italiano.|L'azienda cerca qualcuno che parli italiano.|L'empresa busca algú que {parli~parle} italià.|Era empresa cèrque a quauquarrés que parle italian.|La interpresa busca a belún que charre italiano.
+W jefe:n|capo:m|cap:m|cap:m|chefe:m
+E El jefe no quiere que lleguemos tarde.|Il capo non vuole che arriviamo tardi.|El cap no vol que arribem tard.|Eth cap non vò qu'arribem tard.|Lo chefe no quiere que pleguemos tarde.
+W compañero:n|collega:m:collèga|company:m|companh:m|companyero:m
+E Mis compañeros me ayudaron mucho.|I miei colleghi mi hanno aiutato molto.|Els meus companys em van ajudar molt.|Es mèns companhs m'ajudèren fòrça.|Los míos companyers m'aduyoron muito.
+W oficina:n|ufficio:m|oficina:f|burèu:m|oficina:f
+E Cuando llegues a la oficina, llámame.|Quando arrivi in ufficio, chiamami.|Quan {arribis~arribes} a l'oficina, {truca'm~telefona'm}.|Quan arribes en burèu, crida-me.|Cuan plegues ta la oficina, clama-me.
+W obrero:n|operaio:m|obrer:m|obrèr:m|obrero:m
+E Los obreros exigen que se respete el acuerdo.|Gli operai esigono che si rispetti l'accordo.|Els obrers exigeixen que es {respecti~respecte} l'acord.|Es obrèrs exigissen que se respècte er acòrd.|Los obreros demandan que se respecte l'alcuerdo.
+W pastor:n|pastore:m:pastóre|pastor:m|pastor:m|pastor:m
+E Quedan pocos pastores en estas montañas.|Restano pochi pastori su queste montagne.|Queden pocs pastors en {aquestes~estes} muntanyes.|Demoren pòqui pastors en aguestes montanhes.|Quedan pocos pastors en istas montanyas.
+W ganar:v|guadagnare|guanyar|guanhar|ganar
+E Aunque trabaje mucho, gana poco.|Benché lavori molto, guadagna poco.|Encara que {treballi~treballe} molt, guanya poc.|Encara que trabalhe fòrça, guanhe pòc.|Encara que treballe muito, gana poco.
+W contrato:n|contratto:m|contracte:m|contracte:m|contrato:m
+E No firmes el contrato sin leerlo.|Non firmare il contratto senza leggerlo.|No signes el contracte sense llegir-lo~No signis el contracte sense llegir-lo.|Non signes eth contracte sense liéger-lo.|No firmes lo contrato sin leyer-lo.
+W oficio:n|mestiere:m:mestière|ofici:m|mestièr:m|oficio:m
+E Es una lástima que se pierda este oficio.|È un peccato che si perda questo mestiere.|És una {llàstima~llàstima} que es perdi {aquest~este} ofici.|Ei ua pena que se pèrde aguest mestièr.|Ye una pena que se pierda iste oficio.
+W cocinero:n|cuoco:m:cuòco|cuiner:m|codinèr:m|cocinero:m
+E Mi tío es cocinero en un hotel.|Mio zio fa il cuoco in un albergo.|El meu {oncle~tio} és cuiner en un hotel.|Eth mèn oncle ei codinèr en un otèl.|Lo mío tío ye cocinero en un hotel.
+W herramienta:n|attrezzo:m:attrézzo|{eina~ferramenta}:f|esturment:m|ferramienta:f
+E Necesitamos herramientas que funcionen.|Abbiamo bisogno di attrezzi che funzionino.|{Necessitem eines~Necessitem ferramentes} que {funcionin~funcionen}.|Auem de besonh esturments que foncionen.|Amenistamos ferramientas que funcionen.
+W huelga:n|sciopero:m:sciòpero|vaga:f|cauma:f|vaga:f
+E Es posible que mañana haya huelga.|È possibile che domani ci sia sciopero.|És possible que demà hi {hagi~haja} vaga.|Ei possible que deman i age cauma.|Ye posible que manyana i haiga vaga.
+W esfuerzo:n|sforzo:m:sfòrzo|esforç:m|esfòrç:m|esfuerzo:m
+E No creo que valga la pena tanto esfuerzo.|Non credo che valga la pena fare tanto sforzo.|No crec que {valgui~valga} la pena tant d'esforç.|Non creigui que valgue era pena tant d'esfòrç.|No creigo que valga la pena tanto esfuerzo.
+W experiencia:n|esperienza:f:esperiènza|experiència:f|experiéncia:f|experiencia:f
+E Buscamos personas que tengan experiencia.|Cerchiamo persone che abbiano esperienza.|Busquem persones que {tinguin~tinguen} experiència.|Cercam persones qu'agen experiéncia.|Buscamos personas que tiengan experiencia.
+D ¿Por qué quiere trabajar con nosotros?|Perché vuole lavorare con noi?|Per què vol treballar amb nosaltres?|Perqué vò trabalhar damb nosati?|Per qué quiere treballar con nusatros?
+D Porque busco un trabajo que me permita aprender.|Perché cerco un lavoro che mi permetta di imparare.|Perquè {busco una feina que em permeti~busque un treball que em permeta} aprendre.|Pr'amor que cèrqui un trabalh que me permete apréner.|Porque busco un treballo que me permita aprender.
+D ¿Tiene experiencia en este oficio?|Ha esperienza in questo mestiere?|Té experiència en {aquest~este} ofici?|A experiéncia en aguest mestièr?|Tiene experiencia en iste oficio?
+D Sí, trabajé tres años en una empresa pequeña.|Sì, ho lavorato tre anni in una piccola azienda.|Sí, vaig treballar tres anys en una empresa petita.|Òc, trabalhè tres ans en ua petita empresa.|Sí, treballé tres anyos en una interpresa chicota.
+D Es posible que lo llamemos la semana que viene.|È possibile che la chiamiamo la settimana prossima.|És possible que {li truquem~li telefonem} la setmana que ve.|Ei possible que lo cridem era setmana que ven.|Ye posible que lo clamemos la semana que viene.
+# 14|B2|Aprender y enseñar|Educación|🎓
+W escuela:n|scuola:f:scuòla|escola:f|escòla:f|escuela:f
+E Quiero que mis hijos vayan a esta escuela.|Voglio che i miei figli vadano in questa scuola.|Vull que els meus fills vagin a aquesta escola~Vull que els meus fills vagen a esta escola.|Voi qu'es mèns hilhs vagen en aguesta escòla.|Quiero que los míos fillos vaigan ta ista escuela.
+W maestro:n|maestro:m:maèstro|mestre:m|mèstre:m|mayestro:m
+E El maestro nos pidió que leyéramos en voz alta.|Il maestro ci ha chiesto di leggere ad alta voce.|El mestre ens va demanar que {llegíssim~llegírem} en veu alta.|Eth mèstre mos demanèc que liegéssem en votz nauta.|Lo mayestro nos demandó que leyésenos en voz alta.
+W alumno:n|alunno:m|alumne:m|escolan:m|alumno:m
+E Los alumnos aprenden más si hablan mucho.|Gli alunni imparano di più se parlano molto.|Els alumnes aprenen més si parlen molt.|Es escolans aprenen mès se parlen fòrça.|Los alumnos aprenden mas si charran muito.
+W libro:n|libro:m|llibre:m|libre:m|libro:m
+E No creo que hayas leído este libro.|Non credo che tu abbia letto questo libro.|No crec que {hagis~hages} llegit {aquest~este} llibre.|Non creigui qu'ages liejut aguest libre.|No creigo que haigas leyiu iste libro.
+W cuaderno:n|quaderno:m:quadèrno|quadern:m|quasèrn:m|cuaderno:m
+E Escribe las palabras nuevas en el cuaderno.|Scrivi le parole nuove sul quaderno.|{Escriu~Escriu} les paraules noves {al~en el} quadern.|Escriu es paraules naues en quasèrn.|Escribe las parolas nuevas en o cuaderno.
+W examen:n|esame:m:eṡame|examen:m|examen:m|examen:m
+E Ojalá apruebe el examen.|Speriamo che io superi l'esame.|Tant de bo {aprovi~aprove} l'examen.|Tant de bon qu'apròva er examen.|Ojalá aprebe l'examen.
+W aprender:v|imparare|aprendre|apréner|aprender
+E Aprendo una palabra nueva cada día.|Imparo una parola nuova ogni giorno.|{Aprenc~Aprenc} una paraula nova cada dia.|Apreni ua paraula naua cada dia.|Aprendo una parola nueva cada día.
+W enseñar:v|insegnare|{ensenyar~ensenyar}|ensenhar|amostrar
+E Mi abuela me enseñó a leer.|Mia nonna mi ha insegnato a leggere.|La {meva àvia~meua iaia} em va ensenyar a llegir.|Era mia mairia m'ensenhèc a liéger.|La mía lola m'amostró a leyer.
+W leer:v|leggere::lèggere|llegir|liéger|leyer
+E Leo un poco antes de dormir.|Leggo un po' prima di dormire.|{Llegeixo una mica~Llig un poc} abans de dormir.|Liegi un shinhau abans de dormir.|Leyo una mica antes de dormir.
+W escribir:v|scrivere::scrìvere|escriure|escríuer|escribir
+E Me escribió una carta muy larga.|Mi ha scritto una lettera molto lunga.|Em va escriure una carta molt llarga.|M'escriuec ua carta fòrça longa.|M'escribió una carta muit larga.
+W palabra:n|parola:f:paròla|paraula:f|paraula:f|parola:f
+E ¿Qué quiere decir esta palabra?|Che cosa vuol dire questa parola?|Què vol dir {aquesta~esta} paraula?|Qué vò díder aguesta paraula?|Qué quiere decir ista parola?
+W pregunta:n|domanda:f|pregunta:f|pregunta:f|pregunta:f
+E Hazme todas las preguntas que quieras.|Fammi tutte le domande che vuoi.|Fes-me totes les preguntes que {vulguis~vulgues}.|Hè-me totes es preguntes que volgues.|Fe-me todas las preguntas que quieras.
+W respuesta:n|risposta:f:rispósta|resposta:f|responsa:f|respuesta:f
+E La respuesta no era correcta.|La risposta non era corretta.|La resposta no era correcta.|Era responsa non ère corrècta.|La respuesta no yera correcta.
+W universidad:n|università:f|universitat:f|universitat:f|universidat:f
+E Cuando acabe la escuela, irá a la universidad.|Quando finirà la scuola, andrà all'università.|Quan {acabi~acabe} l'escola, anirà a la universitat.|Quan acabe era escòla, anarà ena universitat.|Cuan remate la escuela, irá ta la universidat.
+W entender:v|capire|entendre|compréner|entender
+E Habla despacio para que te entiendan.|Parla piano perché ti capiscano.|Parla a poc a poc perquè {t'entenguin~t'entenguen}.|Parla doçament entà que te comprenguen.|Charra a monico ta que t'entiendan.
+W olvidar:v|dimenticare|oblidar|desbrembar|ixuplidar
+E No olvides nunca tu lengua.|Non dimenticare mai la tua lingua.|No {oblidis~oblides} mai la {teva~teua} llengua.|Non desbrembes jamès era tua lengua.|No ixuplides nunca la tuya luenga.
+D ¿Qué quieres que te explique?|Che cosa vuoi che ti spieghi?|Què vols que {t'expliqui~t'explique}?|Qué vòs que t'expliqui?|Qué quiers que t'explique?
+D No entiendo el subjuntivo.|Non capisco il congiuntivo.|No {entenc~entenc} el subjuntiu.|Non compreni eth subjontiu.|No entiendo lo subchuntivo.
+D Es normal que te cueste un poco.|È normale che ti costi un po' di fatica.|És normal que et {costi una mica~coste un poc}.|Ei normau que te còste un shinhau.|Ye normal que te cueste una mica.
+D ¿Crees que lo aprenderé?|Credi che lo imparerò?|Creus que l'aprendré?|Cres que l'aprenerè?|Creyes que l'aprenderé?
+D Claro, basta con que practiques cada día.|Certo, basta che ti eserciti ogni giorno.|És clar, només cal que {practiquis~practiques} cada dia.|Plan segur, sonque cau que practiques cada dia.|Prou que sí, nomás cal que practiques cada día.

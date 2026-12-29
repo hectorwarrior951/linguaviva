@@ -1,0 +1,152 @@
+# 5|A2|La ciudad|Ciudad|🏙️
+W calle:n|strada:f|carrer:m|carrèr:m|carrera:f
+E Esta calle es muy larga.|Questa strada è molto lunga.|{Aquest~Este} carrer és molt llarg.|Aguest carrèr ei fòrça long.|Ista carrera ye muit larga.
+W plaza:n|piazza:f|plaça:f|plaça:f|plaza:f
+E El mercado está en la plaza.|Il mercato è in piazza.|El mercat {és~està} a la plaça.|Eth mercat ei ena plaça.|Lo mercau ye en a plaza.
+W tienda:n|negozio:m:negòzio|botiga:f|botiga:f|botiga:f
+E La tienda abre a las nueve.|Il negozio apre alle nove.|La botiga obre a les nou.|Era botiga daurís tàs nau.|La botiga ubre a las nueu.
+W mercado:n|mercato:m|mercat:m|mercat:m|mercau:m
+E Voy al mercado con mi madre.|Vado al mercato con mia madre.|Vaig al mercat amb la {meva~meua} mare.|Vau entath mercat damb era mia mair.|Voi ta lo mercau con a mía mai.
+W iglesia:n|chiesa:f:chièsa|església:f|glèisa:f|ilesia:f
+E La iglesia es muy antigua.|La chiesa è molto antica.|L'església és molt antiga.|Era glèisa ei fòrça anciana.|La ilesia ye muit antiga.
+W puente:n|ponte:m:pónte|pont:m:pònt|pònt:m|puent:m
+E Hay un puente cerca de la iglesia.|C'è un ponte vicino alla chiesa.|Hi ha un pont {a prop~prop} de l'església.|I a un pònt apròp dera glèisa.|I hai un puent cerca d'a ilesia.
+W ayuntamiento:n|municipio:m|ajuntament:m|ajuntament:m|concello:m
+E El ayuntamiento está cerrado.|Il municipio è chiuso.|L'ajuntament està tancat.|Er ajuntament ei barrat.|Lo concello ye zarrau.
+W museo:n|museo:m:muṡèo|museu:m|musèu:m|museu:m
+E No hay ningún museo aquí.|Non c'è nessun museo qui.|No hi ha cap museu aquí.|Non i a cap de musèu aciu.|No i hai garra museu aquí.
+W farmacia:n|farmacia:f:farmacìa|farmàcia:f|farmacia:f|farmacia:f
+E Busco una farmacia.|Cerco una farmacia.|{Busco~Busque} una farmàcia.|Cèrqui ua farmacia.|Busco una farmacia.
+W pueblo:n|paese:m:paéṡe|poble:m:pòble|pòble:m|lugar:m
+E Nuestro pueblo es pequeño.|Il nostro paese è piccolo.|El nostre poble és petit.|Eth nòste pòble ei petit.|Lo nuestro lugar ye chicot.
+W ciudad:n|città:f|ciutat:f|ciutat:f|ciudat:f
+E Me gusta esta ciudad.|Mi piace questa città.|M'agrada {aquesta~esta} ciutat.|M'agrade aguesta ciutat.|Me fa goyo ista ciudat.
+W dinero:n|soldi:m:sòldi|diners:m|sòs:m|diners:m
+E No tengo dinero.|Non ho soldi.|No tinc diners.|Non è sòs.|No tiengo diners.
+W barato:adj|economico::econòmico|barat|barat|barato
+E Este hotel no es barato.|Questo albergo non è economico.|{Aquest~Este} hotel no és barat.|Aguest otèl non ei barat.|Iste hotel no ye barato.
+W lejos:adv|lontano|lluny|luenh|luen
+E La estación está lejos.|La stazione è lontana.|L'estació {és~està} lluny.|Era estacion ei luenh.|La estación ye luen.
+W comprar:v|comprare|comprar|crompar|mercar
+E Compramos fruta en el mercado.|Compriamo la frutta al mercato.|Comprem fruita al mercat.|Crompam fruta en mercat.|Mercamos fruita en o mercau.
+W vender:v|vendere::véndere|vendre|véner|vender
+E En esta tienda venden libros.|In questo negozio vendono libri.|En {aquesta~esta} botiga venen llibres.|En aguesta botiga venen libres.|En ista botiga venden libros.
+D Perdone, ¿dónde está la farmacia?|Scusi, dov'è la farmacia?|{Perdoni~Perdone}, on {és~està} la farmàcia?|Desencusatz, a on ei era farmacia?|Perdone, án ye la farmacia?
+D Está en la plaza, cerca del ayuntamiento.|È in piazza, vicino al municipio.|{És~Està} a la plaça, {a prop~prop} de l'ajuntament.|Ei ena plaça, apròp der ajuntament.|Ye en a plaza, cerca d'o concello.
+D ¿Está lejos de aquí?|È lontana da qui?|{És~Està} lluny d'aquí?|Ei luenh d'aciu?|Ye luen d'aquí?
+D No, cinco minutos a pie.|No, cinque minuti a piedi.|No, cinc minuts a peu.|Non, cinc menutes a pè.|No, cinco minutos a piet.
+D Muchas gracias, es usted muy amable.|Grazie mille, è molto gentile.|Moltes gràcies, és molt amable.|Fòrça gràcies, ètz fòrça amable.|Muitas gracias, ye muit amable.
+# 6|A2|El tiempo|Tiempo y meteorología|🌦️
+W sol:n|sole:m:sóle|sol:m:sòl|solei:m|sol:m
+E Hoy hace sol.|Oggi c'è il sole.|{Avui~Hui} fa sol.|Aué hè solei.|Hue fa sol.
+W lluvia:n|pioggia:f:piòggia|pluja:f|ploja:f|plevia:f
+E La lluvia ha sido muy fuerte.|La pioggia è stata molto forte.|La pluja ha {estat~sigut} molt forta.|Era ploja a estat fòrça fòrta.|La plevia ha estau muit fuerte.
+W nieve:n|neve:f:néve|neu:f|nhèu:f|nieu:f
+E Hay nieve en la montaña.|C'è neve in montagna.|Hi ha neu a la muntanya.|I a nhèu ena montanha.|I hai nieu en a montanya.
+W viento:n|vento:m:vènto|vent:m|vent:m|aire:m
+E Hoy hace mucho viento.|Oggi c'è molto vento.|{Avui~Hui} fa molt de vent.|Aué hè fòrça vent.|Hue fa muito aire.
+W nube:n|nuvola:f:nùvola|núvol:m|broma:f|nuble:f
+E No hay nubes en el cielo.|Non ci sono nuvole in cielo.|No hi ha núvols al cel.|Non i a bromes en cèu.|No i hai nubles en o ciel.
+W frío:n|freddo:m:fréddo|fred:m|heired:m|frío:m
+E Esta mañana ha hecho frío.|Questa mattina ha fatto freddo.|{Aquest~Este} matí ha fet fred.|Aguest maitin a hèt heired.|Iste maitín ha feito frío.
+W calor:n|caldo:m|calor:f|calor:f|calor:f
+E En verano hace calor.|In estate fa caldo.|A l'estiu fa calor.|En ostiu hè calor.|En verano fa calor.
+W tormenta:n|temporale:m|tempesta:f|tempèsta:f|tronada:f
+E Ha habido una tormenta.|C'è stato un temporale.|Hi ha hagut una tempesta.|I a agut ua tempèsta.|I ha habiu una tronada.
+W primavera:n|primavera:f:primavèra|primavera:f|prima:f|primavera:f
+E La primavera ha llegado pronto.|La primavera è arrivada presto.|La primavera ha arribat {aviat~prompte}.|Era prima a arribat lèu.|La primavera ha plegau luego.
+W verano:n|estate:f|estiu:m|ostiu:m|verano:m
+E Este verano hemos viajado mucho.|Quest'estate abbiamo viaggiato molto.|{Aquest~Este} estiu hem viatjat molt.|Aguest ostiu auem viatjat fòrça.|Iste verano hemos viachau muito.
+W otoño:n|autunno:m|tardor:f|tardor:f|agüerro:m
+E En otoño caen las hojas.|In autunno cadono le foglie.|A la tardor cauen les fulles.|Ena tardor queiguen es huelhes.|En l'agüerro cayen las fuellas.
+W invierno:n|inverno:m:invèrno|hivern:m|iuèrn:m|hibierno:m
+E El invierno es largo en el valle.|L'inverno è lungo nella valle.|L'hivern és llarg a la vall.|Er iuèrn ei long ena val.|L'hibierno ye largo en a val.
+W llover:v|piovere::piòvere|ploure|plòir|plever
+E Ha llovido toda la noche.|Ha piovuto tutta la notte.|Ha plogut tota la nit.|A ploigut tota era net.|Ha pleviu tota la nueit.
+W nevar:v|nevicare|nevar|nheuar|nevar
+E En enero nieva mucho.|A gennaio nevica molto.|Al gener neva molt.|En gèr nhèue fòrça.|En chinero nieva muito.
+W hoy:adv|oggi::òggi|{avui~hui}|aué|hue
+E Hoy no he salido de casa.|Oggi non sono uscito di casa.|{Avui~Hui} no {he sortit~he eixit} de casa.|Aué non è gessut de casa.|Hue no he saliu de casa.
+W mañana:adv|domani|demà|deman|manyana
+E Mañana no trabajamos.|Domani non lavoriamo.|Demà no treballem.|Deman non trabalham.|Manyana no treballamos.
+D ¿Qué tiempo hace hoy?|Che tempo fa oggi?|Quin temps fa {avui~hui}?|Quin temps hè aué?|Qué orache fa hue?
+D Hace frío y ha nevado.|Fa freddo e ha nevicato.|Fa fred i ha nevat.|Hè heired e a nheuat.|Fa frío y ha nevau.
+D ¿Has cogido el abrigo?|Hai preso il cappotto?|Has agafat l'abric?|As agarrat er abric?|Has pillau l'abrigo?
+D No, lo he dejado en casa.|No, l'ho lasciato a casa.|No, l'he deixat a casa.|Non, l'è deishat en casa.|No, lo he deixau en casa.
+D Entonces mejor nos quedamos aquí.|Allora è meglio se restiamo qui.|Doncs millor ens quedem aquí.|Alavetz milhor mos demoram aciu.|Alavez millor nos quedamos aquí.
+# 7|A2|El cuerpo|Cuerpo humano|🧍
+W cabeza:n|testa:f:tèsta|cap:m|cap:m|cabeza:f
+E Me duele la cabeza.|Mi fa male la testa.|Em fa mal el cap.|Me hè mau eth cap.|Me fa mal la cabeza.
+W ojo:n|occhio:m:òcchio|ull:m|uelh:m|uello:m
+E Tiene los ojos verdes.|Ha gli occhi verdi.|Té els ulls verds.|A es uelhs verdi.|Tiene los uellos verdes.
+W oreja:n|orecchio:m:orécchio|orella:f|aurelha:f|orella:f
+E El perro tiene las orejas largas.|Il cane ha le orecchie lunghe.|El gos té les orelles llargues.|Eth gosset a es aurelhes longues.|Lo can tiene las orellas largas.
+W boca:n|bocca:f:bócca|boca:f|boca:f|boca:f
+E Abre la boca, por favor.|Apri la bocca, per favore.|Obre la boca, {si us plau~per favor}.|Daurís era boca, se te platz.|Ubre la boca, per favor.
+W nariz:n|naso:m|nas:m|nas:m|naso:m
+E Mi hermana tiene la nariz pequeña.|Mia sorella ha il naso piccolo.|La {meva~meua} germana té el nas petit.|Era mia fraia a eth nas petit.|La mía chirmana tiene lo naso chicot.
+W mano:n|mano:f|mà:f|man:f|man:f
+E Me lavo las manos.|Mi lavo le mani.|Em {rento~rente} les mans.|Me laui es mans.|Me lavo las mans.
+W brazo:n|braccio:m|braç:m|braç:m|brazo:m
+E Se ha roto el brazo.|Si è rotto il braccio.|S'ha trencat el braç.|S'a trincat eth braç.|S'ha crebau lo brazo.
+W pierna:n|gamba:f|cama:f|cama:f|garra:f
+E Me duelen las piernas.|Mi fanno male le gambe.|Em fan mal les cames.|Me hèn mau es cames.|Me fan mal las garras.
+W pie:n|piede:m:piède|peu:m|pè:m|piet:m
+E Tengo los pies fríos.|Ho i piedi freddi.|Tinc els peus freds.|È es pès heireds.|Tiengo los piez fríos.
+W espalda:n|schiena:f:schièna|esquena:f|esquia:f|esquena:f
+E La espalda me duele mucho.|La schiena mi fa molto male.|L'esquena em fa molt mal.|Era esquia me hè fòrça mau.|La esquena me fa muito mal.
+W corazón:n|cuore:m:cuòre|cor:m:còr|còr:m|corazón:m
+E Tiene un corazón muy grande.|Ha un cuore molto grande.|Té un cor molt gran.|A un còr fòrça gran.|Tiene un corazón muit gran.
+W diente:n|dente:m:dènte|dent:f|dent:f|dient:m
+E Los niños se lavan los dientes.|I bambini si lavano i denti.|Els {nens~xiquets} es renten les dents.|Es mainatges se lauen es dents.|Los ninos se lavan los dients.
+W pelo:n|capelli:m:capélli|cabells:m|peu:m|pelo:m
+E Mi prima tiene el pelo negro.|Mia cugina ha i capelli neri.|La {meva~meua} cosina té els cabells negres.|Era mia cosia a eth peu nere.|La mía prima tiene lo pelo negro.
+W dedo:n|dito:m|dit:m|dit:m|dido:m
+E Tenemos diez dedos.|Abbiamo dieci dita.|Tenim deu dits.|Auem dètz dits.|Tenemos diez didos.
+W alto:adj|alto|alt|naut|alto
+E Tu primo es más alto que tú.|Tuo cugino è più alto di te.|El teu cosí és més alt que tu.|Eth tòn cosin ei mès naut que tu.|Lo tuyo primo ye mas alto que tu.
+W levantarse:v|alzarsi|{llevar-se~alçar-se}|lheuar-se|devantar-se
+E Me levanto a las siete.|Mi alzo alle sette.|Em {llevo~alce} a les set.|Me lhèui tàs sèt.|Me devanto a las siet.
+D ¿Qué te pasa?|Che cos'hai?|Què et passa?|Qué te passe?|Qué te pasa?
+D Me duele la espalda.|Mi fa male la schiena.|Em fa mal l'esquena.|Me hè mau era esquia.|Me fa mal la esquena.
+D ¿A qué hora te has levantado?|A che ora ti sei alzato?|A quina hora t'has {llevat~alçat}?|A quina ora t'as lheuat?|A qué hora t'has devantau?
+D A las seis. Estoy muy cansado.|Alle sei. Sono molto stanco.|A les sis. Estic molt cansat.|Tàs sies. Sò fòrça cansat.|A las seis. Soi muit canso.
+D Entonces descansa un poco.|Allora riposati un po'.|Doncs descansa una mica~Doncs descansa un poc.|Alavetz repause un shinhau.|Alavez descansa un poquet.
+# 8|A2|Los animales|Animales|🐾
+W perro:n|cane:m|gos:m:gós|gosset:m|can:m
+E De pequeño tenía un perro.|Da piccolo avevo un cane.|De petit tenia un gos.|De petit auia un gosset.|De chicot teneba un can.
+W gato:n|gatto:m|gat:m|gat:m|gato:m
+E El gato dormía en la cama.|Il gatto dormiva sul letto.|El gat dormia al llit.|Eth gat dormie en lhet.|Lo gato dormiba en a cama.
+W vaca:n|mucca:f|vaca:f|vaca:f|vaca:f
+E Las vacas comían hierba.|Le mucche mangiavano l'erba.|Les vaques menjaven herba.|Es vaques minjauen èrba.|Las vacas minchaban hierba.
+W caballo:n|cavallo:m|cavall:m|shivau:m|caballo:m
+E Mi abuelo tenía un caballo blanco.|Mio nonno aveva un cavallo bianco.|El meu {avi~iaio} tenia un cavall blanc.|Eth mèn pairin auie un shivau blanc.|Lo mío lolo teneba un caballo blanco.
+W oveja:n|pecora:f:pècora|ovella:f|oelha:f|ovella:f
+E El pastor tiene cien ovejas.|Il pastore ha cento pecore.|El pastor té cent ovelles.|Eth pastor a cent oelhes.|Lo pastor tiene cient ovellas.
+W gallina:n|gallina:f|gallina:f|garia:f|gallina:f
+E Las gallinas estaban en el prado.|Le galline erano nel prato.|Les gallines {eren~estaven} al prat.|Es garies èren en prat.|Las gallinas yeran en o prau.
+W cerdo:n|maiale:m|porc:m:pòrc|porcèth:m|tocín:m
+E Antes todas las casas tenían un cerdo.|Una volta tutte le case avevano un maiale.|Abans totes les cases tenien un porc.|Abans totes es cases auien un porcèth.|Antes todas las casas teneban un tocín.
+W pájaro:n|uccello:m:uccèllo|{ocell~pardal}:m|audèth:m|paixaro:m
+E Los pájaros cantaban en el árbol.|Gli uccelli cantavano sull'albero.|Els {ocells~pardals} cantaven a l'arbre.|Es audèths cantauen en arbe.|Los paixaros cantaban en l'árbol.
+W oso:n|orso:m:órso|{ós~os}:m|os:m|onso:m
+E En el valle hay osos.|Nella valle ci sono orsi.|A la vall hi ha óssos.|Ena val i a ossi.|En a val i hai onsos.
+W lobo:n|lupo:m|llop:m|lop:m|lobo:m
+E El lobo tenía hambre.|Il lupo aveva fame.|El llop tenia fam.|Eth lop auie hame.|Lo lobo teneba fambre.
+W zorro:n|volpe:f:vólpe|{guineu~rabosa}:f|vop:m|rabosa:f
+E El zorro comía gallinas.|La volpe mangiava le galline.|La {guineu~rabosa} menjava gallines.|Eth vop minjaue garies.|La rabosa minchaba gallinas.
+W pez:n|pesce:m:pésce|peix:m|peish:m|peix:m
+E En el río había muchos peces.|Nel fiume c'erano molti pesci.|Al riu hi havia molts peixos.|En arriu i auie fòrça peishi.|En o río i heba muitos peixes.
+W abeja:n|ape:f|abella:f|abelha:f|abella:f
+E Las abejas volaban entre las flores.|Le api volavano tra i fiori.|Les abelles volaven entre les flors.|Es abelhes volauen entre es flors.|Las abellas volaban entre las flors.
+W burro:n|asino:m:àsino|ase:m|saumet:m|burro:m
+E El burro no quería caminar.|L'asino non voleva camminare.|L'ase no volia caminar.|Eth saumet non volie caminar.|Lo burro no quereba caminar.
+W cabra:n|capra:f|cabra:f|craba:f|craba:f
+E Este queso es de cabra.|Questo formaggio è di capra.|{Aquest~Este} formatge és de cabra.|Aguest hormatge ei de craba.|Iste queso ye de craba.
+W cola:n|coda:f:códa|cua:f|coa:f|coda:f
+E El gato tiene la cola negra.|Il gatto ha la coda nera.|El gat té la cua negra.|Eth gat a era coa nera.|Lo gato tiene la coda negra.
+D ¿Tenías animales de pequeña?|Avevi animali da piccola?|Tenies animals de petita?|Auies animaus de petita?|Tenebas animals de chicota?
+D Sí, teníamos vacas y gallinas.|Sì, avevamo mucche e galline.|Sí, teníem vaques i gallines.|Òc, auíem vaques e garies.|Sí, tenébanos vacas y gallinas.
+D ¿Vivíais en el campo?|Vivevate in campagna?|Vivíeu al camp?|Viuíetz en camp?|Vivíbaz en o campo?
+D Sí, y mi abuela hacía queso.|Sì, e mia nonna faceva il formaggio.|Sí, i la {meva~meua} {àvia~iaia} feia formatge.|Òc, e era mia mairia hège hormatge.|Sí, y la mía lola feba queso.
+D ¡Qué suerte!|Che fortuna!|Quina sort!|Quina sòrt!|Qué suerte!

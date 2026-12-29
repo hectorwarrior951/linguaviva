@@ -1,0 +1,452 @@
+## 1|Los pronombres y «ser / estar»
+T El pronombre sujeto suele omitirse: jo, tu, ell, ella, nosaltres, vosaltres, ells, elles.
+Tc «Ser» expresa identidad, origen y también dónde está algo o alguien: La Maria és a casa. «Estar» expresa estados y permanencia: Estic cansat.
+Tv «Ser» expresa identidad y origen. Para decir dónde está algo, en valenciano es normal «estar»: Maria està a casa. La norma también admite «ser».
+R El trato de usted es «vostè» con el verbo en tercera persona. Existe además el tratamiento de «vós», con el verbo en plural.
+B persona;pronombre;ser;estar
+B yo;jo;{sóc~soc};estic
+B tú;tu;ets;estàs
+B él, ella;ell, ella;és;està
+B nosotros;nosaltres;som;estem
+B vosotros;vosaltres;sou;esteu
+B ellos, ellas;ells, elles;són;estan
+E Jo {sóc~soc} de València. = Yo soy de Valencia.
+E Estic molt cansat. = Estoy muy cansado.
+E El museu {és~està} a la plaça. = El museo está en la plaza.
+C {El castellano dice «está en la plaza»; el catalán general, «és a la plaça», como el italiano.~El valenciano coincide aquí con el castellano: «està a la plaça». El catalán central prefiere «és a la plaça».}
+X {«Sóc» lleva tilde en la norma tradicional; desde la ortografía del IEC de 2016 la forma normativa es «soc». Verás las dos escrituras.~La AVL escribe «soc», sin tilde.}
+Q Nosaltres [som/sou/són] amics.|Nosotros somos amigos.|«Nosaltres» pide «som».
+Q Tu [ets/és/sou] italià?|¿Tú eres italiano?|«Ets» es la segunda persona del singular.
+Q La porta [està/és/estan] oberta.|La puerta está abierta.|Un estado resultante se expresa con «estar».
+Q Ells [són/som/estem] germans.|Ellos son hermanos.|Tercera persona del plural: «són».
+M Nosaltres semos amics.|Nosaltres som amics.|«Semos» no es una forma normativa.
+M Vosaltres sóu joves.|Vosaltres sou joves.|«Sou» es monosílabo y no lleva tilde.
+## 2|Los artículos y «tenir»
+T El artículo determinado es el, la, els, les. Ante vocal o h se apostrofa: l'home, l'amiga.
+Tc Ante nombres de persona se usa el artículo personal: en Pere, el Pere, la Maria.
+Tv En la mayor parte del territorio valenciano los nombres de persona van sin artículo: Pere, Maria.
+R «La» no se apostrofa ante i, u átonas: la universitat, la humitat.
+R Las contracciones son al, del, pel, als, dels, pels. No se contraen ante apóstrofo: a l'home.
+B ;singular;plural
+B masculino;el;els
+B femenino;la;les
+B ante vocal;l';els, les
+B indeterminado;un, una;uns, unes
+E La filla de Maria és alta. = La hija de María es alta.
+E El meu germà té dos anys. = Mi hermano tiene dos años.
+E L'àvia té tres nets. = La abuela tiene tres nietos.
+C El posesivo va con artículo, como en italiano: el meu germà, {la meva~la meua} germana. Presente de «tenir»: tinc, tens, té, tenim, teniu, tenen.
+X Con nombres de familia existe también el posesivo átono: mon pare, ma mare, ta tia, sa germana.
+Q [L'/El/La] home parla.|El hombre habla.|Ante h y vocal, el artículo se apostrofa.
+Q [La/L'/El] universitat és gran.|La universidad es grande.|«La» no se apostrofa ante u átona.
+Q Nosaltres [tenim/teniu/tenen] dos fills.|Tenemos dos hijos.|«Nosaltres» pide «tenim».
+Q {La meva~La meua} filla ve [del/de el/de'l] mercat.|Mi hija viene del mercado.|«De» y «el» se contraen en «del».
+M Meu pare és alt.|El meu pare és alt.|El posesivo tónico lleva artículo.
+M La amiga de Pere.|L'amiga de Pere.|«La» se apostrofa ante a.
+## 3|Género, número y «hi ha»
+T El femenino se suele formar con -a y su plural con -es: porta, portes. El masculino añade -s.
+T Los masculinos acabados en -s, -ç, -x, -ix, -tx y otros añaden -os: braç, braços; peix, peixos.
+T «Hi ha» equivale a «hay» y no cambia en plural.
+R Las palabras agudas acabadas en vocal añaden -ns: cosí, cosins; germà, germans; mà, mans.
+R Cambios ortográficos en femenino plural: taca, taques; platja, platges; plaça, places.
+B singular;plural;regla
+B porta;portes;-a pasa a -es
+B llibre;llibres;+ s
+B germà;germans;vocal tónica + ns
+B braç;braços;-ç + os
+B {home;homes;+ s~home;hòmens;-ns, forma tradicional valenciana}
+E Hi ha dues finestres a la cuina. = Hay dos ventanas en la cocina.
+E Les claus {són~estan} a la taula. = Las llaves están en la mesa.
+E Tenim quatre cadires. = Tenemos cuatro sillas.
+C «Dos» tiene femenino, «dues», en la lengua general: dos nens, dues nenes. {Se mantiene con firmeza en el catalán formal.~En valenciano hablado se oye mucho «dos» para los dos géneros, pero en el registro formal se usa «dues».}
+X {«Joves», «homes» y «verges» son las formas generales; en valenciano y noroccidental existen «jóvens» y «hòmens».~El valenciano conserva la -n- etimológica: jóvens, hòmens, vérgens. Las formas «joves» y «homes» también son correctas.}
+Q Hi ha dos [peixos/peixs/peixes].|Hay dos peces.|Los masculinos en -ix añaden -os.
+Q Les [mans/màs/mas].|Las manos.|«Mà» recupera la n en plural: mans.
+Q Les [platges/platjas/platjes] són grans.|Las playas son grandes.|Ante e se escribe g: platges.
+Q [Hi ha/Hi han/Són] tres habitacions.|Hay tres habitaciones.|En la norma, «hi ha» no cambia en plural.
+M Els meus cosís són joves.|Els meus cosins són joves.|«Cosí» hace el plural «cosins».
+M Hi ha dos portes.|Hi ha dues portes.|Ante femenino se usa «dues».
+## 4|El presente regular
+T Hay tres conjugaciones: -ar (parlar), -er y -re (perdre), -ir (dormir, servir).
+Tc La primera persona termina en -o: parlo, perdo, dormo, serveixo.
+Tv La primera persona de los verbos en -ar termina en -e: parle, menge. En los demás no añade nada: perd, dorm, servisc.
+R Muchos verbos en -ir intercalan {-eix-: serveixo, serveixes, serveix~-ix- o -isc-: servisc, servixes, servix}.
+B persona;parlar;perdre;dormir;servir
+B jo;{parlo;perdo;dormo;serveixo~parle;perd;dorm;servisc}
+B tu;parles;perds;dorms;{serveixes~servixes}
+B ell, ella;parla;perd;dorm;{serveix~servix}
+B nosaltres;parlem;perdem;dormim;servim
+B vosaltres;parleu;perdeu;dormiu;serviu
+B ells, elles;parlen;perden;dormen;{serveixen~servixen}
+E {Menjo~Menge} pa amb formatge. = Como pan con queso.
+E Bevem aigua. = Bebemos agua.
+E Què vols? = ¿Qué quieres?
+C La primera persona es una de las marcas más claras entre variedades: central «parlo», valenciano «parle», balear «parl», rosellonés «parli».
+X {En balear la primera persona no añade vocal (jo parl) y es normativa en su ámbito.~La AVL admite dos series en los incoativos: «servix» y «serveix». Las formas con -ix- son las propias del valenciano.}
+Qc Jo [parlo/parle/parla] català.|Yo hablo catalán.|En la variedad central la primera persona termina en -o.
+Qv Jo [parle/parlo/parla] valencià.|Yo hablo valenciano.|En valenciano la primera persona de -ar termina en -e.
+Q Nosaltres [mengem/menjem/mengeu] fruita.|Comemos fruta.|Ante e se escribe g: mengem.
+Q Elles [dormen/dormin/dormeixen] bé.|Ellas duermen bien.|«Dormir» no es incoativo.
+Qc La Maria [serveix/servei/servisc] el sopar.|Maria sirve la cena.|«Servir» intercala -eix-.
+Qv Maria [servix/servis/servisc] el sopar.|Maria sirve la cena.|«Servir» intercala -ix-.
+Mc Jo menjo sempre, ell menjo poc.|Jo menjo sempre, ell menja poc.|La tercera persona termina en -a.
+Mv Jo parlo i ell parla.|Jo parle i ell parla.|«Parlo» no es la forma valenciana.
+M Vosaltres parleis molt.|Vosaltres parleu molt.|La terminación de «vosaltres» es -eu.
+## 5|Preposiciones: a, en, amb, per, per a
+T «A» y «en» sitúan. {Ante artículo determinado y nombres de ciudad se usa «a»: a la plaça, a Girona.~Con ciudades se usa «a»: a València. Ante artículo, el valenciano admite «a» y «en»: a la plaça, en la plaça.} Ante un, algun, aquest se prefiere «en».
+T «Per» expresa causa, paso y agente; «per a», destinatario y finalidad.
+R «Amb» introduce compañía, instrumento y medio: amb tren, amb tu.
+R Contracciones: al, del, pel, als, dels, pels.
+B preposición;uso;ejemplo
+B a;dirección, lugar;Vaig a la plaça.
+B en;lugar, tiempo;en aquell poble
+B amb;compañía, medio;amb {la meva~la meua} mare
+B per;causa, paso;per la neu
+B per a;destinatario;un llibre per a tu
+B des de, fins a;origen, límite;des d'aquí fins allà
+E Vaig al mercat. = Voy al mercado.
+E Aquest llibre és per a tu. = Este libro es para ti.
+E La botiga obre a les nou. = La tienda abre a las nueve.
+C El castellano distingue «con» y «en» con vehículos («voy en tren»); aquí se dice «amb tren» o «en tren».
+X Las preposiciones a, de, en, amb caen ante la conjunción «que»: Estic segur que vindrà (estoy seguro de que vendrá).
+Q Aquest regal és [per a/per/a per] ella.|Este regalo es para ella.|El destinatario lleva «per a».
+Q Vaig [al/a el/en el] mercat.|Voy al mercado.|«A» y «el» se contraen.
+Q Estic content [que/de que/en que] {vinguis~vingues}.|Estoy contento de que vengas.|«De» cae ante «que».
+Q {Parlo~Parle} [amb/en/com] el meu germà.|Hablo con mi hermano.|La compañía se expresa con «amb».
+M Estic segur de que vindrà.|Estic segur que vindrà.|La preposición cae ante «que».
+M Aquest llibre és per tu.|Aquest llibre és per a tu.|En la norma, el destinatario lleva «per a».
+## 6|El pasado compuesto
+T Se forma con he, has, ha, hem, heu, han y el participio. Se usa para hechos de hoy o de un periodo que aún dura.
+T Participios regulares: -at (parlat), -ut (perdut), -it (dormit).
+R El participio puede concordar con el, la, els, les antepuestos: La clau, l'he trobada.
+R El auxiliar es siempre «haver» en la lengua general.
+B infinitivo;participio;ejemplo
+B parlar;parlat;he parlat
+B vendre;venut;hem venut
+B fer;fet;ha fet
+B veure;vist;heu vist
+B escriure;escrit;han escrit
+B ser;{estat~sigut, estat};ha {estat~sigut}
+E {Avui~Hui} ha fet fred. = Hoy ha hecho frío.
+E Hem viatjat molt. = Hemos viajado mucho.
+E Ha plogut tota la nit. = Ha llovido toda la noche.
+C Para ayer o la semana pasada no sirve: se dice «ahir vaig parlar», no «ahir he parlat».
+X Participios irregulares: dit, obert, mort, pres, encès, begut, vingut, tingut, volgut, conegut.
+Q {Avui~Hui} jo [he/ha/hem] treballat molt.|Hoy he trabajado mucho.|Primera persona de «haver»: he.
+Q Has [obert/obrit/obrut] la finestra?|¿Has abierto la ventana?|«Obrir» tiene el participio irregular «obert».
+Q La carta, l'he [escrita/escriguda/escrivida] jo.|La carta, la he escrito yo.|«Escriure» tiene el participio «escrit», que aquí concuerda.
+Q Hem [vist/vegut/veit] un gos.|Hemos visto un perro.|El participio de «veure» es «vist».
+M Ahir he perdut el tren.|Ahir vaig perdre el tren.|Con «ahir» se usa el pasado perifrástico.
+M Ha plovut molt.|Ha plogut molt.|El participio de «ploure» es «plogut».
+## 7|Los pronombres reflexivos
+T Los pronombres cambian según su posición: em llevo, m'aixeco, llevar-me, renta't.
+T Delante del verbo: {em, et, es, ens, us, es~em, et, es, ens, vos, es}. Con apóstrofo: m', t', s', {ens, us~ens, vos}.
+R Tras infinitivo acabado en consonante o -u se usan formas plenas con guion: rentar-me. Tras vocal, reducidas con apóstrofo: renta't.
+R El dolor se expresa con «fer mal»: Em fa mal el cap.
+B persona;delante;ejemplo
+B jo;em, m';Em {rento~rente} les mans.
+B tu;et, t';Et rentes les mans.
+B ell, ella;es, s';Es renta les mans.
+B nosaltres;ens;Ens rentem les mans.
+B vosaltres;{us~vos};{Us~Vos} renteu les mans.
+B ells, elles;es, s';Es renten les mans.
+E Em {llevo~alce} a les set. = Me levanto a las siete.
+E Em fan mal les cames. = Me duelen las piernas.
+E Renta't les mans. = Lávate las manos.
+C El castellano solo tiene «me»; aquí hay cuatro formas según el contexto: em, m', me, 'm.
+X {En registros formales y dialectales existen las formas plenas antepuestas: me rento.~El valenciano hablado usa mucho las formas plenas: me rente, te rentes, se renta. En el registro formal se recomiendan em, et, es.}
+Q [Em/Me/M'] {llevo~desperte} d'hora.|Me levanto o despierto temprano.|Ante consonante, la forma formal es «em».
+Q Vull [rentar-me/rentar-em/me rentar] les mans.|Quiero lavarme las manos.|Tras el infinitivo se usa la forma plena con guion.
+Q Em [fan/fa/fem] mal els peus.|Me duelen los pies.|El sujeto «els peus» es plural.
+Q [S'/Es/Se] ha trencat el braç.|Se ha roto el brazo.|Ante h y vocal se apostrofa.
+M Renta-te les mans.|Renta't les mans.|Tras vocal se usa la forma reducida.
+M Nos rentem les mans.|Ens rentem les mans.|La forma ante consonante es «ens».
+## 8|El imperfecto
+T Describe situaciones y costumbres. En -ar termina en -ava; en -re, -er, -ir, en -ia.
+T Las formas de «nosaltres» y «vosaltres» llevan tilde: parlàvem, teníeu.
+R Primera y tercera persona son iguales: jo parlava, ell parlava.
+B persona;parlar;tenir;ser
+B jo;parlava;tenia;era
+B tu;parlaves;tenies;eres
+B ell, ella;parlava;tenia;era
+B nosaltres;parlàvem;teníem;érem
+B vosaltres;parlàveu;teníeu;éreu
+B ells, elles;parlaven;tenien;eren
+E De petit tenia un gos. = De pequeño tenía un perro.
+E Els {ocells~pardals} cantaven. = Los pájaros cantaban.
+E La {meva àvia~meua iaia} feia formatge. = Mi abuela hacía queso.
+C Se escribe con v (-ava), no con b como el castellano «hablaba».
+X Raíz átona especial: feia (fer), deia (dir), queia (caure), duia (dur), creia (creure), veia (veure).
+Q Les vaques [menjaven/menjaban/menjàvem] herba.|Las vacas comían hierba.|El imperfecto de -ar se escribe con v.
+Q Nosaltres [teníem/teniem/tenien] gallines.|Teníamos gallinas.|«Nosaltres» lleva tilde: teníem.
+Q La mare [feia/fea/fia] pa.|La madre hacía pan.|El imperfecto de «fer» es «feia».
+Q Vosaltres [éreu/ereu/érem] amics.|Vosotros erais amigos.|«Éreu» lleva tilde.
+M El pastor cantaba.|El pastor cantava.|El imperfecto lleva v.
+M Quan era petit, cada dia vaig jugar al carrer.|Quan era petit, cada dia jugava al carrer.|Una situación habitual va en imperfecto.
+## 9|El futuro
+T Se añade al infinitivo -é, -às, -à, -em, -eu, -an.
+T Los verbos en -re pierden la e: perdre, perdré.
+R «Anar + infinitivo» no expresa futuro: «vaig comprar» significa «compré».
+B persona;parlar;perdre;tenir;ser
+B jo;parlaré;perdré;tindré;seré
+B tu;parlaràs;perdràs;tindràs;seràs
+B ell, ella;parlarà;perdrà;tindrà;serà
+B nosaltres;parlarem;perdrem;tindrem;serem
+B vosaltres;parlareu;perdreu;tindreu;sereu
+B ells, elles;parlaran;perdran;tindran;seran
+E Demà comprarem els bitllets. = Mañana compraremos los billetes.
+E {Aquest~Este} estiu hi pujaré jo. = Este verano subiré yo.
+E Aprendràs una llengua nova. = Aprenderás una lengua nueva.
+C El castellano «voy a comprar» se traduce por futuro o presente: «Compraré pa» o «Ara {compro~compre} pa».
+X Raíces propias: faré, aniré, podré, voldré, vindré, sabré, hauré, valdré.
+Q Demà [anirem/anarem/vam anar] a la platja.|Mañana iremos a la playa.|El futuro de «anar» usa la raíz anir-.
+Q Tu [tindràs/tendràs/teniràs] temps.|Tendrás tiempo.|La raíz de futuro de «tenir» es tindr-.
+Q El viatge [serà/seré/sera] llarg.|El viaje será largo.|La tercera persona lleva tilde grave: serà.
+Q Vosaltres [arribareu/arribaren/arribau] tard.|Llegaréis tarde.|«Vosaltres» termina en -eu.
+M Demà vaig comprar pa.|Demà compraré pa.|«Vaig comprar» es pasado.
+M Jo parlarè amb ell.|Jo parlaré amb ell.|La primera persona lleva tilde aguda: -é.
+## 10|El pasado perifrástico y el simple
+T El pasado habitual se forma con vaig, vas, va, vam, vau, van + infinitivo: vaig comprar = compré.
+Tc El pasado simple (comprí, comprà) queda para textos escritos y literarios.
+Tv El pasado simple (comprí, comprares, comprà) sigue vivo al hablar en parte del territorio valenciano, además del perifrástico.
+R Se usa con momentos cerrados: ahir, la setmana passada, l'any 1990.
+B persona;perifrástico;simple (parlar)
+B jo;vaig parlar;parlí
+B tu;vas parlar;parlares
+B ell, ella;va parlar;parlà
+B nosaltres;vam parlar;parlàrem
+B vosaltres;vau parlar;parlàreu
+B ells, elles;van parlar;parlaren
+E Ahir vaig perdre l'autobús. = Ayer perdí el autobús.
+E Van plantar un arbre. = Plantaron un árbol.
+E Vam pujar al tren a les nou. = Subimos al tren a las nueve.
+C Es la mayor trampa para un hablante de castellano: «va cantar» es «cantó», no «va a cantar».
+X Existen también vares, vàrem, vàreu, varen: Vàrem anar. Son correctas.
+Q Ahir jo [vaig/vas/va] esperar mitja hora.|Ayer esperé media hora.|Primera persona del auxiliar: vaig.
+Q L'any passat ells [van/vam/vau] pujar a la muntanya.|El año pasado subieron a la montaña.|Tercera persona del plural: van.
+Q «Va ploure» significa [llovió/va a llover/llueve].|Elige el sentido correcto.|El perifrástico expresa pasado.
+Q Nosaltres [vam/vem/van] veure un llac.|Vimos un lago.|«Nosaltres» lleva «vam» o «vàrem».
+M Ahir he comprat pa.|Ahir vaig comprar pa.|Con «ahir» se usa el perifrástico.
+M Ella va a cantar ahir.|Ella va cantar ahir.|El auxiliar va sin la preposición «a».
+## 11|Los pronombres átonos: el, li, ho, en, hi
+T Directos: el, la, els, les. Indirectos: li, els. Neutro: ho. «En» sustituye cantidades y complementos con «de»; «hi», lugares y otros complementos.
+T «Ho» sustituye una idea o un neutro: No ho sé.
+R Delante del verbo se apostrofan ante vocal: l'he vist, n'he comprat.
+R Tras consonante: comprar-ho; tras vocal: compra'n.
+B función;pronombre;ejemplo
+B directo;el, la, els, les;Els comprarem demà.
+B indirecto;li, els;Li {dono~done} la clau.
+B neutro;ho;Ho faria.
+B cantidad, de;en, n';En vull tres.
+B lugar;hi;Hi vaig amb tren.
+E Hi vaig pujar l'any passat. = Subí allí el año pasado.
+E Ho faria demà. = Lo haría mañana.
+E De pomes, en vull dues. = De manzanas, quiero dos.
+C El castellano no tiene «en» ni «hi». Aranés «ne, i, ac»; italiano «ne, ci, lo»; aragonés «en, i, lo».
+X {Combinación «li + el»: la forma general es «l'hi»: L'hi dono.~Combinación propia: li'l, li la, li'ls, li les, li ho: Li'l done.}
+Q Vas a Girona? Sí, [hi/en/ho] vaig.|¿Vas a Girona? Sí, voy.|«Hi» sustituye el lugar.
+Q Tens pa? No, no [en/el/hi] tinc.|¿Tienes pan? No, no tengo.|Sin determinante se sustituye con «en».
+Q Saps què passa? No [ho/el/lo] sé.|¿Sabes qué pasa? No lo sé.|Una idea se sustituye por «ho».
+Q La clau? [L'he/La he/Li he] trobada.|¿La llave? La he encontrado.|«La» se apostrofa ante h.
+M No lo sé.|No ho sé.|El neutro es «ho».
+M Quantes pomes vols? Vull tres.|Quantes pomes vols? En vull tres.|Una cantidad sin nombre exige «en».
+## 12|El imperativo y la negación
+T «Tu» usa la forma de tercera persona del presente: parla, dorm. «Vosaltres», la del presente: parleu.
+T La orden negativa va con «no» y subjuntivo: No {cridis~crides}.
+R «Res», «ningú», «mai», «cap» y «enlloc» refuerzan la negación: No hi ha ningú.
+R Con «mai», «ningú» y «res» delante, el «no» es recomendable en la norma: Ningú no ho sap.
+B verbo;tu;vostè;vosaltres
+B parlar;parla;{parli~parle};parleu
+B perdre;perd;{perdi~perda};perdeu
+B dormir;dorm;{dormi~dorma};dormiu
+B fer;fes;{faci~faça};feu
+B anar;{vés~ves};{vagi~vaja};aneu
+E Renta't la ferida. = Lávate la herida.
+E {Prengui aquesta medecina~Prenga esta medicina}. = Tome esta medicina.
+E No hi ha cap museu. = No hay ningún museo.
+C «Cap» equivale a «ningún» y no cambia de género: cap home, cap dona. { ~ En valenciano se usa también «ningun, ninguna».}
+X «Pas» refuerza la negación en catalán central y septentrional: No ho sé pas.
+Q No [{cridis~crides}/crida/cridar], Pere!|¡No grites, Pere!|La orden negativa pide subjuntivo.
+Q No tinc [cap/res/ningú] llibre.|No tengo ningún libro.|Ante un nombre se usa «cap».
+Q Nens i nenes, [obriu/obre/obren] els llibres.|Niños y niñas, abrid los libros.|«Vosaltres» termina en -iu.
+Q No hi ha [ningú/cap/algú].|No hay nadie.|«Ningú» significa «nadie».
+M No tinc nada.|No tinc res.|«Nada» es castellano; aquí es «res».
+M No parla tan fort, Anna!|No {parlis~parles} tan fort, Anna!|La orden negativa va en subjuntivo.
+## 13|El subjuntivo presente
+T Aparece tras verbos de deseo, duda y emoción, y con «quan» para hablar del futuro.
+Tc Las terminaciones son -i, -is, -i, -em, -eu, -in: parli, parlis.
+Tv En -ar las terminaciones son -e, -es, -e, -em, -eu, -en: parle, parles. En los demás verbos, -a, -es, -a, -am o -em, -au o -eu, -en: perda, perdes.
+R Muchos verbos usan la raíz con g: {tingui, vingui, begui~tinga, vinga, bega}.
+B persona;parlar;tenir;ser
+B jo;{parli;tingui;sigui~parle;tinga;siga}
+B tu;{parlis;tinguis;siguis~parles;tingues;sigues}
+B ell, ella;{parli;tingui;sigui~parle;tinga;siga}
+B nosaltres;parlem;tinguem;siguem
+B vosaltres;parleu;tingueu;sigueu
+B ells, elles;{parlin;tinguin;siguin~parlen;tinguen;siguen}
+E {Espero que trobis feina~Espere que trobes treball}. = Espero que encuentres trabajo.
+E És possible que hi {hagi~haja} vaga. = Es posible que haya huelga.
+E Quan {arribis~arribes}, avisa'm. = Cuando llegues, avísame.
+C {El valenciano usa -e y -a: que parle, que tinga.~El catalán central usa -i: que parli, que tingui.}
+X Irregulares: {vagi, faci, sàpiga, càpiga, pugui, vulgui, digui~vaja, faça, sàpia, càpia, puga, vulga, diga}.
+Q Vull que tu [{siguis~sigues}/ets/{sigues~siguis}] sincer.|Quiero que seas sincero.|El subjuntivo de «ser» con «tu» es «{siguis~sigues}» en este curso.
+Q Cal que nosaltres [parlem/parlam/parlin] amb ell.|Hace falta que hablemos con él.|«Nosaltres» termina en -em.
+Q No crec que ell [{tingui~tinga}/té/tindria] raó.|No creo que tenga razón.|La duda pide subjuntivo.
+Q Quan [{vinguis~vingues}/vindràs/véns], farem festa.|Cuando vengas, haremos fiesta.|Con valor futuro, la norma prefiere «quan» y subjuntivo.
+M Vull que ella ve.|Vull que ella {vingui~vinga}.|«Voler que» pide subjuntivo.
+M Espero que tens sort.|{Espero~Espere} que {tinguis~tingues} sort.|El deseo pide subjuntivo.
+## 14|El condicional y las hipótesis
+T Expresa cortesía, consejos e hipótesis: -ia, -ies, -ia, -íem, -íeu, -ien sobre la raíz del futuro.
+T La hipótesis se forma con «si» + imperfecto de subjuntivo y condicional.
+R {Si tingués temps, vindria.~Si tinguera temps, vindria.}
+B persona;parlar;tenir;ser
+B jo;parlaria;tindria;seria
+B tu;parlaries;tindries;series
+B ell, ella;parlaria;tindria;seria
+B nosaltres;parlaríem;tindríem;seríem
+B vosaltres;parlaríeu;tindríeu;seríeu
+B ells, elles;parlarien;tindrien;serien
+E Hauries de descansar més. = Tendrías que descansar más.
+E Si {tingués~tinguera} cotxe, hi aniria. = Si tuviera coche, iría.
+E M'agradaria {venir~vindre}. = Me gustaría venir.
+C La obligación personal es «haver de», no «tener que»: He de treballar.
+X «Haver» y «ser» tienen además formas antiguas en -ra: haguera, fóra. {En catalán formal, «hauria» y «haguera» conviven en los tiempos compuestos.~}
+Q Jo [vindria/veniria/vindré] si {pogués~poguera}.|Yo vendría si pudiera.|La raíz de «venir» es vindr-.
+Q Nosaltres [aniríem/aniriem/aniran] amb vosaltres.|Iríamos con vosotros.|La terminación lleva tilde: -íem.
+Q [Hauries/Tens/Tindries] de dormir més.|Tendrías que dormir más.|El consejo se expresa con «hauries de».
+Q Si {tingués~tinguera} diners, [compraria/compraré/comprés] una casa.|Si tuviera dinero, compraría una casa.|La consecuencia va en condicional.
+M Si tindria temps, vindria.|Si {tingués~tinguera} temps, vindria.|Tras «si» no va el condicional.
+M Tinc que treballar.|He de treballar.|«Tenir que» es un castellanismo.
+## 15|El imperfecto de subjuntivo
+Tc Termina en -és, -essis, -és, -éssim, -éssiu, -essin; en -ir, en -ís, -issis, -ís.
+Tv La forma propia termina en -ara, -era, -ira: parlara, perdera, dormira. La AVL admite también la serie en -s (parlàs, parlés).
+T Se usa tras un verbo principal en pasado o condicional, y en las hipótesis.
+R El pluscuamperfecto se forma con {hagués~haguera} y participio.
+B persona;parlar;tenir;ser
+B jo;{parlés;tingués;fos~parlara;tinguera;fora}
+B tu;{parlessis;tinguessis;fossis~parlares;tingueres;fores}
+B ell, ella;{parlés;tingués;fos~parlara;tinguera;fora}
+B nosaltres;{parléssim;tinguéssim;fóssim~parlàrem;tinguérem;fórem}
+B vosaltres;{parléssiu;tinguéssiu;fóssiu~parlàreu;tinguéreu;fóreu}
+B ells, elles;{parlessin;tinguessin;fossin~parlaren;tingueren;foren}
+E Si {pogués~poguera} votar, ho faria. = Si pudiera votar, lo haría.
+E Si no {hagués~haguera} plogut, la festa hauria durat més. = Si no hubiera llovido, la fiesta habría durado más.
+E M'agradaria que {cantessis~cantares}. = Me gustaría que cantaras.
+C Valenciano y castellano comparten la serie en -ra; catalán central, aranés e italiano, la serie en -s(s)-.
+X {En rosellonés y balear hay otras vocales: parlàs, parlassis.~Con «ser» se usa «fora» o «fóra» como hipótesis: si jo fora tu.}
+Q Si jo [{pogués~poguera}/podria/podia], ho faria.|Si pudiera, lo haría.|Tras «si» irreal va el subjuntivo.
+Q Volia que tu [{vinguessis~vingueres}/vindries/véns].|Quería que vinieras.|Con el principal en pasado va el imperfecto de subjuntivo.
+Q Si {hagués~haguera} plogut, [hauríem/havíem/hem] quedat a casa.|Si hubiera llovido, nos habríamos quedado en casa.|La consecuencia va en condicional compuesto.
+Q Tant de bo [{fos~fora}/seria/era] veritat.|Ojalá fuera verdad.|El deseo irreal pide imperfecto de subjuntivo.
+M Si hauria sabut, hauria vingut.|Si {hagués~haguera} sabut, hauria vingut.|El condicional no va tras «si».
+M Volia que ella ve.|Volia que ella {vingués~vinguera}.|El principal en pasado pide imperfecto de subjuntivo.
+## 16|Adverbios, cuantificadores y comparación
+T Los adverbios de modo se forman con el femenino y -ment: lenta, lentament.
+T Se compara con més... que, menys... que, tan... com, tant com.
+R «Molt» concuerda ante nombre (molta gent) y es invariable ante adjetivo (molt alta).
+R Las terminaciones en serie pierden el primer -ment solo de forma opcional: lentament i clara, o lentament i clarament.
+B tipo;forma;ejemplo
+B superioridad;més... que;més alt que tu
+B inferioridad;menys... que;menys car que aquell
+B igualdad;tan... com;tan alt com jo
+B superlativo;el més;la vall més {maca~bonica}
+B absoluto;molt, -íssim;altíssim
+E El teu cosí és més alt que tu. = Tu primo es más alto que tú.
+E Parla a poc a poc. = Habla despacio.
+E {Aquesta~Esta} vall és la més {maca~bonica}. = Este valle es el más bonito.
+C «Gaire» equivale a «mucho» en frases negativas e interrogativas: No hi ha gaire gent. {~En valenciano hablado se dice más «no hi ha massa gent» o «molta».}
+X Comparativos propios: millor, pitjor, major, menor.
+Q La casa és [molt/molta/molts] gran.|La casa es muy grande.|Ante adjetivo, «molt» no cambia.
+Q Hi ha [molta/molt/molt de la] gent.|Hay mucha gente.|Ante nombre femenino concuerda.
+Q Ets tan alt [com/que/com que] ella.|Eres tan alto como ella.|La igualdad se construye con «tan... com».
+Q Aquest vi és [millor/mellor/més bé].|Este vino es mejor.|El comparativo de «bo» es «millor».
+M És menos car.|És menys car.|«Menos» es castellano.
+M Parla lentmente.|Parla lentament.|El sufijo es -ment, unido al femenino del adjetivo.
+## 17|Demostrativos y relativos
+Tc Hay dos grados: aquest (cerca) y aquell (lejos). Neutros: això, allò. Lugar: aquí, allà.
+Tv Hay tres grados: este (cerca de mí), eixe (cerca de ti), aquell (lejos). Neutros: açò, això, allò. Lugar: ací, ahí, allí o allà. «Aquest» también es normativo, en registros formales.
+T Relativos: que (sujeto y objeto), qui (personas, tras preposición), què (cosas, tras preposición), on, el qual.
+R «Cuyo» se expresa con «del qual»: un autor l'obra del qual és extensa.
+B ;masculino;femenino
+B este;{aquest;aquesta~este;esta}
+B estos;{aquests;aquestes~estos;estes}
+B {aquel;aquell;aquella~ese;eixe;eixa}
+B {aquellos;aquells;aquelles~aquel;aquell;aquella}
+E {Aquest~Este} formatge és de cabra. = Este queso es de cabra.
+E La persona amb qui {parlo~parle}. = La persona con la que hablo.
+E El poble on visc. = El pueblo donde vivo.
+C {El valenciano y el catalán noroccidental conservan tres grados.~El valenciano mantiene tres grados, como el castellano y el aragonés; el catalán central, dos.}
+X «Lo que» no es normativo como neutro: se dice «el que» o «allò que».
+Qc [Aquests/Aquestes/Aquesta] llibres són meus.|Estos libros son míos.|Masculino plural: «aquests».
+Qv [Estos/Estes/Esta] llibres són meus.|Estos libros son míos.|Masculino plural: «estos».
+Q La ciutat en [què/que/qui] visc.|La ciudad en la que vivo.|Tras preposición, para cosas se usa «què».
+Q L'home amb [qui/que/el quin] parles.|El hombre con el que hablas.|Tras preposición, para personas se usa «qui».
+Q M'agrada [el que/lo que/ho que] dius.|Me gusta lo que dices.|El neutro normativo es «el que» o «allò que».
+M Lo que dius és veritat.|El que dius és veritat.|«Lo que» no es normativo.
+M L'eina amb que treballo.|L'eina amb què {treballo~treballe}.|Tras preposición, «què» lleva tilde.
+## 18|Conectores y subordinación
+T Causa: perquè, ja que, com que. Oposición: però, tanmateix, en canvi, encara que. Consecuencia: per tant, doncs. Finalidad: perquè + subjuntivo, per a + infinitivo.
+T «Perquè» (junto) es causa o finalidad; «per què» (separado) pregunta.
+R «Com que» introduce la causa al principio: Com que plovia, ens vam quedar.
+R «Sinó» corrige una negación: No és roig, sinó blau. «Si no» es condición.
+B relación;conector;ejemplo
+B causa;perquè, com que;Com que era tard...
+B oposición;però, tanmateix;Tanmateix, va venir.
+B concesión;encara que, tot i que;tot i que plovia
+B finalidad;perquè, per tal que;perquè {t'entenguin~t'entenguen}
+B consecuencia;per tant, doncs;Per tant, cal parlar.
+E Per tant, cal arribar a un acord. = Por lo tanto, hay que llegar a un acuerdo.
+E Encara que {treballi~treballe} molt, guanya poc. = Aunque trabaje mucho, gana poco.
+E Com que plovia, vam tornar. = Como llovía, volvimos.
+C El castellano usa «como» para la causa inicial; aquí se necesita «com que».
+X «Doncs» no expresa causa: «No vinc, doncs estic malalt» es incorrecto; se dice «perquè».
+Q [Com que/Com/Doncs] era tard, vam sopar.|Como era tarde, cenamos.|La causa inicial se introduce con «com que».
+Q No és meu, [sinó/si no/però que] teu.|No es mío, sino tuyo.|«Sinó» corrige lo anterior.
+Q [Per què/Perquè/Per que] no véns?|¿Por qué no vienes?|La pregunta se escribe separada y con tilde.
+Q Parla clar [perquè/per què/com que] t'{entenguin~entenguen}.|Habla claro para que te entiendan.|«Perquè» con subjuntivo expresa finalidad.
+M No vinc, doncs estic malalt.|No vinc, perquè estic malalt.|«Doncs» no introduce causa.
+M Sin embargo, va venir.|Tanmateix, va venir.|«Sin embargo» es castellano.
+## 19|Pasiva, impersonales y perífrasis
+T La pasiva se forma con «ser» y participio concordado; el agente lleva «per»: La llei va ser aprovada pel govern.
+T Se prefiere a menudo la construcción con «es»: Es van construir dos ponts.
+R Obligación impersonal: cal + infinitivo. Personal: haver de + infinitivo.
+R Probabilidad: deure + infinitivo: Deu ser tard (debe de ser tarde).
+B sentido;construcción;ejemplo
+B obligación;haver de + inf.;He de treballar.
+B necesidad;cal + inf.;Cal protegir el patrimoni.
+B probabilidad;deure + inf.;Deuen ser les nou.
+B repetición;tornar a + inf.;No tornarà a passar.
+B acción en curso;estar + gerundio;Està plovent.
+E Cal protegir el patrimoni. = Hay que proteger el patrimonio.
+E Hem de parlar amb ella. = Tenemos que hablar con ella.
+E El ball va ser organitzat pels {joves~jóvens}. = El baile fue organizado por los jóvenes.
+C «Deber» castellano tiene dos sentidos; «deure» solo indica probabilidad (o deuda).
+X El futuro de «cal» es «caldrà»; el condicional, «caldria»; el imperfecto, «calia».
+Q [Cal/Deu/Ha] arribar a un acord.|Hay que llegar a un acuerdo.|La necesidad impersonal es «cal».
+Q La llei va ser [aprovada/aprovat/aprovades].|La ley fue aprobada.|El participio concuerda con «la llei».
+Q No contesta: [deu/ha de/cal] dormir.|No contesta: debe de estar durmiendo.|La probabilidad se expresa con «deure».
+Q Jo [he de/tinc que/dec] estudiar.|Tengo que estudiar.|La obligación personal es «haver de».
+M Hi ha que treballar.|Cal treballar.|«Hi ha que» es un castellanismo.
+M Tens que venir.|Has de {venir~vindre}.|«Tenir que» no es normativo.
+## 20|Expresiones, registros y variedades
+T {El catalán estándar tiene varias realizaciones: central, noroccidental, balear, rosellonés, alguerés y valenciano. La autoridad normativa es el Institut d'Estudis Catalans.~El valenciano es la denominación estatutaria de la lengua en la Comunitat Valenciana. La autoridad normativa es la Acadèmia Valenciana de la Llengua, que lo describe como la misma lengua que se llama catalán en otros territorios, con sus formas propias.}
+T En el registro formal se evitan castellanismos y se cuidan los pronombres; en el coloquial abundan las frases hechas.
+R Las variedades no son errores. Mezclarlas sin criterio en un mismo texto formal, sí conviene evitarlo.
+B {central~valenciano};{valenciano~central};castellano
+B {avui;hui~hui;avui};hoy
+B {noi;xic~xic;noi};chico
+B {sortir;eixir~eixir;sortir};salir
+B {mirall;espill~espill;mirall};espejo
+B {tomàquet;tomaca~tomaca;tomàquet};tomate
+E Qui no treballa no menja. = Quien no trabaja no come.
+E Fa el cor fort. = Hace de tripas corazón.
+E De mica en mica s'omple la pica. = Poco a poco se consigue todo.
+C Frases hechas: «ploure a bots i barrals» (llover a cántaros), «fer el cor fort» (hacer de tripas corazón), «tenir la paella pel mànec» (tener la sartén por el mango).
+X Consulta la sección Variedades para ver diferencias de pronunciación, verbos y léxico zona por zona.
+Q Plou a bots i [barrals/barrils/cànters].|Llueve a cántaros.|La expresión fija es «a bots i barrals».
+Q Té la paella pel [mànec/mango/cap].|Tiene la sartén por el mango.|«Mango» de un utensilio es «mànec».
+Qc En el estándar central, «salir» es [sortir/salir/eixida].|Elige la forma.|«Sortir» es la forma central; «eixir», la valenciana.
+Qv En valenciano, «hoy» se dice [hui/avui dia/hoi].|Elige la forma valenciana.|La forma valenciana es «hui».
+Q De mica en mica s'omple la [pica/pila/boca].|Poco a poco se consigue todo.|El refrán dice «la pica».
+M Bueno, nos veiem demà.|Bé, ens veiem demà.|«Bueno» y «nos» son castellanismos en este contexto.
+M Vale, d'acord amb tu.|D'acord, tens raó.|En el registro formal se evita «vale».

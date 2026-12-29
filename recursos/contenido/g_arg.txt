@@ -1,0 +1,444 @@
+## 1|Los pronombres y «estar» (soi, yes, ye)
+T Los pronombres sujeto son yo, tu, él o ell, ella, nusatros, vusatros, ellos, ellas. Suelen omitirse.
+T El verbo que equivale a «ser» es soi, yes, ye. También expresa estados y lugar: La puerta ye ubierta; Ye en casa.
+R Con preposición se usan yo y tu: ta yo, con tu.
+R Para usted se usa la tercera persona: Ye muit amable.
+B persona;pronombre;presente
+B yo;yo;soi
+B tú;tu;yes
+B él, ella;él, ella;ye
+B nosotros;nusatros;somos
+B vosotros;vusatros;soz
+B ellos, ellas;ellos, ellas;son
+E Yo soi Pero. = Yo soy Pedro.
+E Somos chóvens. = Somos jóvenes.
+E Lo gato ye en a cambra. = El gato está en la habitación.
+C Donde el castellano dice «está abierto», el aragonés cuidado dice «ye ubierto», igual que el italiano «è aperto» o el aranés «ei dubèrt».
+X La forma «está» existe para insistir en la permanencia en un lugar: Allí están dende fa anyos.
+Q Tu [yes/ye/soi] de Valencia?|¿Tú eres de Valencia?|«Yes» es la segunda persona del singular.
+Q Nusatros [somos/soz/son] amigos.|Nosotros somos amigos.|«Nusatros» pide «somos».
+Q La puerta [ye/yes/son] ubierta.|La puerta está abierta.|Los estados se expresan con «ye».
+Q Vusatros [soz/somos/sois] vecinos.|Vosotros sois vecinos.|«Sois» es castellano; en aragonés, «soz».
+M Yo soy Pero.|Yo soi Pero.|En aragonés se escribe «soi», con i.
+M Ella yes la mía chirmana.|Ella ye la mía chirmana.|La tercera persona es «ye».
+## 2|Los artículos y «tener»
+T La forma básica del artículo es lo, la, los, las. La forma reducida o, a, os, as se usa sobre todo tras de, en y con.
+T Ante vocal se apostrofa: l'hombre, l'amigo, l'augua.
+R El posesivo lleva artículo: lo mío pai, la tuya casa.
+R «De» se une al artículo reducido: d'o, d'a, d'os, d'as.
+B ;singular;plural
+B masculino, forma básica;lo;los
+B femenino, forma básica;la;las
+B masculino, forma reducida;o;os
+B femenino, forma reducida;a;as
+B ante vocal;l';los, las
+E Lo mío chirmán ye casau. = Mi hermano está casado.
+E Vivo con os míos pais. = Vivo con mis padres.
+E La clau d'a casa. = La llave de la casa.
+C Este curso sigue la recomendación de nivel neutro de la gramática de la EFA: lo, la por defecto y o, a tras de, en, con. Presente de «tener»: tiengo, tiens, tiene, tenemos, tenez, tienen.
+X Ante diptongo creciente no se apostrofa: o huerto, lo uello.
+Q [L'/Lo/La] hombre ye viello.|El hombre es viejo.|Ante h muda y vocal, el artículo se apostrofa.
+Q La filla [d'o/de o/del] vecino.|La hija del vecino.|«De» y «o» se escriben «d'o».
+Q Yo [tiengo/tengo/tiene] dos chirmanas.|Tengo dos hermanas.|La primera persona es «tiengo», con diptongo.
+Q Vusatros [tenez/tenéis/tienen] fillos?|¿Tenéis hijos?|La terminación de «vusatros» es -z.
+M Mío pai ye alto.|Lo mío pai ye alto.|El posesivo lleva artículo.
+M El pai tiene dos fillos.|Lo pai tiene dos fillos.|«El» existe en variedades orientales, pero la forma básica del nivel neutro es «lo».
+## 3|Género, número y «i hai»
+T El plural se forma con -s. Las palabras acabadas en -t o en -z hacen el plural en -z: ciudat, ciudaz; mocet, mocez.
+T «I hai» o «bi ha» equivalen a «hay».
+R El participio y muchos adjetivos en -au tienen femenino en -ada: casau, casada; zarrau, zarrada. En -iu, -ida: perdiu, perdida.
+R Las palabras agudas en -n y -r añaden solo -s: camín, camins; sinyor, sinyors.
+B singular;plural;regla
+B puerta;puertas;vocal + s
+B hotel;hotels;consonante + s
+B ciudat;ciudaz;-t pasa a -z
+B zarrau, zarrada;zarraus, zarradas;participios
+B luz;luces;-z pasa a -ces
+E I hai dos finestras en a cocina. = Hay dos ventanas en la cocina.
+E Las claus son en a mesa. = Las llaves están en la mesa.
+E I hai cuatro siellas. = Hay cuatro sillas.
+C El plural en -s directamente tras consonante distingue «hotels» del castellano «hoteles» y se parece al catalán.
+X Hay géneros distintos de los castellanos: la val, la sal, la calor, la fin.
+Q Las [ciudaz/ciudats/ciudades] son grans.|Las ciudades son grandes.|Las palabras en -t hacen el plural en -z.
+Q La cambra ye [zarrada/zarrau/zarraus].|La habitación está cerrada.|El femenino de -au es -ada.
+Q [I hai/Son/I han] tres cambras.|Hay tres habitaciones.|«I hai» no cambia en plural.
+Q Dos [hotels/hoteles/hotel].|Dos hoteles.|Tras consonante basta con -s.
+M Hay dos finestras.|I hai dos finestras.|«Hay» es castellano; en aragonés, «i hai» o «bi ha».
+M La puerta ye zarrau.|La puerta ye zarrada.|El adjetivo concuerda con «puerta».
+## 4|El presente regular
+T Los verbos se agrupan en -ar (trobar), -er (temer) y -ir (partir).
+T La segunda persona del plural termina en -z: trobaz, temez, partiz.
+R Muchos verbos diptongan: querer, quiero; poder, puedo; plever, pleve (no diptonga).
+B persona;trobar;temer;partir
+B yo;trobo;temo;parto
+B tu;trobas;temes;partes
+B él, ella;troba;teme;parte
+B nusatros;trobamos;tememos;partimos
+B vusatros;trobaz;temez;partiz
+B ellos, ellas;troban;temen;parten
+E Mincho pan con queso. = Como pan con queso.
+E Bebemos augua. = Bebemos agua.
+E Qué quiers? = ¿Qué quieres?
+C La -z de «trobaz» procede de la misma terminación latina que el aranés «trapatz» y el castellano «halláis».
+X Formas cortas correctas: tiens o tienes, puez o puedes, quiers o quieres.
+Q Vusatros [minchaz/mincháis/minchan] fruita.|Coméis fruta.|«Vusatros» termina en -z.
+Q La nina [bebe/bebes/beben] leit.|La niña bebe leche.|Tercera persona del singular: -e.
+Q Nusatros [partimos/partiz/parten] manyana.|Nos vamos mañana.|«Nusatros» termina en -imos.
+Q Yo [quiero/quero/quiere] dos uegos.|Quiero dos huevos.|«Querer» diptonga: quiero.
+M Vusatros bebéis augua.|Vusatros bebez augua.|La terminación -éis es castellana.
+M Yo como pan.|Yo mincho pan.|El verbo más propio es «minchar».
+## 5|Ta, enta y las contracciones
+T «Ta», «enta» y «pa» marcan la dirección y la finalidad: Voi ta lo mercau; Ye ta tu.
+T «En», «de» y «con» prefieren el artículo reducido: en a plaza, d'o lugar, con as mans.
+R Las horas llevan «a»: a las nueu.
+R «Dende» indica el origen y «dica», el límite.
+B preposición;sentido;ejemplo
+B ta, enta;dirección, finalidad;Voi ta casa.
+B en;lugar;en a plaza
+B dende;origen;dende ahier
+B dica;límite;dica manyana
+B con, sin;compañía, falta;con tu, sin sal
+B debant de, dezaga de;delante, detrás;debant d'a escuela
+E Voi ta lo mercau con a mía mai. = Voy al mercado con mi madre.
+E Lo mercau ye en a plaza. = El mercado está en la plaza.
+E La botiga ubre a las nueu. = La tienda abre a las nueve.
+C «Ta» y «enta» tienen el mismo origen que el aranés «tà» y «entà».
+X Las formas t'o, t'a o ent'o existen, pero por escrito se recomienda separar: ta lo huerto.
+Q Voi [ta/a/en] lo mercau.|Voy al mercado.|La dirección se expresa con «ta».
+Q Viven [en o/en el/no] lugar.|Viven en el pueblo.|Tras «en» se usa el artículo reducido, separado.
+Q Adiós y [dica/dende/hasta de] manyana.|Adiós y hasta mañana.|«Dica» marca el límite.
+Q Ye cerca [d'o/de lo el/del] concello.|Está cerca del ayuntamiento.|«De» y «o» forman «d'o».
+M Voy al mercado.|Voi ta lo mercau.|La frase está en castellano.
+M Un libro para tu.|Un libro ta tu.|El destinatario va con «ta» o «pa».
+## 6|El pasado compuesto
+T Se forma con he, has, ha, hemos, hez, han y el participio: he trobau, has temiu, ha partiu.
+T Los participios regulares terminan en -au, -iu: trobau, perdiu. El femenino es -ada, -ida.
+R El participio concuerda con el complemento directo si va delante: Ixa revista, ya la hemos leyida.
+B infinitivo;participio;ejemplo
+B trobar;trobau, trobada;he trobau
+B perder;perdiu, perdida;has perdiu
+B partir;partiu, partida;ha partiu
+B fer;feito, feita;hemos feito
+B decir;dito, dita;hez dito
+B estar;estau;han estau
+E Iste maitín ha feito frío. = Esta mañana ha hecho frío.
+E Hue no he saliu de casa. = Hoy no he salido de casa.
+E Ha pleviu toda la nueit. = Ha llovido toda la noche.
+C El castellano dice «perdido» y no concuerda; el aragonés concuerda como el catalán o el aranés: «las he vistas».
+X En algunas zonas, los verbos de movimiento usan también «estar»: Ya soz puyaus? Es una variante correcta, no un error.
+Q Yo he [trobau/trobado/trobat] las claus.|He encontrado las llaves.|El participio de -ar termina en -au.
+Q Vusatros [hez/habéis/han] viachau.|Habéis viajado.|La forma de «vusatros» es «hez».
+Q Qué has [feito/hecho/feiu]?|¿Qué has hecho?|El participio de «fer» es «feito».
+Q La ferida, la he [lavada/lavau/lavaus].|La herida, la he lavado.|El participio concuerda con «la».
+M He perdido lo tren.|He perdiu lo tren.|El participio de -er termina en -iu.
+M Han comprado pan.|Han mercau pan.|«Comprado» es castellano; en aragonés, «mercau» o «crompau».
+## 7|Verbos pronominales y dolor
+T Los pronombres son me, te, se, nos, vos, se. Existen también las variantes mos y tos.
+T El dolor se expresa con «fer mal» o «doler»: Me fa mal la cabeza.
+R Con infinitivo se unen con guion: lavar-se, devantar-se.
+R Ante vocal, me, te, se se apostrofan: M'alegro, t'has lavau.
+B persona;devantar-se;ejemplo
+B yo;me devanto;Me devanto luego.
+B tu;te devantas;Te devantas tarde.
+B él, ella;se devanta;Se devanta a las siet.
+B nusatros;nos devantamos;Nos devantamos agora.
+B vusatros;vos devantaz;Vos devantaz a las seis.
+B ellos, ellas;se devantan;Se devantan tarde.
+E Me lavo las mans. = Me lavo las manos.
+E Me fan mal las garras. = Me duelen las piernas.
+E Me devanto a las siet. = Me levanto a las siete.
+C «Garra» significa «pierna» y también, en frases negativas, «ningún»: garra mensache.
+X «Me s'ha punchau»: en aragonés el pronombre de persona puede ir delante de «se».
+Q Vusatros [vos/os/se] lavaz las mans.|Os laváis las manos.|El pronombre es «vos» o «tos».
+Q Me [fan/fa/fas] mal los uellos.|Me duelen los ojos.|El sujeto «los uellos» es plural.
+Q Quiero [lavar-me/lavarme/me lavar].|Quiero lavarme.|El pronombre va detrás, con guion.
+Q A qué hora [t'has/te has/tu has] devantau?|¿A qué hora te has levantado?|«Te» se apostrofa ante vocal o h muda.
+M Os devantaz tarde.|Vos devantaz tarde.|«Os» es castellano (y en aragonés, artículo plural).
+M Me duele las garras.|Me duelen las garras.|El verbo concuerda con «las garras».
+## 8|El imperfecto
+T Todas las conjugaciones conservan la -b-: trobaba, temeba, partiba.
+T Describe situaciones y costumbres: De chicot teneba un can.
+R «Nusatros» termina en -ábanos, -ébanos, -íbanos, con tilde.
+B persona;trobar;tener;partir;estar
+B yo;trobaba;teneba;partiba;yera
+B tu;trobabas;tenebas;partibas;yeras
+B él, ella;trobaba;teneba;partiba;yera
+B nusatros;trobábanos;tenébanos;partíbanos;yéranos
+B vusatros;trobábaz;tenébaz;partíbaz;yéraz
+B ellos, ellas;trobaban;teneban;partiban;yeran
+E Lo gato dormiba en a cama. = El gato dormía en la cama.
+E Tenébanos vacas y gallinas. = Teníamos vacas y gallinas.
+E Las ovellas yeran en o prau. = Las ovejas estaban en el prado.
+C «Teneba» conserva la b del latín «tenebat», que el castellano «tenía» perdió.
+X Irregulares: feba (fer), iba (ir), heba (haber).
+Q Lo lobo [teneba/tenía/teniba] fambre.|El lobo tenía hambre.|Los verbos en -er hacen el imperfecto en -eba.
+Q Nusatros [vivíbanos/vivíamos/vivíbaz] en o lugar.|Vivíamos en el pueblo.|«Nusatros» termina en -íbanos.
+Q La lola [feba/hacía/faceba] queso.|La abuela hacía queso.|«Fer» tiene el imperfecto «feba».
+Q Yo [yera/era/yeras] chicot.|Yo era pequeño.|El imperfecto de «ser» es «yera».
+M Los paixaros cantaban y yo dormía.|Los paixaros cantaban y yo dormiba.|En -ir el imperfecto es -iba.
+M Nusatros yéramos amigos.|Nusatros yéranos amigos.|La terminación es -nos: yéranos.
+## 9|El futuro
+T Se forma con el infinitivo y -é, -ás, -á, -emos, -ez, -án.
+T «Vusatros» termina en -ez: trobarez, irez.
+R Tras «cuan», para hablar del futuro, se usa el subjuntivo: Cuan plegues, clama-me.
+B persona;trobar;estar;tener;ir
+B yo;trobaré;seré;tendré;iré
+B tu;trobarás;serás;tendrás;irás
+B él, ella;trobará;será;tendrá;irá
+B nusatros;trobaremos;seremos;tendremos;iremos
+B vusatros;trobarez;serez;tendrez;irez
+B ellos, ellas;trobarán;serán;tendrán;irán
+E Lo viache será largo. = El viaje será largo.
+E Mercaremos los billez manyana. = Compraremos los billetes mañana.
+E Iremos ta la placha. = Iremos a la playa.
+C Existe también la terminación -em (trobarem), propia de varias zonas y aceptada.
+X Raíces contraídas: tendré, vendré, podré, querré, habré, saldré, faré, valdré.
+Q Vusatros [irez/iréis/irán] en tren.|Vosotros iréis en tren.|«Vusatros» termina en -ez.
+Q Manyana [faré/haré/femé] la maleta.|Mañana haré la maleta.|«Fer» usa la raíz far-.
+Q L'autobús [saldrá/salirá/saldré] a las ueito.|El autobús saldrá a las ocho.|«Salir» contrae la raíz: saldrá.
+Q Yo te [asperaré/asperará/asperarez].|Yo te esperaré.|Primera persona: -é.
+M Compraréis los billez.|Mercarez los billez.|«Compraréis» es castellano.
+M Manyana voi a viachar ta Uesca.|Manyana viacharé ta Uesca.|Para el futuro se prefiere la forma simple.
+## 10|El pasado simple y el perifrástico
+T El aragonés tiene dos pasados equivalentes: el simple (trobé) y el perifrástico (va trobar), este último sobre todo en el oriente.
+T En los verbos en -er e -ir, las terminaciones llevan -ie- e -io-: temié, temió, temioron.
+R El perifrástico usa va, vas, va, vam, vaz, van + infinitivo, y significa pasado, no futuro.
+B persona;trobar;temer;perifrástico
+B yo;trobé;temié;va trobar
+B tu;trobés;temiés;vas trobar
+B él, ella;trobó;temió;va trobar
+B nusatros;trobemos;temiemos;vam trobar
+B vusatros;trobez;temiez;vaz trobar
+B ellos, ellas;troboron;temioron;van trobar
+E Ahier perdié l'autobús. = Ayer perdí el autobús.
+E Plantoron un árbol. = Plantaron un árbol.
+E Puyemos a lo tren a las nueu. = Subimos al tren a las nueve.
+C «Va trobar» coincide con el catalán «va trobar». El castellano «va a encontrar» es futuro: no lo confundas.
+X Irregulares: fació (fer), dició (decir), fue (ir), estió (estar), dio (dar), venió (venir).
+Q Ahier yo [perdié/perdí/perdió] lo tren.|Ayer perdí el tren.|La primera persona de -er es -ié.
+Q Ellos [plantoron/plantaron/plantoren] un árbol.|Plantaron un árbol.|La tercera persona del plural es -oron.
+Q L'anyo pasau nusatros [puyemos/puyamos/puyoron] ta la montanya.|El año pasado subimos a la montaña.|«Nusatros» en pasado de -ar: -emos.
+Q Ahier [va plever/plovió/pleve] muito.|Ayer llovió mucho.|El perifrástico «va plever» expresa pasado.
+M Ellas cantaron ahier.|Ellas cantoron ahier.|La terminación aragonesa es -oron.
+M Lo mayestro dijo que sí.|Lo mayestro dició que sí.|«Dijo» es castellano; en aragonés, «dició».
+## 11|Los pronombres átonos, «en/ne» e «i/bi»
+T Directos: lo, la, los, las. Indirectos: le o li, les o lis. «En/ne» sustituye cantidades y complementos con «de»; «i/bi» sustituye lugares.
+T Al juntar un indirecto y un directo de tercera persona se usa le'n o les ne: Le'n das (se lo das).
+R Con infinitivo, gerundio e imperativo van detrás, con guion: dar-le-ne, veyer-lo.
+R Ante vocal se apostrofan me, te, se, lo y en/ne: l'he visto, n'he mercau tres.
+B función;pronombre;ejemplo
+B directo;lo, la, los, las;Los mercaremos.
+B indirecto;le, li;Le charro.
+B cantidad;en, ne;En quiero tres.
+B lugar;i, bi;I voi en tren.
+B indirecto + directo;le'n, les ne;Le'n das.
+E I puyé l'anyo pasau. = Subí allí el año pasado.
+E Ya en tiengo prou, de vin. = Ya tengo bastante vino.
+E I voi en autobús. = Voy en autobús.
+C «En» e «i» funcionan como el catalán «en» y «hi», el italiano «ne» y «ci» y el aranés «ne» e «i». El castellano no los tiene.
+X «Me'n voi» significa «me voy»: con verbos de movimiento se añade «en».
+Q Vas ta Chaca? Sí, [i/en/lo] voi.|¿Vas a Jaca? Sí, voy.|«I» sustituye el lugar.
+Q Quiers mazanas? Sí, [en/i/las] quiero dos.|¿Quieres manzanas? Sí, quiero dos.|Una cantidad pide «en».
+Q Lo libro a la mai? [Le'n/Se lo/Le lo] das manyana.|¿El libro a la madre? Se lo das mañana.|Indirecto y directo de tercera persona dan «le'n».
+Q Quiero [veyer-lo/verlo/lo veyer].|Quiero verlo.|El pronombre se une con guion al infinitivo.
+M Se lo diré.|Le'n diré.|«Se lo» es castellano; en aragonés, «le'n».
+M Quiero comprarla.|Quiero mercar-la.|El guion es obligatorio y el verbo propio es «mercar».
+## 12|El imperativo y la negación
+T Con «tu» se usa una forma como la tercera persona: charra, ubre. Con «vusatros» se añade -z: charraz.
+T La orden negativa lleva subjuntivo: No firmes lo contrato.
+R «Cosa» (nada), «dengún» (nadie) y «garra» (ningún) piden «no» si van tras el verbo: No quiero cosa.
+R «Pas» refuerza una negación o un contraste: chusticia, no pas favors.
+B verbo;tu;vusatros
+B trobar;troba;trobaz
+B temer;teme;temez
+B partir;parte;partiz
+B fer;fe;fez
+B ir;ves;iz
+E Lava-te la ferida. = Lávate la herida.
+E Prenga ista medicina. = Tome esta medicina.
+E No i hai garra museu. = No hay ningún museo.
+C «Garra» equivale al catalán «cap» y al aranés «cap de».
+X Con usted se usa el subjuntivo: Prenga, descanse, perdone.
+Q No [firmes/firma/firmaz] lo contrato, Chuan.|No firmes el contrato, Juan.|La orden negativa usa el subjuntivo.
+Q No tiengo [garra/dengún/cosa] libro.|No tengo ningún libro.|Ante un nombre se usa «garra».
+Q Ninos, [ubriz/abrid/ubren] la finestra.|Niños, abrid la ventana.|«Vusatros» termina en -iz en los verbos en -ir.
+Q No i hai [dengún/garra/bella].|No hay nadie.|«Dengún» significa «nadie».
+M No quiero nada.|No quiero cosa.|«Nada» es castellano; en aragonés, «cosa» o «res».
+M Lávate las mans.|Lava-te las mans.|El pronombre se une con guion y sin tilde.
+## 13|El subjuntivo presente
+T Aparece tras verbos de voluntad, duda o emoción, y para hablar del futuro con «cuan».
+T En -ar cambia a -e: trobe, trobes. En -er e -ir cambia a -a: tema, parta.
+R «Nusatros» y «vusatros»: trobemos, trobez; temamos, temaz.
+B persona;trobar;temer;estar;haber
+B yo;trobe;tema;siga;haiga
+B tu;trobes;temas;sigas;haigas
+B él, ella;trobe;tema;siga;haiga
+B nusatros;trobemos;temamos;sigamos;haigamos
+B vusatros;trobez;temaz;sigaz;haigaz
+B ellos, ellas;troben;teman;sigan;haigan
+E Aspero que trobes treballo. = Espero que encuentres trabajo.
+E Cuan plegues ta la oficina, clama-me. = Cuando llegues a la oficina, llámame.
+E Ye posible que manyana i haiga vaga. = Es posible que mañana haya huelga.
+C «Haiga» es la forma normal en aragonés; en castellano estándar se considera vulgar.
+X Irregulares: tienga, vienga, pueda, quiera, vaiga o vaya, faga o faiga, diga, sepa.
+Q Quiero que tu [sigas/yes/seas] sincero.|Quiero que seas sincero.|El subjuntivo de «ser» es «siga».
+Q Cal que nusatros [trobemos/trobamos/trobaz] un alcuerdo.|Hace falta que encontremos un acuerdo.|En -ar, «nusatros» termina en -emos.
+Q Buscamos belún que [charre/charra/charrar] aragonés.|Buscamos a alguien que hable aragonés.|Con alguien no concreto se usa subjuntivo.
+Q No creigo que [haigas/has/hayáis] leyiu iste libro.|No creo que hayas leído este libro.|«Haber» en subjuntivo: haiga.
+M Quiero que sigáis amables.|Quiero que sigaz amables.|«Vusatros» termina en -z.
+M Aspero que trobas treballo.|Aspero que trobes treballo.|En -ar el subjuntivo lleva -e.
+## 14|El condicional y las hipótesis
+T Expresa cortesía, consejos e hipótesis. Termina en -ía, -ías, -ía, -íanos, -íaz, -ían.
+T La hipótesis se forma con «si» + imperfecto de subjuntivo y condicional: Si tenese auto, i iría.
+R Usa la misma raíz que el futuro.
+B persona;trobar;estar;tener;fer
+B yo;trobaría;sería;tendría;faría
+B tu;trobarías;serías;tendrías;farías
+B él, ella;trobaría;sería;tendría;faría
+B nusatros;trobaríanos;seríanos;tendríanos;faríanos
+B vusatros;trobaríaz;seríaz;tendríaz;faríaz
+B ellos, ellas;trobarían;serían;tendrían;farían
+E Habrías de descansar mas. = Tendrías que descansar más.
+E Si podese votar, lo faría. = Si pudiera votar, lo haría.
+E Me faría goyo que cantases. = Me gustaría que cantaras.
+C «Nusatros» termina en -nos, no en -mos: trobaríanos frente al castellano «encontraríamos».
+X «Haber de» es la perífrasis de obligación recomendada; «tener que» se considera castellanismo.
+Q Nusatros [iríanos/iríamos/irían] con vusatros.|Iríamos con vosotros.|La terminación es -íanos.
+Q Si tenese diners, [mercaría/mercarié/mercase] una casa.|Si tuviera dinero, compraría una casa.|La consecuencia va en condicional.
+Q Tu [habrías/habría/haberías] de dormir mas.|Tendrías que dormir más.|Segunda persona: habrías.
+Q Yo [faría/haría/fería] un viache.|Haría un viaje.|«Fer» usa la raíz far-.
+M Si tendría tiempo, iría.|Si tenese tiempo, iría.|Tras «si» va el subjuntivo imperfecto.
+M Tiens que descansar.|Has de descansar.|«Tener que» se desaconseja en el registro cuidado.
+## 15|El imperfecto de subjuntivo
+T Se usa tras un verbo principal en pasado o condicional y en las hipótesis.
+T Termina en -ase, -ese, -ise: trobase, temese, partise.
+R «Nusatros» termina en -nos: trobásenos, temésenos.
+R El pluscuamperfecto se forma con hese y participio: Si hese pleviu.
+B persona;trobar;temer;estar;haber
+B yo;trobase;temese;fuese;hese
+B tu;trobases;temeses;fueses;heses
+B él, ella;trobase;temese;fuese;hese
+B nusatros;trobásenos;temésenos;fuésenos;hésenos
+B vusatros;trobásez;temésez;fuésez;hésez
+B ellos, ellas;trobasen;temesen;fuesen;hesen
+E Si podese, vendría. = Si pudiera, vendría.
+E Si no hese pleviu, la fiesta habría durau mas. = Si no hubiera llovido, la fiesta habría durado más.
+E Me demandó que li ninviase una foto. = Me pidió que le enviara una foto.
+C El castellano tiene dos series (cantara, cantase); el aragonés general usa la de -se.
+X La raíz es la del infinitivo: podese, tenese, venise, querese, fese, ise.
+Q Si yo [podese/pudiera/podría], lo faría.|Si pudiera, lo haría.|La forma aragonesa es «podese».
+Q Quereba que tu [cantases/cantaras/cantes].|Quería que cantaras.|Con el principal en pasado va -ases.
+Q Si [hese/habría/heba] pleviu, sería tot verde.|Si hubiera llovido, todo estaría verde.|Tras «si» irreal se usa «hese».
+Q Si nusatros [tenésenos/teniésemos/tenébanos] tiempo, iríanos.|Si tuviéramos tiempo, iríamos.|«Nusatros» termina en -ésenos.
+M Si hubiera sabiu, habría veniu.|Si hese sabiu, habría veniu.|«Hubiera» es castellano.
+M Si tendrías auto, vendrías.|Si teneses auto, vendrías.|Tras «si» no va el condicional.
+## 16|Adverbios y comparación
+T Tiempo: hue, ahier, manyana, agora, siempre, nunca, luego, tarde. Lugar: aquí, astí, allí, luen, cerca, dencima, debaixo. Cantidad: muito, poco, prou, masiau, guaire.
+T Se compara con mas... que, menos... que, tan... como.
+R «Muito» se acorta en «muit» ante adjetivos y adverbios: muit gran, muit bien.
+R «Guaire» se usa en frases negativas e interrogativas: No i hai guaire chent.
+B tipo;forma;ejemplo
+B superioridad;mas... que;mas alto que tu
+B inferioridad;menos... que;menos caro que ixe
+B igualdad;tan... como;tan gran como tu
+B superlativo;lo mas;la val mas polida
+B absoluto;muit;muit polida
+E Lo tuyo primo ye mas alto que tu. = Tu primo es más alto que tú.
+E L'avión ye mas rapido que lo tren. = El avión es más rápido que el tren.
+E Ista val ye la mas polida d'o Pirineu. = Este valle es el más bonito del Pirineo.
+C «Muit» y «muito» funcionan como «muy» y «mucho».
+X Comparativos propios: millor (bueno), pior (malo).
+Q La casa ye [muit/muito/muita] gran.|La casa es muy grande.|Ante adjetivo se usa «muit».
+Q No i hai [guaire/muit/prou de] chent.|No hay mucha gente.|«Guaire» es propio de las negativas.
+Q Iste vin ye [millor/mejor/mas bien].|Este vino es mejor.|El comparativo de «bueno» es «millor».
+Q Tiengo [muita/muit/muito] fambre.|Tengo mucha hambre.|Ante nombre concuerda: muita fambre.
+M La carrera ye muito larga.|La carrera ye muit larga.|Ante adjetivo se usa la forma corta.
+M Ye más polida.|Ye mas polida.|«Mas» se escribe sin tilde en aragonés.
+## 17|Demostrativos y relativos
+T Hay tres grados: iste (cerca de mí), ixe (cerca de ti), aquell (lejos). Neutros: isto, ixo, aquello.
+T «Que» es el relativo general. «Lo que» sirve para ideas. «Qui» se refiere a personas sin antecedente.
+R Con preposición se puede usar «que» y un pronombre que lo retoma: la casa que i vivo.
+B ;masculino;femenino;neutro
+B este;iste;ista;isto
+B estos;istos;istas;
+B ese;ixe;ixa;ixo
+B esos;ixos;ixas;
+B aquel;aquell;aquella;aquello
+B aquellos;aquells;aquellas;
+E Iste queso ye de craba. = Este queso es de cabra.
+E Quedan pocos testigos d'aquella epoca. = Quedan pocos testigos de aquella época.
+E Qui tiene poder tiene responsabilidat. = Quien tiene poder tiene responsabilidad.
+C El aragonés mantiene tres grados, como el castellano y el valenciano; el catalán central y el aranés tienen dos.
+X Existen las variantes este, esta, esto, también aceptadas.
+Q [Iste/Ista/Isto] hotel no ye barato.|Este hotel no es barato.|«Hotel» es masculino: «iste».
+Q [Ixo/Ixe/Ixa] no ye verdat.|Eso no es verdad.|El neutro es «ixo».
+Q [Qui/Quien/Cual] no treballa no mincha.|Quien no trabaja no come.|Para personas sin antecedente se usa «qui».
+Q En [aquella/aquell/aquello] epoca.|En aquella época.|«Epoca» es femenino.
+M Eso ye verdat.|Ixo ye verdat.|«Eso» es castellano.
+M Estos díes son largos.|Istos días son largos.|El plural de «día» es «días».
+## 18|Conectores y subordinación
+T Causa: porque, ya que, como. Oposición: pero, manimenos, encara que, anque. Consecuencia: por tanto, asinas que. Finalidad: ta que, pa que.
+T Orden del discurso: amás, antiparte, finalment.
+R «Encara que» y «anque» significan «aunque».
+R Finalidad con el mismo sujeto: ta + infinitivo. Con otro sujeto: ta que + subjuntivo.
+B relación;conector;ejemplo
+B causa;porque;porque yera enfermo
+B oposición;manimenos;Manimenos, no ha desapareixiu.
+B concesión;encara que;Encara que treballe muito
+B finalidad;ta que;ta que t'entiendan
+B consecuencia;por tanto;Por tanto, cal plegar a un alcuerdo.
+E Charra a monico ta que t'entiendan. = Habla despacio para que te entiendan.
+E Encara que treballe muito, gana poco. = Aunque trabaje mucho, gana poco.
+E Amás, lo teatro yera meyo vuedo. = Además, el teatro estaba medio vacío.
+C «Encara» solo significa «todavía»; «encara que», «aunque». El catalán hace lo mismo.
+X En la pregunta se escribe separado: Per qué? o Por qué?
+Q [Manimenos/Amás/Porque], la tradición no ha desapareixiu.|Sin embargo, la tradición no ha desaparecido.|«Manimenos» marca oposición.
+Q Lo digo [ta que/porque que/ta] lo sepas.|Lo digo para que lo sepas.|Con otro sujeto se usa «ta que» y subjuntivo.
+Q [Encara que/Encara/Antes que] siga tarde, vendré.|Aunque sea tarde, vendré.|La concesión es «encara que».
+Q No venió [porque/per qué/ta que] yera enfermo.|No vino porque estaba enfermo.|La causa se introduce con «porque».
+M Sin embargo, no ye verdat.|Manimenos, no ye verdat.|La forma propia es «manimenos».
+M Aunque plega tarde, cenaremos.|Encara que plegue tarde, cenaremos.|«Aunque» es castellano.
+## 19|Pasiva, impersonales y perífrasis
+T La pasiva se forma con «estar» (soi, ye, estió) y participio concordado: La lei estió aprebada.
+T Es más natural la construcción con «se»: Iste verso no se puede traducir.
+R Obligación impersonal: cal + infinitivo. Personal: haber de + infinitivo.
+R «Deber de» solo expresa probabilidad: Debe de venir luego.
+B sentido;construcción;ejemplo
+B obligación impersonal;cal + inf.;Cal protecher lo patrimonio.
+B obligación personal;haber de + inf.;Has de fer la fayena.
+B probabilidad;deber de + inf.;Debe de venir luego.
+B repetición;tornar a + inf.;No tornará a pasar.
+B inicio;prencipiar a + inf.;Prencipia a plever.
+E Cal protecher lo patrimonio. = Hay que proteger el patrimonio.
+E Hemos de cudiar la tierra. = Tenemos que cuidar la tierra.
+E Lo baile estió organizau por os chóvens. = El baile fue organizado por los jóvenes.
+C «Cal» coincide con el catalán «cal» y el aranés «cau». El castellano usa «hay que».
+X El pasado de «caler» es «caleba», el futuro «caldrá» y el condicional «caldría».
+Q [Cal/Cau/Cale] fer-lo hue.|Hay que hacerlo hoy.|La forma aragonesa es «cal».
+Q La lei estió [aprebada/aprebau/aprebadas].|La ley fue aprobada.|El participio concuerda con «la lei».
+Q Yo [he de/tiengo que/debo] marchar.|Tengo que irme.|La obligación personal recomendada es «haber de».
+Q [Caldrá/Calerá de/Caldré] demandar-lo.|Habrá que pedirlo.|El futuro de «caler» es «caldrá».
+M Tiengo que estudiar.|He de estudiar.|«Tener que» se considera castellanismo reciente.
+M La torre estió construyiu.|La torre estió construyida.|El participio va en femenino.
+## 20|Ortografía oficial, variedades y expresiones
+T La Academia Aragonesa de la Lengua, parte del Instituto de Estudios de las Lenguas de Aragón, aprobó la ortografía oficial en 2023. Este curso la sigue.
+T El aragonés tiene variedades vivas, como ansotano, cheso, belsetán, chistabín y benasqués. Sus formas propias son correctas en su ámbito.
+R Se escribe cu- donde otras normas ponían qu-: cuan, cuatro. Y -z final donde otras ponían -tz: ciudaz, fez.
+R Ch representa el sonido inicial de «chent», que otras lenguas escriben con g o j; x o ix, el de «caixa».
+B castellano;aragonés general;variante
+B el, la;lo, la;o, a, el
+B gente;chent;gent (benasqués)
+B cantado;cantau;cantato (varias zonas)
+B hacer;fer;
+B noche;nueit;nuet
+E La luenga fa parte d'a nuestra identidat. = La lengua forma parte de nuestra identidad.
+E L'imperio cayó a monico. = El imperio cayó poco a poco.
+E Prou que sí! = ¡Claro que sí!
+C Rasgos que lo distinguen del castellano: conserva la f- (fer, fillo), la -t- y la -p- sordas en parte del Pirineo, y pl-, cl-, fl- iniciales (plever, clau, flama).
+X Textos anteriores a 2023 usan otras grafías: «ziudat», «qüan», «ciudatz». No son errores de su época, pero aquí no se usan.
+Q En la norma de 2023 se escribe [cuan/quan/qüan].|Elige la grafía oficial.|La norma de la Academia escribe cu-.
+Q El plural de «mocet» se escribe [mocez/mocetz/mocetes].|Elige la grafía oficial.|El plural lleva -z.
+Q «Gente» se escribe [chent/gent/jent] en aragonés general.|Elige la forma general.|El sonido se escribe con ch.
+Q [Prou que/Claro que/Pro que] sí!|¡Claro que sí!|La expresión propia es «prou que sí».
+M Ziudat antigua.|Ciudat antiga.|La grafía oficial es «ciudat», y el adjetivo, «antiga».
+M Hacer la fayena.|Fer la fayena.|El aragonés conserva la f-: fer.

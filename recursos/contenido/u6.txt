@@ -1,0 +1,76 @@
+# 17|C1|Cultura y fiesta|Cultura|🎭
+W cultura:n|cultura:f|cultura:f|cultura:f|cultura:f
+E La cultura de un pueblo vive en su lengua.|La cultura di un popolo vive nella sua lingua.|La cultura d'un poble viu en la {seva~seua} llengua.|Era cultura d'un pòble viu ena sua lengua.|La cultura d'un pueblo vive en a suya luenga.
+W fiesta:n|festa:f:fèsta|festa:f|hèsta:f|fiesta:f
+E Si no hubiera llovido, la fiesta habría durado más.|Se non avesse piovuto, la festa sarebbe durata di più.|Si no {hagués~haguera} plogut, la festa hauria durat més.|Se non auesse ploigut, era hèsta aurie durat mès.|Si no hese pleviu, la fiesta habría durau mas.
+W música:n|musica:f:mùṡica|música:f|musica:f|mosica:f
+E La música une a la gente.|La musica unisce la gente.|La música uneix la gent.|Era musica unís ara gent.|La mosica une a la chent.
+W canción:n|canzone:f:canzóne|cançó:f|cançon:f|canta:f
+E Es una canción que se canta desde hace siglos.|È una canzone che si canta da secoli.|És una cançó que es canta des de fa segles.|Ei ua cançon que se cante des de hè sègles.|Ye una canta que se canta dende fa sieglos.
+W baile:n|ballo:m|ball:m|balh:m|baile:m
+E El baile fue organizado por los jóvenes.|Il ballo è stato organizzato dai giovani.|El ball va ser organitzat pels {joves~jóvens}.|Eth balh siguec organizat pes joeni.|Lo baile estió organizau por os chóvens.
+W teatro:n|teatro:m|teatre:m|teatre:m|teatro:m
+E Aunque el teatro era pequeño, siempre estaba lleno.|Sebbene il teatro fosse piccolo, era sempre pieno.|Encara que el teatre era petit, sempre estava ple.|Encara qu'eth teatre ère petit, tostemp ère plen.|Encara que lo teatro yera chicot, siempre yera pleno.
+W cine:n|cinema:m:cìnema|cinema:m|cinèma:m|cine:m
+E Preferiría que fuéramos al cine.|Preferirei che andassimo al cinema.|{M'estimaria més que anéssim~M'estimaria més que anàrem} al cinema.|M'estimaria mès qu'anèssem en cinèma.|M'estimaría mas que isenos ta lo cine.
+W pintura:n|pittura:f|pintura:f|pintura:f|pintura:f
+E Las pinturas de la iglesia son románicas.|Le pitture della chiesa sono romaniche.|Les pintures de l'església són romàniques.|Es pintures dera glèisa son romaniques.|Las pinturas d'a ilesia son romanicas.
+W tradición:n|tradizione:f:tradizióne|tradició:f|tradicion:f|tradición:f
+E Sin embargo, la tradición no ha desaparecido.|Tuttavia, la tradizione non è scomparsa.|No obstant això, la tradició no ha desaparegut.|Totun, era tradicion non a despareishut.|Manimenos, la tradición no ha desapareixiu.
+W costumbre:n|usanza:f|costum:m|costum:m|costumbre:f
+E Las costumbres cambian con los años.|Le usanze cambiano con gli anni.|Els costums canvien amb els anys.|Es costums càmbien damb es ans.|Las costumbres cambian con os anyos.
+W artista:n|artista:m|artista:m|artista:m|artista:m
+E Los artistas del valle exponen en el museo.|Gli artisti della valle espongono nel museo.|Els artistes de la vall exposen {al~en el} museu.|Es artistes dera val expausen en musèu.|Los artistas d'a val exposan en o museu.
+W obra:n|opera:f:òpera|obra:f:òbra|òbra:f|obra:f
+E Es la obra más conocida del autor.|È l'opera più conosciuta dell'autore.|És l'obra més coneguda de l'autor.|Ei era òbra mès coneishuda der autor.|Ye la obra mas conoixida de l'autor.
+W patrimonio:n|patrimonio:m:patrimònio|patrimoni:m|patrimòni:m|patrimonio:m
+E Hay que proteger el patrimonio.|Bisogna proteggere il patrimonio.|Cal protegir el patrimoni.|Cau protegir eth patrimòni.|Cal protecher lo patrimonio.
+W leyenda:n|leggenda:f:leggènda|llegenda:f|legenda:f|leyenda:f
+E Dice la leyenda que aquí vivía un gigante.|Dice la leggenda che qui viveva un gigante.|Diu la llegenda que aquí vivia un gegant.|Ditz era legenda qu'aciu viuie un gigant.|Diz la leyenda que aquí viviba un chigant.
+W cantar:v|cantare|cantar|cantar|cantar
+E Me gustaría que cantaras con nosotros.|Mi piacerebbe che tu cantassi con noi.|M'agradaria que {cantessis~cantares} amb nosaltres.|M'agradarie que cantèsses damb nosati.|Me faría goyo que cantases con nusatros.
+W identidad:n|identità:f|identitat:f|identitat:f|identidat:f
+E La lengua forma parte de nuestra identidad.|La lingua fa parte della nostra identità.|La llengua forma part de la nostra identitat.|Era lengua hè part dera nòsta identitat.|La luenga fa parte d'a nuestra identidat.
+D ¿Qué te pareció el concierto?|Che te ne è parso del concerto?|Què et va semblar el concert?|Qué te semblèc eth concèrt?|Qué te pareixió lo concierto?
+D Me gustó, aunque esperaba que tocaran más canciones antiguas.|Mi è piaciuto, anche se speravo che suonassero più canzoni antiche.|Em va agradar, encara que esperava que {toquessin~tocaren} més cançons antigues.|M'agradèc, encara que demoraua que toquèssen mès cançons ancianes.|Me fació goyo, encara que asperaba que tocasen mas cantas antigas.
+D Si las hubieran tocado, la gente habría bailado.|Se le avessero suonate, la gente avrebbe ballato.|Si les {haguessin~hagueren} tocades, la gent hauria ballat.|Se les auessen tocades, era gent aurie barat.|Si las hesen tocadas, la chent habría bailau.
+D Además, el teatro estaba medio vacío.|Inoltre, il teatro era mezzo vuoto.|A més, el teatre estava mig buit.|Ath delà, eth teatre ère miei uet.|Amás, lo teatro yera meyo vuedo.
+D Es una lástima que no viniera más gente.|È un peccato che non sia venuta più gente.|És una llàstima que no {vingués~vinguera} més gent.|Ei ua pena que non venguesse mès gent.|Ye una pena que no venise mas chent.
+# 18|C1|La vida pública|Política|🏛️
+W gobierno:n|governo:m:govèrno|govern:m|govèrn:m|gubierno:m
+E El gobierno ha aprobado la ley.|Il governo ha approvato la legge.|El govern ha aprovat la llei.|Eth govèrn a aprovat era lei.|Lo gubierno ha aprebau la lei.
+W ley:n|legge:f:légge|llei:f|lei:f|lei:f
+E La ley fue aprobada por mayoría.|La legge è stata approvata a maggioranza.|La llei va ser aprovada per majoria.|Era lei siguec aprovada per majoritat.|La lei estió aprebada por mayoría.
+W voto:n|voto:m:vóto|vot:m:vòt|vòt:m|voto:m
+E Cada voto cuenta.|Ogni voto conta.|Cada vot compta.|Cada vòt compde.|Cada voto cuenta.
+W derecho:n|diritto:m|dret:m|dret:m|dreito:m
+E Todo el mundo tiene derecho a hablar su lengua.|Tutti hanno il diritto di parlare la propria lingua.|Tothom té dret a parlar la {seva~seua} llengua.|Toti an dret a parlar era sua lengua.|Toz tienen dreito a charrar la suya luenga.
+W ciudadano:n|cittadino:m|ciutadà:m|ciutadan:m|ciudadano:m
+E Los ciudadanos piden que se los escuche.|I cittadini chiedono di essere ascoltati.|Els ciutadans demanen que se'ls {escolti~escolte}.|Es ciutadans demanen que se les escote.|Los ciudadanos demandan que se los ascuite.
+W alcalde:n|sindaco:m:sìndaco|alcalde:m|alcalde:m|alcalde:m
+E El alcalde prometió que arreglaría la carretera.|Il sindaco ha promesso che avrebbe sistemato la strada.|L'alcalde va prometre que arreglaria la carretera.|Er alcalde prometec qu'arrengarie era carretèra.|L'alcalde prometió que apanyaría la carretera.
+W presidente:n|presidente:m:presidènte|president:m|president:m|president:m
+E El presidente se negó a responder.|Il presidente si è rifiutato di rispondere.|El president es va negar a respondre.|Eth president refusèc de respóner.|Lo president refusó de responder.
+W elección:n|elezione:f:elezióne|elecció:f|eleccion:f|elección:f
+E Las elecciones serán en mayo.|Le elezioni saranno a maggio.|Les eleccions seran al maig.|Es eleccions seràn en mai.|Las eleccions serán en mayo.
+W partido:n|partito:m|partit:m|partit:m|partiu:m
+E Ningún partido obtuvo la mayoría.|Nessun partito ha ottenuto la maggioranza.|Cap partit no va {obtenir~obtindre} la majoria.|Cap partit obtenguec era majoritat.|Garra partiu no obtenió la mayoría.
+W acuerdo:n|accordo:m:accòrdo|acord:m:acòrd|acòrd:m|alcuerdo:m
+E Por lo tanto, hay que llegar a un acuerdo.|Pertanto, bisogna arrivare a un accordo.|Per tant, cal arribar a un acord.|Per tant, cau arribar a un acòrd.|Por tanto, cal plegar a un alcuerdo.
+W libertad:n|libertà:f|llibertat:f|libertat:f|libertat:f
+E Sin libertad no hay democracia.|Senza libertà non c'è democrazia.|Sense llibertat no hi ha democràcia.|Sense libertat non i a democràcia.|Sin libertat no i hai democracia.
+W justicia:n|giustizia:f|justícia:f|justícia:f|chusticia:f
+E Pedimos justicia, no favores.|Chiediamo giustizia, non favori.|Demanem justícia, no favors.|Demanam justícia, non favors.|Demandamos chusticia, no pas favors.
+W poder:n|potere:m:potére|poder:m|poder:m|poder:m
+E Quien tiene poder tiene responsabilidad.|Chi ha potere ha responsabilità.|Qui té poder té responsabilitat.|Qui a poder a responsabilitat.|Qui tiene poder tiene responsabilidat.
+W votar:v|votare|votar|votar|votar
+E Si pudiera votar, lo haría.|Se potessi votare, lo farei.|Si {pogués~poguera} votar, ho faria.|Se podessa votar, ac haria.|Si podese votar, lo faría.
+W defender:v|difendere::difèndere|defensar~defendre|defensar|defender
+E Defendían los derechos de los obreros.|Difendevano i diritti degli operai.|{Defensaven~Defenien} els drets dels obrers.|Defensauen es drets des obrèrs.|Defendeban los dreitos d'os obreros.
+W igualdad:n|uguaglianza:f|igualtat:f|egalitat:f|igualdat:f
+E La igualdad ante la ley es un principio básico.|L'uguaglianza davanti alla legge è un principio fondamentale.|La igualtat davant la llei és un principi bàsic.|Era egalitat dauant dera lei ei un principi basic.|La igualdat debant d'a lei ye un prencipio basico.
+D ¿Crees que la nueva ley servirá para algo?|Credi che la nuova legge servirà a qualcosa?|Creus que la nova llei servirà per a {alguna cosa~alguna cosa}?|Cres qu'era naua lei servirà entà quauquarren?|Creyes que la nueva lei servirá ta bella cosa?
+D Dudo que cambie mucho las cosas.|Dubito che cambi molto le cose.|{Dubto que canviï~Dubte que canvie} gaire les coses.|Dobti que càmbie guaire es causes.|Dubdo que cambie guaire las cosas.
+D Sin embargo, es mejor que no tener ninguna.|Tuttavia, è meglio che non averne nessuna.|No obstant això, és millor que no tenir-ne cap~No obstant això, és millor que no tindre'n cap.|Totun, ei milhor que non auer-ne cap.|Manimenos, ye millor que no tener-ne garra.
+D Si el gobierno nos hubiera escuchado, sería otra cosa.|Se il governo ci avesse ascoltato, sarebbe un'altra cosa.|Si el govern ens {hagués~haguera} escoltat, seria una altra cosa.|S'eth govèrn mos auesse escotat, serie ua auta causa.|Si lo gubierno nos hese ascuitau, sería atra cosa.
+D Tienes razón. Habrá que seguir pidiéndolo.|Hai ragione. Bisognerà continuare a chiederlo.|Tens raó. Caldrà continuar demanant-ho.|As rason. Calerà contunhar en tot demanar-ac.|Tiens razón. Caldrá continar demandando-lo.

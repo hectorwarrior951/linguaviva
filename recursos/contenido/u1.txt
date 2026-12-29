@@ -1,0 +1,152 @@
+# 1|A1|Saludos y personas|Relaciones personales|👋
+W amigo:n|amico:m|amic:m|amic:m|amigo:m
+E Mi amigo es italiano.|Il mio amico è italiano.|El meu amic és italià.|Eth mèn amic ei italian.|Lo mío amigo ye italiano.
+W nombre:n|nome:m:nóme|nom:m:nòm|nòm:m|nombre:m
+E ¿Cuál es tu nombre?|Qual è il tuo nome?|Quin és el teu nom?|Quin ei eth tòn nòm?|Cuál ye lo tuyo nombre?
+W hombre:n|uomo:m:uòmo|home:m:hòme|òme:m|hombre:m
+E El hombre habla con la mujer.|L'uomo parla con la donna.|L'home parla amb la dona.|Er òme parle damb era hemna.|L'hombre charra con a muller.
+W mujer:n|donna:f:dònna|dona:f:dòna|hemna:f|muller:f
+E La mujer es amable.|La donna è gentile.|La dona és amable.|Era hemna ei amabla.|La muller ye amable.
+W niño:n|bambino:m|{nen~xiquet}:m|mainatge:m|nino:m
+E El niño está contento.|Il bambino è contento.|El {nen~xiquet} està content.|Eth mainatge ei content.|Lo nino ye contento.
+W niña:n|bambina:f|{nena~xiqueta}:f|mainada:f|nina:f
+E La niña es muy guapa.|La bambina è molto bella.|La {nena~xiqueta} és molt {maca~bonica}.|Era mainada ei fòrça beròia.|La nina ye muit polida.
+W persona:n|persona:f:persóna|persona:f|persona:f|persona:f
+E Eres una buena persona.|Sei una brava persona.|Ets una bona persona.|Ès ua bona persona.|Yes una buena persona.
+W gente:n|gente:f:gènte|gent:f|gent:f|chent:f
+E La gente es amable aquí.|La gente è gentile qui.|La gent és amable aquí.|Era gent ei amabla aciu.|La chent ye amable aquí.
+W vecino:n|vicino:m|veí:m|vesin:m|vecino:m
+E Mi vecino es joven.|Il mio vicino è giovane.|El meu veí és jove.|Eth mèn vesin ei joen.|Lo mío vecino ye choven.
+W joven:adj|giovane::gióvane|jove::jóve|joen|choven
+E Somos jóvenes.|Siamo giovani.|Som joves~Som jóvens.|Èm joeni.|Somos chóvens.
+W viejo:adj|vecchio::vècchio|vell|vielh|viello
+E El hombre es viejo.|L'uomo è vecchio.|L'home és vell.|Er òme ei vielh.|L'hombre ye viello.
+W hablar:v|parlare|parlar|parlar|charrar
+E Hablo con mi amiga.|Parlo con la mia amica.|{Parlo~Parle} amb la {meva~meua} amiga.|Parli damb era mia amiga.|Charro con a mía amiga.
+W conocer:v|conoscere::conóscere|conèixer~conéixer|conéisher|conoixer
+E No conozco a tu vecino.|Non conosco il tuo vicino.|No {conec~conec} el teu veí.|Non coneishi ath tòn vesin.|No conoixco a lo tuyo vecino.
+W gracias:i|grazie|gràcies|gràcies|gracias
+E Muchas gracias, señora.|Grazie mille, signora.|Moltes gràcies, senyora.|Fòrça gràcies, senhora.|Muitas gracias, sinyora.
+W buenos días:i|buongiorno|bon dia|bon dia|buen día
+E Buenos días, soy tu vecina.|Buongiorno, sono la tua vicina.|Bon dia, {sóc~soc} la {teva~teua} veïna.|Bon dia, sò era tua vesia.|Buen día, soi la tuya vecina.
+W adiós:i|arrivederci::arrivedérci|adéu|adiu|adiós
+E Adiós y hasta mañana.|Arrivederci e a domani.|Adéu i fins demà.|Adiu e enquia deman.|Adiós y dica manyana.
+D Buenos días. ¿Cómo te llamas?|Buongiorno. Come ti chiami?|Bon dia. Com et dius?|Bon dia. Com te dides?|Buen día. Cómo te clamas?
+D Me llamo Ana. ¿Y tú?|Mi chiamo Anna. E tu?|Em dic Anna. I tu?|Me digui Anna. E tu?|Me clamo Ana. Y tu?
+D Yo soy Pedro. ¿De dónde eres?|Io sono Pietro. Di dove sei?|Jo {sóc~soc} Pere. D'on ets?|Jo sò Pèir. D'a on ès?|Yo soi Pero. D'án yes?
+D Soy de Valencia.|Sono di Valencia.|{Sóc~Soc} de València.|Sò de Valéncia.|Soi de Valencia.
+D Encantado. Hasta mañana.|Piacere. A domani.|Encantat. Fins demà.|Encantat. Enquia deman.|Encantau. Dica manyana.
+# 2|A1|La familia|Familia|👪
+W madre:n|madre:f|mare:f|mair:f|mai:f
+E Mi madre trabaja mucho.|Mia madre lavora molto.|La {meva~meua} mare treballa molt.|Era mia mair trabalhe fòrça.|La mía mai treballa muito.
+W padre:n|padre:m|pare:m|pair:m|pai:m
+E Tu padre es alto.|Tuo padre è alto.|El teu pare és alt.|Eth tòn pair ei naut.|Lo tuyo pai ye alto.
+W hermano:n|fratello:m:fratèllo|germà:m|frair:m|chirmán:m
+E Tengo un hermano.|Ho un fratello.|{Tinc~Tinc} un germà.|È un frair.|Tiengo un chirmán.
+W hermana:n|sorella:f:sorèlla|germana:f|fraia:f|chirmana:f
+E Mi hermana es joven.|Mia sorella è giovane.|La {meva~meua} germana és jove.|Era mia fraia ei joena.|La mía chirmana ye choven.
+W hijo:n|figlio:m|fill:m|hilh:m|fillo:m
+E Su hijo tiene dos años.|Suo figlio ha due anni.|El seu fill té dos anys.|Eth sòn hilh a dus ans.|Lo suyo fillo tiene dos anyos.
+W hija:n|figlia:f|filla:f|hilha:f|filla:f
+E La hija de María es alta.|La figlia di Maria è alta.|La filla de Maria és alta.|Era hilha de Maria ei nauta.|La filla de María ye alta.
+W abuelo:n|nonno:m:nònno|{avi~iaio}:m|pairin:m|lolo:m
+E Mi abuelo vive en el pueblo.|Mio nonno vive in paese.|El meu {avi~iaio} viu al poble.|Eth mèn pairin viu en pòble.|Lo mío lolo vive en o lugar.
+W abuela:n|nonna:f:nònna|{àvia~iaia}:f|mairia:f|lola:f
+E La abuela cocina muy bien.|La nonna cucina molto bene.|{L'àvia~La iaia} cuina molt bé.|Era mairia codine fòrça ben.|La lola cocina muit bien.
+W tío:n|zio:m|{oncle~tio}:m|oncle:m|tío:m
+E Mi tío tiene tres hijos.|Mio zio ha tre figli.|El meu {oncle~tio} té tres fills.|Eth mèn oncle a tres hilhs.|Lo mío tío tiene tres fillos.
+W tía:n|zia:f|tia:f|tia:f|tía:f
+E La tía está en casa.|La zia è a casa.|La tia {és~està} a casa.|Era tia ei en casa.|La tía ye en casa.
+W primo:n|cugino:m|cosí:m|cosin:m|primo:m
+E Es mi primo.|È mio cugino.|És el meu cosí.|Ei eth mèn cosin.|Ye lo mío primo.
+W nieto:n|nipote:m:nipóte|{nét~net}:m|arrèhilh:m|nieto:m
+E El nieto habla con el abuelo.|Il nipote parla con il nonno.|El {nét~net} parla amb {l'avi~l'iaio}.|Er arrèhilh parle damb eth pairin.|Lo nieto charra con o lolo.
+W marido:n|marito:m|marit:m|marit:m|mariu:m
+E Su marido es médico.|Suo marito è medico.|El seu marit és metge.|Eth sòn marit ei mètge.|Lo suyo mariu ye medico.
+W familia:n|famiglia:f|família:f|familha:f|familia:f
+E Tu familia es muy grande.|La tua famiglia è molto grande.|La {teva~teua} família és molt gran.|Era tua familha ei fòrça grana.|La tuya familia ye muit gran.
+W casado:adj|sposato|casat|maridat|casau
+E Mi hermano está casado.|Mio fratello è sposato.|El meu germà està casat.|Eth mèn frair ei maridat.|Lo mío chirmán ye casau.
+W vivir:v|vivere::vìvere|viure|víuer|vivir
+E Vivo con mis padres.|Vivo con i miei genitori.|{Visc~Visc} amb els meus pares.|Viui damb es mèns pairs.|Vivo con os míos pais.
+D ¿Tienes hermanos?|Hai fratelli?|Tens germans?|As frairs?|Tiens chirmans?
+D Sí, tengo dos hermanas.|Sì, ho due sorelle.|Sí, tinc dues germanes.|Òc, è dues fraies.|Sí, tiengo dos chirmanas.
+D ¿Dónde viven?|Dove vivono?|On viuen?|A on viuen?|Án viven?
+D Viven en Italia con sus hijos.|Vivono in Italia con i loro figli.|Viuen a Itàlia amb els seus fills.|Viuen en Itàlia damb es sòns hilhs.|Viven en Italia con os suyos fillos.
+D ¡Qué familia tan grande!|Che famiglia numerosa!|Quina família més gran!|Quina familha mès grana!|Qué familia mas gran!
+# 3|A1|La casa|Casa|🏠
+W casa:n|casa:f|casa:f|casa:f|casa:f
+E La casa tiene tres habitaciones.|La casa ha tre camere.|La casa té tres habitacions.|Era casa a tres crambes.|La casa tiene tres cambras.
+W cocina:n|cucina:f|cuina:f|codina:f|cocina:f
+E La cocina es pequeña.|La cucina è piccola.|La cuina és petita.|Era codina ei petita.|La cocina ye chicota.
+W puerta:n|porta:f:pòrta|porta:f:pòrta|pòrta:f|puerta:f
+E La puerta está abierta.|La porta è aperta.|La porta està oberta.|Era pòrta ei dubèrta.|La puerta ye ubierta.
+W ventana:n|finestra:f:finèstra|finestra:f|hièstra:f|finestra:f
+E Hay dos ventanas en la cocina.|Ci sono due finestre in cucina.|Hi ha dues finestres a la cuina.|I a dues hièstres ena codina.|I hai dos finestras en a cocina.
+W mesa:n|tavolo:m:tàvolo|taula:f|taula:f|mesa:f
+E Las llaves están en la mesa.|Le chiavi sono sul tavolo.|Les claus {són~estan} a la taula.|Es claus son ena taula.|Las claus son en a mesa.
+W silla:n|sedia:f:sèdia|cadira:f|cagira:f|siella:f
+E Hay cuatro sillas.|Ci sono quattro sedie.|Hi ha quatre cadires.|I a quate cagires.|I hai cuatro siellas.
+W cama:n|letto:m:lètto|llit:m|lhet:m|cama:f
+E Mi cama es grande.|Il mio letto è grande.|El meu llit és gran.|Eth mèn lhet ei gran.|La mía cama ye gran.
+W habitación:n|camera:f:càmera|habitació:f|cramba:f|cambra:f
+E El gato está en la habitación.|Il gatto è in camera.|El gat {és~està} a l'habitació.|Eth gat ei ena cramba.|Lo gato ye en a cambra.
+W llave:n|chiave:f|clau:f|clau:f|clau:f
+E No tengo la llave de casa.|Non ho la chiave di casa.|No tinc la clau de casa.|Non è era clau de casa.|No tiengo la clau de casa.
+W escalera:n|scala:f|escala:f|escala:f|escalera:f
+E La escalera es muy alta.|La scala è molto alta.|L'escala és molt alta.|Era escala ei fòrça nauta.|La escalera ye muit alta.
+W tejado:n|tetto:m:tétto|{teulada:f~teulada:f}|tet:m|tellau:m
+E El tejado es rojo.|Il tetto è rosso.|La teulada és {vermella~roja}.|Eth tet ei ròi.|Lo tellau ye royo.
+W espejo:n|specchio:m:spècchio|{mirall~espill}:m|miralh:m|espiello:m
+E El espejo está en la habitación.|Lo specchio è in camera.|El {mirall~espill} {és~està} a l'habitació.|Eth miralh ei ena cramba.|L'espiello ye en a cambra.
+W fuego:n|fuoco:m:fuòco|foc:m:fòc|huec:m|fuego:m
+E Hay fuego en la chimenea.|C'è il fuoco nel camino.|Hi ha foc a la {llar de foc~ximenera}.|I a huec ena humenèja.|I hai fuego en a chaminera.
+W limpio:adj|pulito|net|net|limpio
+E La cocina está limpia.|La cucina è pulita.|La cuina està neta.|Era codina ei neta.|La cocina ye limpia.
+W abrir:v|aprire|obrir|daurir|ubrir
+E Abro la ventana.|Apro la finestra.|{Obro~Òbric} la finestra.|Daurisqui era hièstra.|Ubro la finestra.
+W cerrar:v|chiudere::chiùdere|tancar|barrar|zarrar
+E Cierras la puerta con llave.|Chiudi la porta a chiave.|Tanques la porta amb clau.|Barres era pòrta damb clau.|Zarras la puerta con clau.
+D ¿Dónde está la cocina?|Dov'è la cucina?|On {és~està} la cuina?|A on ei era codina?|Án ye la cocina?
+D Está aquí, al lado de la puerta.|È qui, accanto alla porta.|{És~Està} aquí, al costat de la porta.|Ei aciu, ath costat dera pòrta.|Ye aquí, a lo costau d'a puerta.
+D ¿Y cuántas habitaciones hay?|E quante camere ci sono?|I quantes habitacions hi ha?|E guaires crambes i a?|Y cuántas cambras i hai?
+D Hay tres habitaciones.|Ci sono tre camere.|Hi ha tres habitacions.|I a tres crambes.|I hai tres cambras.
+D Es una casa muy bonita.|È una casa molto bella.|És una casa molt {maca~bonica}.|Ei ua casa fòrça polida.|Ye una casa muit polida.
+# 4|A1|La comida|Alimentación|🍞
+W pan:n|pane:m|pa:m|pan:m|pan:m
+E Como pan con queso.|Mangio pane e formaggio.|{Menjo~Menge} pa amb formatge.|Mingi pan damb hormatge.|Mincho pan con queso.
+W agua:n|acqua:f|aigua:f|aigua:f|augua:f
+E Bebemos agua.|Beviamo acqua.|Bevem aigua.|Beuem aigua.|Bebemos augua.
+W vino:n|vino:m|vi:m|vin:m|vin:m
+E El vino es italiano.|Il vino è italiano.|El vi és italià.|Eth vin ei italian.|Lo vin ye italiano.
+W leche:n|latte:m|llet:f|lèit:f|leit:f
+E El niño bebe leche.|Il bambino beve latte.|El {nen~xiquet} beu llet.|Eth mainatge beu lèit.|Lo nino bebe leit.
+W queso:n|formaggio:m|formatge:m|hormatge:m|queso:m
+E Este queso es muy bueno.|Questo formaggio è molto buono.|{Aquest~Este} formatge és molt bo.|Aguest hormatge ei fòrça bon.|Iste queso ye muit bueno.
+W carne:n|carne:f|carn:f|carn:f|carne:f
+E No como carne.|Non mangio carne.|No {menjo~menge} carn.|Non mingi carn.|No mincho carne.
+W pescado:n|pesce:m:pésce|peix:m|peish:m|peix:m
+E Mi padre compra pescado.|Mio padre compra il pesce.|El meu pare compra peix.|Eth mèn pair crompe peish.|Lo mío pai merca peix.
+W huevo:n|uovo:m:uòvo|ou:m|ueu:m|uego:m
+E Quiero dos huevos.|Voglio due uova.|Vull dos ous.|Voi dus ueus.|Quiero dos uegos.
+W manzana:n|mela:f:méla|poma:f|poma:f|mazana:f
+E La niña come una manzana.|La bambina mangia una mela.|La {nena~xiqueta} menja una poma.|Era mainada minge ua poma.|La nina mincha una mazana.
+W sal:n|sale:m|sal:f|sau:f|sal:f
+E La sopa no tiene sal.|La minestra non ha sale.|La sopa no té sal.|Era sopa non a sau.|La sopa no tiene sal.
+W aceite:n|olio:m:òlio|oli:m:òli|òli:m|aceite:m
+E El aceite está en la cocina.|L'olio è in cucina.|L'oli {és~està} a la cuina.|Er òli ei ena codina.|L'aceite ye en a cocina.
+W fruta:n|frutta:f|fruita:f|fruta:f|fruita:f
+E Comemos fruta todos los días.|Mangiamo frutta tutti i giorni.|Mengem fruita {cada dia~tots els dies}.|Minjam fruta toti es dies.|Minchamos fruita toz los días.
+W hambre:n|fame:f|fam:f|hame:f|fambre:f
+E Tengo mucha hambre.|Ho molta fame.|Tinc molta fam.|È fòrça hame.|Tiengo muita fambre.
+W sed:n|sete:f:séte|set:f|set:f|set:f
+E ¿Tienes sed?|Hai sete?|Tens set?|As set?|Tiens set?
+W comer:v|mangiare|menjar|minjar|minchar
+E ¿Qué comes?|Che cosa mangi?|Què menges?|Qué minges?|Qué minchas?
+W beber:v|bere::bére|beure|béuer|beber
+E Bebo un vaso de agua.|Bevo un bicchiere d'acqua.|{Bec~Bec} un got d'aigua.|Beui un veire d'aigua.|Bebo un vaso d'augua.
+D Buenos días, ¿qué quiere?|Buongiorno, che cosa desidera?|Bon dia, què vol?|Bon dia, qué vò?|Buen día, qué quiere?
+D Quiero pan y queso, por favor.|Vorrei del pane e del formaggio, per favore.|Vull pa i formatge, {si us plau~per favor}.|Voi pan e hormatge, se vos platz.|Quiero pan y queso, per favor.
+D ¿Quiere también leche?|Vuole anche del latte?|Vol també llet?|Vò tanben lèit?|Quiere tamién leit?
+D No, gracias. ¿Cuánto cuesta?|No, grazie. Quanto costa?|No, gràcies. Quant costa?|Non, gràcies. Guaire còste?|No, gracias. Cuánto cuesta?
+D Cuatro euros.|Quattro euro.|Quatre euros.|Quate èuros.|Cuatro euros.

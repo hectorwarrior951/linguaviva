@@ -1,0 +1,152 @@
+# 9|B1|De viaje|Viajes|🧳
+W viaje:n|viaggio:m|viatge:m|viatge:m|viache:m
+E El viaje será largo.|Il viaggio sarà lungo.|El viatge serà llarg.|Eth viatge serà long.|Lo viache será largo.
+W maleta:n|valigia:f|maleta:f|maleta:f|maleta:f
+E Haré la maleta esta noche.|Farò la valigia stasera.|Faré la maleta {aquesta~esta} nit.|Harè era maleta aguesta net.|Faré la maleta esta nueit.
+W billete:n|biglietto:m|bitllet:m|bilhet:m|billet:m
+E Compraremos los billetes mañana.|Compreremo i biglietti domani.|Comprarem els bitllets demà.|Cromparam es bilhets deman.|Mercaremos los billez manyana.
+W mapa:n|mappa:f|mapa:m|mapa:m|mapa:m
+E ¿Me das el mapa?|Mi dai la mappa?|Em dones el mapa?|Me balhes eth mapa?|Me das lo mapa?
+W hotel:n|albergo:m:albèrgo|hotel:m:hotèl|otèl:m|hotel:m
+E El hotel estará cerca de la playa.|L'albergo sarà vicino alla spiaggia.|L'hotel {serà~estarà} {a prop~prop} de la platja.|Er otèl serà apròp dera plaja.|L'hotel será cerca d'a placha.
+W frontera:n|frontiera:f:frontièra|frontera:f|termièra:f|muga:f
+E Pasaremos la frontera a pie.|Attraverseremo la frontiera a piedi.|Passarem la frontera a peu.|Passaram era termièra a pè.|Pasaremos la muga a piet.
+W país:n|paese:m:paéṡe|país:m|país:m|país:m
+E Quiero conocer otros países.|Voglio conoscere altri paesi.|Vull conèixer altres països~Vull conéixer altres països.|Voi conéisher d'auti païsi.|Quiero conoixer atros países.
+W lengua:n|lingua:f|llengua:f|lengua:f|luenga:f
+E Aprenderás una lengua nueva.|Imparerai una lingua nuova.|Aprendràs una llengua nova.|Apreneràs ua lengua naua.|Aprenderás una luenga nueva.
+W playa:n|spiaggia:f|platja:f|plaja:f|placha:f
+E En agosto iremos a la playa.|Ad agosto andremo in spiaggia.|{A l'agost~A l'agost} anirem a la platja.|En agost anaram ena plaja.|En agosto iremos ta la placha.
+W mar:n|mare:m|{mar:m~mar:f}|mar:f|mar:f
+E Desde aquí se ve el mar.|Da qui si vede il mare.|Des d'aquí es veu {el~la} mar.|Des d'aciu se ve era mar.|Dende aquí se veye la mar.
+W extranjero:adj|straniero::stranièro|estranger|estrangèr|extranchero
+E Muchos turistas extranjeros visitan el valle.|Molti turisti stranieri visitano la valle.|Molts turistes estrangers visiten la vall.|Fòrça toristes estrangèrs visiten era val.|Muitos turistas extrancheros visitan la val.
+W vacaciones:n|vacanze:f|vacances:f|vacances:f|vacancias:f
+E En vacaciones descansaré.|In vacanza mi riposerò.|Durant les vacances descansaré.|En vacances me pausarè.|En vacancias descansaré.
+W llegar:v|arrivare|arribar|arribar|plegar
+E Llegaremos por la noche.|Arriveremo di notte.|Arribarem a la nit.|Arribaram pera net.|Plegaremos por a nueit.
+W salir:v|partire|{sortir~eixir}|gésser|salir
+E El autobús saldrá a las ocho.|L'autobus partirà alle otto.|L'autobús {sortirà~eixirà} a les {vuit~huit}.|Er autobús gesserà tàs ueit.|L'autobús saldrá a las ueito.
+W visitar:v|visitare|visitar|visitar|visitar
+E Visitaremos el museo y el castillo.|Visiteremo il museo e il castello.|Visitarem el museu i el castell.|Visitaram eth musèu e eth castèth.|Visitaremos lo museu y lo castiello.
+W perderse:v|perdersi::pèrdersi|perdre's|pèrder-se|perder-se
+E Sin mapa os perderéis.|Senza mappa vi perderete.|Sense mapa us perdreu~Sense mapa vos perdreu.|Sense mapa vos perderatz.|Sin mapa vos perderez.
+D ¿Dónde iréis este verano?|Dove andrete quest'estate?|On anireu {aquest~este} estiu?|A on anaratz aguest ostiu?|Án irez iste verano?
+D Iremos a Italia en tren.|Andremo in Italia in treno.|Anirem a Itàlia amb tren.|Anaram en Itàlia damb tren.|Iremos ta Italia en tren.
+D ¿Ya tenéis los billetes?|Avete già i biglietti?|Ja teniu els bitllets?|Ja auetz es bilhets?|Ya tenez los billez?
+D No, los compraremos mañana.|No, li compreremo domani.|No, els comprarem demà.|Non, les cromparam deman.|No, los mercaremos manyana.
+D ¡Buen viaje!|Buon viaggio!|Bon viatge!|Bon viatge!|Buen viache!
+# 10|B1|Los transportes|Transporte|🚆
+W coche:n|macchina:f:màcchina|cotxe:m|coche:m|auto:m
+E Si tuviera coche, iría más a menudo.|Se avessi la macchina, ci andrei più spesso.|Si {tingués~tinguera} cotxe, hi aniria més sovint.|S'auessa coche, i anaria mès soent.|Si tenese auto, i iría mas a sobén.
+W tren:n|treno:m:trèno|tren:m|tren:m|tren:m
+E El tren llega siempre tarde.|Il treno arriva sempre in ritardo.|El tren arriba sempre tard.|Eth tren arribe tostemp tard.|Lo tren plega siempre tarde.
+W autobús:n|autobus:m:àutobus|autobús:m|autobús:m|autobús:m
+E Perdí el autobús ayer.|Ieri ho perso l'autobus.|Ahir vaig perdre l'autobús.|Ager perdí er autobús.|Ahier perdié l'autobús.
+W avión:n|aereo:m:aèreo|avió:m|avion:m|avión:m
+E El avión es más rápido que el tren.|L'aereo è più veloce del treno.|L'avió és més ràpid que el tren.|Er avion ei mès rapid qu'eth tren.|L'avión ye mas rapido que lo tren.
+W bicicleta:n|bicicletta:f:biciclétta|bicicleta:f|bicicleta:f|bicicleta:f
+E Iría en bicicleta, pero llueve.|Andrei in bicicletta, ma piove.|Aniria amb bicicleta, però plou.|Anaria damb bicicleta, mès plò.|Iría en bicicleta, pero pleve.
+W barco:n|nave:f|vaixell:m|vaishèth:m|barco:m
+E El barco salió del puerto.|La nave è uscita dal porto.|El vaixell va {sortir~eixir} del port.|Eth vaishèth gessec deth pòrt.|Lo barco salió d'o puerto.
+W estación:n|stazione:f|estació:f|estacion:f|estación:f
+E Te esperaría en la estación.|Ti aspetterei in stazione.|T'esperaria a l'estació.|Te demoraria ena estacion.|T'asperaría en a estación.
+W carretera:n|strada:f|carretera:f|carretèra:f|carretera:f
+E La carretera estaba cortada por la nieve.|La strada era chiusa per la neve.|La carretera estava tallada per la neu.|Era carretèra ère barrada pera nhèu.|La carretera yera zarrada por a nieu.
+W conducir:v|guidare|conduir|amiar|conducir
+E No me gusta conducir de noche.|Non mi piace guidare di notte.|No m'agrada conduir de nit.|Non m'agrade amiar de nets.|No me fa goyo conducir de nueit.
+W esperar:v|aspettare|esperar|demorar|asperar
+E Esperé media hora.|Ho aspettato mezz'ora.|Vaig esperar mitja hora.|Demorè mieja ora.|Asperé meya hora.
+W subir:v|salire|pujar|pujar|puyar
+E Subimos al tren a las nueve.|Siamo saliti sul treno alle nove.|Vam pujar al tren a les nou.|Pugèrem en tren tàs nau.|Puyemos a lo tren a las nueu.
+W bajar:v|scendere::scéndere|baixar|baishar|baixar
+E ¿Dónde tengo que bajar?|Dove devo scendere?|On he de baixar?|A on è de baishar?|Án he de baixar?
+W rápido:adj|veloce::velóce|ràpid|rapid|rapido
+E Tu coche es muy rápido.|La tua macchina è molto veloce.|El teu cotxe és molt ràpid.|Eth tòn coche ei fòrça rapid.|Lo tuyo auto ye muit rapido.
+W lento:adj|lento::lènto|lent|lent|lento
+E Este autobús es demasiado lento.|Questo autobus è troppo lento.|{Aquest~Este} autobús és massa lent.|Aguest autobús ei massa lent.|Iste autobús ye masiau lento.
+W retraso:n|ritardo:m|retard:m|retard:m|retardo:m
+E El vuelo tiene una hora de retraso.|Il volo ha un'ora di ritardo.|El vol porta una hora de retard.|Eth vòl a ua ora de retard.|Lo vuelo leva una hora de retardo.
+W rueda:n|ruota:f:ruòta|roda:f|arròda:f|rueda:f
+E Se me ha pinchado una rueda.|Ho bucato una ruota.|{Se m'ha punxat una roda~Se m'ha punxat una roda}.|M'a petat ua arròda.|Me s'ha punchau una rueda.
+D ¿Cómo vas al trabajo?|Come vai al lavoro?|Com vas {a la feina~al treball}?|Com vas en trabalh?|Cómo vas ta lo treballo?
+D Voy en autobús, pero preferiría ir a pie.|Ci vado in autobus, ma preferirei andare a piedi.|Hi vaig amb autobús, però m'estimaria més anar a peu.|I vau damb autobús, mès m'estimaria mès anar a pè.|I voi en autobús, pero m'estimaría mas ir a piet.
+D ¿Y por qué no vas en bicicleta?|E perché non vai in bicicletta?|I per què no hi vas amb bicicleta?|E perqué non i vas damb bicicleta?|Y per qué no i vas en bicicleta?
+D Porque la carretera es peligrosa.|Perché la strada è pericolosa.|Perquè la carretera és perillosa.|Pr'amor qu'era carretèra ei perilhosa.|Porque la carretera ye periglosa.
+D Tienes razón. Yo tampoco iría.|Hai ragione. Non ci andrei neanch'io.|Tens raó. Jo tampoc no hi aniria.|As rason. Jo tanpòc i anaria.|Tiens razón. Yo tampoco no i iría.
+# 11|B1|La naturaleza|Naturaleza|⛰️
+W montaña:n|montagna:f|muntanya:f|montanha:f|montanya:f
+E Mañana subiremos a la montaña.|Domani saliremo in montagna.|Demà pujarem a la muntanya.|Deman pujaram ena montanha.|Manyana puyaremos ta la montanya.
+W río:n|fiume:m|riu:m|arriu:m|río:m
+E El río nace en el valle.|Il fiume nasce nella valle.|El riu naix a la vall.|Er arriu nèish ena val.|Lo río naixe en a val.
+W bosque:n|bosco:m:bòsco|bosc:m:bòsc|bòsc:m|selva:f
+E En el bosque hay setas.|Nel bosco ci sono funghi.|Al bosc hi ha bolets.|En bòsc i a camparòus.|En a selva i hai fongos.
+W árbol:n|albero:m:àlbero|arbre:m|arbe:m|árbol:m
+E Plantaron un árbol delante de la escuela.|Hanno piantato un albero davanti alla scuola.|Van plantar un arbre davant de l'escola.|Plantèren un arbe dauant dera escòla.|Plantoron un árbol debant d'a escuela.
+W flor:n|fiore:m:fióre|flor:f|flor:f|flor:f
+E Las flores se secan sin agua.|I fiori si seccano senz'acqua.|Les flors s'assequen sense aigua.|Es flors se sequen sense aigua.|Las flors se secan sin augua.
+W hierba:n|erba:f:èrba|herba:f|èrba:f|hierba:f
+E La hierba está mojada.|L'erba è bagnata.|L'herba està mullada.|Era èrba ei banhada.|La hierba ye mullada.
+W valle:n|valle:f|vall:f|val:f|val:f
+E Este valle es el más bonito del Pirineo.|Questa valle è la più bella dei Pirenei.|{Aquesta~Esta} vall és la més {maca~bonica} del Pirineu.|Aguesta val ei era mès polida des Pirenèus.|Ista val ye la mas polida d'o Pirineu.
+W lago:n|lago:m|{llac~estany}:m|estanh:m|ibón:m
+E El lago está helado en invierno.|D'inverno il lago è gelato.|{El llac~L'estany} està gelat a l'hivern.|Er estanh ei gelat en iuèrn.|L'ibón ye chelau en hibierno.
+W piedra:n|pietra:f:piètra|pedra:f|pèira:f|piedra:f
+E La casa es de piedra.|La casa è di pietra.|La casa és de pedra.|Era casa ei de pèira.|La casa ye de piedra.
+W tierra:n|terra:f:tèrra|terra:f|tèrra:f|tierra:f
+E La tierra está muy seca.|La terra è molto secca.|La terra està molt seca.|Era tèrra ei fòrça seca.|La tierra ye muit seca.
+W cielo:n|cielo:m:cièlo|cel:m|cèu:m|ciel:m
+E El cielo está lleno de estrellas.|Il cielo è pieno di stelle.|El cel {és~està} ple d'{estrelles~estreles}.|Eth cèu ei plen d'esteles.|Lo ciel ye pleno d'estrelas.
+W luna:n|luna:f|lluna:f|lua:f|luna:f
+E Esta noche hay luna llena.|Stanotte c'è la luna piena.|{Aquesta~Esta} nit hi ha lluna plena.|Aguesta net i a lua plea.|Esta nueit i hai luna plena.
+W hoja:n|foglia:f|fulla:f|huelha:f|fuella:f
+E El viento se lleva las hojas.|Il vento porta via le foglie.|El vent s'enduu les fulles.|Eth vent s'empòrte es huelhes.|L'aire se leva las fuellas.
+W cuidar:v|curare|{tenir cura de~cuidar}|suenhar|cudiar
+E Tenemos que cuidar la tierra.|Dobbiamo prenderci cura della terra.|{Hem de tenir cura de~Hem de cuidar} la terra.|Auem de suenhar era tèrra.|Hemos de cudiar la tierra.
+W seco:adj|secco::sécco|sec|sec|seco
+E El río está seco desde julio.|Il fiume è secco da luglio.|El riu {és~està} sec des del juliol.|Er arriu ei sec des de juriòl.|Lo río ye seco dende chulio.
+W nido:n|nido:m|niu:m|nin:m|niedo:m
+E Hemos encontrado un nido en el tejado.|Abbiamo trovato un nido sul tetto.|Hem trobat un niu a la teulada.|Auem trapat un nin en tet.|Hemos trobau un niedo en o tellau.
+D ¿Has subido alguna vez a esta montaña?|Sei mai salito su questa montagna?|Has pujat mai a {aquesta~esta} muntanya?|As pujat jamès en aguesta montanha?|Has puyau bella vegada ta ista montanya?
+D Sí, subí el año pasado con mi hermano.|Sì, ci sono salito l'anno scorso con mio fratello.|Sí, hi vaig pujar l'any passat amb el meu germà.|Òc, i pugè er an passat damb eth mèn frair.|Sí, i puyé l'anyo pasau con o mío chirmán.
+D ¿Y qué visteis desde arriba?|E che cosa avete visto da lassù?|I què vau veure des de dalt?|E qué vedéretz des de naut?|Y qué veyiez dende alto?
+D Vimos todo el valle y un lago precioso.|Abbiamo visto tutta la valle e un lago bellissimo.|Vam veure tota la vall i un estany preciós.|Vedérem tota era val e un estanh fòrça polit.|Veyiemos toda la val y un ibón muit polido.
+D Este verano subiré yo.|Quest'estate ci salirò io.|{Aquest~Este} estiu hi pujaré jo.|Aguest ostiu i pujarè jo.|Iste verano i puyaré yo.
+# 12|B1|La salud|Salud|🩺
+W médico:n|medico:m:mèdico|metge:m|mètge:m|medico:m
+E El médico me ha dado una receta.|Il medico mi ha dato una ricetta.|El metge m'ha donat una recepta.|Eth mètge m'a balhat ua recèpta.|Lo medico m'ha dau una receta.
+W hospital:n|ospedale:m|hospital:m|espitau:m|hespital:m
+E La llevaron al hospital.|L'hanno portata all'ospedale.|La van portar a l'hospital.|L'amièren en espitau.|La levoron ta l'hespital.
+W enfermo:adj|malato|malalt|malaut|enfermo
+E No vino porque estaba enfermo.|Non è venuto perché era malato.|No va {venir~vindre} perquè estava malalt.|Non venguec pr'amor qu'ère malaut.|No venió porque yera enfermo.
+W fiebre:n|febbre:f:fèbbre|febre:f|fèbre:f|calentura:f
+E Si tienes fiebre, quédate en la cama.|Se hai la febbre, resta a letto.|Si tens febre, {queda't~queda't} al llit.|S'as fèbre, demora-te en lhet.|Si tiens calentura, queda-te en a cama.
+W dolor:n|dolore:m:dolóre|dolor:m|dolor:f|dolor:f
+E El dolor es muy fuerte.|Il dolore è molto forte.|El dolor és molt fort.|Era dolor ei fòrça fòrta.|La dolor ye muit fuerte.
+W medicina:n|medicina:f|{medecina~medicina}:f|medecina:f|medicina:f
+E Esta medicina se toma con agua.|Questa medicina si prende con l'acqua.|{Aquesta medecina~Esta medicina} es pren amb aigua.|Aguesta medecina se pren damb aigua.|Ista medicina se prene con augua.
+W tos:n|tosse:f:tósse|tos:f|tos:f|tos:f
+E Todavía tengo un poco de tos.|Ho ancora un po' di tosse.|Encara tinc {una mica~un poc} de tos.|Encara è un shinhau de tos.|Encara tiengo una mica de tos.
+W herida:n|ferita:f|ferida:f|herida:f|ferida:f
+E Lávate la herida con agua limpia.|Lavati la ferita con acqua pulita.|Renta't la ferida amb aigua neta.|Laua-te era herida damb aigua neta.|Lava-te la ferida con augua limpia.
+W sangre:n|sangue:m|sang:f|sang:f|sangre:f
+E Le han hecho un análisis de sangre.|Gli hanno fatto le analisi del sangue.|Li han fet una anàlisi de sang.|L'an hèt ua analisi de sang.|Li han feito un analís de sangre.
+W curar:v|guarire|curar|guarir|curar
+E Esta herida se curará pronto.|Questa ferita guarirà presto.|{Aquesta~Esta} ferida es curarà {aviat~prompte}.|Aguesta herida se guarirà lèu.|Ista ferida se curará luego.
+W descansar:v|riposare|descansar|repausar|descansar
+E Tendrías que descansar más.|Dovresti riposare di più.|Hauries de descansar més.|Auries de repausar mès.|Habrías de descansar mas.
+W sano:adj|sano|sa|san|sano
+E Los niños están sanos.|I bambini sono sani.|Els {nens~xiquets} estan sans.|Es mainatges son sans.|Los ninos son sanos.
+W enfermedad:n|malattia:f|malaltia:f|malautia:f|malotía:f
+E Es una enfermedad muy rara.|È una malattia molto rara.|És una malaltia molt rara.|Ei ua malautia fòrça rara.|Ye una malotía muit rara.
+W cansado:adj|stanco|cansat|cansat|canso
+E Estábamos cansados después del viaje.|Eravamo stanchi dopo il viaggio.|Estàvem cansats després del viatge.|Èrem cansadi dempús deth viatge.|Yéranos cansos dimpués d'o viache.
+W dormir:v|dormire|dormir|dormir|dormir
+E Esta noche no he dormido bien.|Stanotte non ho dormito bene.|{Aquesta~Esta} nit no he dormit bé.|Aguesta net non è dormit ben.|Esta nueit no he dormiu bien.
+W respirar:v|respirare|respirar|alendar|alentar
+E Respira despacio.|Respira lentamente.|Respira a poc a poc.|Alenda doçament.|Alienta a monico.
+D Doctora, me duele la garganta.|Dottoressa, mi fa male la gola.|Doctora, em fa mal la gola.|Doctora, me hè mau era gòrja.|Doctora, me fa mal la garganta.
+D ¿Desde cuándo le duele?|Da quando le fa male?|Des de quan li fa mal?|Des de quan li hè mau?|Dende cuán le fa mal?
+D Desde ayer. También tengo tos.|Da ieri. Ho anche la tosse.|Des d'ahir. També tinc tos.|Des d'ager. Tanben è tos.|Dende ahier. Tamién tiengo tos.
+D Tome esta medicina y descanse.|Prenda questa medicina e si riposi.|{Prengui aquesta medecina i descansi~Prenga esta medicina i descanse}.|Prenetz aguesta medecina e repausatz.|Prenga ista medicina y descanse.
+D De acuerdo. Volveré si no mejoro.|Va bene. Tornerò se non miglioro.|D'acord. Tornaré si no {milloro~millore}.|D'acòrd. Tornarè se non milhori.|D'alcuerdo. Tornaré si no milloro.

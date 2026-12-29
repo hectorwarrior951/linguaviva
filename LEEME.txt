@@ -1,0 +1,63 @@
+LINGUAVIVA
+Italiano, aranés, catalán, valenciano y aragonés, de A1 a C1.
+
+VERLA EN ESTE ORDENADOR
+Abre index.html con doble clic. Funciona entera y guarda el progreso en ese navegador.
+Así no se puede instalar: para eso tiene que estar en una dirección de internet con https.
+
+PONERLA EN INTERNET
+Sube toda la carpeta (index.html, sw.js y recursos) a cualquier alojamiento web estático con https.
+No necesita base de datos ni servidor propio. Ocupa unos 25 MB, casi todo audio.
+
+INSTALARLA EN ANDROID (Chrome)
+1. Abre la dirección de la web en Chrome.
+2. Menú de los tres puntos, «Añadir a pantalla de inicio», «Instalar».
+3. Ábrela desde el icono. Las lecciones ya funcionan sin internet.
+4. En Ajustes, «Sin conexión», descarga el audio del idioma que estudies.
+
+INSTALARLA EN IPHONE O IPAD (Safari)
+Botón Compartir, «Añadir a pantalla de inicio».
+
+INSTALARLA EN EL ORDENADOR (Chrome o Edge)
+Icono de instalar en la barra de direcciones, o Ajustes, «Instalar LinguaViva».
+
+PASAR EL PROGRESO A OTRO DISPOSITIVO
+Ajustes, «Guardar copia». En el otro aparato, «Recuperar copia».
+El progreso vive en cada navegador: si borras los datos del navegador, se pierde salvo que tengas copia.
+
+IMPRIMIR
+En la ficha de cada unidad, en cada tema de gramática y en Palabras hay un botón «Imprimir», con ejercicios y soluciones.
+
+REPASOS
+Cada palabra vuelve justo antes de que la olvides (algoritmo FSRS 5). En Ajustes eliges cuánto quieres recordar.
+
+COMPROBAR LA PRONUNCIACIÓN
+Viene apagado en Ajustes. Usa el reconocimiento de voz del navegador, que puede enviar tu voz a su fabricante.
+Solo italiano y catalán. Grabarte y escucharte no lo necesita y no sale del dispositivo.
+
+IDIOMA DE LA WEB
+Los menús, botones y avisos están en español, italiano, aranés, catalán, valenciano y aragonés.
+Se cambia en Ajustes, «Idioma de la web», en la primera pantalla o en la ventana «Cambiar de curso».
+La primera vez se pone el idioma del navegador si es uno de los seis; si no, español.
+Los significados, las explicaciones de gramática, las lecturas en castellano y la cultura no cambian.
+Las traducciones están en recursos/contenido/interfaz. Después de editar: python recursos/contenido/interfaz.py
+
+CAMBIAR CONTENIDO
+Los textos están en recursos/contenido. Después de editar: python construir.py (necesita piper-tts).
+Si publicas cambios, sube el número de V en sw.js para que los móviles los reciban.
+
+QUÉ HAY EN CADA APARTADO
+Inicio: seguir donde lo dejaste, palabra oculta de hoy, resumen de tu semana, plan, objetivo y palabra del día.
+Aprender: el recorrido por el río, los exámenes, la prueba de nivel, 20 lecturas y 20 conversaciones en escena.
+En cada conversación puedes escucharla, hacer uno de los papeles o decirlo de memoria.
+Practicar: siete juegos (entre ellos palabra oculta, crucigrama y pesca), manos libres, lo básico, pronunciación y comparador.
+Palabras: diccionario, favoritas, difíciles, listas propias y notas.
+Gramática: temas, verbos y variedades.
+Perfil: progreso, medallas, diplomas y el armario del gato, que se paga con los cantos que ganas estudiando.
+Ajustes: claro u oscuro, letra, sonido, ejercicios, recordatorio y copia de seguridad.
+El sol o la luna de arriba cambia entre claro y oscuro desde cualquier pantalla.
+El buscador se abre con la lupa o con Ctrl + K.
+
+LICENCIAS
+Las voces de catalán y valenciano (Matxa, proyecto AINA) son de uso no comercial.
+Si un día la web gana dinero, hay que pedir permiso o cambiar esas voces.

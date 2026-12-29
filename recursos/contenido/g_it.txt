@@ -1,0 +1,442 @@
+## 1|Los pronombres y «essere»
+T En italiano el pronombre sujeto suele omitirse, como en castellano, porque la terminación del verbo ya indica la persona. Se usa para insistir o contrastar.
+T «Essere» expresa identidad, origen, cualidades y también lugar: «Sono a casa» equivale a «Estoy en casa».
+R Para tratar de usted se usa «Lei» con el verbo en tercera persona del singular.
+R «È» (es) lleva tilde; «e» sin tilde es la conjunción «y».
+B persona;pronombre;essere
+B yo;io;sono
+B tú;tu;sei
+B él, ella, usted;lui, lei, Lei;è
+B nosotros;noi;siamo
+B vosotros;voi;siete
+B ellos, ellas;loro;sono
+E Io sono di Roma, lui è di Milano. = Yo soy de Roma, él es de Milán.
+E Lei è la signora Rossi? = ¿Es usted la señora Rossi?
+E Siamo a casa. = Estamos en casa.
+C El castellano reparte «ser» y «estar»; el italiano usa «essere» en casi todos esos casos. «Stare» se reserva para la salud («Come stai?») y para el gerundio.
+X «Sono» sirve para «yo soy» y para «ellos son». El contexto lo aclara.
+Q Noi [siamo/siete/sono] amici.|Nosotros somos amigos.|Con «noi» la forma es «siamo».
+Q Tu [sei/è/siete] di Valencia?|¿Tú eres de Valencia?|«Sei» es la segunda persona del singular.
+Q Maria [è/e/sei] italiana.|Maria es italiana.|El verbo «è» lleva tilde; «e» significa «y».
+Q Voi [siete/siamo/sono] a casa?|¿Estáis en casa?|«Voi» pide «siete».
+M Loro è amici.|Loro sono amici.|«Loro» es plural, así que el verbo es «sono».
+M Io sei Marco.|Io sono Marco.|«Sei» corresponde a «tu»; con «io» se dice «sono».
+## 2|Los artículos y «avere»
+T El artículo determinado depende del género, del número y del sonido inicial de la palabra siguiente.
+T «Avere» expresa posesión, edad y sensaciones: «ho fame», «ho dieci anni».
+R «Lo» y «gli» se usan ante s + consonante, z, gn, ps, x e y: lo zio, gli studenti.
+R «L'» se usa ante vocal en singular. En plural masculino ante vocal, «gli».
+B ;singular;plural
+B masculino general;il fratello;i fratelli
+B masculino ante s + cons., z;lo zio;gli zii
+B masculino ante vocal;l'amico;gli amici
+B femenino;la sorella;le sorelle
+B femenino ante vocal;l'amica;le amiche
+B indeterminado;un, uno;una, un'
+E Lo zio ha due figli. = El tío tiene dos hijos.
+E Gli amici hanno fame. = Los amigos tienen hambre.
+E Ho un'amica italiana. = Tengo una amiga italiana.
+C El castellano tiene «el» y «los» para todo masculino; el italiano elige entre il, lo, l' y entre i, gli. Presente de «avere»: ho, hai, ha, abbiamo, avete, hanno.
+X Con los nombres de familia en singular se omite el artículo ante el posesivo: «mia madre», pero «i miei genitori».
+X «Un'» con apóstrofo solo es femenino: «un'amica», pero «un amico».
+Q [Lo/Il/L'] zio Pietro è medico.|El tío Pietro es médico.|«Zio» empieza por z: «lo zio».
+Q [Gli/I/Le] amici di Marco.|Los amigos de Marco.|Masculino plural ante vocal: «gli».
+Q Ho [un'/un/uno] amica.|Tengo una amiga.|Ante femenino con vocal inicial, «una» se apostrofa.
+Q Noi [abbiamo/avete/hanno] due sorelle.|Tenemos dos hermanas.|«Noi» pide «abbiamo».
+M La mia madre è alta.|Mia madre è alta.|Con un familiar en singular, el posesivo va sin artículo.
+M Il studente ha fame.|Lo studente ha fame.|Ante s + consonante se usa «lo».
+## 3|Género, número y «c'è / ci sono»
+T Los nombres en -o suelen ser masculinos y hacen el plural en -i. Los nombres en -a suelen ser femeninos y lo hacen en -e. Los acabados en -e pueden ser de los dos géneros y hacen el plural en -i.
+T «C'è» significa «hay» ante singular y «ci sono» ante plural.
+R El adjetivo concuerda en género y número: casa bella, case belle.
+R Los femeninos en -ca y -ga mantienen el sonido con h: amica, amiche.
+B singular;plural;ejemplo
+B -o;-i;tavolo, tavoli
+B -a;-e;sedia, sedie
+B -e;-i;chiave, chiavi
+B -ca, -ga;-che, -ghe;amica, amiche
+B vocal con tilde;no cambia;città, città
+E Ci sono quattro sedie. = Hay cuatro sillas.
+E C'è una finestra. = Hay una ventana.
+E Le camere sono pulite. = Las habitaciones están limpias.
+C El castellano, el catalán y el aranés forman el plural con -s o con vocal y -s; el italiano cambia la vocal final.
+X Irregulares frecuentes: uomo, uomini; uovo, uova (femenino); braccio, braccia; dito, dita; mano, mani (femenino).
+Q In cucina [ci sono/c'è/è] due finestre.|En la cocina hay dos ventanas.|El plural «due finestre» pide «ci sono».
+Q Le [chiavi/chiave/chiava] sono qui.|Las llaves están aquí.|Los nombres en -e hacen el plural en -i.
+Q Due [uova/uovi/uovo], per favore.|Dos huevos, por favor.|«Uovo» tiene un plural irregular femenino: «uova».
+Q La casa è [bella/bello/belle].|La casa es bonita.|El adjetivo concuerda con «casa», femenino singular.
+M Le amice sono qui.|Le amiche sono qui.|La h mantiene el sonido /k/ en el plural de -ca.
+M C'è tre camere.|Ci sono tre camere.|Con un sujeto plural se usa «ci sono».
+## 4|El presente regular
+T Los verbos se agrupan en -are, -ere, -ire. Muchos en -ire intercalan -isc- en cuatro personas: capire, capisco.
+T En la mesa se usa mucho el partitivo, formado por «di» y artículo: del pane, della frutta, dei biscotti.
+R Los verbos en -care y -gare añaden h ante e, i: cerco, cerchi.
+R El acento de «loro» no recae en la terminación: pàrlano, vèndono.
+B persona;parlare;vendere;dormire;capire
+B io;parlo;vendo;dormo;capisco
+B tu;parli;vendi;dormi;capisci
+B lui, lei;parla;vende;dorme;capisce
+B noi;parliamo;vendiamo;dormiamo;capiamo
+B voi;parlate;vendete;dormite;capite
+B loro;parlano;vendono;dormono;capiscono
+E Mangiamo pane e formaggio. = Comemos pan y queso.
+E Vorrei del pane. = Querría pan.
+E Capisci l'italiano? = ¿Entiendes el italiano?
+C El partitivo italiano no tiene equivalente en castellano: «Compro della frutta» se traduce «Compro fruta».
+X «Bere» se conjuga como si fuera «bevere»: bevo, bevi, beve, beviamo, bevete, bevono.
+Q Noi [mangiamo/mangiate/mangiano] la frutta.|Comemos fruta.|La terminación de «noi» es siempre -iamo.
+Q Loro [parlano/parlono/parlate] italiano.|Hablan italiano.|En los verbos en -are, «loro» termina en -ano.
+Q Io non [capisco/capo/capisce] la domanda.|No entiendo la pregunta.|«Capire» intercala -isc- con «io».
+Q Vorrei [dello/del/della] zucchero.|Querría azúcar.|«Di» y «lo» ante z dan «dello».
+M Tu cerci una farmacia.|Tu cerchi una farmacia.|Hace falta la h para mantener el sonido /k/ ante i.
+M I bambini beve latte.|I bambini bevono latte.|El sujeto es plural: «bevono».
+## 5|Preposiciones simples y articuladas
+T Las preposiciones a, da, di, in, su se unen al artículo determinado y forman una sola palabra.
+T «Da» indica origen y también «a casa de»: «Vado dal medico». «In» se usa con países y medios de transporte; «a», con ciudades.
+R A una ciudad se va con «a»; a un país o región, con «in»: a Roma, in Italia.
+R «Con», «per», «tra» y «fra» no se contraen en la lengua escrita actual.
+B ;il;lo;l';la;i;gli;le
+B a;al;allo;all';alla;ai;agli;alle
+B da;dal;dallo;dall';dalla;dai;dagli;dalle
+B di;del;dello;dell';della;dei;degli;delle
+B in;nel;nello;nell';nella;nei;negli;nelle
+B su;sul;sullo;sull';sulla;sui;sugli;sulle
+E Vado al mercato. = Voy al mercado.
+E Il libro è sul tavolo. = El libro está en la mesa.
+E Vado dal medico. = Voy al médico.
+C El castellano solo contrae «al» y «del». El aranés contrae muchas más: ath, ara, deth, dera, en, ena.
+X Algunas expresiones de lugar van sin artículo: a casa, a scuola, in piazza, in cucina, in ufficio.
+Q Il negozio apre [alle/alla/ai] nove.|La tienda abre a las nueve.|«A» y «le (nove)» dan «alle».
+Q Vado [in/a/al] Italia.|Voy a Italia.|Con países se usa «in».
+Q La chiave è [nella/in la/nel] macchina.|La llave está en el coche.|«In» y «la» se contraen en «nella».
+Q Domani vado [dal/al/del] dentista.|Mañana voy al dentista.|Para ir a ver a una persona se usa «da».
+M Vado in Roma.|Vado a Roma.|Con ciudades se usa «a».
+M Il gatto è su il letto.|Il gatto è sul letto.|«Su» e «il» se contraen en «sul».
+## 6|El passato prossimo
+T Es el pasado más usado al hablar. Se forma con el presente de «avere» o «essere» y el participio.
+T Llevan «essere» los verbos de movimiento con destino, de cambio de estado y todos los reflexivos.
+R Con «essere» el participio concuerda con el sujeto: Maria è arrivata.
+R Con «avere» el participio no cambia, salvo si antes va lo, la, li, le: li ho visti.
+B infinitivo;participio;auxiliar
+B parlare;parlato;avere
+B vendere;venduto;avere
+B dormire;dormito;avere
+B andare;andato;essere
+B venire;venuto;essere
+B alzarsi;alzato;essere
+E Ieri ho parlato con lei. = Ayer hablé con ella.
+E La primavera è arrivata. = La primavera ha llegado.
+E Ha piovuto tutta la notte. = Ha llovido toda la noche.
+C El castellano distingue «he hablado» y «hablé»; en la lengua hablada del centro y norte de Italia, «ho parlato» cubre los dos.
+X Participios irregulares: fatto, detto, scritto, letto, aperto, chiuso, preso, messo, visto, stato.
+Q Maria [è/ha/sono] uscita.|Maria ha salido.|«Uscire» lleva «essere».
+Q Noi abbiamo [mangiato/mangiati/mangiare] tardi.|Hemos comido tarde.|Con «avere» el participio no concuerda con el sujeto.
+Q Chi ha [aperto/aprito/apruto] la porta?|¿Quién ha abierto la puerta?|«Aprire» tiene el participio irregular «aperto».
+Q I miei amici sono [partiti/partito/partite].|Mis amigos se han ido.|Con «essere» el participio concuerda: masculino plural.
+M Ho andato al mercato.|Sono andato al mercato.|«Andare» se conjuga con «essere».
+M Maria è arrivato ieri.|Maria è arrivata ieri.|El participio debe ir en femenino, como el sujeto.
+## 7|Los verbos reflexivos
+T El pronombre va delante del verbo conjugado: mi, ti, si, ci, vi, si. Con infinitivo se une al final: alzarsi, alzarmi.
+T «Mi fa male» funciona como «me duele»: el verbo concuerda con la parte del cuerpo.
+R En los tiempos compuestos todos los reflexivos llevan «essere».
+R Las partes del cuerpo van con artículo, no con posesivo: Mi lavo le mani.
+B persona;presente;pasado
+B io;mi alzo;mi sono alzato
+B tu;ti alzi;ti sei alzato
+B lui, lei;si alza;si è alzato, si è alzata
+B noi;ci alziamo;ci siamo alzati
+B voi;vi alzate;vi siete alzati
+B loro;si alzano;si sono alzati
+E Mi alzo alle sette. = Me levanto a las siete.
+E Ci siamo lavati le mani. = Nos hemos lavado las manos.
+E Mi fanno male le gambe. = Me duelen las piernas.
+C Castellano: «me he levantado», con haber. Italiano: «mi sono alzato», con essere.
+X Con «dovere», «potere» y «volere» el pronombre puede ir delante o unido al infinitivo: mi devo alzare, devo alzarmi.
+Q A che ora [ti alzi/si alzi/ti alza]?|¿A qué hora te levantas?|«Tu» lleva el pronombre «ti» y el verbo en -i.
+Q Anna si [è/ha/sono] alzata tardi.|Anna se ha levantado tarde.|Los reflexivos forman el pasado con «essere».
+Q Mi [fanno/fa/fate] male i piedi.|Me duelen los pies.|El sujeto es «i piedi», plural.
+Q Devo [alzarmi/alzarsi/alzarti] presto.|Tengo que levantarme pronto.|El pronombre debe coincidir con la persona: yo, «mi».
+M Mi ho lavato le mani.|Mi sono lavato le mani.|Con reflexivos el auxiliar es «essere».
+M Mi lavo le mie mani.|Mi lavo le mani.|Con partes del cuerpo basta el artículo.
+## 8|El imperfetto
+T Describe situaciones, costumbres y acciones en curso en el pasado. Es muy regular.
+T Se combina con el passato prossimo: el imperfetto da el fondo y el passato prossimo cuenta el hecho.
+R Se cambia -re por -vo, -vi, -va, -vamo, -vate, -vano.
+B persona;parlare;avere;dormire;essere
+B io;parlavo;avevo;dormivo;ero
+B tu;parlavi;avevi;dormivi;eri
+B lui, lei;parlava;aveva;dormiva;era
+B noi;parlavamo;avevamo;dormivamo;eravamo
+B voi;parlavate;avevate;dormivate;eravate
+B loro;parlavano;avevano;dormivano;erano
+E Da piccolo avevo un cane. = De pequeño tenía un perro.
+E Mentre dormivo, è arrivato Marco. = Mientras dormía, llegó Marco.
+E C'erano molti pesci. = Había muchos peces.
+C Los usos coinciden casi siempre con el imperfecto castellano.
+X Verbos con raíz ampliada: facevo (fare), dicevo (dire), bevevo (bere).
+Q Da bambini [giocavamo/abbiamo giocato/giochiamo] ogni giorno.|De niños jugábamos todos los días.|Una costumbre pasada pide imperfetto.
+Q Mio nonno [aveva/avevi/avevano] un cavallo.|Mi abuelo tenía un caballo.|Tercera persona del singular: -va.
+Q Che cosa [facevi/favi/facevate] ieri alle otto, Anna?|¿Qué hacías ayer a las ocho, Anna?|«Fare» usa la raíz «fac-»: facevi.
+Q Noi [eravamo/eramo/erano] stanchi.|Estábamos cansados.|«Essere» es irregular: eravamo.
+M Loro parlavavano piano.|Loro parlavano piano.|La terminación es -vano: parla-vano.
+M Ieri sera ha fatto freddo e sono stanco, così ho dormito.|Ieri sera faceva freddo ed ero stanco, così ho dormito.|Una descripción de fondo va en imperfetto.
+## 9|El futuro
+T Expresa hechos futuros y también suposiciones: «Saranno le otto» significa «Serán las ocho».
+T Para planes cercanos el italiano prefiere a menudo el presente: Domani parto.
+R Los verbos en -are cambian la a por e: parlare, parlerò.
+R La primera y la tercera del singular llevan tilde: parlerò, parlerà.
+B persona;parlare;vendere;partire;essere
+B io;parlerò;venderò;partirò;sarò
+B tu;parlerai;venderai;partirai;sarai
+B lui, lei;parlerà;venderà;partirà;sarà
+B noi;parleremo;venderemo;partiremo;saremo
+B voi;parlerete;venderete;partirete;sarete
+B loro;parleranno;venderanno;partiranno;saranno
+E Domani compreremo i biglietti. = Mañana compraremos los billetes.
+E L'autobus partirà alle otto. = El autobús saldrá a las ocho.
+E Andrò in Italia. = Iré a Italia.
+C «Ir a + infinitivo» no se traduce literalmente: «Voy a comprar pan» es «Compro il pane» o «Comprerò il pane».
+X Raíces contraídas: avrò, andrò, dovrò, potrò, saprò, vedrò, verrò, vorrò, berrò, farò, darò.
+Q Noi [arriveremo/arrivaremo/arriveranno] di notte.|Llegaremos de noche.|En -are la a pasa a e: arriveremo.
+Q Domani io [andrò/anderò/andrà] al mare.|Mañana iré al mar.|«Andare» contrae la raíz: andrò.
+Q Voi [sarete/sarrete/saranno] in vacanza.|Estaréis de vacaciones.|«Essere» forma el futuro con sar-.
+Q Quando [verrai/venirai/vieni] a trovarmi, faremo festa.|Cuando vengas a verme, haremos fiesta.|Tras «quando» con valor futuro el italiano usa futuro.
+M Domani parlarò con lui.|Domani parlerò con lui.|La a de -are cambia a e en el futuro.
+M Vado a comprare una casa l'anno prossimo.|Comprerò una casa l'anno prossimo.|«Andare a» indica movimiento, no futuro.
+## 10|El condicional
+T Sirve para pedir con cortesía, dar consejos y hablar de hipótesis.
+T La hipótesis posible o irreal en el presente se forma con «se» + imperfecto de subjuntivo y condicional.
+R Usa la misma raíz que el futuro.
+R Tras «se» nunca va el condicional.
+B persona;parlare;vendere;essere;volere
+B io;parlerei;venderei;sarei;vorrei
+B tu;parleresti;venderesti;saresti;vorresti
+B lui, lei;parlerebbe;venderebbe;sarebbe;vorrebbe
+B noi;parleremmo;venderemmo;saremmo;vorremmo
+B voi;parlereste;vendereste;sareste;vorreste
+B loro;parlerebbero;venderebbero;sarebbero;vorrebbero
+E Vorrei un caffè. = Querría un café.
+E Dovresti riposare. = Deberías descansar.
+E Se avessi la macchina, ci andrei. = Si tuviera coche, iría.
+C Para el futuro visto desde el pasado, el castellano usa condicional simple («dijo que vendría») y el italiano el compuesto: «ha detto che sarebbe venuto».
+X Cuidado: «parleremo» es futuro y «parleremmo», con doble m, es condicional.
+Q Io [prenderei/prenderebbe/prendessi] il treno.|Yo cogería el tren.|Primera persona del condicional: -ei.
+Q Se avessi tempo, [verrei/venirei/verrò] con te.|Si tuviera tiempo, iría contigo.|«Venire» usa la raíz verr-.
+Q Noi [vorremmo/vorremo/volessimo] un tavolo.|Querríamos una mesa.|El condicional de «noi» lleva doble m.
+Q Loro ti [aiuterebbero/aiuterebbe/aiutarebbero] volentieri.|Te ayudarían con gusto.|Tercera persona del plural: -ebbero, con e en la raíz.
+M Se avrei tempo, verrei.|Se avessi tempo, verrei.|Tras «se» hipotético va el subjuntivo.
+M Ha detto che verrebbe ieri.|Ha detto che sarebbe venuto ieri.|El futuro del pasado pide condicional compuesto.
+## 11|Pronombres directos, indirectos y partículas
+T Los directos responden a «qué» o «a quién»: mi, ti, lo, la, ci, vi, li, le. Los indirectos responden a «a quién» se da algo: mi, ti, gli, le, ci, vi, gli.
+T «Ci» sustituye un lugar o un complemento con «a». «Ne» sustituye una cantidad o un complemento con «di».
+R Van delante del verbo conjugado y detrás del infinitivo, el gerundio y el imperativo de «tu».
+R Al combinarse, mi, ti, ci, vi pasan a me, te, ce, ve: me lo dai.
+B indirecto;+ lo;+ la;+ ne
+B mi;me lo;me la;me ne
+B ti;te lo;te la;te ne
+B gli, le;glielo;gliela;gliene
+B ci;ce lo;ce la;ce ne
+B vi;ve lo;ve la;ve ne
+E Ci sono salito l'anno scorso. = Subí allí el año pasado.
+E Quante mele vuoi? Ne voglio tre. = ¿Cuántas manzanas quieres? Quiero tres.
+E Glielo dico domani. = Se lo digo mañana.
+C «Ci» y «ne» equivalen al catalán «hi» y «en», al aranés «i» y «ne», y al aragonés «i/bi» y «en/ne». El castellano no los tiene.
+X «Gli» sirve para «a él» y, en el uso actual, también para «a ellos». «A ella» es «le».
+Q Vedi Maria? Sì, [la/le/lo] vedo.|¿Ves a María? Sí, la veo.|Es complemento directo femenino: «la».
+Q Telefono a Maria e [le/la/gli] parlo.|Llamo a María y le hablo.|Es indirecto femenino: «le».
+Q Vai a Roma? Sì, [ci/ne/lo] vado domani.|¿Vas a Roma? Sí, voy mañana.|«Ci» sustituye el lugar.
+Q Quanti libri hai? [Ne/Ci/Li] ho dieci.|¿Cuántos libros tienes? Tengo diez.|Con una cantidad se usa «ne».
+M Mi lo dai?|Me lo dai?|Ante lo, la, li, le, ne, «mi» pasa a «me».
+M Voglio lo vedere.|Voglio vederlo.|El pronombre se une al final del infinitivo.
+## 12|El imperativo
+T Da órdenes, instrucciones y consejos. Con «tu» y «voi» tiene formas propias; con «Lei» se usa el subjuntivo.
+T Los pronombres se unen detrás con tu, noi, voi: Lavati! Con Lei van delante: Si accomodi.
+R El negativo de «tu» es «non» + infinitivo: Non parlare!
+B persona;parlare;prendere;dormire
+B tu;parla;prendi;dormi
+B tu, negativo;non parlare;non prendere;non dormire
+B Lei;parli;prenda;dorma
+B noi;parliamo;prendiamo;dormiamo
+B voi;parlate;prendete;dormite
+E Lavati la ferita. = Lávate la herida.
+E Prenda questa medicina. = Tome esta medicina.
+E Non mangiare troppo. = No comas demasiado.
+C El castellano niega con subjuntivo («no comas»); el italiano, con infinitivo cuando habla de tú.
+X Formas cortas: va', fa', da', sta', di'. Al unirles un pronombre se dobla la consonante: dammi, fammi, dimmi.
+Q Marco, [prendi/prenda/prende] l'ombrello!|¡Marco, coge el paraguas!|Con «tu», los verbos en -ere terminan en -i.
+Q Signora, [aspetti/aspetta/aspettate] un momento.|Señora, espere un momento.|El trato de usted usa el subjuntivo: aspetti.
+Q Non [toccare/tocca/tocchi] il gatto, Anna!|¡No toques el gato, Anna!|El negativo de «tu» se hace con infinitivo.
+Q [Dimmi/Dimi/Mi di'] la verità.|Dime la verdad.|«Di'» dobla la consonante del pronombre: dimmi.
+M Non parla così forte, Luca!|Non parlare così forte, Luca!|«Tu» en negativo pide el infinitivo.
+M Signore, prendi questa medicina.|Signore, prenda questa medicina.|Con «signore» el trato es de usted: «prenda».
+## 13|El subjuntivo presente
+T Aparece en frases subordinadas tras verbos de deseo, opinión, duda o emoción, y tras expresiones impersonales.
+T Las tres personas del singular son iguales, por eso a menudo se expresa el sujeto.
+R Opinión también en afirmativo: «Penso che sia vero». Aquí el castellano usa indicativo.
+R Si el sujeto es el mismo, se usa «di» + infinitivo: Spero di venire.
+B persona;parlare;vendere;dormire;essere;avere
+B io, tu, lui, lei;parli;venda;dorma;sia;abbia
+B noi;parliamo;vendiamo;dormiamo;siamo;abbiamo
+B voi;parliate;vendiate;dormiate;siate;abbiate
+B loro;parlino;vendano;dormano;siano;abbiano
+E Spero che tu trovi lavoro. = Espero que encuentres trabajo.
+E Penso che sia tardi. = Pienso que es tarde.
+E Benché lavori molto, guadagna poco. = Aunque trabaja mucho, gana poco.
+C «Creo que es» es indicativo en castellano, pero «Credo che sia» lleva subjuntivo en el registro cuidado italiano.
+X Irregulares: vada, faccia, dica, venga, possa, voglia, debba, sappia, stia, dia.
+Q Credo che Marco [sia/è/sarebbe] malato.|Creo que Marco está enfermo.|Tras «credo che» se usa subjuntivo.
+Q È possibile che [arrivino/arrivano/arrivono] tardi.|Es posible que lleguen tarde.|«È possibile che» pide subjuntivo; en -are, -ino.
+Q Voglio che voi [veniate/venite/vengano] con me.|Quiero que vengáis conmigo.|«Voi» en subjuntivo termina en -iate.
+Q Benché [faccia/fa/farebbe] freddo, esco.|Aunque hace frío, salgo.|«Benché» exige siempre subjuntivo.
+M Penso che lui ha ragione.|Penso che lui abbia ragione.|Con verbos de opinión se usa «abbia».
+M Spero che io vengo domani.|Spero di venire domani.|Con el mismo sujeto se usa «di» + infinitivo.
+## 14|El subjuntivo pasado y la correlación de tiempos
+T El subjuntivo pasado indica una acción anterior a la del verbo principal: abbia o sia + participio.
+T Si el verbo principal está en presente o futuro, la subordinada va en presente (simultánea) o pasado (anterior).
+R El auxiliar se elige igual que en el passato prossimo.
+B principal;simultánea;anterior
+B Credo;che parta;che sia partito
+B Credevo;che partisse;che fosse partito
+B Penso;che mangi;che abbia mangiato
+B Pensavo;che mangiasse;che avesse mangiato
+E Non credo che tu abbia letto questo libro. = No creo que hayas leído este libro.
+E Penso che siano già partiti. = Pienso que ya se han ido.
+E Credevo che fosse partita. = Creía que se había ido.
+C El esquema es muy parecido al castellano: «no creo que hayas leído», «no creía que hubieras leído».
+X Con «dopo che» y «quando» el verbo va en indicativo: «Dopo che è partito».
+Q Non credo che Anna [sia/abbia/è] partita.|No creo que Anna se haya ido.|«Partire» lleva «essere», aquí en subjuntivo.
+Q Penso che loro [abbiano/hanno/siano] mangiato.|Pienso que han comido.|«Mangiare» lleva «avere», aquí en subjuntivo.
+Q È strano che non [abbia/ha/sia] scritto.|Es raro que no haya escrito.|Una valoración pide subjuntivo.
+Q Credevo che tu [fossi/sia/sei] già arrivato.|Creía que ya habías llegado.|Con el principal en pasado se usa «fossi arrivato».
+M Credo che lui ha vinto.|Credo che lui abbia vinto.|Tras «credo che» va el subjuntivo.
+M Sono felice che tu abbia venuto.|Sono felice che tu sia venuto.|«Venire» se conjuga con «essere».
+## 15|Adverbios y comparación
+T Muchos adverbios de modo se forman con el femenino del adjetivo y -mente: lenta, lentamente.
+T La comparación usa più o meno, con «di» ante nombres y pronombres, y «che» entre adjetivos, verbos o preposiciones.
+R Los adjetivos en -le y -re pierden la e: facile, facilmente; regolare, regolarmente.
+R El superlativo absoluto es -issimo: bello, bellissimo.
+B tipo;forma;ejemplo
+B superioridad;più... di;più alto di te
+B inferioridad;meno... di;meno caro di questo
+B igualdad;(così)... come;alto come me
+B superlativo relativo;il più... di;il più alto della classe
+B superlativo absoluto;-issimo;altissimo
+E Parla lentamente. = Habla despacio.
+E Sei più sincero di lui. = Eres más sincero que él.
+E È più facile dire che fare. = Es más fácil decirlo que hacerlo.
+C El castellano usa siempre «que»: «más alto que tú». El italiano distingue «di» y «che».
+X Formas propias: buono, migliore; cattivo, peggiore; bene, meglio; male, peggio.
+Q Maria è più alta [di/che/come] Anna.|María es más alta que Anna.|Entre dos personas o cosas se usa «di».
+Q È più bello [che/di/come] utile.|Es más bonito que útil.|Entre dos adjetivos se usa «che».
+Q Oggi sto [meglio/migliore/più bene].|Hoy estoy mejor.|Con verbos se usa el adverbio «meglio».
+Q Ha risposto [gentilmente/gentilemente/gentile].|Ha respondido amablemente.|Los adjetivos en -le pierden la e ante -mente.
+M Roma è più grande che Firenze.|Roma è più grande di Firenze.|Entre dos nombres se usa «di».
+M Marco canta buono.|Marco canta bene.|Un verbo se modifica con el adverbio «bene».
+## 16|El subjuntivo imperfecto y las hipótesis
+T Se usa tras un verbo principal en pasado o condicional y en las hipótesis con «se».
+T Hay tres tipos de hipótesis: real, posible o irreal en el presente, e irreal en el pasado.
+R Se cambia -re por -ssi, -ssi, -sse, -ssimo, -ste, -ssero.
+B tipo;se...;resultado
+B real;Se piove;resto a casa
+B posible;Se piovesse;resterei a casa
+B irreal pasado;Se avesse piovuto;sarei restato a casa
+B essere;fossi, fossi, fosse;fossimo, foste, fossero
+B avere;avessi, avessi, avesse;avessimo, aveste, avessero
+E Se potessi, verrei. = Si pudiera, vendría.
+E Vorrei che tu fossi qui. = Querría que estuvieras aquí.
+E Pensavo che fosse tardi. = Pensaba que era tarde.
+C En castellano, «si hubiera sabido, habría ido»; en italiano, «se avessi saputo, sarei andato». El patrón es el mismo.
+X Irregulares: facessi (fare), dicessi (dire), bevessi (bere), dessi (dare), stessi (stare).
+Q Se [avessi/avrei/avevo] un computer, lavorerei a casa.|Si tuviera un ordenador, trabajaría en casa.|Tras «se» hipotético va el subjuntivo imperfecto.
+Q Vorrei che voi [veniste/venissi/verreste] presto.|Querría que vinierais pronto.|«Voi» termina en -ste.
+Q Se avesse piovuto, [saremmo/avremmo/fossimo] restati a casa.|Si hubiera llovido, nos habríamos quedado en casa.|«Restare» lleva «essere», en condicional.
+Q Pensavo che loro [fossero/erano/fossimo] amici.|Pensaba que eran amigos.|«Pensavo che» pide subjuntivo imperfecto.
+M Se potrei, verrei.|Se potessi, verrei.|El condicional no va detrás de «se».
+M Vorrei che vieni.|Vorrei che venissi.|Un deseo en condicional pide subjuntivo imperfecto.
+## 17|La voz pasiva y el «si» impersonal
+T La pasiva se forma con «essere» y participio concordado. El agente lleva «da».
+T «Venire» puede sustituir a «essere» en tiempos simples para subrayar la acción: Viene aperto alle nove.
+R «Si» con verbo en tercera persona expresa una acción general: Qui si parla aranese.
+R Con «si», el verbo concuerda con el objeto: Si vendono case.
+B tiempo;activa;pasiva
+B presente;organizza;è organizzato
+B passato prossimo;ha organizzato;è stato organizzato
+B futuro;organizzerà;sarà organizzato
+B con «andare»;si deve fare;va fatto
+E Il ballo è stato organizzato dai giovani. = El baile fue organizado por los jóvenes.
+E È una canzone che si canta da secoli. = Es una canción que se canta desde hace siglos.
+E Il lavoro va finito oggi. = Hay que acabar el trabajo hoy.
+C El castellano usa «se» con el mismo valor: «Se venden casas», «Si vendono case».
+X Con reflexivos, el impersonal es «ci si»: Ci si alza presto.
+Q La legge è [stata/stato/state] approvata.|La ley ha sido aprobada.|El participio concuerda con «la legge».
+Q Il ponte fu costruito [dai/di/per i] romani.|El puente fue construido por los romanos.|El agente se introduce con «da».
+Q In questa casa si [mangia/mangiano/mangi] bene.|En esta casa se come bien.|Sin objeto, el verbo va en singular.
+Q D'estate [ci si/si si/si] alza presto.|En verano uno se levanta pronto.|Con un reflexivo impersonal se usa «ci si».
+M Si vende case.|Si vendono case.|El verbo concuerda con «case», plural.
+M Il libro è scritto per Dante.|Il libro è scritto da Dante.|El agente de la pasiva lleva «da».
+## 18|Conectores y subordinación
+T Los conectores ordenan el discurso y marcan la relación entre ideas: causa, consecuencia, oposición, condición o finalidad.
+T Algunos exigen subjuntivo: affinché, purché, a meno che, prima che, senza che, sebbene.
+R «Prima che» lleva subjuntivo; «dopo che», indicativo.
+R Con el mismo sujeto se usan formas con infinitivo: prima di, per, senza.
+B relación;con indicativo;con subjuntivo
+B causa;perché, poiché, siccome;
+B concesión;anche se;benché, sebbene
+B finalidad;;affinché, perché
+B condición;se;purché, a meno che non
+B consecuencia;quindi, perciò, pertanto;
+E Pertanto, bisogna arrivare a un accordo. = Por lo tanto, hay que llegar a un acuerdo.
+E Verrò purché tu mi aiuti. = Vendré con tal de que me ayudes.
+E Esco prima che piova. = Salgo antes de que llueva.
+C «Perché» significa «porque» con indicativo y «para que» con subjuntivo.
+X «Siccome» va siempre al principio: Siccome pioveva, sono restato a casa.
+Q Anche se [piove/piova/pioverebbe], usciamo.|Aunque llueve, salimos.|«Anche se» pide indicativo ante un hecho real.
+Q Parlo piano affinché tutti [capiscano/capiscono/capire].|Hablo despacio para que todos entiendan.|«Affinché» exige subjuntivo.
+Q [Siccome/Quindi/Benché] era tardi, siamo tornati.|Como era tarde, volvimos.|«Siccome» introduce la causa al principio.
+Q Telefonami prima di [partire/parti/parta].|Llámame antes de irte.|Con el mismo sujeto, «prima di» + infinitivo.
+M Sebbene è stanco, lavora.|Sebbene sia stanco, lavora.|«Sebbene» exige subjuntivo.
+M Esco prima che piove.|Esco prima che piova.|«Prima che» exige subjuntivo.
+## 19|El passato remoto y los relativos
+T El passato remoto narra hechos acabados y lejanos. Es el tiempo de la historia y la literatura, y sigue vivo al hablar en Toscana y el sur.
+T «Che» sirve de sujeto y objeto. Tras preposición se usa «cui»: la casa in cui vivo. «Il cui» equivale a «cuyo».
+R En los irregulares cambian io, lui y loro: presi, prese, presero, pero prendesti, prendemmo.
+B persona;parlare;vendere;finire;essere;avere
+B io;parlai;vendei;finii;fui;ebbi
+B tu;parlasti;vendesti;finisti;fosti;avesti
+B lui, lei;parlò;vendé;finì;fu;ebbe
+B noi;parlammo;vendemmo;finimmo;fummo;avemmo
+B voi;parlaste;vendeste;finiste;foste;aveste
+B loro;parlarono;venderono;finirono;furono;ebbero
+E La pace fu firmata in primavera. = La paz se firmó en primavera.
+E Lo scrittore, la cui opera è vasta, morì giovane. = El escritor, cuya obra es extensa, murió joven.
+E Il paese in cui nacque è piccolo. = El pueblo en el que nació es pequeño.
+C Equivale al «hablé» castellano en relatos históricos, pero en la conversación diaria muchos italianos dicen «ho parlato».
+X Irregulares: fece (fare), disse (dire), scrisse (scrivere), venne (venire), nacque (nascere), vide (vedere).
+Q Dante [nacque/nascé/nacqui] a Firenze.|Dante nació en Florencia.|«Nascere» es irregular: nacque.
+Q I romani [costruirono/costruì/costruirò] il ponte.|Los romanos construyeron el puente.|Tercera persona del plural: -irono.
+Q La città in [cui/che/chi] vivo è antica.|La ciudad en la que vivo es antigua.|Tras preposición se usa «cui».
+Q È un autore i [cui/che/quali] libri amo.|Es un autor cuyos libros amo.|«I cui» equivale a «cuyos».
+M La persona con che parlo è mia zia.|La persona con cui parlo è mia zia.|Tras «con» no va «che», sino «cui».
+M Loro prenderono il castello.|Loro presero il castello.|«Prendere» es irregular: presero.
+## 20|Modismos y registros
+T El registro cambia según la situación. En el formal se usa Lei, el subjuntivo completo y conectores cuidados; en el coloquial, frases cortas y expresiones hechas.
+T Los modismos no se traducen palabra por palabra: hay que aprenderlos enteros.
+R Fórmulas de carta formal: Gentile signora, Cordiali saluti. Entre amigos: Ciao, Un abbraccio.
+B modismo;sentido
+B in bocca al lupo;buena suerte
+B non vedere l'ora;tener muchas ganas
+B prendere in giro;tomar el pelo
+B avere le mani bucate;ser un manirroto
+B acqua in bocca;guarda el secreto
+B essere al verde;estar sin dinero
+E Non vedo l'ora di partire. = Tengo muchas ganas de irme.
+E In bocca al lupo per l'esame! = ¡Suerte en el examen!
+E Mi stai prendendo in giro? = ¿Me estás tomando el pelo?
+C Falsos amigos: «burro» es mantequilla, «salire» es subir, «guardare» es mirar, «gamba» es pierna.
+X A «In bocca al lupo» se responde «Crepi!» o «Crepi il lupo!». Hoy también se oye «Viva il lupo!».
+Q Domani ho l'esame. In [bocca/testa/mano] al lupo!|Mañana tengo el examen. ¡Suerte!|El modismo es «in bocca al lupo».
+Q Non vedo [l'ora/il tempo/il giorno] di vederti.|Tengo muchas ganas de verte.|La expresión fija es «non vedere l'ora».
+Q Non ho soldi: sono al [verde/rosso/bianco].|No tengo dinero: estoy sin blanca.|«Essere al verde» es estar sin dinero.
+Q Gentile signora, [Le/ti/vi] scrivo per il lavoro.|Estimada señora, le escribo por el trabajo.|En el registro formal se usa «Le».
+M Mi stai prendendo il pelo?|Mi stai prendendo in giro?|«Tomar el pelo» se dice «prendere in giro».
+M Mangio pane e mantequilla.|Mangio pane e burro.|«Mantequilla» es castellano; en italiano es «burro».

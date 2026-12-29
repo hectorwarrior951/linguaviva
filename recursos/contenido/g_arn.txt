@@ -1,0 +1,442 @@
+## 1|Los pronombres y «èster»
+T El pronombre sujeto suele omitirse. Las formas son jo, tu, eth, era, nosati, nosates, vosati, vosates, eri, eres.
+T «Èster» cubre los usos de «ser» y casi todos los de «estar»: «Sò en casa» significa «Estoy en casa».
+R En plural se distingue siempre el género: nosati, nosates; vosati, vosates; eri, eres.
+R Para tratar de usted se usa la segunda persona del plural: Ètz fòrça amable.
+B persona;pronombre;èster
+B yo;jo;sò
+B tú;tu;ès
+B él, ella;eth, era;ei
+B nosotros, nosotras;nosati, nosates;èm
+B vosotros, vosotras;vosati, vosates;ètz
+B ellos, ellas;eri, eres;son
+E Jo sò Pèir. = Yo soy Pedro.
+E Èm joeni. = Somos jóvenes.
+E D'a on ès? = ¿De dónde eres?
+C «Sò» se parece al catalán «sóc», pero «ei» es propio del aranés: catalán «és», italiano «è».
+X «Eth» y «era» son a la vez pronombres y artículos: «eth parle» (él habla), «eth pan» (el pan).
+Q Nosati [èm/ètz/son] amics.|Nosotros somos amigos.|Con «nosati» la forma es «èm».
+Q Tu [ès/ei/sò] de Vielha?|¿Tú eres de Vielha?|«Ès» es la segunda persona del singular.
+Q Era hemna [ei/ès/son] amabla.|La mujer es amable.|Tercera persona del singular: «ei».
+Q Marta e Joana son es vesies: [eres/eri/es] son de Les.|Marta y Joana son las vecinas: ellas son de Les.|El pronombre femenino plural es «eres».
+M Eth és italian.|Eth ei italian.|«És» es catalán; en aranés se escribe «ei».
+M Nosaltres èm amics.|Nosati èm amics.|«Nosaltres» es catalán; en aranés es «nosati» o «nosates».
+## 2|Los artículos y «auer»
+T El artículo masculino es «eth» ante consonante y «er» ante vocal. El femenino es «era». El plural es «es» para los dos géneros.
+T «Auer» funciona como auxiliar y también significa «tener»: «È dues fraies» es «Tengo dos hermanas».
+R El posesivo lleva artículo: eth mèn frair, era mia mair.
+R El artículo indeterminado es un, ua, y en plural uns, ues.
+B ;singular;plural
+B masculino ante consonante;eth pair;es pairs
+B masculino ante vocal;er oncle;es oncles
+B femenino;era mair;es mairs
+B indeterminado;un, ua;uns, ues
+E Er oncle a tres hilhs. = El tío tiene tres hijos.
+E È un frair. = Tengo un hermano.
+E Es hilhs de Maria son nauti. = Los hijos de María son altos.
+C Eth y era proceden del latín «ille», como «el» y «ella». Presente de «auer»: è, as, a, auem, auetz, an.
+X Ante h se admite «eth» o «er»: eth hum, er hum. «Era» no se apostrofa nunca: era aigua.
+Q [Er/Eth/Era] oncle ei en casa.|El tío está en casa.|Masculino ante vocal: «er».
+Q [Es/Eres/Eths] hilhes de Pèir.|Las hijas de Pedro.|El artículo plural es «es» en los dos géneros.
+Q Nosati [auem/auetz/an] dus gossets.|Tenemos dos perros.|«Nosati» pide «auem».
+Q [Era/Er/L'] escòla ei apròp.|La escuela está cerca.|El femenino «era» no cambia ante vocal.
+M El pair ei naut.|Eth pair ei naut.|«El» es castellano y catalán; el artículo aranés es «eth».
+M Mèn frair a dus ans.|Eth mèn frair a dus ans.|El posesivo tónico necesita artículo.
+## 3|Género, número y contracciones
+T El femenino se forma con -a y su plural con -es: gata, gates. Muchos masculinos añaden -s.
+T Las palabras acabadas en -s, -ç, -sh y -sc añaden -i: braç, braci; bòsc, bòsqui; peish, peishi.
+T Las preposiciones a, de, en, per se unen al artículo.
+R Muchos adjetivos masculinos hacen el plural en -i: bon, boni; gran, grani; naut, nauti.
+R La -n velar cae en femenino: vesin, vesia; plen, plea.
+B ;eth;er;era;es
+B a;ath;ar;ara;as
+B de;deth;der;dera;des
+B en;en;en;ena;enes
+B per;peth;per;pera;pes
+B entà;entath;entar;entara;entàs
+E Es claus son ena taula. = Las llaves están en la mesa.
+E Era pòrta dera casa. = La puerta de la casa.
+E I a tres crambes. = Hay tres habitaciones.
+C «I a» equivale a «hay», al catalán «hi ha» y al aragonés «i hai».
+X «En» y «eth» no se escriben juntos: se dice «en lhet», no «en eth lhet».
+Q Es claus son [ena/en/en era] taula.|Las llaves están en la mesa.|«En» y «era» dan «ena».
+Q Eth tet [dera/deth/de era] casa ei ròi.|El tejado de la casa es rojo.|«De» y «era» dan «dera».
+Q Dus [braci/braços/braç].|Dos brazos.|Las palabras en -ç hacen el plural en -i.
+Q Es mainatges son [boni/bons/bon].|Los niños son buenos.|El adjetivo masculino plural lleva -i.
+M Eth gat ei en eth lhet.|Eth gat ei en lhet.|Ante masculino, «en» absorbe el artículo.
+M Es taulas son grandas.|Es taules son granes.|El femenino plural es -es; -as es de otras variedades occitanas.
+## 4|El presente regular
+T Hay tres grupos: -ar (cantar), -ir (servir) y -er (méter). La -r final del infinitivo no se pronuncia.
+T La primera persona termina en -i: canti, meti, minji.
+R El aranés no usa artículo partitivo: Voi pan (quiero pan).
+R Muchos verbos en -ir intercalan -iss-: servisses, servissen.
+B persona;cantar;méter;servir
+B jo;canti;meti;servisqui
+B tu;cantes;metes;servisses
+B eth, era;cante;met;servís
+B nosati;cantam;metem;servim
+B vosati;cantatz;metetz;servitz
+B eri, eres;canten;meten;servissen
+E Mingi pan damb hormatge. = Como pan con queso.
+E Voi pan. = Quiero pan.
+E Qué beuetz? = ¿Qué bebéis?
+C La tercera persona en -e distingue al aranés del catalán y del castellano: «eth cante», «ell canta», «él canta».
+X «Minjar» cambia g y j según la vocal: mingi, minges, minge, minjam, minjatz, mingen.
+Q Jo [parli/parle/parlo] aranés.|Yo hablo aranés.|La primera persona termina en -i.
+Q Eth [cante/canta/canti] ben.|Él canta bien.|La tercera persona de -ar termina en -e.
+Q Nosati [minjam/minjatz/mingen] fruta.|Comemos fruta.|«Nosati» pide -am en los verbos en -ar.
+Q Voi [pan/deth pan/de pan].|Quiero pan.|El aranés no usa partitivo.
+M Era mainada beu del aigua.|Era mainada beu aigua.|No hay partitivo ni existe la forma «del».
+M Jo parlo damb era vesia.|Jo parli damb era vesia.|«Parlo» no es aranés: la primera persona es «parli».
+## 5|Entà, en y las horas
+T «Entà» y su forma corta «tà» indican dirección, finalidad y destinatario. Se unen al artículo: entath, entara, entàs; tath, tara, tàs.
+T «En» sitúa en un lugar y también acompaña a verbos de movimiento.
+R Las horas llevan «tà»: tàs nau, tàs onze.
+R «Des de» marca el origen; «enquia», el límite.
+B ;eth;er;era;es
+B entà;entath;entar;entara;entàs
+B tà;tath;tar;tara;tàs
+B enquia;enquiath;enquiar;enquiara;enquiàs
+E Vau entath mercat. = Voy al mercado.
+E Era botiga daurís tàs nau. = La tienda abre a las nueve.
+E Ei un libre entà tu. = Es un libro para ti.
+C «Entà» tiene parientes en el aragonés «enta/ta». El catalán usa «a» y «per a».
+X Ante demostrativos con a- puede aparecer una d: tad aciu, tad aquiu.
+Q Era botiga daurís [tàs/as/en] nau.|La tienda abre a las nueve.|Las horas se introducen con «tàs».
+Q Vau [entath/entà eth/entara] mercat.|Voy al mercado.|«Entà» y «eth» se contraen en «entath».
+Q Aguest hormatge ei [entà/per a/para] tu.|Este queso es para ti.|«Entà» expresa el destinatario.
+Q Trabalhi [enquiàs/enquia es/fins as] sèt.|Trabajo hasta las siete.|«Enquia» y «es» dan «enquiàs».
+M Vau a el mercat.|Vau entath mercat.|La dirección se expresa con «entath».
+M Aguesta carta ei per a tu.|Aguesta carta ei entà tu.|«Per a» es catalán; en aranés es «entà».
+## 6|El pasado compuesto
+T Se forma con el presente de «auer» y el participio, en todos los verbos: è cantat, è anat, è estat.
+T Participios regulares: -at (cantat), -it (servit), -ut (metut).
+R El participio concuerda con lo, la, les si van delante: Era clau, l'è trobada.
+R Con el sujeto no concuerda: Era prima a arribat.
+B infinitivo;participio;ejemplo
+B parlar;parlat;è parlat
+B vier;vengut;a vengut
+B béuer;begut;auem begut
+B hèr;hèt;as hèt
+B èster;estat;è estat
+B gésser;gessut;an gessut
+E Aguest maitin a hèt heired. = Esta mañana ha hecho frío.
+E Auem viatjat fòrça. = Hemos viajado mucho.
+E L'è deishat en casa. = Lo he dejado en casa.
+C El italiano y el francés usan «ser» con verbos de movimiento; el aranés, como el castellano y el catalán, usa siempre «auer».
+X Otros participios irregulares: dit (díder), vist (veir), escrit (escríuer), dubèrt (daurir), mòrt (morir).
+Q Aué jo [è/sò/as] trabalhat fòrça.|Hoy he trabajado mucho.|El auxiliar es «auer»: è.
+Q A [ploigut/plogut/plòit] tota era net.|Ha llovido toda la noche.|El participio de «plòir» es «ploigut».
+Q Eri an [begut/bevut/beuit] vin.|Han bebido vino.|El participio de «béuer» es «begut».
+Q Qué as [hèt/hèit/fet]?|¿Qué has hecho?|El participio de «hèr» es «hèt».
+M Era prima ei arribada.|Era prima a arribat.|El auxiliar es «auer», no «èster».
+M Qué has fet aué?|Qué as hèt aué?|«Has fet» es catalán.
+## 7|Verbos pronominales y dolor
+T Los pronombres átonos son me, te, se, mos, vos, se. Van delante del verbo conjugado y unidos con guion al infinitivo: lheuar-se.
+T Para el dolor se usa «hèr mau»: Me hè mau eth cap.
+R Ante vocal, me, te y se se apostrofan: M'alègre, t'as lheuat.
+R El verbo concuerda con lo que duele: Me hèn mau es cames.
+B persona;lheuar-se;ejemplo
+B jo;me lhèui;Me lhèui d'ora.
+B tu;te lhèues;Te lhèues tard.
+B eth, era;se lhèue;Se lhèue tàs sèt.
+B nosati;mos lheuam;Mos lheuam ara.
+B vosati;vos lheuatz;Vos lheuatz lèu.
+B eri, eres;se lhèuen;Se lhèuen tàs sies.
+E Me laui es mans. = Me lavo las manos.
+E Me hè mau era esquia. = Me duele la espalda.
+E A quina ora t'as lheuat? = ¿A qué hora te has levantado?
+C El catalán dice «ens» y «us»; el aranés, «mos» y «vos»; el italiano, «ci» y «vi».
+X La raíz «lheu-» se abre cuando lleva el acento: lhèui, pero lheuam.
+Q Nosati [mos/vos/ens] lheuam d'ora.|Nos levantamos pronto.|El pronombre de «nosati» es «mos».
+Q Me [hèn/hè/hèm] mau es pès.|Me duelen los pies.|El sujeto «es pès» es plural.
+Q Te vòs [lauar/lauar-te/te lauar] es mans?|¿Quieres lavarte las manos?|El pronombre ya va delante de «vòs»; no se repite.
+Q Jo me [lhèui/lheui/lhèue] tàs sèt.|Me levanto a las siete.|Primera persona en -i, con la vocal abierta marcada.
+M Ens rentam es mans.|Mos lauam es mans.|«Ens rentam» es catalán; en aranés, «mos lauam».
+M M'a dolor eth cap.|Me hè mau eth cap.|El dolor se expresa con «hèr mau».
+## 8|El imperfecto
+T Describe situaciones y costumbres del pasado. En -ar termina en -aua; en -ir y -er, en -ia.
+T La tercera persona termina en -e: cantaue, auie, dormie.
+R Las formas de «nosati» y «vosati» llevan tilde: cantàuem, auíetz.
+B persona;cantar;auer;èster
+B jo;cantaua;auia;èra
+B tu;cantaues;auies;ères
+B eth, era;cantaue;auie;ère
+B nosati;cantàuem;auíem;èrem
+B vosati;cantàuetz;auíetz;èretz
+B eri, eres;cantauen;auien;èren
+E De petit auia un gosset. = De pequeño tenía un perro.
+E Es audèths cantauen en arbe. = Los pájaros cantaban en el árbol.
+E Era mia mairia hège hormatge. = Mi abuela hacía queso.
+C Compara la segunda conjugación: aranés «auie», catalán «havia», castellano «había».
+X «Hèr» tiene hèja, hèges, hège, hègem, hègetz, hègen, y también las formas con v: hèva, hève.
+Q Eth pastor [auie/auia/auien] cent oelhes.|El pastor tenía cien ovejas.|Tercera persona: -ie.
+Q Es vaques [minjauen/minjaue/minjaven] èrba.|Las vacas comían hierba.|Tercera persona del plural: -auen.
+Q Nosati [auíem/auíetz/auien] garies.|Teníamos gallinas.|«Nosati» pide -íem.
+Q Jo [èra/ère/ères] petit.|Yo era pequeño.|La primera persona es «èra»; «ère» es la tercera.
+M Eth cantava ben.|Eth cantaue ben.|La tercera persona termina en -e: «cantaue».
+M Tu cantaves ath ser.|Tu cantaues ath ser.|La norma recomienda la forma con u: «cantaues».
+## 9|El futuro
+T Se añade al infinitivo -è, -às, -à, -am, -atz, -àn.
+T La forma es sintética. No se usa «anar a + infinitivo» para hablar del futuro.
+R La primera persona termina en -è y la tercera en -à.
+R «Nosati» termina en -am y «vosati» en -atz, sin tilde.
+B persona;cantar;auer;èster;anar
+B jo;cantarè;aurè;serè;anarè
+B tu;cantaràs;auràs;seràs;anaràs
+B eth, era;cantarà;aurà;serà;anarà
+B nosati;cantaram;auram;seram;anaram
+B vosati;cantaratz;auratz;seratz;anaratz
+B eri, eres;cantaràn;auràn;seràn;anaràn
+E Cromparam es bilhets deman. = Compraremos los billetes mañana.
+E Er autobús gesserà tàs ueit. = El autobús saldrá a las ocho.
+E Aguest ostiu i pujarè jo. = Este verano subiré yo.
+C Aranés «cantarè», catalán «cantaré», italiano «canterò», aragonés «cantaré».
+X Raíces propias: harè (hèr), vierè (vier), calerà (caler), ploirà (plòir), volerè (voler).
+Q Deman nosati [anaram/anarem/anaratz] ena plaja.|Mañana iremos a la playa.|«Nosati» termina en -am.
+Q Eth viatge [serà/serè/seràn] long.|El viaje será largo.|La tercera persona termina en -à.
+Q Jo te [demorarè/demoraré/demorarà] ena estacion.|Te esperaré en la estación.|La primera persona termina en -è, con tilde grave.
+Q On [anaratz/anareu/anaràn] vosati?|¿Adónde iréis vosotros?|«Vosati» termina en -atz.
+M Demà anirem a la plaja.|Deman anaram ena plaja.|La frase está en catalán.
+M Vau a crompar un bilhet deman.|Cromparè un bilhet deman.|El futuro se expresa con la forma sintética.
+## 10|El pasado simple
+T Narra hechos acabados: Ager perdí er autobús. Es un tiempo vivo en la lengua hablada.
+T No existe el pasado con «anar» del catalán: «va dar» se dice «dèc».
+R La tercera persona termina en -c: cantèc, metec, servic.
+B persona;cantar;méter;servir;èster
+B jo;cantè;metí;serví;siguí
+B tu;cantès, cantères;metís, meteres;servís, servires;siguís, sigueres
+B eth, era;cantèc;metec;servic;siguec
+B nosati;cantèrem;metérem;servírem;siguérem
+B vosati;cantèretz;metéretz;servíretz;siguéretz
+B eri, eres;cantèren;meteren;serviren;sigueren
+E Ager perdí er autobús. = Ayer perdí el autobús.
+E Demorè mieja ora. = Esperé media hora.
+E Eth vaishèth gessec deth pòrt. = El barco salió del puerto.
+C Aranés «cantèc», catalán «va cantar» o «cantà», castellano «cantó».
+X Irregulares: hec (hèr), venguec (vier), volec (voler), podec (poder), didec (díder), vedec (veir).
+Q Ager eth [cantèc/va cantar/cantarà] ena glèisa.|Ayer cantó en la iglesia.|El aranés usa la forma simple, no la perifrástica.
+Q Nosati [pugèrem/pugèren/pugèretz] en tren.|Subimos al tren.|«Nosati» termina en -èrem.
+Q Es mainatges [vengueren/venguec/viengueren] tard.|Los niños vinieron tarde.|Tercera persona del plural de «vier»: vengueren.
+Q Jo [perdí/perdè/perdec] eth tren.|Perdí el tren.|Los verbos en -er tienen la primera persona en -í.
+M Eth me va dar un libre.|Eth me dèc un libre.|El pasado con «va» es catalán.
+M Eth vaishèth gessèc deth pòrt.|Eth vaishèth gessec deth pòrt.|En los verbos en -er la tercera persona es -ec, sin tilde.
+## 11|Los pronombres átonos
+T Directos de tercera persona: lo, la, les. Indirecto: li, les. Neutro: ac. Adverbiales: ne o en, i.
+T «I» sustituye lugares; «ne», cantidades y complementos con «de»; «ac», una idea entera.
+R Van delante del verbo conjugado. Con infinitivo e imperativo se unen con guion: dar-li, cara-te.
+R En tiempos compuestos el participio concuerda con lo, la, les.
+B función;pronombre;ejemplo
+B directo;lo, la, les;Les cromparam deman.
+B indirecto;li, les;Li da era man.
+B neutro;ac;Ac haria.
+B cantidad;ne, en;Ne voi tres.
+B lugar;i;I vau damb tren.
+E Ac haria. = Lo haría.
+E I pugè er an passat. = Subí allí el año pasado.
+E Es bilhets, les cromparam deman. = Los billetes, los compraremos mañana.
+C «Ac» corresponde al catalán «ho», «ne» a «en» e «i» a «hi».
+X Al juntarse un indirecto singular con lo o la, la norma prefiere «l'ac»: L'ac è dat (se lo he dado).
+Q Vas en Vielha? Òc, [i/ne/ac] vau.|¿Vas a Vielha? Sí, voy.|«I» sustituye el lugar.
+Q Vòs pomes? Òc, [ne/i/les] voi dues.|¿Quieres manzanas? Sí, quiero dos.|Con una cantidad se usa «ne».
+Q Sabes qué passe? Non [ac/lo/i] sai.|¿Sabes qué pasa? No lo sé.|Una idea entera se sustituye por «ac».
+Q Era clau? [L'è trobada/L'è trobat/Ac è trobat].|¿La llave? La he encontrado.|El participio concuerda con «la».
+M Ho sai.|Ac sai.|«Ho» es catalán; el neutro aranés es «ac».
+M Volie li dar era man.|Volie dar-li era man.|Con infinitivo el pronombre va detrás, con guion.
+## 12|El imperativo y la negación
+T El imperativo tiene formas de tu y vosati. Para usted se usa la de vosati: Prenetz aguesta medecina.
+T La orden negativa se hace con «non» y subjuntivo: Non parles.
+R Los pronombres se unen detrás: Laua-te, cara-te. En negativo van delante: Non te lheues.
+R «Non» niega el verbo; «arren», «arrés» y «jamès» lo refuerzan: Non sai arren.
+B verbo;tu;vosati, usted
+B cantar;canta;cantatz
+B préner;pren;prenetz
+B daurir;daurís;dauritz
+B hèr;hè;hètz
+B anar;vè;anatz
+E Laua-te era herida. = Lávate la herida.
+E Prenetz aguesta medecina. = Tome esta medicina.
+E Non i a arrés. = No hay nadie.
+C El castellano separa «tomad» y «tome»; el aranés usa la misma forma para vosotros y para usted.
+X «Cap» acompaña a un nombre: Non i a cap de musèu. «Bric» y «pas» refuerzan la negación: Non ei pas vertat.
+Q [Daurís/Dauritz/Daurir] era boca, Joan!|¡Abre la boca, Joan!|El imperativo de «tu» es «daurís».
+Q Senhora, [repausatz/repause/repausa] un shinhau.|Señora, descanse un poco.|Usted usa la forma de «vosati».
+Q Non ac sap [arrés/quauquarrés/degú].|No lo sabe nadie.|«Arrés» significa «nadie».
+Q Non [plores/plora/ploratz], Maria.|No llores, Maria.|La orden negativa de «tu» usa el subjuntivo.
+M No parla tan fòrt!|Non parles tan fòrt!|La negación es «non» y pide subjuntivo.
+M Non è res.|Non è arren.|«Res» es catalán; en aranés, «arren».
+## 13|El subjuntivo presente
+T Aparece tras verbos de voluntad, duda y emoción, y en frases sobre alguien o algo no concreto.
+T En -ar solo cambian la primera persona y las de nosati y vosati: canta, cantem, cantetz.
+R Primera persona en -a, tercera en -e: que jo canta, qu'eth cante.
+B persona;cantar;méter;auer;èster
+B jo;canta;meta;aja;siga
+B tu;cantes;metes;ages;sigues
+B eth, era;cante;mete;age;sigue
+B nosati;cantem;metam;ajam;sigam
+B vosati;cantetz;metatz;ajatz;sigatz
+B eri, eres;canten;meten;agen;siguen
+E Eth cap non vò qu'arribem tard. = El jefe no quiere que lleguemos tarde.
+E Ei possible que deman i age cauma. = Es posible que mañana haya huelga.
+E Cercam persones qu'agen experiéncia. = Buscamos personas que tengan experiencia.
+C Aranés «que sigue», catalán «que sigui», valenciano «que siga», aragonés «que siga».
+X Irregulares: vaja, vages, vage (anar); hèsca, hèsques, hèsque (hèr); venga (vier); posca (poder); valga (valer).
+Q Voi que tu [sigues/ès/siga] sincèr.|Quiero que seas sincero.|«Tu» en subjuntivo: «sigues».
+Q Cau que nosati [cantem/cantam/canten].|Hace falta que cantemos.|«Nosati» en subjuntivo de -ar termina en -em.
+Q Non creigui qu'eth [age/a/aja] rason.|No creo que tenga razón.|Tercera persona: «age»; «aja» es la primera.
+Q Demori que [trapes/trapa/trapi] trabalh.|Espero que encuentres trabajo.|«Tu» termina en -es.
+M Voi que tu ès sincèr.|Voi que tu sigues sincèr.|«Voler que» pide subjuntivo.
+M Ei possible que i hagi cauma.|Ei possible que i age cauma.|«Hagi» es catalán; en aranés, «age».
+## 14|El condicional y las hipótesis
+T El condicional expresa cortesía, consejos e hipótesis. Se forma con la raíz del futuro y -ia, -ies, -ie, -íem, -íetz, -ien.
+T En las hipótesis se usa «se» + imperfecto de subjuntivo y condicional: S'auessa temps, vieria.
+R Primera persona en -ia, tercera en -ie: jo cantaria, eth cantarie.
+B persona;cantar;auer;èster;hèr
+B jo;cantaria;auria;seria;haria
+B tu;cantaries;auries;series;haries
+B eth, era;cantarie;aurie;serie;harie
+B nosati;cantaríem;auríem;seríem;haríem
+B vosati;cantaríetz;auríetz;seríetz;haríetz
+B eri, eres;cantarien;aurien;serien;harien
+E Auries de repausar mès. = Tendrías que descansar más.
+E S'auessa coche, i anaria mès soent. = Si tuviera coche, iría más a menudo.
+E M'agradarie que cantèsses. = Me gustaría que cantaras.
+C «Si» castellano y catalán es «se» en aranés, como en italiano.
+X «Poder» tiene dos series correctas: poderia y poiria.
+Q Jo [anaria/anarie/anarè] damb tu.|Yo iría contigo.|La primera persona termina en -ia.
+Q S'auessa temps, [vieria/viera/vengui] a veder-te.|Si tuviera tiempo, vendría a verte.|La consecuencia va en condicional.
+Q Eth [harie/haria/farie] un pònt.|Él haría un puente.|Tercera persona: -ie, con h.
+Q [Se/Si/Quan que] plò fòrça, demoram en casa.|Si llueve mucho, nos quedamos en casa.|La conjunción es «se».
+M Si auria temps, anaria.|S'auessa temps, anaria.|Tras «se» va el subjuntivo imperfecto, no el condicional.
+M Eth cantaria ben.|Eth cantarie ben.|«Cantaria» es la primera persona.
+## 15|El imperfecto de subjuntivo
+T Se usa cuando el verbo principal está en pasado o en condicional, y en las hipótesis.
+T En -ar termina en -èssa, -èsses, -èsse; en -er, en -essa, -esses, -esse; en -ir, en -issa.
+R El pluscuamperfecto se forma con auessa y participio: s'auessa sabut.
+B persona;cantar;auer;servir;èster
+B jo;cantèssa;auessa;servissa;siguessa
+B tu;cantèsses;auesses;servisses;siguesses
+B eth, era;cantèsse;auesse;servisse;siguesse
+B nosati;cantèssem;auéssem;servíssem;siguéssem
+B vosati;cantèssetz;auéssetz;servíssetz;siguéssetz
+B eri, eres;cantèssen;auessen;servissen;siguessen
+E Se podessa votar, ac haria. = Si pudiera votar, lo haría.
+E Se non auesse ploigut, era hèsta aurie durat mès. = Si no hubiera llovido, la fiesta habría durado más.
+E Me demanèc que l'envièssa ua fòto. = Me pidió que le enviara una foto.
+C El valenciano usa «cantara», como el castellano; el aranés sigue la forma en -ss-, como el catalán y el italiano.
+X «Èster» admite dos series: siguessa y estèssa.
+Q Se jo [podessa/poderia/podia] votar, votaria.|Si pudiera votar, votaría.|Tras «se» va el subjuntivo.
+Q Volia qu'eth [cantèsse/cantèssa/cante] damb nosati.|Quería que cantara con nosotros.|Tercera persona: -èsse.
+Q S'auesse ploigut, [auríem/auéssem/auem] demorat en casa.|Si hubiera llovido, nos habríamos quedado en casa.|La consecuencia va en condicional.
+Q M'agradarie que vosati [cantèssetz/cantèssem/cantatz].|Me gustaría que cantarais.|«Vosati» termina en -ssetz.
+M Se jo sabria era vertat, la diderie.|Se jo sabessa era vertat, la dideria.|Tras «se» va el subjuntivo y la primera persona del condicional es -ia.
+M Volia que vengues.|Volia que venguesses.|Con el principal en pasado va el imperfecto de subjuntivo.
+## 16|Adverbios y comparación
+T Tiempo: aué, ager, deman, tostemp, jamès, soent, lèu, tard. Lugar: aciu, aquiu, apròp, luenh, dessús, dejós. Cantidad: fòrça, plan, pro, massa, pòc, un shinhau.
+T Se compara con mès... que, mens... que, tan... coma.
+R «Fòrça» sirve para «mucho» y para «muy»: fòrça gent, fòrça bon. No cambia nunca.
+R El superlativo relativo lleva artículo: era mès polida.
+B tipo;forma;ejemplo
+B superioridad;mès... que;mès naut que tu
+B inferioridad;mens... que;mens intelligent que Pau
+B igualdad;tan... coma;tan vielh coma eth
+B superlativo;eth mès, era mès;era cançon mès polida
+B absoluto;fòrça, plan;fòrça bon
+E Eth tòn cosin ei mès naut que tu. = Tu primo es más alto que tú.
+E Er avion ei mès rapid qu'eth tren. = El avión es más rápido que el tren.
+E Eth mèn pair ei tan vielh coma eth tòn. = Mi padre es tan viejo como el tuyo.
+C «Muy» y «mucho» son una sola palabra en aranés, como «molto» en italiano, pero «fòrça» es invariable.
+X Comparativos propios: milhor (bon), pitjor (mau), major (gran), mendre (petit).
+Q Era casa ei [fòrça/muit/molt de] polida.|La casa es muy bonita.|«Fòrça» se usa ante adjetivos y nombres.
+Q Sò [mès/més/mas] vielh que tu.|Soy mayor que tú.|En aranés se escribe «mès», con tilde grave.
+Q Joan ei tan gran [coma/que/com que] Pèir.|Joan es tan grande como Pèir.|La igualdad se construye con «tan... coma».
+Q Aguest vin ei [milhor/mès bon/millor].|Este vino es mejor.|El comparativo de «bon» es «milhor», con lh.
+M I a fòrces hèstes.|I a fòrça hèstes.|«Fòrça» es invariable.
+M Era montanha ei molt nauta aquí.|Era montanha ei fòrça nauta aciu.|«Aquí» es «aciu», y el uso general prefiere «fòrça».
+## 17|Demostrativos y relativos
+T Demostrativos: aguest (este), aqueth (aquel). Neutros: açò, aquerò. No hay una serie intermedia como «ese».
+T Relativos: que, qui (personas, tras preposición), qué (cosas, tras preposición), eth quau, a on, çò que.
+R «Qui» también funciona sin antecedente: Qui cerque, tròbe.
+B ;masculino;femenino
+B este;aguest;aguesta
+B estos;aguesti;aguestes
+B aquel;aqueth;aquera
+B aquellos;aqueri;aqueres
+B neutro;açò;aquerò
+E Aguest hormatge ei de craba. = Este queso es de cabra.
+E Era gojata que t'agrade. = La chica que te gusta.
+E Era estudianta de qui parlàuem ager. = La estudiante de la que hablábamos ayer.
+C El plural masculino en -i (aguesti, aqueri) es propio del aranés: catalán «aquests», aragonés «istos».
+X Para «cuyo» se usa «que» con posesivo: Era gojata qu'eth sòn pair ei de Les.
+Q [Aguesti/Aguestes/Aguests] libres son mèns.|Estos libros son míos.|El masculino plural es «aguesti».
+Q Eth projècte de [qué/qui/que quau] parlàuem.|El proyecto del que hablábamos.|Tras preposición, para cosas se usa «qué».
+Q M'agrade [çò que/lo que/ço qui] dides.|Me gusta lo que dices.|«Lo que» se dice «çò que».
+Q [Aquera/Aqueth/Aquesta] montanha ei fòrça nauta.|Aquella montaña es muy alta.|«Montanha» es femenino: «aquera».
+M Aquest hormatge ei bon.|Aguest hormatge ei bon.|«Aquest» es catalán; en aranés, «aguest», con g.
+M Lo que me dides ei vertat.|Çò que me dides ei vertat.|El relativo neutro es «çò que».
+## 18|Conectores y subordinación
+T Causa: pr'amor que, perque, ja que, coma. Oposición: mès, totun, encara que, maugrat que. Consecuencia: donques, atau, alavetz, per tant.
+T Finalidad: entà + infinitivo o entà que + subjuntivo.
+R «Pr'amor que» es la forma más genuina para «porque».
+R Tiempo: quan, mentre que, abans que, dempús que, tanlèu que.
+B relación;conector;ejemplo
+B causa;pr'amor que;Non è gessut pr'amor que ploiguie.
+B oposición;totun;Totun, va plan.
+B concesión;encara que;encara que l'ac regales
+B finalidad;entà que;entà que te comprenguen
+B consecuencia;per tant;Per tant, cau arribar a un acòrd.
+E Parla doçament entà que te comprenguen. = Habla despacio para que te entiendan.
+E Totun, era tradicion non a despareishut. = Sin embargo, la tradición no ha desaparecido.
+E Coma non i auie arrés, mo'n tornèrem. = Como no había nadie, nos volvimos.
+C En la pregunta se escribe «perqué»: Perqué non vies? En la respuesta, «pr'amor que» o «perque».
+X «Encara que» pide subjuntivo si el hecho no se da por seguro: Non ac volerà encara que l'ac regales.
+Q Non è gessut [pr'amor que/perqué/entà que] ploiguie.|No he salido porque llovía.|La causa se introduce con «pr'amor que».
+Q Cau estudiar mès [entà/per/pera] aprovar.|Hay que estudiar más para aprobar.|La finalidad se expresa con «entà».
+Q [Totun/Donques/Coma], era hèsta siguec un succès.|Sin embargo, la fiesta fue un éxito.|«Totun» marca oposición.
+Q [Mentre que/Abans/Tanlèu] tu hès eth dinar, jo netegi.|Mientras tú haces la comida, yo limpio.|«Mentre que» expresa simultaneidad.
+M Non vengui porque sò malaut.|Non vengui pr'amor que sò malaut.|«Porque» es castellano.
+M Sin embargo, va plan.|Totun, va plan.|«Sin embargo» es castellano; en aranés, «totun».
+## 19|Pasiva, impersonales y perífrasis
+T La pasiva se forma con «èster» y participio concordado; el agente lleva «per»: Era lei siguec aprovada per majoritat.
+T Es más frecuente la construcción con «se»: Eth pònt se bastic en sègle tretze.
+R Obligación: cau + infinitivo (impersonal), auer de + infinitivo (personal).
+R El gerundio se usa solo o con «en» o «en tot»: en tot cantar. No forma perífrasis de acción en curso.
+B sentido;construcción;ejemplo
+B obligación impersonal;cau + inf.;Cau protegir eth patrimòni.
+B obligación personal;auer de + inf.;È de baishar.
+B simultaneidad;en tot + inf.;en tot cantar
+B inicio;començar a + inf.;Comence a plòir.
+B repetición;tornar a + inf.;Non tornarà a passar.
+E Cau protegir eth patrimòni. = Hay que proteger el patrimonio.
+E Auem de suenhar era tèrra. = Tenemos que cuidar la tierra.
+E Eth balh siguec organizat pes joeni. = El baile fue organizado por los jóvenes.
+C «Estoy comiendo» se dice simplemente «Mingi» o «Ara mingi». El catalán sí usa «estic menjant».
+X El futuro de «cau» es «calerà» y el condicional, «calerie».
+Q [Cau/Cal/Calem] arribar a un acòrd.|Hay que llegar a un acuerdo.|La forma aranesa es «cau».
+Q Jo [è de/è que/cau de] baishar aciu.|Tengo que bajar aquí.|La obligación personal es «auer de».
+Q Era lei siguec [aprovada/aprovat/aprovades] per majoritat.|La ley fue aprobada por mayoría.|El participio concuerda con «era lei».
+Q Trabalhaue [en tot cantar/estant cantant/cantar].|Trabajaba cantando.|La simultaneidad se expresa con «en tot» e infinitivo.
+M Ara estam dinant.|Ara dinam.|La gramática oficial pide evitar la perífrasis de gerundio.
+M Tengo que anar en Vielha.|È d'anar en Vielha.|«Tengo que» es castellano; en aranés, «è de».
+## 20|El «que» enunciativo, modismos y otras variedades
+T El aranés es una variedad del gascón, una rama del occitano. Es lengua oficial en Cataluña con el nombre de occitano, aranés en Aran.
+T En textos vivos aparece un «que» delante del verbo que no significa nada: Qu'ei vertat (es verdad). Es opcional en aranés.
+R Rasgos gascones: h por f latina (hèsta, hilh), caída de la n entre vocales (lua, ua), -r- por -ll- (era, bèra) y -th final (bèth, castèth).
+B castellano;aranés;languedociano
+B fiesta;hèsta;fèsta
+B hijo;hilh;filh
+B luna;lua;luna
+B bonito;bèth;bèl
+B el, la;eth, era;lo, la
+B con;damb;amb
+E Era lengua hè part dera nòsta identitat. = La lengua forma parte de nuestra identidad.
+E Eth huec s'amortèc de man en man. = El fuego se apagó poco a poco.
+E Qui cerque, tròbe. = Quien busca, encuentra.
+C Dentro de Aran hay diferencias: en Bausen y Canejan se usan formas reforzadas de los pronombres, como «et» o «em», que el resto del valle no tiene.
+X Locuciones frecuentes: pòc a pòc (poco a poco), a viatges (a veces), ath còp (a la vez), de bon còr (de buen grado).
+Q «Fiesta» se dice [hèsta/fèsta/festa] en aranés.|Elige la forma aranesa.|La f latina pasó a h aspirada en gascón.
+Q «Luna» se dice [lua/luna/lluna] en aranés.|Elige la forma aranesa.|La n entre vocales desapareció.
+Q Qui cerque, [tròbe/trobe/troba].|Quien busca, encuentra.|El refrán de la gramática oficial usa la tercera persona «tròbe».
+Q Ac harè [de bon còr/de bon cor/de buen còr].|Lo haré de buen grado.|«Còr» lleva tilde grave.
+M Lo filh canta amb la filha.|Eth hilh cante damb era hilha.|La primera frase es occitano languedociano.
+M La nòsta lengua ei bèra.|Era nòsta lengua ei bèra.|El artículo femenino aranés es «era».

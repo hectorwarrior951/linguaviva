@@ -1,0 +1,76 @@
+# 19|C1|Memoria e historia|Historia|🏰
+W historia:n|storia:f:stòria|història:f|istòria:f|historia:f
+E La historia la escriben los vencedores.|La storia la scrivono i vincitori.|La història l'escriuen els vencedors.|Era istòria l'escriuen es vencedors.|La historia la escriben los vencedors.
+W guerra:n|guerra:f:guèrra|guerra:f|guèrra:f|guerra:f
+E Durante la guerra, muchas familias huyeron.|Durante la guerra, molte famiglie fuggirono.|Durant la guerra, moltes famílies van fugir.|Pendent era guèrra, fòrça familhes hugeren.|Mientres la guerra, muitas familias fuyoron.
+W paz:n|pace:f|pau:f|patz:f|paz:f
+E La paz se firmó en primavera.|La pace fu firmata in primavera.|La pau es va signar a la primavera.|Era patz se signèc ena prima.|La paz se firmó en primavera.
+W rey:n|re:m:ré|rei:m|rei:m|rei:m
+E El rey concedió privilegios al valle.|Il re concesse privilegi alla valle.|El rei va concedir privilegis a la vall.|Eth rei autregèc privilègis ara val.|Lo rei concedió privilechios a la val.
+W siglo:n|secolo:m:sècolo|segle:m|sègle:m|sieglo:m
+E El puente fue construido en el siglo trece.|Il ponte fu costruito nel tredicesimo secolo.|El pont va ser construït al segle tretze.|Eth pònt siguec bastit en sègle tretze.|Lo puent estió construyiu en o sieglo trece.
+W batalla:n|battaglia:f|batalla:f|batalha:f|batalla:f
+E Si hubieran ganado la batalla, todo sería diferente.|Se avessero vinto la battaglia, tutto sarebbe diverso.|Si {haguessin~hagueren} guanyat la batalla, tot seria diferent.|S'auessen guanhat era batalha, tot serie diferent.|Si hesen ganau la batalla, tot sería diferent.
+W castillo:n|castello:m:castèllo|castell:m|castèth:m|castiello:m
+E Del castillo solo quedan las ruinas.|Del castello restano solo le rovine.|Del castell només queden les ruïnes.|Deth castèth sonque demoren es roïnes.|D'o castiello nomás quedan las ruinas.
+W ejército:n|esercito:m:eṡèrcito|exèrcit:m|armada:f|exercito:m
+E El ejército ocupó la ciudad.|L'esercito occupò la città.|L'exèrcit va ocupar la ciutat.|Era armada ocupèc era ciutat.|L'exercito ocupó la ciudat.
+W imperio:n|impero:m:impèro|imperi:m|empèri:m|imperio:m
+E El imperio cayó poco a poco.|L'impero cadde a poco a poco.|L'imperi va caure a poc a poc.|Er empèri queiguec de man en man.|L'imperio cayó a monico.
+W documento:n|documento:m|document:m|document:m|documento:m
+E El documento, que se creía perdido, apareció en una iglesia.|Il documento, che si credeva perduto, fu ritrovato in una chiesa.|El document, que es creia perdut, va {aparèixer~aparéixer} en una església.|Eth document, que se credie perdut, apareishec en ua glèisa.|Lo documento, que se creyeba perdiu, apareixió en una ilesia.
+W antiguo:adj|antico|antic|ancian|antigo
+E Es el edificio más antiguo de la ciudad.|È l'edificio più antico della città.|És l'edifici més antic de la ciutat.|Ei er edifici mès ancian dera ciutat.|Ye l'edificio mas antigo d'a ciudat.
+W construir:v|costruire|construir|bastir|construyir
+E No se sabe quién construyó la torre.|Non si sa chi abbia costruito la torre.|No se sap qui va construir la torre.|Non se sap qui bastic era tor.|No se sabe qui construyó la torre.
+W destruir:v|distruggere::distrùggere|destruir|destruïr|destruyir
+E El fuego destruyó medio pueblo.|Il fuoco distrusse mezzo paese.|El foc va destruir mig poble.|Eth huec destruïc miei pòble.|Lo fuego destruyó meyo lugar.
+W testigo:n|testimone:m:testimòne|testimoni:m|testimòni:m|testigo:m
+E Quedan pocos testigos de aquella época.|Restano pochi testimoni di quell'epoca.|Queden pocs testimonis d'aquella època.|Demoren pòqui testimònis d'aquera epòca.|Quedan pocos testigos d'aquella epoca.
+W memoria:n|memoria:f:memòria|memòria:f|memòria:f|memoria:f
+E Un pueblo sin memoria no tiene futuro.|Un popolo senza memoria non ha futuro.|Un poble sense memòria no té futur.|Un pòble sense memòria non a futur.|Un pueblo sin memoria no tiene futuro.
+W época:n|epoca:f:època|època:f|epòca:f|epoca:f
+E En aquella época la vida era más dura.|A quell'epoca la vita era più dura.|En aquella època la vida era més dura.|En aquera epòca era vida ère mès dura.|En aquella epoca la vida yera mas dura.
+D ¿Quién vivía en este castillo?|Chi viveva in questo castello?|Qui vivia en {aquest~este} castell?|Qui viuie en aguest castèth?|Qui viviba en iste castiello?
+D Dicen que lo mandó construir un conde.|Dicono che l'abbia fatto costruire un conte.|Diuen que el va fer construir un comte.|Diden que lo hec bastir un comde.|Dicen que lo fació construyir un conte.
+D ¿Y por qué fue abandonado?|E perché fu abbandonato?|I per què va ser abandonat?|E perqué siguec abandonat?|Y per qué estió abandonau?
+D Porque, después de la guerra, no quedó nadie que lo defendiera.|Perché, dopo la guerra, non rimase nessuno che lo difendesse.|Perquè, després de la guerra, no va quedar ningú que el {defensés~defenguera}.|Pr'amor que, dempús dera guèrra, non demorèc arrés que lo defensèsse.|Porque, dimpués d'a guerra, no quedó dengún que lo defendese.
+D Si las piedras hablaran, contarían muchas historias.|Se le pietre parlassero, racconterebbero molte storie.|Si les pedres {parlessin~parlaren}, contarien moltes històries.|S'es pèires parlèssen, condarien fòrça istòries.|Si las piedras charrasen, contarían muitas historias.
+# 20|C1|Palabras que perduran|Literatura|📜
+W poeta:n|poeta:m:poèta|poeta:m|poèta:m|poeta:m
+E El poeta escribía en la lengua de su madre.|Il poeta scriveva nella lingua di sua madre.|El poeta escrivia en la llengua de {la seva~sa} mare.|Eth poèta escriuie ena lengua de sa mair.|Lo poeta escribiba en a luenga d'a suya mai.
+W novela:n|romanzo:m:romànżo|novel·la:f|roman:m|novela:f
+E La novela transcurre en un pueblo del Pirineo.|Il romanzo si svolge in un paese dei Pirenei.|La novel·la transcorre en un poble del Pirineu.|Eth roman se passe en un pòble des Pirenèus.|La novela pasa en un lugar d'o Pirineu.
+W cuento:n|racconto:m:raccónto|conte:m|conde:m|cuento:m
+E De niño, me contaban cuentos junto al fuego.|Da bambino, mi raccontavano storie accanto al fuoco.|De petit, em contaven contes a la vora del foc.|De petit, me condauen condes ath cant deth huec.|De chicot, me contaban cuentos amán d'o fuego.
+W verso:n|verso:m:vèrso|vers:m|vèrs:m|verso:m
+E Este verso no se puede traducir.|Questo verso non si può tradurre.|{Aquest~Este} vers no es pot traduir.|Aguest vèrs non se pòt arrevirar.|Iste verso no se puede traducir.
+W escritor:n|scrittore:m:scrittóre|escriptor:m|escrivan:m|escritor:m
+E El escritor, cuya obra es extensa, murió joven.|Lo scrittore, la cui opera è vasta, morì giovane.|L'escriptor, l'obra del qual és extensa, va morir jove.|Er escrivan, qu'era sua òbra ei longa, moric joen.|L'escritor, que la suya obra ye larga, morió choven.
+W personaje:n|personaggio:m|personatge:m|personatge:m|personache:m
+E Ningún personaje es del todo bueno.|Nessun personaggio è del tutto buono.|Cap personatge no és del tot bo.|Cap personatge ei deth tot bon.|Garra personache no ye de tot bueno.
+W capítulo:n|capitolo:m:capìtolo|capítol:m|capítol:m|capítol:m
+E El último capítulo me emocionó.|L'ultimo capitolo mi ha commosso.|L'últim capítol em va emocionar.|Eth darrèr capítol m'esmoiguec.|Lo zaguer capítol me emocionó.
+W autor:n|autore:m:autóre|autor:m|autor:m|autor:m
+E El autor quería que el lector dudara.|L'autore voleva che il lettore dubitasse.|L'autor volia que el lector {dubtés~dubtara}.|Er autor volie qu'eth lector dobtèsse.|L'autor quereba que lo lector dubdase.
+W poema:n|poesia:f:poeṡìa|poema:m|poèma:m|poema:m
+E Aprendí el poema de memoria.|Ho imparato la poesia a memoria.|Vaig aprendre el poema de memòria.|Aprení eth poèma de memòria.|Aprendié lo poema de memoria.
+W título:n|titolo:m:tìtolo|títol:m|títol:m|títol:m
+E El título no tiene nada que ver con el libro.|Il titolo non ha niente a che vedere con il libro.|El títol no té res a veure amb el llibre.|Eth títol non a arren a veir damb eth libre.|Lo títol no tiene cosa a veyer con o libro.
+W traducción:n|traduzione:f:traduzióne|traducció:f|traduccion:f|traducción:f
+E Una buena traducción respeta el tono del original.|Una buona traduzione rispetta il tono dell'originale.|Una bona traducció respecta el to de l'original.|Ua bona traduccion respècte eth ton der originau.|Una buena traducción respecta lo ton de l'orichinal.
+W estilo:n|stile:m|estil:m|estil:m|estilo:m
+E Su estilo es sencillo pero preciso.|Il suo stile è semplice ma preciso.|El seu estil és senzill però precís.|Eth sòn estil ei simple mès precís.|Lo suyo estilo ye simple pero preciso.
+W biblioteca:n|biblioteca:f:bibliotèca|biblioteca:f|bibliotèca:f|biblioteca:f
+E La biblioteca conserva manuscritos muy valiosos.|La biblioteca conserva manoscritti molto preziosi.|La biblioteca conserva manuscrits molt valuosos.|Era bibliotèca sauve manuscrits de fòrça valor.|La biblioteca conserva manuscritos de muita valura.
+W imaginación:n|immaginazione:f:immaginazióne|imaginació:f|imaginacion:f|imachinación:f
+E Sin imaginación no hay literatura.|Senza immaginazione non c'è letteratura.|Sense imaginació no hi ha literatura.|Sense imaginacion non i a literatura.|Sin imachinación no i hai literatura.
+W verdad:n|verità:f|veritat:f|vertat:f|verdat:f
+E La ficción a veces dice la verdad.|La finzione a volte dice la verità.|La ficció a vegades diu la veritat.|Era ficcion a viatges ditz era vertat.|La ficción a vegadas diz la verdat.
+W mentira:n|bugia:f:bugìa|mentida:f|mentida:f|mentira:f
+E Una mentira bien contada parece verdad.|Una bugia ben raccontata sembra vera.|Una mentida ben contada sembla veritat.|Ua mentida ben condada semble vertat.|Una mentira bien contada pareixe verdat.
+D ¿Has leído la novela que te dejé?|Hai letto il romanzo che ti ho prestato?|Has llegit la novel·la que et vaig deixar?|As liejut eth roman que te deishè?|Has leyiu la novela que te deixé?
+D Sí, y ojalá la hubiera leído antes.|Sì, e magari l'avessi letto prima.|Sí, i tant de bo l'{hagués~haguera} llegida abans.|Òc, e tant de bon que l'auessa liejut abans.|Sí, y ojalá la hese leyida antes.
+D ¿Qué es lo que más te gustó?|Che cosa ti è piaciuto di più?|Què és el que més et va agradar?|Qué ei çò que mès t'agradèc?|Qué ye lo que mas goyo te fació?
+D La manera en que el autor describe el silencio de las montañas.|Il modo in cui l'autore descrive il silenzio delle montagne.|La manera com l'autor descriu el silenci de les muntanyes.|Era manèra qu'er autor descriu eth silenci des montanhes.|La manera que l'autor describe lo silencio d'as montanyas.
+D A mí me parece que el silencio es el verdadero protagonista.|A me sembra che il silenzio sia il vero protagonista.|A mi em sembla que el silenci és el protagonista de veritat.|A jo me semble qu'eth silenci ei eth vertadèr protagonista.|A yo me pareixe que lo silencio ye lo verdadero protagonista.
