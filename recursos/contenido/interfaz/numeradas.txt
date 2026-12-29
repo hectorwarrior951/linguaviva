@@ -1,0 +1,1784 @@
+@@@ it
+## 1 [1] Los pronombres y «essere»
+T [2] En italiano el pronombre sujeto suele omitirse, como en castellano, porque la terminación del verbo ya indica la persona. Se usa para insistir o contrastar.
+T [3] «Essere» expresa identidad, origen, cualidades y también lugar: «Sono a casa» equivale a «Estoy en casa».
+R [4] Para tratar de usted se usa «Lei» con el verbo en tercera persona del singular.
+R [5] «È» (es) lleva tilde; «e» sin tilde es la conjunción «y».
+B persona;pronombre;essere
+B yo;io;sono
+B tú;tu;sei
+B él, ella, usted;lui, lei, Lei;è
+B nosotros;noi;siamo
+B vosotros;voi;siete
+B ellos, ellas;loro;sono
+E Io sono di Roma, lui è di Milano. = [6] Yo soy de Roma, él es de Milán.
+E Lei è la signora Rossi? = [7] ¿Es usted la señora Rossi?
+E Siamo a casa. = [8] Estamos en casa.
+C [9] El castellano reparte «ser» y «estar»; el italiano usa «essere» en casi todos esos casos. «Stare» se reserva para la salud («Come stai?») y para el gerundio.
+X [10] «Sono» sirve para «yo soy» y para «ellos son». El contexto lo aclara.
+Q Noi [siamo/siete/sono] amici. | [11] Nosotros somos amigos. | [12] Con «noi» la forma es «siamo».
+Q Tu [sei/è/siete] di Valencia? | [13] ¿Tú eres de Valencia? | [14] «Sei» es la segunda persona del singular.
+Q Maria [è/e/sei] italiana. | [15] Maria es italiana. | [16] El verbo «è» lleva tilde; «e» significa «y».
+Q Voi [siete/siamo/sono] a casa? | [17] ¿Estáis en casa? | [18] «Voi» pide «siete».
+M Loro è amici. | [19] Loro sono amici. | [20] «Loro» es plural, así que el verbo es «sono».
+M Io sei Marco. | [21] Io sono Marco. | [22] «Sei» corresponde a «tu»; con «io» se dice «sono».
+## 2 [23] Los artículos y «avere»
+T [24] El artículo determinado depende del género, del número y del sonido inicial de la palabra siguiente.
+T [25] «Avere» expresa posesión, edad y sensaciones: «ho fame», «ho dieci anni».
+R [26] «Lo» y «gli» se usan ante s + consonante, z, gn, ps, x e y: lo zio, gli studenti.
+R [27] «L'» se usa ante vocal en singular. En plural masculino ante vocal, «gli».
+B ;singular;plural
+B masculino general;il fratello;i fratelli
+B masculino ante s + cons., z;lo zio;gli zii
+B masculino ante vocal;l'amico;gli amici
+B femenino;la sorella;le sorelle
+B femenino ante vocal;l'amica;le amiche
+B indeterminado;un, uno;una, un'
+E Lo zio ha due figli. = [28] El tío tiene dos hijos.
+E Gli amici hanno fame. = [29] Los amigos tienen hambre.
+E Ho un'amica italiana. = [30] Tengo una amiga italiana.
+C [31] El castellano tiene «el» y «los» para todo masculino; el italiano elige entre il, lo, l' y entre i, gli. Presente de «avere»: ho, hai, ha, abbiamo, avete, hanno.
+X [32] Con los nombres de familia en singular se omite el artículo ante el posesivo: «mia madre», pero «i miei genitori».
+X [33] «Un'» con apóstrofo solo es femenino: «un'amica», pero «un amico».
+Q [Lo/Il/L'] zio Pietro è medico. | [34] El tío Pietro es médico. | [35] «Zio» empieza por z: «lo zio».
+Q [Gli/I/Le] amici di Marco. | [36] Los amigos de Marco. | [37] Masculino plural ante vocal: «gli».
+Q Ho [un'/un/uno] amica. | [38] Tengo una amiga. | [39] Ante femenino con vocal inicial, «una» se apostrofa.
+Q Noi [abbiamo/avete/hanno] due sorelle. | [40] Tenemos dos hermanas. | [41] «Noi» pide «abbiamo».
+M La mia madre è alta. | [42] Mia madre è alta. | [43] Con un familiar en singular, el posesivo va sin artículo.
+M Il studente ha fame. | [44] Lo studente ha fame. | [45] Ante s + consonante se usa «lo».
+## 3 [46] Género, número y «c'è / ci sono»
+T [47] Los nombres en -o suelen ser masculinos y hacen el plural en -i. Los nombres en -a suelen ser femeninos y lo hacen en -e. Los acabados en -e pueden ser de los dos géneros y hacen el plural en -i.
+T [48] «C'è» significa «hay» ante singular y «ci sono» ante plural.
+R [49] El adjetivo concuerda en género y número: casa bella, case belle.
+R [50] Los femeninos en -ca y -ga mantienen el sonido con h: amica, amiche.
+B singular;plural;ejemplo
+B -o;-i;tavolo, tavoli
+B -a;-e;sedia, sedie
+B -e;-i;chiave, chiavi
+B -ca, -ga;-che, -ghe;amica, amiche
+B vocal con tilde;no cambia;città, città
+E Ci sono quattro sedie. = [51] Hay cuatro sillas.
+E C'è una finestra. = [52] Hay una ventana.
+E Le camere sono pulite. = [53] Las habitaciones están limpias.
+C [54] El castellano, el catalán y el aranés forman el plural con -s o con vocal y -s; el italiano cambia la vocal final.
+X [55] Irregulares frecuentes: uomo, uomini; uovo, uova (femenino); braccio, braccia; dito, dita; mano, mani (femenino).
+Q In cucina [ci sono/c'è/è] due finestre. | [56] En la cocina hay dos ventanas. | [57] El plural «due finestre» pide «ci sono».
+Q Le [chiavi/chiave/chiava] sono qui. | [58] Las llaves están aquí. | [59] Los nombres en -e hacen el plural en -i.
+Q Due [uova/uovi/uovo], per favore. | [60] Dos huevos, por favor. | [61] «Uovo» tiene un plural irregular femenino: «uova».
+Q La casa è [bella/bello/belle]. | [62] La casa es bonita. | [63] El adjetivo concuerda con «casa», femenino singular.
+M Le amice sono qui. | [64] Le amiche sono qui. | [65] La h mantiene el sonido /k/ en el plural de -ca.
+M C'è tre camere. | [66] Ci sono tre camere. | [67] Con un sujeto plural se usa «ci sono».
+## 4 [68] El presente regular
+T [69] Los verbos se agrupan en -are, -ere, -ire. Muchos en -ire intercalan -isc- en cuatro personas: capire, capisco.
+T [70] En la mesa se usa mucho el partitivo, formado por «di» y artículo: del pane, della frutta, dei biscotti.
+R [71] Los verbos en -care y -gare añaden h ante e, i: cerco, cerchi.
+R [72] El acento de «loro» no recae en la terminación: pàrlano, vèndono.
+B persona;parlare;vendere;dormire;capire
+B io;parlo;vendo;dormo;capisco
+B tu;parli;vendi;dormi;capisci
+B lui, lei;parla;vende;dorme;capisce
+B noi;parliamo;vendiamo;dormiamo;capiamo
+B voi;parlate;vendete;dormite;capite
+B loro;parlano;vendono;dormono;capiscono
+E Mangiamo pane e formaggio. = [73] Comemos pan y queso.
+E Vorrei del pane. = [74] Querría pan.
+E Capisci l'italiano? = [75] ¿Entiendes el italiano?
+C [76] El partitivo italiano no tiene equivalente en castellano: «Compro della frutta» se traduce «Compro fruta».
+X [77] «Bere» se conjuga como si fuera «bevere»: bevo, bevi, beve, beviamo, bevete, bevono.
+Q Noi [mangiamo/mangiate/mangiano] la frutta. | [78] Comemos fruta. | [79] La terminación de «noi» es siempre -iamo.
+Q Loro [parlano/parlono/parlate] italiano. | [80] Hablan italiano. | [81] En los verbos en -are, «loro» termina en -ano.
+Q Io non [capisco/capo/capisce] la domanda. | [82] No entiendo la pregunta. | [83] «Capire» intercala -isc- con «io».
+Q Vorrei [dello/del/della] zucchero. | [84] Querría azúcar. | [85] «Di» y «lo» ante z dan «dello».
+M Tu cerci una farmacia. | [86] Tu cerchi una farmacia. | [87] Hace falta la h para mantener el sonido /k/ ante i.
+M I bambini beve latte. | [88] I bambini bevono latte. | [89] El sujeto es plural: «bevono».
+## 5 [90] Preposiciones simples y articuladas
+T [91] Las preposiciones a, da, di, in, su se unen al artículo determinado y forman una sola palabra.
+T [92] «Da» indica origen y también «a casa de»: «Vado dal medico». «In» se usa con países y medios de transporte; «a», con ciudades.
+R [93] A una ciudad se va con «a»; a un país o región, con «in»: a Roma, in Italia.
+R [94] «Con», «per», «tra» y «fra» no se contraen en la lengua escrita actual.
+B ;il;lo;l';la;i;gli;le
+B a;al;allo;all';alla;ai;agli;alle
+B da;dal;dallo;dall';dalla;dai;dagli;dalle
+B di;del;dello;dell';della;dei;degli;delle
+B in;nel;nello;nell';nella;nei;negli;nelle
+B su;sul;sullo;sull';sulla;sui;sugli;sulle
+E Vado al mercato. = [95] Voy al mercado.
+E Il libro è sul tavolo. = [96] El libro está en la mesa.
+E Vado dal medico. = [97] Voy al médico.
+C [98] El castellano solo contrae «al» y «del». El aranés contrae muchas más: ath, ara, deth, dera, en, ena.
+X [99] Algunas expresiones de lugar van sin artículo: a casa, a scuola, in piazza, in cucina, in ufficio.
+Q Il negozio apre [alle/alla/ai] nove. | [100] La tienda abre a las nueve. | [101] «A» y «le (nove)» dan «alle».
+Q Vado [in/a/al] Italia. | [102] Voy a Italia. | [103] Con países se usa «in».
+Q La chiave è [nella/in la/nel] macchina. | [104] La llave está en el coche. | [105] «In» y «la» se contraen en «nella».
+Q Domani vado [dal/al/del] dentista. | [106] Mañana voy al dentista. | [107] Para ir a ver a una persona se usa «da».
+M Vado in Roma. | [108] Vado a Roma. | [109] Con ciudades se usa «a».
+M Il gatto è su il letto. | [110] Il gatto è sul letto. | [111] «Su» e «il» se contraen en «sul».
+## 6 [112] El passato prossimo
+T [113] Es el pasado más usado al hablar. Se forma con el presente de «avere» o «essere» y el participio.
+T [114] Llevan «essere» los verbos de movimiento con destino, de cambio de estado y todos los reflexivos.
+R [115] Con «essere» el participio concuerda con el sujeto: Maria è arrivata.
+R [116] Con «avere» el participio no cambia, salvo si antes va lo, la, li, le: li ho visti.
+B infinitivo;participio;auxiliar
+B parlare;parlato;avere
+B vendere;venduto;avere
+B dormire;dormito;avere
+B andare;andato;essere
+B venire;venuto;essere
+B alzarsi;alzato;essere
+E Ieri ho parlato con lei. = [117] Ayer hablé con ella.
+E La primavera è arrivata. = [118] La primavera ha llegado.
+E Ha piovuto tutta la notte. = [119] Ha llovido toda la noche.
+C [120] El castellano distingue «he hablado» y «hablé»; en la lengua hablada del centro y norte de Italia, «ho parlato» cubre los dos.
+X [121] Participios irregulares: fatto, detto, scritto, letto, aperto, chiuso, preso, messo, visto, stato.
+Q Maria [è/ha/sono] uscita. | [122] Maria ha salido. | [123] «Uscire» lleva «essere».
+Q Noi abbiamo [mangiato/mangiati/mangiare] tardi. | [124] Hemos comido tarde. | [125] Con «avere» el participio no concuerda con el sujeto.
+Q Chi ha [aperto/aprito/apruto] la porta? | [126] ¿Quién ha abierto la puerta? | [127] «Aprire» tiene el participio irregular «aperto».
+Q I miei amici sono [partiti/partito/partite]. | [128] Mis amigos se han ido. | [129] Con «essere» el participio concuerda: masculino plural.
+M Ho andato al mercato. | [130] Sono andato al mercato. | [131] «Andare» se conjuga con «essere».
+M Maria è arrivato ieri. | [132] Maria è arrivata ieri. | [133] El participio debe ir en femenino, como el sujeto.
+## 7 [134] Los verbos reflexivos
+T [135] El pronombre va delante del verbo conjugado: mi, ti, si, ci, vi, si. Con infinitivo se une al final: alzarsi, alzarmi.
+T [136] «Mi fa male» funciona como «me duele»: el verbo concuerda con la parte del cuerpo.
+R [137] En los tiempos compuestos todos los reflexivos llevan «essere».
+R [138] Las partes del cuerpo van con artículo, no con posesivo: Mi lavo le mani.
+B persona;presente;pasado
+B io;mi alzo;mi sono alzato
+B tu;ti alzi;ti sei alzato
+B lui, lei;si alza;si è alzato, si è alzata
+B noi;ci alziamo;ci siamo alzati
+B voi;vi alzate;vi siete alzati
+B loro;si alzano;si sono alzati
+E Mi alzo alle sette. = [139] Me levanto a las siete.
+E Ci siamo lavati le mani. = [140] Nos hemos lavado las manos.
+E Mi fanno male le gambe. = [141] Me duelen las piernas.
+C [142] Castellano: «me he levantado», con haber. Italiano: «mi sono alzato», con essere.
+X [143] Con «dovere», «potere» y «volere» el pronombre puede ir delante o unido al infinitivo: mi devo alzare, devo alzarmi.
+Q A che ora [ti alzi/si alzi/ti alza]? | [144] ¿A qué hora te levantas? | [145] «Tu» lleva el pronombre «ti» y el verbo en -i.
+Q Anna si [è/ha/sono] alzata tardi. | [146] Anna se ha levantado tarde. | [147] Los reflexivos forman el pasado con «essere».
+Q Mi [fanno/fa/fate] male i piedi. | [148] Me duelen los pies. | [149] El sujeto es «i piedi», plural.
+Q Devo [alzarmi/alzarsi/alzarti] presto. | [150] Tengo que levantarme pronto. | [151] El pronombre debe coincidir con la persona: yo, «mi».
+M Mi ho lavato le mani. | [152] Mi sono lavato le mani. | [153] Con reflexivos el auxiliar es «essere».
+M Mi lavo le mie mani. | [154] Mi lavo le mani. | [155] Con partes del cuerpo basta el artículo.
+## 8 [156] El imperfetto
+T [157] Describe situaciones, costumbres y acciones en curso en el pasado. Es muy regular.
+T [158] Se combina con el passato prossimo: el imperfetto da el fondo y el passato prossimo cuenta el hecho.
+R [159] Se cambia -re por -vo, -vi, -va, -vamo, -vate, -vano.
+B persona;parlare;avere;dormire;essere
+B io;parlavo;avevo;dormivo;ero
+B tu;parlavi;avevi;dormivi;eri
+B lui, lei;parlava;aveva;dormiva;era
+B noi;parlavamo;avevamo;dormivamo;eravamo
+B voi;parlavate;avevate;dormivate;eravate
+B loro;parlavano;avevano;dormivano;erano
+E Da piccolo avevo un cane. = [160] De pequeño tenía un perro.
+E Mentre dormivo, è arrivato Marco. = [161] Mientras dormía, llegó Marco.
+E C'erano molti pesci. = [162] Había muchos peces.
+C [163] Los usos coinciden casi siempre con el imperfecto castellano.
+X [164] Verbos con raíz ampliada: facevo (fare), dicevo (dire), bevevo (bere).
+Q Da bambini [giocavamo/abbiamo giocato/giochiamo] ogni giorno. | [165] De niños jugábamos todos los días. | [166] Una costumbre pasada pide imperfetto.
+Q Mio nonno [aveva/avevi/avevano] un cavallo. | [167] Mi abuelo tenía un caballo. | [168] Tercera persona del singular: -va.
+Q Che cosa [facevi/favi/facevate] ieri alle otto, Anna? | [169] ¿Qué hacías ayer a las ocho, Anna? | [170] «Fare» usa la raíz «fac-»: facevi.
+Q Noi [eravamo/eramo/erano] stanchi. | [171] Estábamos cansados. | [172] «Essere» es irregular: eravamo.
+M Loro parlavavano piano. | [173] Loro parlavano piano. | [174] La terminación es -vano: parla-vano.
+M Ieri sera ha fatto freddo e sono stanco, così ho dormito. | [175] Ieri sera faceva freddo ed ero stanco, così ho dormito. | [176] Una descripción de fondo va en imperfetto.
+## 9 [177] El futuro
+T [178] Expresa hechos futuros y también suposiciones: «Saranno le otto» significa «Serán las ocho».
+T [179] Para planes cercanos el italiano prefiere a menudo el presente: Domani parto.
+R [180] Los verbos en -are cambian la a por e: parlare, parlerò.
+R [181] La primera y la tercera del singular llevan tilde: parlerò, parlerà.
+B persona;parlare;vendere;partire;essere
+B io;parlerò;venderò;partirò;sarò
+B tu;parlerai;venderai;partirai;sarai
+B lui, lei;parlerà;venderà;partirà;sarà
+B noi;parleremo;venderemo;partiremo;saremo
+B voi;parlerete;venderete;partirete;sarete
+B loro;parleranno;venderanno;partiranno;saranno
+E Domani compreremo i biglietti. = [182] Mañana compraremos los billetes.
+E L'autobus partirà alle otto. = [183] El autobús saldrá a las ocho.
+E Andrò in Italia. = [184] Iré a Italia.
+C [185] «Ir a + infinitivo» no se traduce literalmente: «Voy a comprar pan» es «Compro il pane» o «Comprerò il pane».
+X [186] Raíces contraídas: avrò, andrò, dovrò, potrò, saprò, vedrò, verrò, vorrò, berrò, farò, darò.
+Q Noi [arriveremo/arrivaremo/arriveranno] di notte. | [187] Llegaremos de noche. | [188] En -are la a pasa a e: arriveremo.
+Q Domani io [andrò/anderò/andrà] al mare. | [189] Mañana iré al mar. | [190] «Andare» contrae la raíz: andrò.
+Q Voi [sarete/sarrete/saranno] in vacanza. | [191] Estaréis de vacaciones. | [192] «Essere» forma el futuro con sar-.
+Q Quando [verrai/venirai/vieni] a trovarmi, faremo festa. | [193] Cuando vengas a verme, haremos fiesta. | [194] Tras «quando» con valor futuro el italiano usa futuro.
+M Domani parlarò con lui. | [195] Domani parlerò con lui. | [196] La a de -are cambia a e en el futuro.
+M Vado a comprare una casa l'anno prossimo. | [197] Comprerò una casa l'anno prossimo. | [198] «Andare a» indica movimiento, no futuro.
+## 10 [199] El condicional
+T [200] Sirve para pedir con cortesía, dar consejos y hablar de hipótesis.
+T [201] La hipótesis posible o irreal en el presente se forma con «se» + imperfecto de subjuntivo y condicional.
+R [202] Usa la misma raíz que el futuro.
+R [203] Tras «se» nunca va el condicional.
+B persona;parlare;vendere;essere;volere
+B io;parlerei;venderei;sarei;vorrei
+B tu;parleresti;venderesti;saresti;vorresti
+B lui, lei;parlerebbe;venderebbe;sarebbe;vorrebbe
+B noi;parleremmo;venderemmo;saremmo;vorremmo
+B voi;parlereste;vendereste;sareste;vorreste
+B loro;parlerebbero;venderebbero;sarebbero;vorrebbero
+E Vorrei un caffè. = [204] Querría un café.
+E Dovresti riposare. = [205] Deberías descansar.
+E Se avessi la macchina, ci andrei. = [206] Si tuviera coche, iría.
+C [207] Para el futuro visto desde el pasado, el castellano usa condicional simple («dijo que vendría») y el italiano el compuesto: «ha detto che sarebbe venuto».
+X [208] Cuidado: «parleremo» es futuro y «parleremmo», con doble m, es condicional.
+Q Io [prenderei/prenderebbe/prendessi] il treno. | [209] Yo cogería el tren. | [210] Primera persona del condicional: -ei.
+Q Se avessi tempo, [verrei/venirei/verrò] con te. | [211] Si tuviera tiempo, iría contigo. | [212] «Venire» usa la raíz verr-.
+Q Noi [vorremmo/vorremo/volessimo] un tavolo. | [213] Querríamos una mesa. | [214] El condicional de «noi» lleva doble m.
+Q Loro ti [aiuterebbero/aiuterebbe/aiutarebbero] volentieri. | [215] Te ayudarían con gusto. | [216] Tercera persona del plural: -ebbero, con e en la raíz.
+M Se avrei tempo, verrei. | [217] Se avessi tempo, verrei. | [218] Tras «se» hipotético va el subjuntivo.
+M Ha detto che verrebbe ieri. | [219] Ha detto che sarebbe venuto ieri. | [220] El futuro del pasado pide condicional compuesto.
+## 11 [221] Pronombres directos, indirectos y partículas
+T [222] Los directos responden a «qué» o «a quién»: mi, ti, lo, la, ci, vi, li, le. Los indirectos responden a «a quién» se da algo: mi, ti, gli, le, ci, vi, gli.
+T [223] «Ci» sustituye un lugar o un complemento con «a». «Ne» sustituye una cantidad o un complemento con «di».
+R [224] Van delante del verbo conjugado y detrás del infinitivo, el gerundio y el imperativo de «tu».
+R [225] Al combinarse, mi, ti, ci, vi pasan a me, te, ce, ve: me lo dai.
+B indirecto;+ lo;+ la;+ ne
+B mi;me lo;me la;me ne
+B ti;te lo;te la;te ne
+B gli, le;glielo;gliela;gliene
+B ci;ce lo;ce la;ce ne
+B vi;ve lo;ve la;ve ne
+E Ci sono salito l'anno scorso. = [226] Subí allí el año pasado.
+E Quante mele vuoi? Ne voglio tre. = [227] ¿Cuántas manzanas quieres? Quiero tres.
+E Glielo dico domani. = [228] Se lo digo mañana.
+C [229] «Ci» y «ne» equivalen al catalán «hi» y «en», al aranés «i» y «ne», y al aragonés «i/bi» y «en/ne». El castellano no los tiene.
+X [230] «Gli» sirve para «a él» y, en el uso actual, también para «a ellos». «A ella» es «le».
+Q Vedi Maria? Sì, [la/le/lo] vedo. | [231] ¿Ves a María? Sí, la veo. | [232] Es complemento directo femenino: «la».
+Q Telefono a Maria e [le/la/gli] parlo. | [233] Llamo a María y le hablo. | [234] Es indirecto femenino: «le».
+Q Vai a Roma? Sì, [ci/ne/lo] vado domani. | [235] ¿Vas a Roma? Sí, voy mañana. | [236] «Ci» sustituye el lugar.
+Q Quanti libri hai? [Ne/Ci/Li] ho dieci. | [237] ¿Cuántos libros tienes? Tengo diez. | [238] Con una cantidad se usa «ne».
+M Mi lo dai? | [239] Me lo dai? | [240] Ante lo, la, li, le, ne, «mi» pasa a «me».
+M Voglio lo vedere. | [241] Voglio vederlo. | [242] El pronombre se une al final del infinitivo.
+## 12 [243] El imperativo
+T [244] Da órdenes, instrucciones y consejos. Con «tu» y «voi» tiene formas propias; con «Lei» se usa el subjuntivo.
+T [245] Los pronombres se unen detrás con tu, noi, voi: Lavati! Con Lei van delante: Si accomodi.
+R [246] El negativo de «tu» es «non» + infinitivo: Non parlare!
+B persona;parlare;prendere;dormire
+B tu;parla;prendi;dormi
+B tu, negativo;non parlare;non prendere;non dormire
+B Lei;parli;prenda;dorma
+B noi;parliamo;prendiamo;dormiamo
+B voi;parlate;prendete;dormite
+E Lavati la ferita. = [247] Lávate la herida.
+E Prenda questa medicina. = [248] Tome esta medicina.
+E Non mangiare troppo. = [249] No comas demasiado.
+C [250] El castellano niega con subjuntivo («no comas»); el italiano, con infinitivo cuando habla de tú.
+X [251] Formas cortas: va', fa', da', sta', di'. Al unirles un pronombre se dobla la consonante: dammi, fammi, dimmi.
+Q Marco, [prendi/prenda/prende] l'ombrello! | [252] ¡Marco, coge el paraguas! | [253] Con «tu», los verbos en -ere terminan en -i.
+Q Signora, [aspetti/aspetta/aspettate] un momento. | [254] Señora, espere un momento. | [255] El trato de usted usa el subjuntivo: aspetti.
+Q Non [toccare/tocca/tocchi] il gatto, Anna! | [256] ¡No toques el gato, Anna! | [257] El negativo de «tu» se hace con infinitivo.
+Q [Dimmi/Dimi/Mi di'] la verità. | [258] Dime la verdad. | [259] «Di'» dobla la consonante del pronombre: dimmi.
+M Non parla così forte, Luca! | [260] Non parlare così forte, Luca! | [261] «Tu» en negativo pide el infinitivo.
+M Signore, prendi questa medicina. | [262] Signore, prenda questa medicina. | [263] Con «signore» el trato es de usted: «prenda».
+## 13 [264] El subjuntivo presente
+T [265] Aparece en frases subordinadas tras verbos de deseo, opinión, duda o emoción, y tras expresiones impersonales.
+T [266] Las tres personas del singular son iguales, por eso a menudo se expresa el sujeto.
+R [267] Opinión también en afirmativo: «Penso che sia vero». Aquí el castellano usa indicativo.
+R [268] Si el sujeto es el mismo, se usa «di» + infinitivo: Spero di venire.
+B persona;parlare;vendere;dormire;essere;avere
+B io, tu, lui, lei;parli;venda;dorma;sia;abbia
+B noi;parliamo;vendiamo;dormiamo;siamo;abbiamo
+B voi;parliate;vendiate;dormiate;siate;abbiate
+B loro;parlino;vendano;dormano;siano;abbiano
+E Spero che tu trovi lavoro. = [269] Espero que encuentres trabajo.
+E Penso che sia tardi. = [270] Pienso que es tarde.
+E Benché lavori molto, guadagna poco. = [271] Aunque trabaja mucho, gana poco.
+C [272] «Creo que es» es indicativo en castellano, pero «Credo che sia» lleva subjuntivo en el registro cuidado italiano.
+X [273] Irregulares: vada, faccia, dica, venga, possa, voglia, debba, sappia, stia, dia.
+Q Credo che Marco [sia/è/sarebbe] malato. | [274] Creo que Marco está enfermo. | [275] Tras «credo che» se usa subjuntivo.
+Q È possibile che [arrivino/arrivano/arrivono] tardi. | [276] Es posible que lleguen tarde. | [277] «È possibile che» pide subjuntivo; en -are, -ino.
+Q Voglio che voi [veniate/venite/vengano] con me. | [278] Quiero que vengáis conmigo. | [279] «Voi» en subjuntivo termina en -iate.
+Q Benché [faccia/fa/farebbe] freddo, esco. | [280] Aunque hace frío, salgo. | [281] «Benché» exige siempre subjuntivo.
+M Penso che lui ha ragione. | [282] Penso che lui abbia ragione. | [283] Con verbos de opinión se usa «abbia».
+M Spero che io vengo domani. | [284] Spero di venire domani. | [285] Con el mismo sujeto se usa «di» + infinitivo.
+## 14 [286] El subjuntivo pasado y la correlación de tiempos
+T [287] El subjuntivo pasado indica una acción anterior a la del verbo principal: abbia o sia + participio.
+T [288] Si el verbo principal está en presente o futuro, la subordinada va en presente (simultánea) o pasado (anterior).
+R [289] El auxiliar se elige igual que en el passato prossimo.
+B principal;simultánea;anterior
+B Credo;che parta;che sia partito
+B Credevo;che partisse;che fosse partito
+B Penso;che mangi;che abbia mangiato
+B Pensavo;che mangiasse;che avesse mangiato
+E Non credo che tu abbia letto questo libro. = [290] No creo que hayas leído este libro.
+E Penso che siano già partiti. = [291] Pienso que ya se han ido.
+E Credevo che fosse partita. = [292] Creía que se había ido.
+C [293] El esquema es muy parecido al castellano: «no creo que hayas leído», «no creía que hubieras leído».
+X [294] Con «dopo che» y «quando» el verbo va en indicativo: «Dopo che è partito».
+Q Non credo che Anna [sia/abbia/è] partita. | [295] No creo que Anna se haya ido. | [296] «Partire» lleva «essere», aquí en subjuntivo.
+Q Penso che loro [abbiano/hanno/siano] mangiato. | [297] Pienso que han comido. | [298] «Mangiare» lleva «avere», aquí en subjuntivo.
+Q È strano che non [abbia/ha/sia] scritto. | [299] Es raro que no haya escrito. | [300] Una valoración pide subjuntivo.
+Q Credevo che tu [fossi/sia/sei] già arrivato. | [301] Creía que ya habías llegado. | [302] Con el principal en pasado se usa «fossi arrivato».
+M Credo che lui ha vinto. | [303] Credo che lui abbia vinto. | [304] Tras «credo che» va el subjuntivo.
+M Sono felice che tu abbia venuto. | [305] Sono felice che tu sia venuto. | [306] «Venire» se conjuga con «essere».
+## 15 [307] Adverbios y comparación
+T [308] Muchos adverbios de modo se forman con el femenino del adjetivo y -mente: lenta, lentamente.
+T [309] La comparación usa più o meno, con «di» ante nombres y pronombres, y «che» entre adjetivos, verbos o preposiciones.
+R [310] Los adjetivos en -le y -re pierden la e: facile, facilmente; regolare, regolarmente.
+R [311] El superlativo absoluto es -issimo: bello, bellissimo.
+B tipo;forma;ejemplo
+B superioridad;più... di;più alto di te
+B inferioridad;meno... di;meno caro di questo
+B igualdad;(così)... come;alto come me
+B superlativo relativo;il più... di;il più alto della classe
+B superlativo absoluto;-issimo;altissimo
+E Parla lentamente. = [312] Habla despacio.
+E Sei più sincero di lui. = [313] Eres más sincero que él.
+E È più facile dire che fare. = [314] Es más fácil decirlo que hacerlo.
+C [315] El castellano usa siempre «que»: «más alto que tú». El italiano distingue «di» y «che».
+X [316] Formas propias: buono, migliore; cattivo, peggiore; bene, meglio; male, peggio.
+Q Maria è più alta [di/che/come] Anna. | [317] María es más alta que Anna. | [318] Entre dos personas o cosas se usa «di».
+Q È più bello [che/di/come] utile. | [319] Es más bonito que útil. | [320] Entre dos adjetivos se usa «che».
+Q Oggi sto [meglio/migliore/più bene]. | [321] Hoy estoy mejor. | [322] Con verbos se usa el adverbio «meglio».
+Q Ha risposto [gentilmente/gentilemente/gentile]. | [323] Ha respondido amablemente. | [324] Los adjetivos en -le pierden la e ante -mente.
+M Roma è più grande che Firenze. | [325] Roma è più grande di Firenze. | [326] Entre dos nombres se usa «di».
+M Marco canta buono. | [327] Marco canta bene. | [328] Un verbo se modifica con el adverbio «bene».
+## 16 [329] El subjuntivo imperfecto y las hipótesis
+T [330] Se usa tras un verbo principal en pasado o condicional y en las hipótesis con «se».
+T [331] Hay tres tipos de hipótesis: real, posible o irreal en el presente, e irreal en el pasado.
+R [332] Se cambia -re por -ssi, -ssi, -sse, -ssimo, -ste, -ssero.
+B tipo;se...;resultado
+B real;Se piove;resto a casa
+B posible;Se piovesse;resterei a casa
+B irreal pasado;Se avesse piovuto;sarei restato a casa
+B essere;fossi, fossi, fosse;fossimo, foste, fossero
+B avere;avessi, avessi, avesse;avessimo, aveste, avessero
+E Se potessi, verrei. = [333] Si pudiera, vendría.
+E Vorrei che tu fossi qui. = [334] Querría que estuvieras aquí.
+E Pensavo che fosse tardi. = [335] Pensaba que era tarde.
+C [336] En castellano, «si hubiera sabido, habría ido»; en italiano, «se avessi saputo, sarei andato». El patrón es el mismo.
+X [337] Irregulares: facessi (fare), dicessi (dire), bevessi (bere), dessi (dare), stessi (stare).
+Q Se [avessi/avrei/avevo] un computer, lavorerei a casa. | [338] Si tuviera un ordenador, trabajaría en casa. | [339] Tras «se» hipotético va el subjuntivo imperfecto.
+Q Vorrei che voi [veniste/venissi/verreste] presto. | [340] Querría que vinierais pronto. | [341] «Voi» termina en -ste.
+Q Se avesse piovuto, [saremmo/avremmo/fossimo] restati a casa. | [342] Si hubiera llovido, nos habríamos quedado en casa. | [343] «Restare» lleva «essere», en condicional.
+Q Pensavo che loro [fossero/erano/fossimo] amici. | [344] Pensaba que eran amigos. | [345] «Pensavo che» pide subjuntivo imperfecto.
+M Se potrei, verrei. | [346] Se potessi, verrei. | [347] El condicional no va detrás de «se».
+M Vorrei che vieni. | [348] Vorrei che venissi. | [349] Un deseo en condicional pide subjuntivo imperfecto.
+## 17 [350] La voz pasiva y el «si» impersonal
+T [351] La pasiva se forma con «essere» y participio concordado. El agente lleva «da».
+T [352] «Venire» puede sustituir a «essere» en tiempos simples para subrayar la acción: Viene aperto alle nove.
+R [353] «Si» con verbo en tercera persona expresa una acción general: Qui si parla aranese.
+R [354] Con «si», el verbo concuerda con el objeto: Si vendono case.
+B tiempo;activa;pasiva
+B presente;organizza;è organizzato
+B passato prossimo;ha organizzato;è stato organizzato
+B futuro;organizzerà;sarà organizzato
+B con «andare»;si deve fare;va fatto
+E Il ballo è stato organizzato dai giovani. = [355] El baile fue organizado por los jóvenes.
+E È una canzone che si canta da secoli. = [356] Es una canción que se canta desde hace siglos.
+E Il lavoro va finito oggi. = [357] Hay que acabar el trabajo hoy.
+C [358] El castellano usa «se» con el mismo valor: «Se venden casas», «Si vendono case».
+X [359] Con reflexivos, el impersonal es «ci si»: Ci si alza presto.
+Q La legge è [stata/stato/state] approvata. | [360] La ley ha sido aprobada. | [361] El participio concuerda con «la legge».
+Q Il ponte fu costruito [dai/di/per i] romani. | [362] El puente fue construido por los romanos. | [363] El agente se introduce con «da».
+Q In questa casa si [mangia/mangiano/mangi] bene. | [364] En esta casa se come bien. | [365] Sin objeto, el verbo va en singular.
+Q D'estate [ci si/si si/si] alza presto. | [366] En verano uno se levanta pronto. | [367] Con un reflexivo impersonal se usa «ci si».
+M Si vende case. | [368] Si vendono case. | [369] El verbo concuerda con «case», plural.
+M Il libro è scritto per Dante. | [370] Il libro è scritto da Dante. | [371] El agente de la pasiva lleva «da».
+## 18 [372] Conectores y subordinación
+T [373] Los conectores ordenan el discurso y marcan la relación entre ideas: causa, consecuencia, oposición, condición o finalidad.
+T [374] Algunos exigen subjuntivo: affinché, purché, a meno che, prima che, senza che, sebbene.
+R [375] «Prima che» lleva subjuntivo; «dopo che», indicativo.
+R [376] Con el mismo sujeto se usan formas con infinitivo: prima di, per, senza.
+B relación;con indicativo;con subjuntivo
+B causa;perché, poiché, siccome;
+B concesión;anche se;benché, sebbene
+B finalidad;;affinché, perché
+B condición;se;purché, a meno che non
+B consecuencia;quindi, perciò, pertanto;
+E Pertanto, bisogna arrivare a un accordo. = [377] Por lo tanto, hay que llegar a un acuerdo.
+E Verrò purché tu mi aiuti. = [378] Vendré con tal de que me ayudes.
+E Esco prima che piova. = [379] Salgo antes de que llueva.
+C [380] «Perché» significa «porque» con indicativo y «para que» con subjuntivo.
+X [381] «Siccome» va siempre al principio: Siccome pioveva, sono restato a casa.
+Q Anche se [piove/piova/pioverebbe], usciamo. | [382] Aunque llueve, salimos. | [383] «Anche se» pide indicativo ante un hecho real.
+Q Parlo piano affinché tutti [capiscano/capiscono/capire]. | [384] Hablo despacio para que todos entiendan. | [385] «Affinché» exige subjuntivo.
+Q [Siccome/Quindi/Benché] era tardi, siamo tornati. | [386] Como era tarde, volvimos. | [387] «Siccome» introduce la causa al principio.
+Q Telefonami prima di [partire/parti/parta]. | [388] Llámame antes de irte. | [389] Con el mismo sujeto, «prima di» + infinitivo.
+M Sebbene è stanco, lavora. | [390] Sebbene sia stanco, lavora. | [391] «Sebbene» exige subjuntivo.
+M Esco prima che piove. | [392] Esco prima che piova. | [393] «Prima che» exige subjuntivo.
+## 19 [394] El passato remoto y los relativos
+T [395] El passato remoto narra hechos acabados y lejanos. Es el tiempo de la historia y la literatura, y sigue vivo al hablar en Toscana y el sur.
+T [396] «Che» sirve de sujeto y objeto. Tras preposición se usa «cui»: la casa in cui vivo. «Il cui» equivale a «cuyo».
+R [397] En los irregulares cambian io, lui y loro: presi, prese, presero, pero prendesti, prendemmo.
+B persona;parlare;vendere;finire;essere;avere
+B io;parlai;vendei;finii;fui;ebbi
+B tu;parlasti;vendesti;finisti;fosti;avesti
+B lui, lei;parlò;vendé;finì;fu;ebbe
+B noi;parlammo;vendemmo;finimmo;fummo;avemmo
+B voi;parlaste;vendeste;finiste;foste;aveste
+B loro;parlarono;venderono;finirono;furono;ebbero
+E La pace fu firmata in primavera. = [398] La paz se firmó en primavera.
+E Lo scrittore, la cui opera è vasta, morì giovane. = [399] El escritor, cuya obra es extensa, murió joven.
+E Il paese in cui nacque è piccolo. = [400] El pueblo en el que nació es pequeño.
+C [401] Equivale al «hablé» castellano en relatos históricos, pero en la conversación diaria muchos italianos dicen «ho parlato».
+X [402] Irregulares: fece (fare), disse (dire), scrisse (scrivere), venne (venire), nacque (nascere), vide (vedere).
+Q Dante [nacque/nascé/nacqui] a Firenze. | [403] Dante nació en Florencia. | [404] «Nascere» es irregular: nacque.
+Q I romani [costruirono/costruì/costruirò] il ponte. | [405] Los romanos construyeron el puente. | [406] Tercera persona del plural: -irono.
+Q La città in [cui/che/chi] vivo è antica. | [407] La ciudad en la que vivo es antigua. | [408] Tras preposición se usa «cui».
+Q È un autore i [cui/che/quali] libri amo. | [409] Es un autor cuyos libros amo. | [410] «I cui» equivale a «cuyos».
+M La persona con che parlo è mia zia. | [411] La persona con cui parlo è mia zia. | [412] Tras «con» no va «che», sino «cui».
+M Loro prenderono il castello. | [413] Loro presero il castello. | [414] «Prendere» es irregular: presero.
+## 20 [415] Modismos y registros
+T [416] El registro cambia según la situación. En el formal se usa Lei, el subjuntivo completo y conectores cuidados; en el coloquial, frases cortas y expresiones hechas.
+T [417] Los modismos no se traducen palabra por palabra: hay que aprenderlos enteros.
+R [418] Fórmulas de carta formal: Gentile signora, Cordiali saluti. Entre amigos: Ciao, Un abbraccio.
+B modismo;sentido
+B in bocca al lupo;buena suerte
+B non vedere l'ora;tener muchas ganas
+B prendere in giro;tomar el pelo
+B avere le mani bucate;ser un manirroto
+B acqua in bocca;guarda el secreto
+B essere al verde;estar sin dinero
+E Non vedo l'ora di partire. = [419] Tengo muchas ganas de irme.
+E In bocca al lupo per l'esame! = [420] ¡Suerte en el examen!
+E Mi stai prendendo in giro? = [421] ¿Me estás tomando el pelo?
+C [422] Falsos amigos: «burro» es mantequilla, «salire» es subir, «guardare» es mirar, «gamba» es pierna.
+X [423] A «In bocca al lupo» se responde «Crepi!» o «Crepi il lupo!». Hoy también se oye «Viva il lupo!».
+Q Domani ho l'esame. In [bocca/testa/mano] al lupo! | [424] Mañana tengo el examen. ¡Suerte! | [425] El modismo es «in bocca al lupo».
+Q Non vedo [l'ora/il tempo/il giorno] di vederti. | [426] Tengo muchas ganas de verte. | [427] La expresión fija es «non vedere l'ora».
+Q Non ho soldi: sono al [verde/rosso/bianco]. | [428] No tengo dinero: estoy sin blanca. | [429] «Essere al verde» es estar sin dinero.
+Q Gentile signora, [Le/ti/vi] scrivo per il lavoro. | [430] Estimada señora, le escribo por el trabajo. | [431] En el registro formal se usa «Le».
+M Mi stai prendendo il pelo? | [432] Mi stai prendendo in giro? | [433] «Tomar el pelo» se dice «prendere in giro».
+M Mangio pane e mantequilla. | [434] Mangio pane e burro. | [435] «Mantequilla» es castellano; en italiano es «burro».
+@@@ ca
+## 1 [436] Los pronombres y «ser / estar»
+T [437] El pronombre sujeto suele omitirse: jo, tu, ell, ella, nosaltres, vosaltres, ells, elles.
+Tc [438] «Ser» expresa identidad, origen y también dónde está algo o alguien: La Maria és a casa. «Estar» expresa estados y permanencia: Estic cansat.
+Tv [439] «Ser» expresa identidad y origen. Para decir dónde está algo, en valenciano es normal «estar»: Maria està a casa. La norma también admite «ser».
+R [440] El trato de usted es «vostè» con el verbo en tercera persona. Existe además el tratamiento de «vós», con el verbo en plural.
+B persona;pronombre;ser;estar
+B yo;jo;{sóc~soc};estic
+B tú;tu;ets;estàs
+B él, ella;ell, ella;és;està
+B nosotros;nosaltres;som;estem
+B vosotros;vosaltres;sou;esteu
+B ellos, ellas;ells, elles;són;estan
+E Jo {sóc~soc} de València. = [441] Yo soy de Valencia.
+E Estic molt cansat. = [442] Estoy muy cansado.
+E El museu {és~està} a la plaça. = [443] El museo está en la plaza.
+C [444] {El castellano dice «está en la plaza»; el catalán general, «és a la plaça», como el italiano.~El valenciano coincide aquí con el castellano: «està a la plaça». El catalán central prefiere «és a la plaça».}
+X [445] {«Sóc» lleva tilde en la norma tradicional; desde la ortografía del IEC de 2016 la forma normativa es «soc». Verás las dos escrituras.~La AVL escribe «soc», sin tilde.}
+Q Nosaltres [som/sou/són] amics. | [=11] | [446] «Nosaltres» pide «som».
+Q Tu [ets/és/sou] italià? | [447] ¿Tú eres italiano? | [448] «Ets» es la segunda persona del singular.
+Q La porta [està/és/estan] oberta. | [449] La puerta está abierta. | [450] Un estado resultante se expresa con «estar».
+Q Ells [són/som/estem] germans. | [451] Ellos son hermanos. | [452] Tercera persona del plural: «són».
+M Nosaltres semos amics. | [453] Nosaltres som amics. | [454] «Semos» no es una forma normativa.
+M Vosaltres sóu joves. | [455] Vosaltres sou joves. | [456] «Sou» es monosílabo y no lleva tilde.
+## 2 [457] Los artículos y «tenir»
+T [458] El artículo determinado es el, la, els, les. Ante vocal o h se apostrofa: l'home, l'amiga.
+Tc [459] Ante nombres de persona se usa el artículo personal: en Pere, el Pere, la Maria.
+Tv [460] En la mayor parte del territorio valenciano los nombres de persona van sin artículo: Pere, Maria.
+R [461] «La» no se apostrofa ante i, u átonas: la universitat, la humitat.
+R [462] Las contracciones son al, del, pel, als, dels, pels. No se contraen ante apóstrofo: a l'home.
+B ;singular;plural
+B masculino;el;els
+B femenino;la;les
+B ante vocal;l';els, les
+B indeterminado;un, una;uns, unes
+E La filla de Maria és alta. = [463] La hija de María es alta.
+E El meu germà té dos anys. = [464] Mi hermano tiene dos años.
+E L'àvia té tres nets. = [465] La abuela tiene tres nietos.
+C [466] El posesivo va con artículo, como en italiano: el meu germà, {la meva~la meua} germana. Presente de «tenir»: tinc, tens, té, tenim, teniu, tenen.
+X [467] Con nombres de familia existe también el posesivo átono: mon pare, ma mare, ta tia, sa germana.
+Q [L'/El/La] home parla. | [468] El hombre habla. | [469] Ante h y vocal, el artículo se apostrofa.
+Q [La/L'/El] universitat és gran. | [470] La universidad es grande. | [471] «La» no se apostrofa ante u átona.
+Q Nosaltres [tenim/teniu/tenen] dos fills. | [472] Tenemos dos hijos. | [473] «Nosaltres» pide «tenim».
+Q {La meva~La meua} filla ve [del/de el/de'l] mercat. | [474] Mi hija viene del mercado. | [475] «De» y «el» se contraen en «del».
+M Meu pare és alt. | [476] El meu pare és alt. | [477] El posesivo tónico lleva artículo.
+M La amiga de Pere. | [478] L'amiga de Pere. | [479] «La» se apostrofa ante a.
+## 3 [480] Género, número y «hi ha»
+T [481] El femenino se suele formar con -a y su plural con -es: porta, portes. El masculino añade -s.
+T [482] Los masculinos acabados en -s, -ç, -x, -ix, -tx y otros añaden -os: braç, braços; peix, peixos.
+T [483] «Hi ha» equivale a «hay» y no cambia en plural.
+R [484] Las palabras agudas acabadas en vocal añaden -ns: cosí, cosins; germà, germans; mà, mans.
+R [485] Cambios ortográficos en femenino plural: taca, taques; platja, platges; plaça, places.
+B singular;plural;regla
+B porta;portes;-a pasa a -es
+B llibre;llibres;+ s
+B germà;germans;vocal tónica + ns
+B braç;braços;-ç + os
+B {home;homes;+ s~home;hòmens;-ns, forma tradicional valenciana}
+E Hi ha dues finestres a la cuina. = [486] Hay dos ventanas en la cocina.
+E Les claus {són~estan} a la taula. = [487] Las llaves están en la mesa.
+E Tenim quatre cadires. = [488] Tenemos cuatro sillas.
+C [489] «Dos» tiene femenino, «dues», en la lengua general: dos nens, dues nenes. {Se mantiene con firmeza en el catalán formal.~En valenciano hablado se oye mucho «dos» para los dos géneros, pero en el registro formal se usa «dues».}
+X [490] {«Joves», «homes» y «verges» son las formas generales; en valenciano y noroccidental existen «jóvens» y «hòmens».~El valenciano conserva la -n- etimológica: jóvens, hòmens, vérgens. Las formas «joves» y «homes» también son correctas.}
+Q Hi ha dos [peixos/peixs/peixes]. | [491] Hay dos peces. | [492] Los masculinos en -ix añaden -os.
+Q Les [mans/màs/mas]. | [493] Las manos. | [494] «Mà» recupera la n en plural: mans.
+Q Les [platges/platjas/platjes] són grans. | [495] Las playas son grandes. | [496] Ante e se escribe g: platges.
+Q [Hi ha/Hi han/Són] tres habitacions. | [497] Hay tres habitaciones. | [498] En la norma, «hi ha» no cambia en plural.
+M Els meus cosís són joves. | [499] Els meus cosins són joves. | [500] «Cosí» hace el plural «cosins».
+M Hi ha dos portes. | [501] Hi ha dues portes. | [502] Ante femenino se usa «dues».
+## 4 [=68]
+T [503] Hay tres conjugaciones: -ar (parlar), -er y -re (perdre), -ir (dormir, servir).
+Tc [504] La primera persona termina en -o: parlo, perdo, dormo, serveixo.
+Tv [505] La primera persona de los verbos en -ar termina en -e: parle, menge. En los demás no añade nada: perd, dorm, servisc.
+R [506] Muchos verbos en -ir intercalan {-eix-: serveixo, serveixes, serveix~-ix- o -isc-: servisc, servixes, servix}.
+B persona;parlar;perdre;dormir;servir
+B jo;{parlo;perdo;dormo;serveixo~parle;perd;dorm;servisc}
+B tu;parles;perds;dorms;{serveixes~servixes}
+B ell, ella;parla;perd;dorm;{serveix~servix}
+B nosaltres;parlem;perdem;dormim;servim
+B vosaltres;parleu;perdeu;dormiu;serviu
+B ells, elles;parlen;perden;dormen;{serveixen~servixen}
+E {Menjo~Menge} pa amb formatge. = [507] Como pan con queso.
+E Bevem aigua. = [508] Bebemos agua.
+E Què vols? = [509] ¿Qué quieres?
+C [510] La primera persona es una de las marcas más claras entre variedades: central «parlo», valenciano «parle», balear «parl», rosellonés «parli».
+X [511] {En balear la primera persona no añade vocal (jo parl) y es normativa en su ámbito.~La AVL admite dos series en los incoativos: «servix» y «serveix». Las formas con -ix- son las propias del valenciano.}
+Qc Jo [parlo/parle/parla] català. | [512] Yo hablo catalán. | [513] En la variedad central la primera persona termina en -o.
+Qv Jo [parle/parlo/parla] valencià. | [514] Yo hablo valenciano. | [515] En valenciano la primera persona de -ar termina en -e.
+Q Nosaltres [mengem/menjem/mengeu] fruita. | [=78] | [516] Ante e se escribe g: mengem.
+Q Elles [dormen/dormin/dormeixen] bé. | [517] Ellas duermen bien. | [518] «Dormir» no es incoativo.
+Qc La Maria [serveix/servei/servisc] el sopar. | [519] Maria sirve la cena. | [520] «Servir» intercala -eix-.
+Qv Maria [servix/servis/servisc] el sopar. | [=519] | [521] «Servir» intercala -ix-.
+Mc Jo menjo sempre, ell menjo poc. | [522] Jo menjo sempre, ell menja poc. | [523] La tercera persona termina en -a.
+Mv Jo parlo i ell parla. | [524] Jo parle i ell parla. | [525] «Parlo» no es la forma valenciana.
+M Vosaltres parleis molt. | [526] Vosaltres parleu molt. | [527] La terminación de «vosaltres» es -eu.
+## 5 [528] Preposiciones: a, en, amb, per, per a
+T [529] «A» y «en» sitúan. {Ante artículo determinado y nombres de ciudad se usa «a»: a la plaça, a Girona.~Con ciudades se usa «a»: a València. Ante artículo, el valenciano admite «a» y «en»: a la plaça, en la plaça.} Ante un, algun, aquest se prefiere «en».
+T [530] «Per» expresa causa, paso y agente; «per a», destinatario y finalidad.
+R [531] «Amb» introduce compañía, instrumento y medio: amb tren, amb tu.
+R [532] Contracciones: al, del, pel, als, dels, pels.
+B preposición;uso;ejemplo
+B a;dirección, lugar;Vaig a la plaça.
+B en;lugar, tiempo;en aquell poble
+B amb;compañía, medio;amb {la meva~la meua} mare
+B per;causa, paso;per la neu
+B per a;destinatario;un llibre per a tu
+B des de, fins a;origen, límite;des d'aquí fins allà
+E Vaig al mercat. = [=95]
+E Aquest llibre és per a tu. = [533] Este libro es para ti.
+E La botiga obre a les nou. = [=100]
+C [534] El castellano distingue «con» y «en» con vehículos («voy en tren»); aquí se dice «amb tren» o «en tren».
+X [535] Las preposiciones a, de, en, amb caen ante la conjunción «que»: Estic segur que vindrà (estoy seguro de que vendrá).
+Q Aquest regal és [per a/per/a per] ella. | [536] Este regalo es para ella. | [537] El destinatario lleva «per a».
+Q Vaig [al/a el/en el] mercat. | [=95] | [538] «A» y «el» se contraen.
+Q Estic content [que/de que/en que] {vinguis~vingues}. | [539] Estoy contento de que vengas. | [540] «De» cae ante «que».
+Q {Parlo~Parle} [amb/en/com] el meu germà. | [541] Hablo con mi hermano. | [542] La compañía se expresa con «amb».
+M Estic segur de que vindrà. | [543] Estic segur que vindrà. | [544] La preposición cae ante «que».
+M Aquest llibre és per tu. | [545] Aquest llibre és per a tu. | [546] En la norma, el destinatario lleva «per a».
+## 6 [547] El pasado compuesto
+T [548] Se forma con he, has, ha, hem, heu, han y el participio. Se usa para hechos de hoy o de un periodo que aún dura.
+T [549] Participios regulares: -at (parlat), -ut (perdut), -it (dormit).
+R [550] El participio puede concordar con el, la, els, les antepuestos: La clau, l'he trobada.
+R [551] El auxiliar es siempre «haver» en la lengua general.
+B infinitivo;participio;ejemplo
+B parlar;parlat;he parlat
+B vendre;venut;hem venut
+B fer;fet;ha fet
+B veure;vist;heu vist
+B escriure;escrit;han escrit
+B ser;{estat~sigut, estat};ha {estat~sigut}
+E {Avui~Hui} ha fet fred. = [552] Hoy ha hecho frío.
+E Hem viatjat molt. = [553] Hemos viajado mucho.
+E Ha plogut tota la nit. = [=119]
+C [554] Para ayer o la semana pasada no sirve: se dice «ahir vaig parlar», no «ahir he parlat».
+X [555] Participios irregulares: dit, obert, mort, pres, encès, begut, vingut, tingut, volgut, conegut.
+Q {Avui~Hui} jo [he/ha/hem] treballat molt. | [556] Hoy he trabajado mucho. | [557] Primera persona de «haver»: he.
+Q Has [obert/obrit/obrut] la finestra? | [558] ¿Has abierto la ventana? | [559] «Obrir» tiene el participio irregular «obert».
+Q La carta, l'he [escrita/escriguda/escrivida] jo. | [560] La carta, la he escrito yo. | [561] «Escriure» tiene el participio «escrit», que aquí concuerda.
+Q Hem [vist/vegut/veit] un gos. | [562] Hemos visto un perro. | [563] El participio de «veure» es «vist».
+M Ahir he perdut el tren. | [564] Ahir vaig perdre el tren. | [565] Con «ahir» se usa el pasado perifrástico.
+M Ha plovut molt. | [566] Ha plogut molt. | [567] El participio de «ploure» es «plogut».
+## 7 [568] Los pronombres reflexivos
+T [569] Los pronombres cambian según su posición: em llevo, m'aixeco, llevar-me, renta't.
+T [570] Delante del verbo: {em, et, es, ens, us, es~em, et, es, ens, vos, es}. Con apóstrofo: m', t', s', {ens, us~ens, vos}.
+R [571] Tras infinitivo acabado en consonante o -u se usan formas plenas con guion: rentar-me. Tras vocal, reducidas con apóstrofo: renta't.
+R [572] El dolor se expresa con «fer mal»: Em fa mal el cap.
+B persona;delante;ejemplo
+B jo;em, m';Em {rento~rente} les mans.
+B tu;et, t';Et rentes les mans.
+B ell, ella;es, s';Es renta les mans.
+B nosaltres;ens;Ens rentem les mans.
+B vosaltres;{us~vos};{Us~Vos} renteu les mans.
+B ells, elles;es, s';Es renten les mans.
+E Em {llevo~alce} a les set. = [=139]
+E Em fan mal les cames. = [=141]
+E Renta't les mans. = [573] Lávate las manos.
+C [574] El castellano solo tiene «me»; aquí hay cuatro formas según el contexto: em, m', me, 'm.
+X [575] {En registros formales y dialectales existen las formas plenas antepuestas: me rento.~El valenciano hablado usa mucho las formas plenas: me rente, te rentes, se renta. En el registro formal se recomiendan em, et, es.}
+Q [Em/Me/M'] {llevo~desperte} d'hora. | [576] Me levanto o despierto temprano. | [577] Ante consonante, la forma formal es «em».
+Q Vull [rentar-me/rentar-em/me rentar] les mans. | [578] Quiero lavarme las manos. | [579] Tras el infinitivo se usa la forma plena con guion.
+Q Em [fan/fa/fem] mal els peus. | [=148] | [580] El sujeto «els peus» es plural.
+Q [S'/Es/Se] ha trencat el braç. | [581] Se ha roto el brazo. | [582] Ante h y vocal se apostrofa.
+M Renta-te les mans. | [583] Renta't les mans. | [584] Tras vocal se usa la forma reducida.
+M Nos rentem les mans. | [585] Ens rentem les mans. | [586] La forma ante consonante es «ens».
+## 8 [587] El imperfecto
+T [588] Describe situaciones y costumbres. En -ar termina en -ava; en -re, -er, -ir, en -ia.
+T [589] Las formas de «nosaltres» y «vosaltres» llevan tilde: parlàvem, teníeu.
+R [590] Primera y tercera persona son iguales: jo parlava, ell parlava.
+B persona;parlar;tenir;ser
+B jo;parlava;tenia;era
+B tu;parlaves;tenies;eres
+B ell, ella;parlava;tenia;era
+B nosaltres;parlàvem;teníem;érem
+B vosaltres;parlàveu;teníeu;éreu
+B ells, elles;parlaven;tenien;eren
+E De petit tenia un gos. = [=160]
+E Els {ocells~pardals} cantaven. = [591] Los pájaros cantaban.
+E La {meva àvia~meua iaia} feia formatge. = [592] Mi abuela hacía queso.
+C [593] Se escribe con v (-ava), no con b como el castellano «hablaba».
+X [594] Raíz átona especial: feia (fer), deia (dir), queia (caure), duia (dur), creia (creure), veia (veure).
+Q Les vaques [menjaven/menjaban/menjàvem] herba. | [595] Las vacas comían hierba. | [596] El imperfecto de -ar se escribe con v.
+Q Nosaltres [teníem/teniem/tenien] gallines. | [597] Teníamos gallinas. | [598] «Nosaltres» lleva tilde: teníem.
+Q La mare [feia/fea/fia] pa. | [599] La madre hacía pan. | [600] El imperfecto de «fer» es «feia».
+Q Vosaltres [éreu/ereu/érem] amics. | [601] Vosotros erais amigos. | [602] «Éreu» lleva tilde.
+M El pastor cantaba. | [603] El pastor cantava. | [604] El imperfecto lleva v.
+M Quan era petit, cada dia vaig jugar al carrer. | [605] Quan era petit, cada dia jugava al carrer. | [606] Una situación habitual va en imperfecto.
+## 9 [=177]
+T [607] Se añade al infinitivo -é, -às, -à, -em, -eu, -an.
+T [608] Los verbos en -re pierden la e: perdre, perdré.
+R [609] «Anar + infinitivo» no expresa futuro: «vaig comprar» significa «compré».
+B persona;parlar;perdre;tenir;ser
+B jo;parlaré;perdré;tindré;seré
+B tu;parlaràs;perdràs;tindràs;seràs
+B ell, ella;parlarà;perdrà;tindrà;serà
+B nosaltres;parlarem;perdrem;tindrem;serem
+B vosaltres;parlareu;perdreu;tindreu;sereu
+B ells, elles;parlaran;perdran;tindran;seran
+E Demà comprarem els bitllets. = [=182]
+E {Aquest~Este} estiu hi pujaré jo. = [610] Este verano subiré yo.
+E Aprendràs una llengua nova. = [611] Aprenderás una lengua nueva.
+C [612] El castellano «voy a comprar» se traduce por futuro o presente: «Compraré pa» o «Ara {compro~compre} pa».
+X [613] Raíces propias: faré, aniré, podré, voldré, vindré, sabré, hauré, valdré.
+Q Demà [anirem/anarem/vam anar] a la platja. | [614] Mañana iremos a la playa. | [615] El futuro de «anar» usa la raíz anir-.
+Q Tu [tindràs/tendràs/teniràs] temps. | [616] Tendrás tiempo. | [617] La raíz de futuro de «tenir» es tindr-.
+Q El viatge [serà/seré/sera] llarg. | [618] El viaje será largo. | [619] La tercera persona lleva tilde grave: serà.
+Q Vosaltres [arribareu/arribaren/arribau] tard. | [620] Llegaréis tarde. | [621] «Vosaltres» termina en -eu.
+M Demà vaig comprar pa. | [622] Demà compraré pa. | [623] «Vaig comprar» es pasado.
+M Jo parlarè amb ell. | [624] Jo parlaré amb ell. | [625] La primera persona lleva tilde aguda: -é.
+## 10 [626] El pasado perifrástico y el simple
+T [627] El pasado habitual se forma con vaig, vas, va, vam, vau, van + infinitivo: vaig comprar = compré.
+Tc [628] El pasado simple (comprí, comprà) queda para textos escritos y literarios.
+Tv [629] El pasado simple (comprí, comprares, comprà) sigue vivo al hablar en parte del territorio valenciano, además del perifrástico.
+R [630] Se usa con momentos cerrados: ahir, la setmana passada, l'any 1990.
+B persona;perifrástico;simple (parlar)
+B jo;vaig parlar;parlí
+B tu;vas parlar;parlares
+B ell, ella;va parlar;parlà
+B nosaltres;vam parlar;parlàrem
+B vosaltres;vau parlar;parlàreu
+B ells, elles;van parlar;parlaren
+E Ahir vaig perdre l'autobús. = [631] Ayer perdí el autobús.
+E Van plantar un arbre. = [632] Plantaron un árbol.
+E Vam pujar al tren a les nou. = [633] Subimos al tren a las nueve.
+C [634] Es la mayor trampa para un hablante de castellano: «va cantar» es «cantó», no «va a cantar».
+X [635] Existen también vares, vàrem, vàreu, varen: Vàrem anar. Son correctas.
+Q Ahir jo [vaig/vas/va] esperar mitja hora. | [636] Ayer esperé media hora. | [637] Primera persona del auxiliar: vaig.
+Q L'any passat ells [van/vam/vau] pujar a la muntanya. | [638] El año pasado subieron a la montaña. | [639] Tercera persona del plural: van.
+Q «Va ploure» significa [llovió/va a llover/llueve]. | [640] Elige el sentido correcto. | [641] El perifrástico expresa pasado.
+Q Nosaltres [vam/vem/van] veure un llac. | [642] Vimos un lago. | [643] «Nosaltres» lleva «vam» o «vàrem».
+M Ahir he comprat pa. | [644] Ahir vaig comprar pa. | [645] Con «ahir» se usa el perifrástico.
+M Ella va a cantar ahir. | [646] Ella va cantar ahir. | [647] El auxiliar va sin la preposición «a».
+## 11 [648] Los pronombres átonos: el, li, ho, en, hi
+T [649] Directos: el, la, els, les. Indirectos: li, els. Neutro: ho. «En» sustituye cantidades y complementos con «de»; «hi», lugares y otros complementos.
+T [650] «Ho» sustituye una idea o un neutro: No ho sé.
+R [651] Delante del verbo se apostrofan ante vocal: l'he vist, n'he comprat.
+R [652] Tras consonante: comprar-ho; tras vocal: compra'n.
+B función;pronombre;ejemplo
+B directo;el, la, els, les;Els comprarem demà.
+B indirecto;li, els;Li {dono~done} la clau.
+B neutro;ho;Ho faria.
+B cantidad, de;en, n';En vull tres.
+B lugar;hi;Hi vaig amb tren.
+E Hi vaig pujar l'any passat. = [=226]
+E Ho faria demà. = [653] Lo haría mañana.
+E De pomes, en vull dues. = [654] De manzanas, quiero dos.
+C [655] El castellano no tiene «en» ni «hi». Aranés «ne, i, ac»; italiano «ne, ci, lo»; aragonés «en, i, lo».
+X [656] {Combinación «li + el»: la forma general es «l'hi»: L'hi dono.~Combinación propia: li'l, li la, li'ls, li les, li ho: Li'l done.}
+Q Vas a Girona? Sí, [hi/en/ho] vaig. | [657] ¿Vas a Girona? Sí, voy. | [658] «Hi» sustituye el lugar.
+Q Tens pa? No, no [en/el/hi] tinc. | [659] ¿Tienes pan? No, no tengo. | [660] Sin determinante se sustituye con «en».
+Q Saps què passa? No [ho/el/lo] sé. | [661] ¿Sabes qué pasa? No lo sé. | [662] Una idea se sustituye por «ho».
+Q La clau? [L'he/La he/Li he] trobada. | [663] ¿La llave? La he encontrado. | [664] «La» se apostrofa ante h.
+M No lo sé. | [665] No ho sé. | [666] El neutro es «ho».
+M Quantes pomes vols? Vull tres. | [667] Quantes pomes vols? En vull tres. | [668] Una cantidad sin nombre exige «en».
+## 12 [669] El imperativo y la negación
+T [670] «Tu» usa la forma de tercera persona del presente: parla, dorm. «Vosaltres», la del presente: parleu.
+T [671] La orden negativa va con «no» y subjuntivo: No {cridis~crides}.
+R [672] «Res», «ningú», «mai», «cap» y «enlloc» refuerzan la negación: No hi ha ningú.
+R [673] Con «mai», «ningú» y «res» delante, el «no» es recomendable en la norma: Ningú no ho sap.
+B verbo;tu;vostè;vosaltres
+B parlar;parla;{parli~parle};parleu
+B perdre;perd;{perdi~perda};perdeu
+B dormir;dorm;{dormi~dorma};dormiu
+B fer;fes;{faci~faça};feu
+B anar;{vés~ves};{vagi~vaja};aneu
+E Renta't la ferida. = [=247]
+E {Prengui aquesta medecina~Prenga esta medicina}. = [=248]
+E No hi ha cap museu. = [674] No hay ningún museo.
+C [675] «Cap» equivale a «ningún» y no cambia de género: cap home, cap dona. { ~ En valenciano se usa también «ningun, ninguna».}
+X [676] «Pas» refuerza la negación en catalán central y septentrional: No ho sé pas.
+Q No [{cridis~crides}/crida/cridar], Pere! | [677] ¡No grites, Pere! | [678] La orden negativa pide subjuntivo.
+Q No tinc [cap/res/ningú] llibre. | [679] No tengo ningún libro. | [680] Ante un nombre se usa «cap».
+Q Nens i nenes, [obriu/obre/obren] els llibres. | [681] Niños y niñas, abrid los libros. | [682] «Vosaltres» termina en -iu.
+Q No hi ha [ningú/cap/algú]. | [683] No hay nadie. | [684] «Ningú» significa «nadie».
+M No tinc nada. | [685] No tinc res. | [686] «Nada» es castellano; aquí es «res».
+M No parla tan fort, Anna! | [687] No {parlis~parles} tan fort, Anna! | [688] La orden negativa va en subjuntivo.
+## 13 [=264]
+T [689] Aparece tras verbos de deseo, duda y emoción, y con «quan» para hablar del futuro.
+Tc [690] Las terminaciones son -i, -is, -i, -em, -eu, -in: parli, parlis.
+Tv [691] En -ar las terminaciones son -e, -es, -e, -em, -eu, -en: parle, parles. En los demás verbos, -a, -es, -a, -am o -em, -au o -eu, -en: perda, perdes.
+R [692] Muchos verbos usan la raíz con g: {tingui, vingui, begui~tinga, vinga, bega}.
+B persona;parlar;tenir;ser
+B jo;{parli;tingui;sigui~parle;tinga;siga}
+B tu;{parlis;tinguis;siguis~parles;tingues;sigues}
+B ell, ella;{parli;tingui;sigui~parle;tinga;siga}
+B nosaltres;parlem;tinguem;siguem
+B vosaltres;parleu;tingueu;sigueu
+B ells, elles;{parlin;tinguin;siguin~parlen;tinguen;siguen}
+E {Espero que trobis feina~Espere que trobes treball}. = [=269]
+E És possible que hi {hagi~haja} vaga. = [693] Es posible que haya huelga.
+E Quan {arribis~arribes}, avisa'm. = [694] Cuando llegues, avísame.
+C [695] {El valenciano usa -e y -a: que parle, que tinga.~El catalán central usa -i: que parli, que tingui.}
+X [696] Irregulares: {vagi, faci, sàpiga, càpiga, pugui, vulgui, digui~vaja, faça, sàpia, càpia, puga, vulga, diga}.
+Q Vull que tu [{siguis~sigues}/ets/{sigues~siguis}] sincer. | [697] Quiero que seas sincero. | [698] El subjuntivo de «ser» con «tu» es «{siguis~sigues}» en este curso.
+Q Cal que nosaltres [parlem/parlam/parlin] amb ell. | [699] Hace falta que hablemos con él. | [700] «Nosaltres» termina en -em.
+Q No crec que ell [{tingui~tinga}/té/tindria] raó. | [701] No creo que tenga razón. | [702] La duda pide subjuntivo.
+Q Quan [{vinguis~vingues}/vindràs/véns], farem festa. | [703] Cuando vengas, haremos fiesta. | [704] Con valor futuro, la norma prefiere «quan» y subjuntivo.
+M Vull que ella ve. | [705] Vull que ella {vingui~vinga}. | [706] «Voler que» pide subjuntivo.
+M Espero que tens sort. | [707] {Espero~Espere} que {tinguis~tingues} sort. | [708] El deseo pide subjuntivo.
+## 14 [709] El condicional y las hipótesis
+T [710] Expresa cortesía, consejos e hipótesis: -ia, -ies, -ia, -íem, -íeu, -ien sobre la raíz del futuro.
+T [711] La hipótesis se forma con «si» + imperfecto de subjuntivo y condicional.
+R [712] {Si tingués temps, vindria.~Si tinguera temps, vindria.}
+B persona;parlar;tenir;ser
+B jo;parlaria;tindria;seria
+B tu;parlaries;tindries;series
+B ell, ella;parlaria;tindria;seria
+B nosaltres;parlaríem;tindríem;seríem
+B vosaltres;parlaríeu;tindríeu;seríeu
+B ells, elles;parlarien;tindrien;serien
+E Hauries de descansar més. = [713] Tendrías que descansar más.
+E Si {tingués~tinguera} cotxe, hi aniria. = [=206]
+E M'agradaria {venir~vindre}. = [714] Me gustaría venir.
+C [715] La obligación personal es «haver de», no «tener que»: He de treballar.
+X [716] «Haver» y «ser» tienen además formas antiguas en -ra: haguera, fóra. {En catalán formal, «hauria» y «haguera» conviven en los tiempos compuestos.~}
+Q Jo [vindria/veniria/vindré] si {pogués~poguera}. | [717] Yo vendría si pudiera. | [718] La raíz de «venir» es vindr-.
+Q Nosaltres [aniríem/aniriem/aniran] amb vosaltres. | [719] Iríamos con vosotros. | [720] La terminación lleva tilde: -íem.
+Q [Hauries/Tens/Tindries] de dormir més. | [721] Tendrías que dormir más. | [722] El consejo se expresa con «hauries de».
+Q Si {tingués~tinguera} diners, [compraria/compraré/comprés] una casa. | [723] Si tuviera dinero, compraría una casa. | [724] La consecuencia va en condicional.
+M Si tindria temps, vindria. | [725] Si {tingués~tinguera} temps, vindria. | [726] Tras «si» no va el condicional.
+M Tinc que treballar. | [727] He de treballar. | [728] «Tenir que» es un castellanismo.
+## 15 [729] El imperfecto de subjuntivo
+Tc [730] Termina en -és, -essis, -és, -éssim, -éssiu, -essin; en -ir, en -ís, -issis, -ís.
+Tv [731] La forma propia termina en -ara, -era, -ira: parlara, perdera, dormira. La AVL admite también la serie en -s (parlàs, parlés).
+T [732] Se usa tras un verbo principal en pasado o condicional, y en las hipótesis.
+R [733] El pluscuamperfecto se forma con {hagués~haguera} y participio.
+B persona;parlar;tenir;ser
+B jo;{parlés;tingués;fos~parlara;tinguera;fora}
+B tu;{parlessis;tinguessis;fossis~parlares;tingueres;fores}
+B ell, ella;{parlés;tingués;fos~parlara;tinguera;fora}
+B nosaltres;{parléssim;tinguéssim;fóssim~parlàrem;tinguérem;fórem}
+B vosaltres;{parléssiu;tinguéssiu;fóssiu~parlàreu;tinguéreu;fóreu}
+B ells, elles;{parlessin;tinguessin;fossin~parlaren;tingueren;foren}
+E Si {pogués~poguera} votar, ho faria. = [734] Si pudiera votar, lo haría.
+E Si no {hagués~haguera} plogut, la festa hauria durat més. = [735] Si no hubiera llovido, la fiesta habría durado más.
+E M'agradaria que {cantessis~cantares}. = [736] Me gustaría que cantaras.
+C [737] Valenciano y castellano comparten la serie en -ra; catalán central, aranés e italiano, la serie en -s(s)-.
+X [738] {En rosellonés y balear hay otras vocales: parlàs, parlassis.~Con «ser» se usa «fora» o «fóra» como hipótesis: si jo fora tu.}
+Q Si jo [{pogués~poguera}/podria/podia], ho faria. | [739] Si pudiera, lo haría. | [740] Tras «si» irreal va el subjuntivo.
+Q Volia que tu [{vinguessis~vingueres}/vindries/véns]. | [741] Quería que vinieras. | [742] Con el principal en pasado va el imperfecto de subjuntivo.
+Q Si {hagués~haguera} plogut, [hauríem/havíem/hem] quedat a casa. | [=342] | [743] La consecuencia va en condicional compuesto.
+Q Tant de bo [{fos~fora}/seria/era] veritat. | [744] Ojalá fuera verdad. | [745] El deseo irreal pide imperfecto de subjuntivo.
+M Si hauria sabut, hauria vingut. | [746] Si {hagués~haguera} sabut, hauria vingut. | [747] El condicional no va tras «si».
+M Volia que ella ve. | [748] Volia que ella {vingués~vinguera}. | [749] El principal en pasado pide imperfecto de subjuntivo.
+## 16 [750] Adverbios, cuantificadores y comparación
+T [751] Los adverbios de modo se forman con el femenino y -ment: lenta, lentament.
+T [752] Se compara con més... que, menys... que, tan... com, tant com.
+R [753] «Molt» concuerda ante nombre (molta gent) y es invariable ante adjetivo (molt alta).
+R [754] Las terminaciones en serie pierden el primer -ment solo de forma opcional: lentament i clara, o lentament i clarament.
+B tipo;forma;ejemplo
+B superioridad;més... que;més alt que tu
+B inferioridad;menys... que;menys car que aquell
+B igualdad;tan... com;tan alt com jo
+B superlativo;el més;la vall més {maca~bonica}
+B absoluto;molt, -íssim;altíssim
+E El teu cosí és més alt que tu. = [755] Tu primo es más alto que tú.
+E Parla a poc a poc. = [=312]
+E {Aquesta~Esta} vall és la més {maca~bonica}. = [756] Este valle es el más bonito.
+C [757] «Gaire» equivale a «mucho» en frases negativas e interrogativas: No hi ha gaire gent. {~En valenciano hablado se dice más «no hi ha massa gent» o «molta».}
+X [758] Comparativos propios: millor, pitjor, major, menor.
+Q La casa és [molt/molta/molts] gran. | [759] La casa es muy grande. | [760] Ante adjetivo, «molt» no cambia.
+Q Hi ha [molta/molt/molt de la] gent. | [761] Hay mucha gente. | [762] Ante nombre femenino concuerda.
+Q Ets tan alt [com/que/com que] ella. | [763] Eres tan alto como ella. | [764] La igualdad se construye con «tan... com».
+Q Aquest vi és [millor/mellor/més bé]. | [765] Este vino es mejor. | [766] El comparativo de «bo» es «millor».
+M És menos car. | [767] És menys car. | [768] «Menos» es castellano.
+M Parla lentmente. | [769] Parla lentament. | [770] El sufijo es -ment, unido al femenino del adjetivo.
+## 17 [771] Demostrativos y relativos
+Tc [772] Hay dos grados: aquest (cerca) y aquell (lejos). Neutros: això, allò. Lugar: aquí, allà.
+Tv [773] Hay tres grados: este (cerca de mí), eixe (cerca de ti), aquell (lejos). Neutros: açò, això, allò. Lugar: ací, ahí, allí o allà. «Aquest» también es normativo, en registros formales.
+T [774] Relativos: que (sujeto y objeto), qui (personas, tras preposición), què (cosas, tras preposición), on, el qual.
+R [775] «Cuyo» se expresa con «del qual»: un autor l'obra del qual és extensa.
+B ;masculino;femenino
+B este;{aquest;aquesta~este;esta}
+B estos;{aquests;aquestes~estos;estes}
+B {aquel;aquell;aquella~ese;eixe;eixa}
+B {aquellos;aquells;aquelles~aquel;aquell;aquella}
+E {Aquest~Este} formatge és de cabra. = [776] Este queso es de cabra.
+E La persona amb qui {parlo~parle}. = [777] La persona con la que hablo.
+E El poble on visc. = [778] El pueblo donde vivo.
+C [779] {El valenciano y el catalán noroccidental conservan tres grados.~El valenciano mantiene tres grados, como el castellano y el aragonés; el catalán central, dos.}
+X [780] «Lo que» no es normativo como neutro: se dice «el que» o «allò que».
+Qc [Aquests/Aquestes/Aquesta] llibres són meus. | [781] Estos libros son míos. | [782] Masculino plural: «aquests».
+Qv [Estos/Estes/Esta] llibres són meus. | [=781] | [783] Masculino plural: «estos».
+Q La ciutat en [què/que/qui] visc. | [784] La ciudad en la que vivo. | [785] Tras preposición, para cosas se usa «què».
+Q L'home amb [qui/que/el quin] parles. | [786] El hombre con el que hablas. | [787] Tras preposición, para personas se usa «qui».
+Q M'agrada [el que/lo que/ho que] dius. | [788] Me gusta lo que dices. | [789] El neutro normativo es «el que» o «allò que».
+M Lo que dius és veritat. | [790] El que dius és veritat. | [791] «Lo que» no es normativo.
+M L'eina amb que treballo. | [792] L'eina amb què {treballo~treballe}. | [793] Tras preposición, «què» lleva tilde.
+## 18 [=372]
+T [794] Causa: perquè, ja que, com que. Oposición: però, tanmateix, en canvi, encara que. Consecuencia: per tant, doncs. Finalidad: perquè + subjuntivo, per a + infinitivo.
+T [795] «Perquè» (junto) es causa o finalidad; «per què» (separado) pregunta.
+R [796] «Com que» introduce la causa al principio: Com que plovia, ens vam quedar.
+R [797] «Sinó» corrige una negación: No és roig, sinó blau. «Si no» es condición.
+B relación;conector;ejemplo
+B causa;perquè, com que;Com que era tard...
+B oposición;però, tanmateix;Tanmateix, va venir.
+B concesión;encara que, tot i que;tot i que plovia
+B finalidad;perquè, per tal que;perquè {t'entenguin~t'entenguen}
+B consecuencia;per tant, doncs;Per tant, cal parlar.
+E Per tant, cal arribar a un acord. = [=377]
+E Encara que {treballi~treballe} molt, guanya poc. = [798] Aunque trabaje mucho, gana poco.
+E Com que plovia, vam tornar. = [799] Como llovía, volvimos.
+C [800] El castellano usa «como» para la causa inicial; aquí se necesita «com que».
+X [801] «Doncs» no expresa causa: «No vinc, doncs estic malalt» es incorrecto; se dice «perquè».
+Q [Com que/Com/Doncs] era tard, vam sopar. | [802] Como era tarde, cenamos. | [803] La causa inicial se introduce con «com que».
+Q No és meu, [sinó/si no/però que] teu. | [804] No es mío, sino tuyo. | [805] «Sinó» corrige lo anterior.
+Q [Per què/Perquè/Per que] no véns? | [806] ¿Por qué no vienes? | [807] La pregunta se escribe separada y con tilde.
+Q Parla clar [perquè/per què/com que] t'{entenguin~entenguen}. | [808] Habla claro para que te entiendan. | [809] «Perquè» con subjuntivo expresa finalidad.
+M No vinc, doncs estic malalt. | [810] No vinc, perquè estic malalt. | [811] «Doncs» no introduce causa.
+M Sin embargo, va venir. | [812] Tanmateix, va venir. | [813] «Sin embargo» es castellano.
+## 19 [814] Pasiva, impersonales y perífrasis
+T [815] La pasiva se forma con «ser» y participio concordado; el agente lleva «per»: La llei va ser aprovada pel govern.
+T [816] Se prefiere a menudo la construcción con «es»: Es van construir dos ponts.
+R [817] Obligación impersonal: cal + infinitivo. Personal: haver de + infinitivo.
+R [818] Probabilidad: deure + infinitivo: Deu ser tard (debe de ser tarde).
+B sentido;construcción;ejemplo
+B obligación;haver de + inf.;He de treballar.
+B necesidad;cal + inf.;Cal protegir el patrimoni.
+B probabilidad;deure + inf.;Deuen ser les nou.
+B repetición;tornar a + inf.;No tornarà a passar.
+B acción en curso;estar + gerundio;Està plovent.
+E Cal protegir el patrimoni. = [819] Hay que proteger el patrimonio.
+E Hem de parlar amb ella. = [820] Tenemos que hablar con ella.
+E El ball va ser organitzat pels {joves~jóvens}. = [=355]
+C [821] «Deber» castellano tiene dos sentidos; «deure» solo indica probabilidad (o deuda).
+X [822] El futuro de «cal» es «caldrà»; el condicional, «caldria»; el imperfecto, «calia».
+Q [Cal/Deu/Ha] arribar a un acord. | [823] Hay que llegar a un acuerdo. | [824] La necesidad impersonal es «cal».
+Q La llei va ser [aprovada/aprovat/aprovades]. | [825] La ley fue aprobada. | [826] El participio concuerda con «la llei».
+Q No contesta: [deu/ha de/cal] dormir. | [827] No contesta: debe de estar durmiendo. | [828] La probabilidad se expresa con «deure».
+Q Jo [he de/tinc que/dec] estudiar. | [829] Tengo que estudiar. | [830] La obligación personal es «haver de».
+M Hi ha que treballar. | [831] Cal treballar. | [832] «Hi ha que» es un castellanismo.
+M Tens que venir. | [833] Has de {venir~vindre}. | [834] «Tenir que» no es normativo.
+## 20 [835] Expresiones, registros y variedades
+T [836] {El catalán estándar tiene varias realizaciones: central, noroccidental, balear, rosellonés, alguerés y valenciano. La autoridad normativa es el Institut d'Estudis Catalans.~El valenciano es la denominación estatutaria de la lengua en la Comunitat Valenciana. La autoridad normativa es la Acadèmia Valenciana de la Llengua, que lo describe como la misma lengua que se llama catalán en otros territorios, con sus formas propias.}
+T [837] En el registro formal se evitan castellanismos y se cuidan los pronombres; en el coloquial abundan las frases hechas.
+R [838] Las variedades no son errores. Mezclarlas sin criterio en un mismo texto formal, sí conviene evitarlo.
+B {central~valenciano};{valenciano~central};castellano
+B {avui;hui~hui;avui};hoy
+B {noi;xic~xic;noi};chico
+B {sortir;eixir~eixir;sortir};salir
+B {mirall;espill~espill;mirall};espejo
+B {tomàquet;tomaca~tomaca;tomàquet};tomate
+E Qui no treballa no menja. = [839] Quien no trabaja no come.
+E Fa el cor fort. = [840] Hace de tripas corazón.
+E De mica en mica s'omple la pica. = [841] Poco a poco se consigue todo.
+C [842] Frases hechas: «ploure a bots i barrals» (llover a cántaros), «fer el cor fort» (hacer de tripas corazón), «tenir la paella pel mànec» (tener la sartén por el mango).
+X [843] Consulta la sección Variedades para ver diferencias de pronunciación, verbos y léxico zona por zona.
+Q Plou a bots i [barrals/barrils/cànters]. | [844] Llueve a cántaros. | [845] La expresión fija es «a bots i barrals».
+Q Té la paella pel [mànec/mango/cap]. | [846] Tiene la sartén por el mango. | [847] «Mango» de un utensilio es «mànec».
+Qc En el estándar central, «salir» es [sortir/salir/eixida]. | [848] Elige la forma. | [849] «Sortir» es la forma central; «eixir», la valenciana.
+Qv En valenciano, «hoy» se dice [hui/avui dia/hoi]. | [850] Elige la forma valenciana. | [851] La forma valenciana es «hui».
+Q De mica en mica s'omple la [pica/pila/boca]. | [=841] | [852] El refrán dice «la pica».
+M Bueno, nos veiem demà. | [853] Bé, ens veiem demà. | [854] «Bueno» y «nos» son castellanismos en este contexto.
+M Vale, d'acord amb tu. | [855] D'acord, tens raó. | [856] En el registro formal se evita «vale».
+@@@ arn
+## 1 [857] Los pronombres y «èster»
+T [858] El pronombre sujeto suele omitirse. Las formas son jo, tu, eth, era, nosati, nosates, vosati, vosates, eri, eres.
+T [859] «Èster» cubre los usos de «ser» y casi todos los de «estar»: «Sò en casa» significa «Estoy en casa».
+R [860] En plural se distingue siempre el género: nosati, nosates; vosati, vosates; eri, eres.
+R [861] Para tratar de usted se usa la segunda persona del plural: Ètz fòrça amable.
+B persona;pronombre;èster
+B yo;jo;sò
+B tú;tu;ès
+B él, ella;eth, era;ei
+B nosotros, nosotras;nosati, nosates;èm
+B vosotros, vosotras;vosati, vosates;ètz
+B ellos, ellas;eri, eres;son
+E Jo sò Pèir. = [862] Yo soy Pedro.
+E Èm joeni. = [863] Somos jóvenes.
+E D'a on ès? = [864] ¿De dónde eres?
+C [865] «Sò» se parece al catalán «sóc», pero «ei» es propio del aranés: catalán «és», italiano «è».
+X [866] «Eth» y «era» son a la vez pronombres y artículos: «eth parle» (él habla), «eth pan» (el pan).
+Q Nosati [èm/ètz/son] amics. | [=11] | [867] Con «nosati» la forma es «èm».
+Q Tu [ès/ei/sò] de Vielha? | [868] ¿Tú eres de Vielha? | [869] «Ès» es la segunda persona del singular.
+Q Era hemna [ei/ès/son] amabla. | [870] La mujer es amable. | [871] Tercera persona del singular: «ei».
+Q Marta e Joana son es vesies: [eres/eri/es] son de Les. | [872] Marta y Joana son las vecinas: ellas son de Les. | [873] El pronombre femenino plural es «eres».
+M Eth és italian. | [874] Eth ei italian. | [875] «És» es catalán; en aranés se escribe «ei».
+M Nosaltres èm amics. | [876] Nosati èm amics. | [877] «Nosaltres» es catalán; en aranés es «nosati» o «nosates».
+## 2 [878] Los artículos y «auer»
+T [879] El artículo masculino es «eth» ante consonante y «er» ante vocal. El femenino es «era». El plural es «es» para los dos géneros.
+T [880] «Auer» funciona como auxiliar y también significa «tener»: «È dues fraies» es «Tengo dos hermanas».
+R [881] El posesivo lleva artículo: eth mèn frair, era mia mair.
+R [882] El artículo indeterminado es un, ua, y en plural uns, ues.
+B ;singular;plural
+B masculino ante consonante;eth pair;es pairs
+B masculino ante vocal;er oncle;es oncles
+B femenino;era mair;es mairs
+B indeterminado;un, ua;uns, ues
+E Er oncle a tres hilhs. = [883] El tío tiene tres hijos.
+E È un frair. = [884] Tengo un hermano.
+E Es hilhs de Maria son nauti. = [885] Los hijos de María son altos.
+C [886] Eth y era proceden del latín «ille», como «el» y «ella». Presente de «auer»: è, as, a, auem, auetz, an.
+X [887] Ante h se admite «eth» o «er»: eth hum, er hum. «Era» no se apostrofa nunca: era aigua.
+Q [Er/Eth/Era] oncle ei en casa. | [888] El tío está en casa. | [889] Masculino ante vocal: «er».
+Q [Es/Eres/Eths] hilhes de Pèir. | [890] Las hijas de Pedro. | [891] El artículo plural es «es» en los dos géneros.
+Q Nosati [auem/auetz/an] dus gossets. | [892] Tenemos dos perros. | [893] «Nosati» pide «auem».
+Q [Era/Er/L'] escòla ei apròp. | [894] La escuela está cerca. | [895] El femenino «era» no cambia ante vocal.
+M El pair ei naut. | [896] Eth pair ei naut. | [897] «El» es castellano y catalán; el artículo aranés es «eth».
+M Mèn frair a dus ans. | [898] Eth mèn frair a dus ans. | [899] El posesivo tónico necesita artículo.
+## 3 [900] Género, número y contracciones
+T [901] El femenino se forma con -a y su plural con -es: gata, gates. Muchos masculinos añaden -s.
+T [902] Las palabras acabadas en -s, -ç, -sh y -sc añaden -i: braç, braci; bòsc, bòsqui; peish, peishi.
+T [903] Las preposiciones a, de, en, per se unen al artículo.
+R [904] Muchos adjetivos masculinos hacen el plural en -i: bon, boni; gran, grani; naut, nauti.
+R [905] La -n velar cae en femenino: vesin, vesia; plen, plea.
+B ;eth;er;era;es
+B a;ath;ar;ara;as
+B de;deth;der;dera;des
+B en;en;en;ena;enes
+B per;peth;per;pera;pes
+B entà;entath;entar;entara;entàs
+E Es claus son ena taula. = [=487]
+E Era pòrta dera casa. = [906] La puerta de la casa.
+E I a tres crambes. = [=497]
+C [907] «I a» equivale a «hay», al catalán «hi ha» y al aragonés «i hai».
+X [908] «En» y «eth» no se escriben juntos: se dice «en lhet», no «en eth lhet».
+Q Es claus son [ena/en/en era] taula. | [=487] | [909] «En» y «era» dan «ena».
+Q Eth tet [dera/deth/de era] casa ei ròi. | [910] El tejado de la casa es rojo. | [911] «De» y «era» dan «dera».
+Q Dus [braci/braços/braç]. | [912] Dos brazos. | [913] Las palabras en -ç hacen el plural en -i.
+Q Es mainatges son [boni/bons/bon]. | [914] Los niños son buenos. | [915] El adjetivo masculino plural lleva -i.
+M Eth gat ei en eth lhet. | [916] Eth gat ei en lhet. | [917] Ante masculino, «en» absorbe el artículo.
+M Es taulas son grandas. | [918] Es taules son granes. | [919] El femenino plural es -es; -as es de otras variedades occitanas.
+## 4 [=68]
+T [920] Hay tres grupos: -ar (cantar), -ir (servir) y -er (méter). La -r final del infinitivo no se pronuncia.
+T [921] La primera persona termina en -i: canti, meti, minji.
+R [922] El aranés no usa artículo partitivo: Voi pan (quiero pan).
+R [923] Muchos verbos en -ir intercalan -iss-: servisses, servissen.
+B persona;cantar;méter;servir
+B jo;canti;meti;servisqui
+B tu;cantes;metes;servisses
+B eth, era;cante;met;servís
+B nosati;cantam;metem;servim
+B vosati;cantatz;metetz;servitz
+B eri, eres;canten;meten;servissen
+E Mingi pan damb hormatge. = [=507]
+E Voi pan. = [924] Quiero pan.
+E Qué beuetz? = [925] ¿Qué bebéis?
+C [926] La tercera persona en -e distingue al aranés del catalán y del castellano: «eth cante», «ell canta», «él canta».
+X [927] «Minjar» cambia g y j según la vocal: mingi, minges, minge, minjam, minjatz, mingen.
+Q Jo [parli/parle/parlo] aranés. | [928] Yo hablo aranés. | [929] La primera persona termina en -i.
+Q Eth [cante/canta/canti] ben. | [930] Él canta bien. | [931] La tercera persona de -ar termina en -e.
+Q Nosati [minjam/minjatz/mingen] fruta. | [=78] | [932] «Nosati» pide -am en los verbos en -ar.
+Q Voi [pan/deth pan/de pan]. | [=924] | [933] El aranés no usa partitivo.
+M Era mainada beu del aigua. | [934] Era mainada beu aigua. | [935] No hay partitivo ni existe la forma «del».
+M Jo parlo damb era vesia. | [936] Jo parli damb era vesia. | [937] «Parlo» no es aranés: la primera persona es «parli».
+## 5 [938] Entà, en y las horas
+T [939] «Entà» y su forma corta «tà» indican dirección, finalidad y destinatario. Se unen al artículo: entath, entara, entàs; tath, tara, tàs.
+T [940] «En» sitúa en un lugar y también acompaña a verbos de movimiento.
+R [941] Las horas llevan «tà»: tàs nau, tàs onze.
+R [942] «Des de» marca el origen; «enquia», el límite.
+B ;eth;er;era;es
+B entà;entath;entar;entara;entàs
+B tà;tath;tar;tara;tàs
+B enquia;enquiath;enquiar;enquiara;enquiàs
+E Vau entath mercat. = [=95]
+E Era botiga daurís tàs nau. = [=100]
+E Ei un libre entà tu. = [943] Es un libro para ti.
+C [944] «Entà» tiene parientes en el aragonés «enta/ta». El catalán usa «a» y «per a».
+X [945] Ante demostrativos con a- puede aparecer una d: tad aciu, tad aquiu.
+Q Era botiga daurís [tàs/as/en] nau. | [=100] | [946] Las horas se introducen con «tàs».
+Q Vau [entath/entà eth/entara] mercat. | [=95] | [947] «Entà» y «eth» se contraen en «entath».
+Q Aguest hormatge ei [entà/per a/para] tu. | [948] Este queso es para ti. | [949] «Entà» expresa el destinatario.
+Q Trabalhi [enquiàs/enquia es/fins as] sèt. | [950] Trabajo hasta las siete. | [951] «Enquia» y «es» dan «enquiàs».
+M Vau a el mercat. | [952] Vau entath mercat. | [953] La dirección se expresa con «entath».
+M Aguesta carta ei per a tu. | [954] Aguesta carta ei entà tu. | [955] «Per a» es catalán; en aranés es «entà».
+## 6 [=547]
+T [956] Se forma con el presente de «auer» y el participio, en todos los verbos: è cantat, è anat, è estat.
+T [957] Participios regulares: -at (cantat), -it (servit), -ut (metut).
+R [958] El participio concuerda con lo, la, les si van delante: Era clau, l'è trobada.
+R [959] Con el sujeto no concuerda: Era prima a arribat.
+B infinitivo;participio;ejemplo
+B parlar;parlat;è parlat
+B vier;vengut;a vengut
+B béuer;begut;auem begut
+B hèr;hèt;as hèt
+B èster;estat;è estat
+B gésser;gessut;an gessut
+E Aguest maitin a hèt heired. = [960] Esta mañana ha hecho frío.
+E Auem viatjat fòrça. = [=553]
+E L'è deishat en casa. = [961] Lo he dejado en casa.
+C [962] El italiano y el francés usan «ser» con verbos de movimiento; el aranés, como el castellano y el catalán, usa siempre «auer».
+X [963] Otros participios irregulares: dit (díder), vist (veir), escrit (escríuer), dubèrt (daurir), mòrt (morir).
+Q Aué jo [è/sò/as] trabalhat fòrça. | [=556] | [964] El auxiliar es «auer»: è.
+Q A [ploigut/plogut/plòit] tota era net. | [=119] | [965] El participio de «plòir» es «ploigut».
+Q Eri an [begut/bevut/beuit] vin. | [966] Han bebido vino. | [967] El participio de «béuer» es «begut».
+Q Qué as [hèt/hèit/fet]? | [968] ¿Qué has hecho? | [969] El participio de «hèr» es «hèt».
+M Era prima ei arribada. | [970] Era prima a arribat. | [971] El auxiliar es «auer», no «èster».
+M Qué has fet aué? | [972] Qué as hèt aué? | [973] «Has fet» es catalán.
+## 7 [974] Verbos pronominales y dolor
+T [975] Los pronombres átonos son me, te, se, mos, vos, se. Van delante del verbo conjugado y unidos con guion al infinitivo: lheuar-se.
+T [976] Para el dolor se usa «hèr mau»: Me hè mau eth cap.
+R [977] Ante vocal, me, te y se se apostrofan: M'alègre, t'as lheuat.
+R [978] El verbo concuerda con lo que duele: Me hèn mau es cames.
+B persona;lheuar-se;ejemplo
+B jo;me lhèui;Me lhèui d'ora.
+B tu;te lhèues;Te lhèues tard.
+B eth, era;se lhèue;Se lhèue tàs sèt.
+B nosati;mos lheuam;Mos lheuam ara.
+B vosati;vos lheuatz;Vos lheuatz lèu.
+B eri, eres;se lhèuen;Se lhèuen tàs sies.
+E Me laui es mans. = [979] Me lavo las manos.
+E Me hè mau era esquia. = [980] Me duele la espalda.
+E A quina ora t'as lheuat? = [981] ¿A qué hora te has levantado?
+C [982] El catalán dice «ens» y «us»; el aranés, «mos» y «vos»; el italiano, «ci» y «vi».
+X [983] La raíz «lheu-» se abre cuando lleva el acento: lhèui, pero lheuam.
+Q Nosati [mos/vos/ens] lheuam d'ora. | [984] Nos levantamos pronto. | [985] El pronombre de «nosati» es «mos».
+Q Me [hèn/hè/hèm] mau es pès. | [=148] | [986] El sujeto «es pès» es plural.
+Q Te vòs [lauar/lauar-te/te lauar] es mans? | [987] ¿Quieres lavarte las manos? | [988] El pronombre ya va delante de «vòs»; no se repite.
+Q Jo me [lhèui/lheui/lhèue] tàs sèt. | [=139] | [989] Primera persona en -i, con la vocal abierta marcada.
+M Ens rentam es mans. | [990] Mos lauam es mans. | [991] «Ens rentam» es catalán; en aranés, «mos lauam».
+M M'a dolor eth cap. | [992] Me hè mau eth cap. | [993] El dolor se expresa con «hèr mau».
+## 8 [=587]
+T [994] Describe situaciones y costumbres del pasado. En -ar termina en -aua; en -ir y -er, en -ia.
+T [995] La tercera persona termina en -e: cantaue, auie, dormie.
+R [996] Las formas de «nosati» y «vosati» llevan tilde: cantàuem, auíetz.
+B persona;cantar;auer;èster
+B jo;cantaua;auia;èra
+B tu;cantaues;auies;ères
+B eth, era;cantaue;auie;ère
+B nosati;cantàuem;auíem;èrem
+B vosati;cantàuetz;auíetz;èretz
+B eri, eres;cantauen;auien;èren
+E De petit auia un gosset. = [=160]
+E Es audèths cantauen en arbe. = [997] Los pájaros cantaban en el árbol.
+E Era mia mairia hège hormatge. = [=592]
+C [998] Compara la segunda conjugación: aranés «auie», catalán «havia», castellano «había».
+X [999] «Hèr» tiene hèja, hèges, hège, hègem, hègetz, hègen, y también las formas con v: hèva, hève.
+Q Eth pastor [auie/auia/auien] cent oelhes. | [1000] El pastor tenía cien ovejas. | [1001] Tercera persona: -ie.
+Q Es vaques [minjauen/minjaue/minjaven] èrba. | [=595] | [1002] Tercera persona del plural: -auen.
+Q Nosati [auíem/auíetz/auien] garies. | [=597] | [1003] «Nosati» pide -íem.
+Q Jo [èra/ère/ères] petit. | [1004] Yo era pequeño. | [1005] La primera persona es «èra»; «ère» es la tercera.
+M Eth cantava ben. | [1006] Eth cantaue ben. | [1007] La tercera persona termina en -e: «cantaue».
+M Tu cantaves ath ser. | [1008] Tu cantaues ath ser. | [1009] La norma recomienda la forma con u: «cantaues».
+## 9 [=177]
+T [1010] Se añade al infinitivo -è, -às, -à, -am, -atz, -àn.
+T [1011] La forma es sintética. No se usa «anar a + infinitivo» para hablar del futuro.
+R [1012] La primera persona termina en -è y la tercera en -à.
+R [1013] «Nosati» termina en -am y «vosati» en -atz, sin tilde.
+B persona;cantar;auer;èster;anar
+B jo;cantarè;aurè;serè;anarè
+B tu;cantaràs;auràs;seràs;anaràs
+B eth, era;cantarà;aurà;serà;anarà
+B nosati;cantaram;auram;seram;anaram
+B vosati;cantaratz;auratz;seratz;anaratz
+B eri, eres;cantaràn;auràn;seràn;anaràn
+E Cromparam es bilhets deman. = [1014] Compraremos los billetes mañana.
+E Er autobús gesserà tàs ueit. = [=183]
+E Aguest ostiu i pujarè jo. = [=610]
+C [1015] Aranés «cantarè», catalán «cantaré», italiano «canterò», aragonés «cantaré».
+X [1016] Raíces propias: harè (hèr), vierè (vier), calerà (caler), ploirà (plòir), volerè (voler).
+Q Deman nosati [anaram/anarem/anaratz] ena plaja. | [=614] | [1017] «Nosati» termina en -am.
+Q Eth viatge [serà/serè/seràn] long. | [=618] | [1018] La tercera persona termina en -à.
+Q Jo te [demorarè/demoraré/demorarà] ena estacion. | [1019] Te esperaré en la estación. | [1020] La primera persona termina en -è, con tilde grave.
+Q On [anaratz/anareu/anaràn] vosati? | [1021] ¿Adónde iréis vosotros? | [1022] «Vosati» termina en -atz.
+M Demà anirem a la plaja. | [1023] Deman anaram ena plaja. | [1024] La frase está en catalán.
+M Vau a crompar un bilhet deman. | [1025] Cromparè un bilhet deman. | [1026] El futuro se expresa con la forma sintética.
+## 10 [1027] El pasado simple
+T [1028] Narra hechos acabados: Ager perdí er autobús. Es un tiempo vivo en la lengua hablada.
+T [1029] No existe el pasado con «anar» del catalán: «va dar» se dice «dèc».
+R [1030] La tercera persona termina en -c: cantèc, metec, servic.
+B persona;cantar;méter;servir;èster
+B jo;cantè;metí;serví;siguí
+B tu;cantès, cantères;metís, meteres;servís, servires;siguís, sigueres
+B eth, era;cantèc;metec;servic;siguec
+B nosati;cantèrem;metérem;servírem;siguérem
+B vosati;cantèretz;metéretz;servíretz;siguéretz
+B eri, eres;cantèren;meteren;serviren;sigueren
+E Ager perdí er autobús. = [=631]
+E Demorè mieja ora. = [1031] Esperé media hora.
+E Eth vaishèth gessec deth pòrt. = [1032] El barco salió del puerto.
+C [1033] Aranés «cantèc», catalán «va cantar» o «cantà», castellano «cantó».
+X [1034] Irregulares: hec (hèr), venguec (vier), volec (voler), podec (poder), didec (díder), vedec (veir).
+Q Ager eth [cantèc/va cantar/cantarà] ena glèisa. | [1035] Ayer cantó en la iglesia. | [1036] El aranés usa la forma simple, no la perifrástica.
+Q Nosati [pugèrem/pugèren/pugèretz] en tren. | [1037] Subimos al tren. | [1038] «Nosati» termina en -èrem.
+Q Es mainatges [vengueren/venguec/viengueren] tard. | [1039] Los niños vinieron tarde. | [1040] Tercera persona del plural de «vier»: vengueren.
+Q Jo [perdí/perdè/perdec] eth tren. | [1041] Perdí el tren. | [1042] Los verbos en -er tienen la primera persona en -í.
+M Eth me va dar un libre. | [1043] Eth me dèc un libre. | [1044] El pasado con «va» es catalán.
+M Eth vaishèth gessèc deth pòrt. | [1045] Eth vaishèth gessec deth pòrt. | [1046] En los verbos en -er la tercera persona es -ec, sin tilde.
+## 11 [1047] Los pronombres átonos
+T [1048] Directos de tercera persona: lo, la, les. Indirecto: li, les. Neutro: ac. Adverbiales: ne o en, i.
+T [1049] «I» sustituye lugares; «ne», cantidades y complementos con «de»; «ac», una idea entera.
+R [1050] Van delante del verbo conjugado. Con infinitivo e imperativo se unen con guion: dar-li, cara-te.
+R [1051] En tiempos compuestos el participio concuerda con lo, la, les.
+B función;pronombre;ejemplo
+B directo;lo, la, les;Les cromparam deman.
+B indirecto;li, les;Li da era man.
+B neutro;ac;Ac haria.
+B cantidad;ne, en;Ne voi tres.
+B lugar;i;I vau damb tren.
+E Ac haria. = [1052] Lo haría.
+E I pugè er an passat. = [=226]
+E Es bilhets, les cromparam deman. = [1053] Los billetes, los compraremos mañana.
+C [1054] «Ac» corresponde al catalán «ho», «ne» a «en» e «i» a «hi».
+X [1055] Al juntarse un indirecto singular con lo o la, la norma prefiere «l'ac»: L'ac è dat (se lo he dado).
+Q Vas en Vielha? Òc, [i/ne/ac] vau. | [1056] ¿Vas a Vielha? Sí, voy. | [1057] «I» sustituye el lugar.
+Q Vòs pomes? Òc, [ne/i/les] voi dues. | [1058] ¿Quieres manzanas? Sí, quiero dos. | [=238]
+Q Sabes qué passe? Non [ac/lo/i] sai. | [=661] | [1059] Una idea entera se sustituye por «ac».
+Q Era clau? [L'è trobada/L'è trobat/Ac è trobat]. | [=663] | [1060] El participio concuerda con «la».
+M Ho sai. | [1061] Ac sai. | [1062] «Ho» es catalán; el neutro aranés es «ac».
+M Volie li dar era man. | [1063] Volie dar-li era man. | [1064] Con infinitivo el pronombre va detrás, con guion.
+## 12 [=669]
+T [1065] El imperativo tiene formas de tu y vosati. Para usted se usa la de vosati: Prenetz aguesta medecina.
+T [1066] La orden negativa se hace con «non» y subjuntivo: Non parles.
+R [1067] Los pronombres se unen detrás: Laua-te, cara-te. En negativo van delante: Non te lheues.
+R [1068] «Non» niega el verbo; «arren», «arrés» y «jamès» lo refuerzan: Non sai arren.
+B verbo;tu;vosati, usted
+B cantar;canta;cantatz
+B préner;pren;prenetz
+B daurir;daurís;dauritz
+B hèr;hè;hètz
+B anar;vè;anatz
+E Laua-te era herida. = [=247]
+E Prenetz aguesta medecina. = [=248]
+E Non i a arrés. = [=683]
+C [1069] El castellano separa «tomad» y «tome»; el aranés usa la misma forma para vosotros y para usted.
+X [1070] «Cap» acompaña a un nombre: Non i a cap de musèu. «Bric» y «pas» refuerzan la negación: Non ei pas vertat.
+Q [Daurís/Dauritz/Daurir] era boca, Joan! | [1071] ¡Abre la boca, Joan! | [1072] El imperativo de «tu» es «daurís».
+Q Senhora, [repausatz/repause/repausa] un shinhau. | [1073] Señora, descanse un poco. | [1074] Usted usa la forma de «vosati».
+Q Non ac sap [arrés/quauquarrés/degú]. | [1075] No lo sabe nadie. | [1076] «Arrés» significa «nadie».
+Q Non [plores/plora/ploratz], Maria. | [1077] No llores, Maria. | [1078] La orden negativa de «tu» usa el subjuntivo.
+M No parla tan fòrt! | [1079] Non parles tan fòrt! | [1080] La negación es «non» y pide subjuntivo.
+M Non è res. | [1081] Non è arren. | [1082] «Res» es catalán; en aranés, «arren».
+## 13 [=264]
+T [1083] Aparece tras verbos de voluntad, duda y emoción, y en frases sobre alguien o algo no concreto.
+T [1084] En -ar solo cambian la primera persona y las de nosati y vosati: canta, cantem, cantetz.
+R [1085] Primera persona en -a, tercera en -e: que jo canta, qu'eth cante.
+B persona;cantar;méter;auer;èster
+B jo;canta;meta;aja;siga
+B tu;cantes;metes;ages;sigues
+B eth, era;cante;mete;age;sigue
+B nosati;cantem;metam;ajam;sigam
+B vosati;cantetz;metatz;ajatz;sigatz
+B eri, eres;canten;meten;agen;siguen
+E Eth cap non vò qu'arribem tard. = [1086] El jefe no quiere que lleguemos tarde.
+E Ei possible que deman i age cauma. = [1087] Es posible que mañana haya huelga.
+E Cercam persones qu'agen experiéncia. = [1088] Buscamos personas que tengan experiencia.
+C [1089] Aranés «que sigue», catalán «que sigui», valenciano «que siga», aragonés «que siga».
+X [1090] Irregulares: vaja, vages, vage (anar); hèsca, hèsques, hèsque (hèr); venga (vier); posca (poder); valga (valer).
+Q Voi que tu [sigues/ès/siga] sincèr. | [=697] | [1091] «Tu» en subjuntivo: «sigues».
+Q Cau que nosati [cantem/cantam/canten]. | [1092] Hace falta que cantemos. | [1093] «Nosati» en subjuntivo de -ar termina en -em.
+Q Non creigui qu'eth [age/a/aja] rason. | [=701] | [1094] Tercera persona: «age»; «aja» es la primera.
+Q Demori que [trapes/trapa/trapi] trabalh. | [=269] | [1095] «Tu» termina en -es.
+M Voi que tu ès sincèr. | [1096] Voi que tu sigues sincèr. | [=706]
+M Ei possible que i hagi cauma. | [1097] Ei possible que i age cauma. | [1098] «Hagi» es catalán; en aranés, «age».
+## 14 [=709]
+T [1099] El condicional expresa cortesía, consejos e hipótesis. Se forma con la raíz del futuro y -ia, -ies, -ie, -íem, -íetz, -ien.
+T [1100] En las hipótesis se usa «se» + imperfecto de subjuntivo y condicional: S'auessa temps, vieria.
+R [1101] Primera persona en -ia, tercera en -ie: jo cantaria, eth cantarie.
+B persona;cantar;auer;èster;hèr
+B jo;cantaria;auria;seria;haria
+B tu;cantaries;auries;series;haries
+B eth, era;cantarie;aurie;serie;harie
+B nosati;cantaríem;auríem;seríem;haríem
+B vosati;cantaríetz;auríetz;seríetz;haríetz
+B eri, eres;cantarien;aurien;serien;harien
+E Auries de repausar mès. = [=713]
+E S'auessa coche, i anaria mès soent. = [1102] Si tuviera coche, iría más a menudo.
+E M'agradarie que cantèsses. = [=736]
+C [1103] «Si» castellano y catalán es «se» en aranés, como en italiano.
+X [1104] «Poder» tiene dos series correctas: poderia y poiria.
+Q Jo [anaria/anarie/anarè] damb tu. | [1105] Yo iría contigo. | [1106] La primera persona termina en -ia.
+Q S'auessa temps, [vieria/viera/vengui] a veder-te. | [1107] Si tuviera tiempo, vendría a verte. | [=724]
+Q Eth [harie/haria/farie] un pònt. | [1108] Él haría un puente. | [1109] Tercera persona: -ie, con h.
+Q [Se/Si/Quan que] plò fòrça, demoram en casa. | [1110] Si llueve mucho, nos quedamos en casa. | [1111] La conjunción es «se».
+M Si auria temps, anaria. | [1112] S'auessa temps, anaria. | [1113] Tras «se» va el subjuntivo imperfecto, no el condicional.
+M Eth cantaria ben. | [1114] Eth cantarie ben. | [1115] «Cantaria» es la primera persona.
+## 15 [=729]
+T [1116] Se usa cuando el verbo principal está en pasado o en condicional, y en las hipótesis.
+T [1117] En -ar termina en -èssa, -èsses, -èsse; en -er, en -essa, -esses, -esse; en -ir, en -issa.
+R [1118] El pluscuamperfecto se forma con auessa y participio: s'auessa sabut.
+B persona;cantar;auer;servir;èster
+B jo;cantèssa;auessa;servissa;siguessa
+B tu;cantèsses;auesses;servisses;siguesses
+B eth, era;cantèsse;auesse;servisse;siguesse
+B nosati;cantèssem;auéssem;servíssem;siguéssem
+B vosati;cantèssetz;auéssetz;servíssetz;siguéssetz
+B eri, eres;cantèssen;auessen;servissen;siguessen
+E Se podessa votar, ac haria. = [=734]
+E Se non auesse ploigut, era hèsta aurie durat mès. = [=735]
+E Me demanèc que l'envièssa ua fòto. = [1119] Me pidió que le enviara una foto.
+C [1120] El valenciano usa «cantara», como el castellano; el aranés sigue la forma en -ss-, como el catalán y el italiano.
+X [1121] «Èster» admite dos series: siguessa y estèssa.
+Q Se jo [podessa/poderia/podia] votar, votaria. | [1122] Si pudiera votar, votaría. | [1123] Tras «se» va el subjuntivo.
+Q Volia qu'eth [cantèsse/cantèssa/cante] damb nosati. | [1124] Quería que cantara con nosotros. | [1125] Tercera persona: -èsse.
+Q S'auesse ploigut, [auríem/auéssem/auem] demorat en casa. | [=342] | [=724]
+Q M'agradarie que vosati [cantèssetz/cantèssem/cantatz]. | [1126] Me gustaría que cantarais. | [1127] «Vosati» termina en -ssetz.
+M Se jo sabria era vertat, la diderie. | [1128] Se jo sabessa era vertat, la dideria. | [1129] Tras «se» va el subjuntivo y la primera persona del condicional es -ia.
+M Volia que vengues. | [1130] Volia que venguesses. | [=742]
+## 16 [=307]
+T [1131] Tiempo: aué, ager, deman, tostemp, jamès, soent, lèu, tard. Lugar: aciu, aquiu, apròp, luenh, dessús, dejós. Cantidad: fòrça, plan, pro, massa, pòc, un shinhau.
+T [1132] Se compara con mès... que, mens... que, tan... coma.
+R [1133] «Fòrça» sirve para «mucho» y para «muy»: fòrça gent, fòrça bon. No cambia nunca.
+R [1134] El superlativo relativo lleva artículo: era mès polida.
+B tipo;forma;ejemplo
+B superioridad;mès... que;mès naut que tu
+B inferioridad;mens... que;mens intelligent que Pau
+B igualdad;tan... coma;tan vielh coma eth
+B superlativo;eth mès, era mès;era cançon mès polida
+B absoluto;fòrça, plan;fòrça bon
+E Eth tòn cosin ei mès naut que tu. = [=755]
+E Er avion ei mès rapid qu'eth tren. = [1135] El avión es más rápido que el tren.
+E Eth mèn pair ei tan vielh coma eth tòn. = [1136] Mi padre es tan viejo como el tuyo.
+C [1137] «Muy» y «mucho» son una sola palabra en aranés, como «molto» en italiano, pero «fòrça» es invariable.
+X [1138] Comparativos propios: milhor (bon), pitjor (mau), major (gran), mendre (petit).
+Q Era casa ei [fòrça/muit/molt de] polida. | [1139] La casa es muy bonita. | [1140] «Fòrça» se usa ante adjetivos y nombres.
+Q Sò [mès/més/mas] vielh que tu. | [1141] Soy mayor que tú. | [1142] En aranés se escribe «mès», con tilde grave.
+Q Joan ei tan gran [coma/que/com que] Pèir. | [1143] Joan es tan grande como Pèir. | [1144] La igualdad se construye con «tan... coma».
+Q Aguest vin ei [milhor/mès bon/millor]. | [=765] | [1145] El comparativo de «bon» es «milhor», con lh.
+M I a fòrces hèstes. | [1146] I a fòrça hèstes. | [1147] «Fòrça» es invariable.
+M Era montanha ei molt nauta aquí. | [1148] Era montanha ei fòrça nauta aciu. | [1149] «Aquí» es «aciu», y el uso general prefiere «fòrça».
+## 17 [=771]
+T [1150] Demostrativos: aguest (este), aqueth (aquel). Neutros: açò, aquerò. No hay una serie intermedia como «ese».
+T [1151] Relativos: que, qui (personas, tras preposición), qué (cosas, tras preposición), eth quau, a on, çò que.
+R [1152] «Qui» también funciona sin antecedente: Qui cerque, tròbe.
+B ;masculino;femenino
+B este;aguest;aguesta
+B estos;aguesti;aguestes
+B aquel;aqueth;aquera
+B aquellos;aqueri;aqueres
+B neutro;açò;aquerò
+E Aguest hormatge ei de craba. = [=776]
+E Era gojata que t'agrade. = [1153] La chica que te gusta.
+E Era estudianta de qui parlàuem ager. = [1154] La estudiante de la que hablábamos ayer.
+C [1155] El plural masculino en -i (aguesti, aqueri) es propio del aranés: catalán «aquests», aragonés «istos».
+X [1156] Para «cuyo» se usa «que» con posesivo: Era gojata qu'eth sòn pair ei de Les.
+Q [Aguesti/Aguestes/Aguests] libres son mèns. | [=781] | [1157] El masculino plural es «aguesti».
+Q Eth projècte de [qué/qui/que quau] parlàuem. | [1158] El proyecto del que hablábamos. | [1159] Tras preposición, para cosas se usa «qué».
+Q M'agrade [çò que/lo que/ço qui] dides. | [=788] | [1160] «Lo que» se dice «çò que».
+Q [Aquera/Aqueth/Aquesta] montanha ei fòrça nauta. | [1161] Aquella montaña es muy alta. | [1162] «Montanha» es femenino: «aquera».
+M Aquest hormatge ei bon. | [1163] Aguest hormatge ei bon. | [1164] «Aquest» es catalán; en aranés, «aguest», con g.
+M Lo que me dides ei vertat. | [1165] Çò que me dides ei vertat. | [1166] El relativo neutro es «çò que».
+## 18 [=372]
+T [1167] Causa: pr'amor que, perque, ja que, coma. Oposición: mès, totun, encara que, maugrat que. Consecuencia: donques, atau, alavetz, per tant.
+T [1168] Finalidad: entà + infinitivo o entà que + subjuntivo.
+R [1169] «Pr'amor que» es la forma más genuina para «porque».
+R [1170] Tiempo: quan, mentre que, abans que, dempús que, tanlèu que.
+B relación;conector;ejemplo
+B causa;pr'amor que;Non è gessut pr'amor que ploiguie.
+B oposición;totun;Totun, va plan.
+B concesión;encara que;encara que l'ac regales
+B finalidad;entà que;entà que te comprenguen
+B consecuencia;per tant;Per tant, cau arribar a un acòrd.
+E Parla doçament entà que te comprenguen. = [1171] Habla despacio para que te entiendan.
+E Totun, era tradicion non a despareishut. = [1172] Sin embargo, la tradición no ha desaparecido.
+E Coma non i auie arrés, mo'n tornèrem. = [1173] Como no había nadie, nos volvimos.
+C [1174] En la pregunta se escribe «perqué»: Perqué non vies? En la respuesta, «pr'amor que» o «perque».
+X [1175] «Encara que» pide subjuntivo si el hecho no se da por seguro: Non ac volerà encara que l'ac regales.
+Q Non è gessut [pr'amor que/perqué/entà que] ploiguie. | [1176] No he salido porque llovía. | [1177] La causa se introduce con «pr'amor que».
+Q Cau estudiar mès [entà/per/pera] aprovar. | [1178] Hay que estudiar más para aprobar. | [1179] La finalidad se expresa con «entà».
+Q [Totun/Donques/Coma], era hèsta siguec un succès. | [1180] Sin embargo, la fiesta fue un éxito. | [1181] «Totun» marca oposición.
+Q [Mentre que/Abans/Tanlèu] tu hès eth dinar, jo netegi. | [1182] Mientras tú haces la comida, yo limpio. | [1183] «Mentre que» expresa simultaneidad.
+M Non vengui porque sò malaut. | [1184] Non vengui pr'amor que sò malaut. | [1185] «Porque» es castellano.
+M Sin embargo, va plan. | [1186] Totun, va plan. | [1187] «Sin embargo» es castellano; en aranés, «totun».
+## 19 [=814]
+T [1188] La pasiva se forma con «èster» y participio concordado; el agente lleva «per»: Era lei siguec aprovada per majoritat.
+T [1189] Es más frecuente la construcción con «se»: Eth pònt se bastic en sègle tretze.
+R [1190] Obligación: cau + infinitivo (impersonal), auer de + infinitivo (personal).
+R [1191] El gerundio se usa solo o con «en» o «en tot»: en tot cantar. No forma perífrasis de acción en curso.
+B sentido;construcción;ejemplo
+B obligación impersonal;cau + inf.;Cau protegir eth patrimòni.
+B obligación personal;auer de + inf.;È de baishar.
+B simultaneidad;en tot + inf.;en tot cantar
+B inicio;començar a + inf.;Comence a plòir.
+B repetición;tornar a + inf.;Non tornarà a passar.
+E Cau protegir eth patrimòni. = [=819]
+E Auem de suenhar era tèrra. = [1192] Tenemos que cuidar la tierra.
+E Eth balh siguec organizat pes joeni. = [=355]
+C [1193] «Estoy comiendo» se dice simplemente «Mingi» o «Ara mingi». El catalán sí usa «estic menjant».
+X [1194] El futuro de «cau» es «calerà» y el condicional, «calerie».
+Q [Cau/Cal/Calem] arribar a un acòrd. | [=823] | [1195] La forma aranesa es «cau».
+Q Jo [è de/è que/cau de] baishar aciu. | [1196] Tengo que bajar aquí. | [1197] La obligación personal es «auer de».
+Q Era lei siguec [aprovada/aprovat/aprovades] per majoritat. | [1198] La ley fue aprobada por mayoría. | [1199] El participio concuerda con «era lei».
+Q Trabalhaue [en tot cantar/estant cantant/cantar]. | [1200] Trabajaba cantando. | [1201] La simultaneidad se expresa con «en tot» e infinitivo.
+M Ara estam dinant. | [1202] Ara dinam. | [1203] La gramática oficial pide evitar la perífrasis de gerundio.
+M Tengo que anar en Vielha. | [1204] È d'anar en Vielha. | [1205] «Tengo que» es castellano; en aranés, «è de».
+## 20 [1206] El «que» enunciativo, modismos y otras variedades
+T [1207] El aranés es una variedad del gascón, una rama del occitano. Es lengua oficial en Cataluña con el nombre de occitano, aranés en Aran.
+T [1208] En textos vivos aparece un «que» delante del verbo que no significa nada: Qu'ei vertat (es verdad). Es opcional en aranés.
+R [1209] Rasgos gascones: h por f latina (hèsta, hilh), caída de la n entre vocales (lua, ua), -r- por -ll- (era, bèra) y -th final (bèth, castèth).
+B castellano;aranés;languedociano
+B fiesta;hèsta;fèsta
+B hijo;hilh;filh
+B luna;lua;luna
+B bonito;bèth;bèl
+B el, la;eth, era;lo, la
+B con;damb;amb
+E Era lengua hè part dera nòsta identitat. = [1210] La lengua forma parte de nuestra identidad.
+E Eth huec s'amortèc de man en man. = [1211] El fuego se apagó poco a poco.
+E Qui cerque, tròbe. = [1212] Quien busca, encuentra.
+C [1213] Dentro de Aran hay diferencias: en Bausen y Canejan se usan formas reforzadas de los pronombres, como «et» o «em», que el resto del valle no tiene.
+X [1214] Locuciones frecuentes: pòc a pòc (poco a poco), a viatges (a veces), ath còp (a la vez), de bon còr (de buen grado).
+Q «Fiesta» se dice [hèsta/fèsta/festa] en aranés. | [1215] Elige la forma aranesa. | [1216] La f latina pasó a h aspirada en gascón.
+Q «Luna» se dice [lua/luna/lluna] en aranés. | [=1215] | [1217] La n entre vocales desapareció.
+Q Qui cerque, [tròbe/trobe/troba]. | [=1212] | [1218] El refrán de la gramática oficial usa la tercera persona «tròbe».
+Q Ac harè [de bon còr/de bon cor/de buen còr]. | [1219] Lo haré de buen grado. | [1220] «Còr» lleva tilde grave.
+M Lo filh canta amb la filha. | [1221] Eth hilh cante damb era hilha. | [1222] La primera frase es occitano languedociano.
+M La nòsta lengua ei bèra. | [1223] Era nòsta lengua ei bèra. | [1224] El artículo femenino aranés es «era».
+@@@ arg
+## 1 [1225] Los pronombres y «estar» (soi, yes, ye)
+T [1226] Los pronombres sujeto son yo, tu, él o ell, ella, nusatros, vusatros, ellos, ellas. Suelen omitirse.
+T [1227] El verbo que equivale a «ser» es soi, yes, ye. También expresa estados y lugar: La puerta ye ubierta; Ye en casa.
+R [1228] Con preposición se usan yo y tu: ta yo, con tu.
+R [1229] Para usted se usa la tercera persona: Ye muit amable.
+B persona;pronombre;presente
+B yo;yo;soi
+B tú;tu;yes
+B él, ella;él, ella;ye
+B nosotros;nusatros;somos
+B vosotros;vusatros;soz
+B ellos, ellas;ellos, ellas;son
+E Yo soi Pero. = [=862]
+E Somos chóvens. = [=863]
+E Lo gato ye en a cambra. = [1230] El gato está en la habitación.
+C [1231] Donde el castellano dice «está abierto», el aragonés cuidado dice «ye ubierto», igual que el italiano «è aperto» o el aranés «ei dubèrt».
+X [1232] La forma «está» existe para insistir en la permanencia en un lugar: Allí están dende fa anyos.
+Q Tu [yes/ye/soi] de Valencia? | [=13] | [1233] «Yes» es la segunda persona del singular.
+Q Nusatros [somos/soz/son] amigos. | [=11] | [1234] «Nusatros» pide «somos».
+Q La puerta [ye/yes/son] ubierta. | [=449] | [1235] Los estados se expresan con «ye».
+Q Vusatros [soz/somos/sois] vecinos. | [1236] Vosotros sois vecinos. | [1237] «Sois» es castellano; en aragonés, «soz».
+M Yo soy Pero. | [1238] Yo soi Pero. | [1239] En aragonés se escribe «soi», con i.
+M Ella yes la mía chirmana. | [1240] Ella ye la mía chirmana. | [1241] La tercera persona es «ye».
+## 2 [1242] Los artículos y «tener»
+T [1243] La forma básica del artículo es lo, la, los, las. La forma reducida o, a, os, as se usa sobre todo tras de, en y con.
+T [1244] Ante vocal se apostrofa: l'hombre, l'amigo, l'augua.
+R [1245] El posesivo lleva artículo: lo mío pai, la tuya casa.
+R [1246] «De» se une al artículo reducido: d'o, d'a, d'os, d'as.
+B ;singular;plural
+B masculino, forma básica;lo;los
+B femenino, forma básica;la;las
+B masculino, forma reducida;o;os
+B femenino, forma reducida;a;as
+B ante vocal;l';los, las
+E Lo mío chirmán ye casau. = [1247] Mi hermano está casado.
+E Vivo con os míos pais. = [1248] Vivo con mis padres.
+E La clau d'a casa. = [1249] La llave de la casa.
+C [1250] Este curso sigue la recomendación de nivel neutro de la gramática de la EFA: lo, la por defecto y o, a tras de, en, con. Presente de «tener»: tiengo, tiens, tiene, tenemos, tenez, tienen.
+X [1251] Ante diptongo creciente no se apostrofa: o huerto, lo uello.
+Q [L'/Lo/La] hombre ye viello. | [1252] El hombre es viejo. | [1253] Ante h muda y vocal, el artículo se apostrofa.
+Q La filla [d'o/de o/del] vecino. | [1254] La hija del vecino. | [1255] «De» y «o» se escriben «d'o».
+Q Yo [tiengo/tengo/tiene] dos chirmanas. | [1256] Tengo dos hermanas. | [1257] La primera persona es «tiengo», con diptongo.
+Q Vusatros [tenez/tenéis/tienen] fillos? | [1258] ¿Tenéis hijos? | [1259] La terminación de «vusatros» es -z.
+M Mío pai ye alto. | [1260] Lo mío pai ye alto. | [1261] El posesivo lleva artículo.
+M El pai tiene dos fillos. | [1262] Lo pai tiene dos fillos. | [1263] «El» existe en variedades orientales, pero la forma básica del nivel neutro es «lo».
+## 3 [1264] Género, número y «i hai»
+T [1265] El plural se forma con -s. Las palabras acabadas en -t o en -z hacen el plural en -z: ciudat, ciudaz; mocet, mocez.
+T [1266] «I hai» o «bi ha» equivalen a «hay».
+R [1267] El participio y muchos adjetivos en -au tienen femenino en -ada: casau, casada; zarrau, zarrada. En -iu, -ida: perdiu, perdida.
+R [1268] Las palabras agudas en -n y -r añaden solo -s: camín, camins; sinyor, sinyors.
+B singular;plural;regla
+B puerta;puertas;vocal + s
+B hotel;hotels;consonante + s
+B ciudat;ciudaz;-t pasa a -z
+B zarrau, zarrada;zarraus, zarradas;participios
+B luz;luces;-z pasa a -ces
+E I hai dos finestras en a cocina. = [=486]
+E Las claus son en a mesa. = [=487]
+E I hai cuatro siellas. = [=51]
+C [1269] El plural en -s directamente tras consonante distingue «hotels» del castellano «hoteles» y se parece al catalán.
+X [1270] Hay géneros distintos de los castellanos: la val, la sal, la calor, la fin.
+Q Las [ciudaz/ciudats/ciudades] son grans. | [1271] Las ciudades son grandes. | [1272] Las palabras en -t hacen el plural en -z.
+Q La cambra ye [zarrada/zarrau/zarraus]. | [1273] La habitación está cerrada. | [1274] El femenino de -au es -ada.
+Q [I hai/Son/I han] tres cambras. | [=497] | [1275] «I hai» no cambia en plural.
+Q Dos [hotels/hoteles/hotel]. | [1276] Dos hoteles. | [1277] Tras consonante basta con -s.
+M Hay dos finestras. | [1278] I hai dos finestras. | [1279] «Hay» es castellano; en aragonés, «i hai» o «bi ha».
+M La puerta ye zarrau. | [1280] La puerta ye zarrada. | [1281] El adjetivo concuerda con «puerta».
+## 4 [=68]
+T [1282] Los verbos se agrupan en -ar (trobar), -er (temer) y -ir (partir).
+T [1283] La segunda persona del plural termina en -z: trobaz, temez, partiz.
+R [1284] Muchos verbos diptongan: querer, quiero; poder, puedo; plever, pleve (no diptonga).
+B persona;trobar;temer;partir
+B yo;trobo;temo;parto
+B tu;trobas;temes;partes
+B él, ella;troba;teme;parte
+B nusatros;trobamos;tememos;partimos
+B vusatros;trobaz;temez;partiz
+B ellos, ellas;troban;temen;parten
+E Mincho pan con queso. = [=507]
+E Bebemos augua. = [=508]
+E Qué quiers? = [=509]
+C [1285] La -z de «trobaz» procede de la misma terminación latina que el aranés «trapatz» y el castellano «halláis».
+X [1286] Formas cortas correctas: tiens o tienes, puez o puedes, quiers o quieres.
+Q Vusatros [minchaz/mincháis/minchan] fruita. | [1287] Coméis fruta. | [1288] «Vusatros» termina en -z.
+Q La nina [bebe/bebes/beben] leit. | [1289] La niña bebe leche. | [1290] Tercera persona del singular: -e.
+Q Nusatros [partimos/partiz/parten] manyana. | [1291] Nos vamos mañana. | [1292] «Nusatros» termina en -imos.
+Q Yo [quiero/quero/quiere] dos uegos. | [1293] Quiero dos huevos. | [1294] «Querer» diptonga: quiero.
+M Vusatros bebéis augua. | [1295] Vusatros bebez augua. | [1296] La terminación -éis es castellana.
+M Yo como pan. | [1297] Yo mincho pan. | [1298] El verbo más propio es «minchar».
+## 5 [1299] Ta, enta y las contracciones
+T [1300] «Ta», «enta» y «pa» marcan la dirección y la finalidad: Voi ta lo mercau; Ye ta tu.
+T [1301] «En», «de» y «con» prefieren el artículo reducido: en a plaza, d'o lugar, con as mans.
+R [1302] Las horas llevan «a»: a las nueu.
+R [1303] «Dende» indica el origen y «dica», el límite.
+B preposición;sentido;ejemplo
+B ta, enta;dirección, finalidad;Voi ta casa.
+B en;lugar;en a plaza
+B dende;origen;dende ahier
+B dica;límite;dica manyana
+B con, sin;compañía, falta;con tu, sin sal
+B debant de, dezaga de;delante, detrás;debant d'a escuela
+E Voi ta lo mercau con a mía mai. = [1304] Voy al mercado con mi madre.
+E Lo mercau ye en a plaza. = [1305] El mercado está en la plaza.
+E La botiga ubre a las nueu. = [=100]
+C [1306] «Ta» y «enta» tienen el mismo origen que el aranés «tà» y «entà».
+X [1307] Las formas t'o, t'a o ent'o existen, pero por escrito se recomienda separar: ta lo huerto.
+Q Voi [ta/a/en] lo mercau. | [=95] | [1308] La dirección se expresa con «ta».
+Q Viven [en o/en el/no] lugar. | [1309] Viven en el pueblo. | [1310] Tras «en» se usa el artículo reducido, separado.
+Q Adiós y [dica/dende/hasta de] manyana. | [1311] Adiós y hasta mañana. | [1312] «Dica» marca el límite.
+Q Ye cerca [d'o/de lo el/del] concello. | [1313] Está cerca del ayuntamiento. | [1314] «De» y «o» forman «d'o».
+M Voy al mercado. | [1315] Voi ta lo mercau. | [1316] La frase está en castellano.
+M Un libro para tu. | [1317] Un libro ta tu. | [1318] El destinatario va con «ta» o «pa».
+## 6 [=547]
+T [1319] Se forma con he, has, ha, hemos, hez, han y el participio: he trobau, has temiu, ha partiu.
+T [1320] Los participios regulares terminan en -au, -iu: trobau, perdiu. El femenino es -ada, -ida.
+R [1321] El participio concuerda con el complemento directo si va delante: Ixa revista, ya la hemos leyida.
+B infinitivo;participio;ejemplo
+B trobar;trobau, trobada;he trobau
+B perder;perdiu, perdida;has perdiu
+B partir;partiu, partida;ha partiu
+B fer;feito, feita;hemos feito
+B decir;dito, dita;hez dito
+B estar;estau;han estau
+E Iste maitín ha feito frío. = [=960]
+E Hue no he saliu de casa. = [1322] Hoy no he salido de casa.
+E Ha pleviu toda la nueit. = [=119]
+C [1323] El castellano dice «perdido» y no concuerda; el aragonés concuerda como el catalán o el aranés: «las he vistas».
+X [1324] En algunas zonas, los verbos de movimiento usan también «estar»: Ya soz puyaus? Es una variante correcta, no un error.
+Q Yo he [trobau/trobado/trobat] las claus. | [1325] He encontrado las llaves. | [1326] El participio de -ar termina en -au.
+Q Vusatros [hez/habéis/han] viachau. | [1327] Habéis viajado. | [1328] La forma de «vusatros» es «hez».
+Q Qué has [feito/hecho/feiu]? | [=968] | [1329] El participio de «fer» es «feito».
+Q La ferida, la he [lavada/lavau/lavaus]. | [1330] La herida, la he lavado. | [=1060]
+M He perdido lo tren. | [1331] He perdiu lo tren. | [1332] El participio de -er termina en -iu.
+M Han comprado pan. | [1333] Han mercau pan. | [1334] «Comprado» es castellano; en aragonés, «mercau» o «crompau».
+## 7 [=974]
+T [1335] Los pronombres son me, te, se, nos, vos, se. Existen también las variantes mos y tos.
+T [1336] El dolor se expresa con «fer mal» o «doler»: Me fa mal la cabeza.
+R [1337] Con infinitivo se unen con guion: lavar-se, devantar-se.
+R [1338] Ante vocal, me, te, se se apostrofan: M'alegro, t'has lavau.
+B persona;devantar-se;ejemplo
+B yo;me devanto;Me devanto luego.
+B tu;te devantas;Te devantas tarde.
+B él, ella;se devanta;Se devanta a las siet.
+B nusatros;nos devantamos;Nos devantamos agora.
+B vusatros;vos devantaz;Vos devantaz a las seis.
+B ellos, ellas;se devantan;Se devantan tarde.
+E Me lavo las mans. = [=979]
+E Me fan mal las garras. = [=141]
+E Me devanto a las siet. = [=139]
+C [1339] «Garra» significa «pierna» y también, en frases negativas, «ningún»: garra mensache.
+X [1340] «Me s'ha punchau»: en aragonés el pronombre de persona puede ir delante de «se».
+Q Vusatros [vos/os/se] lavaz las mans. | [1341] Os laváis las manos. | [1342] El pronombre es «vos» o «tos».
+Q Me [fan/fa/fas] mal los uellos. | [1343] Me duelen los ojos. | [1344] El sujeto «los uellos» es plural.
+Q Quiero [lavar-me/lavarme/me lavar]. | [1345] Quiero lavarme. | [1346] El pronombre va detrás, con guion.
+Q A qué hora [t'has/te has/tu has] devantau? | [=981] | [1347] «Te» se apostrofa ante vocal o h muda.
+M Os devantaz tarde. | [1348] Vos devantaz tarde. | [1349] «Os» es castellano (y en aragonés, artículo plural).
+M Me duele las garras. | [1350] Me duelen las garras. | [1351] El verbo concuerda con «las garras».
+## 8 [=587]
+T [1352] Todas las conjugaciones conservan la -b-: trobaba, temeba, partiba.
+T [1353] Describe situaciones y costumbres: De chicot teneba un can.
+R [1354] «Nusatros» termina en -ábanos, -ébanos, -íbanos, con tilde.
+B persona;trobar;tener;partir;estar
+B yo;trobaba;teneba;partiba;yera
+B tu;trobabas;tenebas;partibas;yeras
+B él, ella;trobaba;teneba;partiba;yera
+B nusatros;trobábanos;tenébanos;partíbanos;yéranos
+B vusatros;trobábaz;tenébaz;partíbaz;yéraz
+B ellos, ellas;trobaban;teneban;partiban;yeran
+E Lo gato dormiba en a cama. = [1355] El gato dormía en la cama.
+E Tenébanos vacas y gallinas. = [1356] Teníamos vacas y gallinas.
+E Las ovellas yeran en o prau. = [1357] Las ovejas estaban en el prado.
+C [1358] «Teneba» conserva la b del latín «tenebat», que el castellano «tenía» perdió.
+X [1359] Irregulares: feba (fer), iba (ir), heba (haber).
+Q Lo lobo [teneba/tenía/teniba] fambre. | [1360] El lobo tenía hambre. | [1361] Los verbos en -er hacen el imperfecto en -eba.
+Q Nusatros [vivíbanos/vivíamos/vivíbaz] en o lugar. | [1362] Vivíamos en el pueblo. | [1363] «Nusatros» termina en -íbanos.
+Q La lola [feba/hacía/faceba] queso. | [1364] La abuela hacía queso. | [1365] «Fer» tiene el imperfecto «feba».
+Q Yo [yera/era/yeras] chicot. | [=1004] | [1366] El imperfecto de «ser» es «yera».
+M Los paixaros cantaban y yo dormía. | [1367] Los paixaros cantaban y yo dormiba. | [1368] En -ir el imperfecto es -iba.
+M Nusatros yéramos amigos. | [1369] Nusatros yéranos amigos. | [1370] La terminación es -nos: yéranos.
+## 9 [=177]
+T [1371] Se forma con el infinitivo y -é, -ás, -á, -emos, -ez, -án.
+T [1372] «Vusatros» termina en -ez: trobarez, irez.
+R [1373] Tras «cuan», para hablar del futuro, se usa el subjuntivo: Cuan plegues, clama-me.
+B persona;trobar;estar;tener;ir
+B yo;trobaré;seré;tendré;iré
+B tu;trobarás;serás;tendrás;irás
+B él, ella;trobará;será;tendrá;irá
+B nusatros;trobaremos;seremos;tendremos;iremos
+B vusatros;trobarez;serez;tendrez;irez
+B ellos, ellas;trobarán;serán;tendrán;irán
+E Lo viache será largo. = [=618]
+E Mercaremos los billez manyana. = [=1014]
+E Iremos ta la placha. = [1374] Iremos a la playa.
+C [1375] Existe también la terminación -em (trobarem), propia de varias zonas y aceptada.
+X [1376] Raíces contraídas: tendré, vendré, podré, querré, habré, saldré, faré, valdré.
+Q Vusatros [irez/iréis/irán] en tren. | [1377] Vosotros iréis en tren. | [1378] «Vusatros» termina en -ez.
+Q Manyana [faré/haré/femé] la maleta. | [1379] Mañana haré la maleta. | [1380] «Fer» usa la raíz far-.
+Q L'autobús [saldrá/salirá/saldré] a las ueito. | [=183] | [1381] «Salir» contrae la raíz: saldrá.
+Q Yo te [asperaré/asperará/asperarez]. | [1382] Yo te esperaré. | [1383] Primera persona: -é.
+M Compraréis los billez. | [1384] Mercarez los billez. | [1385] «Compraréis» es castellano.
+M Manyana voi a viachar ta Uesca. | [1386] Manyana viacharé ta Uesca. | [1387] Para el futuro se prefiere la forma simple.
+## 10 [1388] El pasado simple y el perifrástico
+T [1389] El aragonés tiene dos pasados equivalentes: el simple (trobé) y el perifrástico (va trobar), este último sobre todo en el oriente.
+T [1390] En los verbos en -er e -ir, las terminaciones llevan -ie- e -io-: temié, temió, temioron.
+R [1391] El perifrástico usa va, vas, va, vam, vaz, van + infinitivo, y significa pasado, no futuro.
+B persona;trobar;temer;perifrástico
+B yo;trobé;temié;va trobar
+B tu;trobés;temiés;vas trobar
+B él, ella;trobó;temió;va trobar
+B nusatros;trobemos;temiemos;vam trobar
+B vusatros;trobez;temiez;vaz trobar
+B ellos, ellas;troboron;temioron;van trobar
+E Ahier perdié l'autobús. = [=631]
+E Plantoron un árbol. = [=632]
+E Puyemos a lo tren a las nueu. = [=633]
+C [1392] «Va trobar» coincide con el catalán «va trobar». El castellano «va a encontrar» es futuro: no lo confundas.
+X [1393] Irregulares: fació (fer), dició (decir), fue (ir), estió (estar), dio (dar), venió (venir).
+Q Ahier yo [perdié/perdí/perdió] lo tren. | [1394] Ayer perdí el tren. | [1395] La primera persona de -er es -ié.
+Q Ellos [plantoron/plantaron/plantoren] un árbol. | [=632] | [1396] La tercera persona del plural es -oron.
+Q L'anyo pasau nusatros [puyemos/puyamos/puyoron] ta la montanya. | [1397] El año pasado subimos a la montaña. | [1398] «Nusatros» en pasado de -ar: -emos.
+Q Ahier [va plever/plovió/pleve] muito. | [1399] Ayer llovió mucho. | [1400] El perifrástico «va plever» expresa pasado.
+M Ellas cantaron ahier. | [1401] Ellas cantoron ahier. | [1402] La terminación aragonesa es -oron.
+M Lo mayestro dijo que sí. | [1403] Lo mayestro dició que sí. | [1404] «Dijo» es castellano; en aragonés, «dició».
+## 11 [1405] Los pronombres átonos, «en/ne» e «i/bi»
+T [1406] Directos: lo, la, los, las. Indirectos: le o li, les o lis. «En/ne» sustituye cantidades y complementos con «de»; «i/bi» sustituye lugares.
+T [1407] Al juntar un indirecto y un directo de tercera persona se usa le'n o les ne: Le'n das (se lo das).
+R [1408] Con infinitivo, gerundio e imperativo van detrás, con guion: dar-le-ne, veyer-lo.
+R [1409] Ante vocal se apostrofan me, te, se, lo y en/ne: l'he visto, n'he mercau tres.
+B función;pronombre;ejemplo
+B directo;lo, la, los, las;Los mercaremos.
+B indirecto;le, li;Le charro.
+B cantidad;en, ne;En quiero tres.
+B lugar;i, bi;I voi en tren.
+B indirecto + directo;le'n, les ne;Le'n das.
+E I puyé l'anyo pasau. = [=226]
+E Ya en tiengo prou, de vin. = [1410] Ya tengo bastante vino.
+E I voi en autobús. = [1411] Voy en autobús.
+C [1412] «En» e «i» funcionan como el catalán «en» y «hi», el italiano «ne» y «ci» y el aranés «ne» e «i». El castellano no los tiene.
+X [1413] «Me'n voi» significa «me voy»: con verbos de movimiento se añade «en».
+Q Vas ta Chaca? Sí, [i/en/lo] voi. | [1414] ¿Vas a Jaca? Sí, voy. | [=1057]
+Q Quiers mazanas? Sí, [en/i/las] quiero dos. | [=1058] | [1415] Una cantidad pide «en».
+Q Lo libro a la mai? [Le'n/Se lo/Le lo] das manyana. | [1416] ¿El libro a la madre? Se lo das mañana. | [1417] Indirecto y directo de tercera persona dan «le'n».
+Q Quiero [veyer-lo/verlo/lo veyer]. | [1418] Quiero verlo. | [1419] El pronombre se une con guion al infinitivo.
+M Se lo diré. | [1420] Le'n diré. | [1421] «Se lo» es castellano; en aragonés, «le'n».
+M Quiero comprarla. | [1422] Quiero mercar-la. | [1423] El guion es obligatorio y el verbo propio es «mercar».
+## 12 [=669]
+T [1424] Con «tu» se usa una forma como la tercera persona: charra, ubre. Con «vusatros» se añade -z: charraz.
+T [1425] La orden negativa lleva subjuntivo: No firmes lo contrato.
+R [1426] «Cosa» (nada), «dengún» (nadie) y «garra» (ningún) piden «no» si van tras el verbo: No quiero cosa.
+R [1427] «Pas» refuerza una negación o un contraste: chusticia, no pas favors.
+B verbo;tu;vusatros
+B trobar;troba;trobaz
+B temer;teme;temez
+B partir;parte;partiz
+B fer;fe;fez
+B ir;ves;iz
+E Lava-te la ferida. = [=247]
+E Prenga ista medicina. = [=248]
+E No i hai garra museu. = [=674]
+C [1428] «Garra» equivale al catalán «cap» y al aranés «cap de».
+X [1429] Con usted se usa el subjuntivo: Prenga, descanse, perdone.
+Q No [firmes/firma/firmaz] lo contrato, Chuan. | [1430] No firmes el contrato, Juan. | [1431] La orden negativa usa el subjuntivo.
+Q No tiengo [garra/dengún/cosa] libro. | [=679] | [1432] Ante un nombre se usa «garra».
+Q Ninos, [ubriz/abrid/ubren] la finestra. | [1433] Niños, abrid la ventana. | [1434] «Vusatros» termina en -iz en los verbos en -ir.
+Q No i hai [dengún/garra/bella]. | [=683] | [1435] «Dengún» significa «nadie».
+M No quiero nada. | [1436] No quiero cosa. | [1437] «Nada» es castellano; en aragonés, «cosa» o «res».
+M Lávate las mans. | [1438] Lava-te las mans. | [1439] El pronombre se une con guion y sin tilde.
+## 13 [=264]
+T [1440] Aparece tras verbos de voluntad, duda o emoción, y para hablar del futuro con «cuan».
+T [1441] En -ar cambia a -e: trobe, trobes. En -er e -ir cambia a -a: tema, parta.
+R [1442] «Nusatros» y «vusatros»: trobemos, trobez; temamos, temaz.
+B persona;trobar;temer;estar;haber
+B yo;trobe;tema;siga;haiga
+B tu;trobes;temas;sigas;haigas
+B él, ella;trobe;tema;siga;haiga
+B nusatros;trobemos;temamos;sigamos;haigamos
+B vusatros;trobez;temaz;sigaz;haigaz
+B ellos, ellas;troben;teman;sigan;haigan
+E Aspero que trobes treballo. = [=269]
+E Cuan plegues ta la oficina, clama-me. = [1443] Cuando llegues a la oficina, llámame.
+E Ye posible que manyana i haiga vaga. = [=1087]
+C [1444] «Haiga» es la forma normal en aragonés; en castellano estándar se considera vulgar.
+X [1445] Irregulares: tienga, vienga, pueda, quiera, vaiga o vaya, faga o faiga, diga, sepa.
+Q Quiero que tu [sigas/yes/seas] sincero. | [=697] | [1446] El subjuntivo de «ser» es «siga».
+Q Cal que nusatros [trobemos/trobamos/trobaz] un alcuerdo. | [1447] Hace falta que encontremos un acuerdo. | [1448] En -ar, «nusatros» termina en -emos.
+Q Buscamos belún que [charre/charra/charrar] aragonés. | [1449] Buscamos a alguien que hable aragonés. | [1450] Con alguien no concreto se usa subjuntivo.
+Q No creigo que [haigas/has/hayáis] leyiu iste libro. | [=290] | [1451] «Haber» en subjuntivo: haiga.
+M Quiero que sigáis amables. | [1452] Quiero que sigaz amables. | [=1288]
+M Aspero que trobas treballo. | [1453] Aspero que trobes treballo. | [1454] En -ar el subjuntivo lleva -e.
+## 14 [=709]
+T [1455] Expresa cortesía, consejos e hipótesis. Termina en -ía, -ías, -ía, -íanos, -íaz, -ían.
+T [1456] La hipótesis se forma con «si» + imperfecto de subjuntivo y condicional: Si tenese auto, i iría.
+R [=202]
+B persona;trobar;estar;tener;fer
+B yo;trobaría;sería;tendría;faría
+B tu;trobarías;serías;tendrías;farías
+B él, ella;trobaría;sería;tendría;faría
+B nusatros;trobaríanos;seríanos;tendríanos;faríanos
+B vusatros;trobaríaz;seríaz;tendríaz;faríaz
+B ellos, ellas;trobarían;serían;tendrían;farían
+E Habrías de descansar mas. = [=713]
+E Si podese votar, lo faría. = [=734]
+E Me faría goyo que cantases. = [=736]
+C [1457] «Nusatros» termina en -nos, no en -mos: trobaríanos frente al castellano «encontraríamos».
+X [1458] «Haber de» es la perífrasis de obligación recomendada; «tener que» se considera castellanismo.
+Q Nusatros [iríanos/iríamos/irían] con vusatros. | [=719] | [1459] La terminación es -íanos.
+Q Si tenese diners, [mercaría/mercarié/mercase] una casa. | [=723] | [=724]
+Q Tu [habrías/habría/haberías] de dormir mas. | [=721] | [1460] Segunda persona: habrías.
+Q Yo [faría/haría/fería] un viache. | [1461] Haría un viaje. | [=1380]
+M Si tendría tiempo, iría. | [1462] Si tenese tiempo, iría. | [1463] Tras «si» va el subjuntivo imperfecto.
+M Tiens que descansar. | [1464] Has de descansar. | [1465] «Tener que» se desaconseja en el registro cuidado.
+## 15 [=729]
+T [1466] Se usa tras un verbo principal en pasado o condicional y en las hipótesis.
+T [1467] Termina en -ase, -ese, -ise: trobase, temese, partise.
+R [1468] «Nusatros» termina en -nos: trobásenos, temésenos.
+R [1469] El pluscuamperfecto se forma con hese y participio: Si hese pleviu.
+B persona;trobar;temer;estar;haber
+B yo;trobase;temese;fuese;hese
+B tu;trobases;temeses;fueses;heses
+B él, ella;trobase;temese;fuese;hese
+B nusatros;trobásenos;temésenos;fuésenos;hésenos
+B vusatros;trobásez;temésez;fuésez;hésez
+B ellos, ellas;trobasen;temesen;fuesen;hesen
+E Si podese, vendría. = [=333]
+E Si no hese pleviu, la fiesta habría durau mas. = [=735]
+E Me demandó que li ninviase una foto. = [=1119]
+C [1470] El castellano tiene dos series (cantara, cantase); el aragonés general usa la de -se.
+X [1471] La raíz es la del infinitivo: podese, tenese, venise, querese, fese, ise.
+Q Si yo [podese/pudiera/podría], lo faría. | [=739] | [1472] La forma aragonesa es «podese».
+Q Quereba que tu [cantases/cantaras/cantes]. | [1473] Quería que cantaras. | [1474] Con el principal en pasado va -ases.
+Q Si [hese/habría/heba] pleviu, sería tot verde. | [1475] Si hubiera llovido, todo estaría verde. | [1476] Tras «si» irreal se usa «hese».
+Q Si nusatros [tenésenos/teniésemos/tenébanos] tiempo, iríanos. | [1477] Si tuviéramos tiempo, iríamos. | [1478] «Nusatros» termina en -ésenos.
+M Si hubiera sabiu, habría veniu. | [1479] Si hese sabiu, habría veniu. | [1480] «Hubiera» es castellano.
+M Si tendrías auto, vendrías. | [1481] Si teneses auto, vendrías. | [=726]
+## 16 [=307]
+T [1482] Tiempo: hue, ahier, manyana, agora, siempre, nunca, luego, tarde. Lugar: aquí, astí, allí, luen, cerca, dencima, debaixo. Cantidad: muito, poco, prou, masiau, guaire.
+T [1483] Se compara con mas... que, menos... que, tan... como.
+R [1484] «Muito» se acorta en «muit» ante adjetivos y adverbios: muit gran, muit bien.
+R [1485] «Guaire» se usa en frases negativas e interrogativas: No i hai guaire chent.
+B tipo;forma;ejemplo
+B superioridad;mas... que;mas alto que tu
+B inferioridad;menos... que;menos caro que ixe
+B igualdad;tan... como;tan gran como tu
+B superlativo;lo mas;la val mas polida
+B absoluto;muit;muit polida
+E Lo tuyo primo ye mas alto que tu. = [=755]
+E L'avión ye mas rapido que lo tren. = [=1135]
+E Ista val ye la mas polida d'o Pirineu. = [1486] Este valle es el más bonito del Pirineo.
+C [1487] «Muit» y «muito» funcionan como «muy» y «mucho».
+X [1488] Comparativos propios: millor (bueno), pior (malo).
+Q La casa ye [muit/muito/muita] gran. | [=759] | [1489] Ante adjetivo se usa «muit».
+Q No i hai [guaire/muit/prou de] chent. | [1490] No hay mucha gente. | [1491] «Guaire» es propio de las negativas.
+Q Iste vin ye [millor/mejor/mas bien]. | [=765] | [1492] El comparativo de «bueno» es «millor».
+Q Tiengo [muita/muit/muito] fambre. | [1493] Tengo mucha hambre. | [1494] Ante nombre concuerda: muita fambre.
+M La carrera ye muito larga. | [1495] La carrera ye muit larga. | [1496] Ante adjetivo se usa la forma corta.
+M Ye más polida. | [1497] Ye mas polida. | [1498] «Mas» se escribe sin tilde en aragonés.
+## 17 [=771]
+T [1499] Hay tres grados: iste (cerca de mí), ixe (cerca de ti), aquell (lejos). Neutros: isto, ixo, aquello.
+T [1500] «Que» es el relativo general. «Lo que» sirve para ideas. «Qui» se refiere a personas sin antecedente.
+R [1501] Con preposición se puede usar «que» y un pronombre que lo retoma: la casa que i vivo.
+B ;masculino;femenino;neutro
+B este;iste;ista;isto
+B estos;istos;istas;
+B ese;ixe;ixa;ixo
+B esos;ixos;ixas;
+B aquel;aquell;aquella;aquello
+B aquellos;aquells;aquellas;
+E Iste queso ye de craba. = [=776]
+E Quedan pocos testigos d'aquella epoca. = [1502] Quedan pocos testigos de aquella época.
+E Qui tiene poder tiene responsabilidat. = [1503] Quien tiene poder tiene responsabilidad.
+C [1504] El aragonés mantiene tres grados, como el castellano y el valenciano; el catalán central y el aranés tienen dos.
+X [1505] Existen las variantes este, esta, esto, también aceptadas.
+Q [Iste/Ista/Isto] hotel no ye barato. | [1506] Este hotel no es barato. | [1507] «Hotel» es masculino: «iste».
+Q [Ixo/Ixe/Ixa] no ye verdat. | [1508] Eso no es verdad. | [1509] El neutro es «ixo».
+Q [Qui/Quien/Cual] no treballa no mincha. | [=839] | [1510] Para personas sin antecedente se usa «qui».
+Q En [aquella/aquell/aquello] epoca. | [1511] En aquella época. | [1512] «Epoca» es femenino.
+M Eso ye verdat. | [1513] Ixo ye verdat. | [1514] «Eso» es castellano.
+M Estos díes son largos. | [1515] Istos días son largos. | [1516] El plural de «día» es «días».
+## 18 [=372]
+T [1517] Causa: porque, ya que, como. Oposición: pero, manimenos, encara que, anque. Consecuencia: por tanto, asinas que. Finalidad: ta que, pa que.
+T [1518] Orden del discurso: amás, antiparte, finalment.
+R [1519] «Encara que» y «anque» significan «aunque».
+R [1520] Finalidad con el mismo sujeto: ta + infinitivo. Con otro sujeto: ta que + subjuntivo.
+B relación;conector;ejemplo
+B causa;porque;porque yera enfermo
+B oposición;manimenos;Manimenos, no ha desapareixiu.
+B concesión;encara que;Encara que treballe muito
+B finalidad;ta que;ta que t'entiendan
+B consecuencia;por tanto;Por tanto, cal plegar a un alcuerdo.
+E Charra a monico ta que t'entiendan. = [=1171]
+E Encara que treballe muito, gana poco. = [=798]
+E Amás, lo teatro yera meyo vuedo. = [1521] Además, el teatro estaba medio vacío.
+C [1522] «Encara» solo significa «todavía»; «encara que», «aunque». El catalán hace lo mismo.
+X [1523] En la pregunta se escribe separado: Per qué? o Por qué?
+Q [Manimenos/Amás/Porque], la tradición no ha desapareixiu. | [=1172] | [1524] «Manimenos» marca oposición.
+Q Lo digo [ta que/porque que/ta] lo sepas. | [1525] Lo digo para que lo sepas. | [1526] Con otro sujeto se usa «ta que» y subjuntivo.
+Q [Encara que/Encara/Antes que] siga tarde, vendré. | [1527] Aunque sea tarde, vendré. | [1528] La concesión es «encara que».
+Q No venió [porque/per qué/ta que] yera enfermo. | [1529] No vino porque estaba enfermo. | [1530] La causa se introduce con «porque».
+M Sin embargo, no ye verdat. | [1531] Manimenos, no ye verdat. | [1532] La forma propia es «manimenos».
+M Aunque plega tarde, cenaremos. | [1533] Encara que plegue tarde, cenaremos. | [1534] «Aunque» es castellano.
+## 19 [=814]
+T [1535] La pasiva se forma con «estar» (soi, ye, estió) y participio concordado: La lei estió aprebada.
+T [1536] Es más natural la construcción con «se»: Iste verso no se puede traducir.
+R [1537] Obligación impersonal: cal + infinitivo. Personal: haber de + infinitivo.
+R [1538] «Deber de» solo expresa probabilidad: Debe de venir luego.
+B sentido;construcción;ejemplo
+B obligación impersonal;cal + inf.;Cal protecher lo patrimonio.
+B obligación personal;haber de + inf.;Has de fer la fayena.
+B probabilidad;deber de + inf.;Debe de venir luego.
+B repetición;tornar a + inf.;No tornará a pasar.
+B inicio;prencipiar a + inf.;Prencipia a plever.
+E Cal protecher lo patrimonio. = [=819]
+E Hemos de cudiar la tierra. = [=1192]
+E Lo baile estió organizau por os chóvens. = [=355]
+C [1539] «Cal» coincide con el catalán «cal» y el aranés «cau». El castellano usa «hay que».
+X [1540] El pasado de «caler» es «caleba», el futuro «caldrá» y el condicional «caldría».
+Q [Cal/Cau/Cale] fer-lo hue. | [1541] Hay que hacerlo hoy. | [1542] La forma aragonesa es «cal».
+Q La lei estió [aprebada/aprebau/aprebadas]. | [=825] | [1543] El participio concuerda con «la lei».
+Q Yo [he de/tiengo que/debo] marchar. | [1544] Tengo que irme. | [1545] La obligación personal recomendada es «haber de».
+Q [Caldrá/Calerá de/Caldré] demandar-lo. | [1546] Habrá que pedirlo. | [1547] El futuro de «caler» es «caldrá».
+M Tiengo que estudiar. | [1548] He de estudiar. | [1549] «Tener que» se considera castellanismo reciente.
+M La torre estió construyiu. | [1550] La torre estió construyida. | [1551] El participio va en femenino.
+## 20 [1552] Ortografía oficial, variedades y expresiones
+T [1553] La Academia Aragonesa de la Lengua, parte del Instituto de Estudios de las Lenguas de Aragón, aprobó la ortografía oficial en 2023. Este curso la sigue.
+T [1554] El aragonés tiene variedades vivas, como ansotano, cheso, belsetán, chistabín y benasqués. Sus formas propias son correctas en su ámbito.
+R [1555] Se escribe cu- donde otras normas ponían qu-: cuan, cuatro. Y -z final donde otras ponían -tz: ciudaz, fez.
+R [1556] Ch representa el sonido inicial de «chent», que otras lenguas escriben con g o j; x o ix, el de «caixa».
+B castellano;aragonés general;variante
+B el, la;lo, la;o, a, el
+B gente;chent;gent (benasqués)
+B cantado;cantau;cantato (varias zonas)
+B hacer;fer;
+B noche;nueit;nuet
+E La luenga fa parte d'a nuestra identidat. = [=1210]
+E L'imperio cayó a monico. = [1557] El imperio cayó poco a poco.
+E Prou que sí! = [1558] ¡Claro que sí!
+C [1559] Rasgos que lo distinguen del castellano: conserva la f- (fer, fillo), la -t- y la -p- sordas en parte del Pirineo, y pl-, cl-, fl- iniciales (plever, clau, flama).
+X [1560] Textos anteriores a 2023 usan otras grafías: «ziudat», «qüan», «ciudatz». No son errores de su época, pero aquí no se usan.
+Q En la norma de 2023 se escribe [cuan/quan/qüan]. | [1561] Elige la grafía oficial. | [1562] La norma de la Academia escribe cu-.
+Q El plural de «mocet» se escribe [mocez/mocetz/mocetes]. | [=1561] | [1563] El plural lleva -z.
+Q «Gente» se escribe [chent/gent/jent] en aragonés general. | [1564] Elige la forma general. | [1565] El sonido se escribe con ch.
+Q [Prou que/Claro que/Pro que] sí! | [=1558] | [1566] La expresión propia es «prou que sí».
+M Ziudat antigua. | [1567] Ciudat antiga. | [1568] La grafía oficial es «ciudat», y el adjetivo, «antiga».
+M Hacer la fayena. | [1569] Fer la fayena. | [1570] El aragonés conserva la f-: fer.

@@ -1,0 +1,70 @@
+it0a|c e g davanti a e, i|c e g dauant de e, i|c i g davant de e, i|c y g debant de e, i
+it0b|[tʃ] e [dʒ]|[tʃ] e [dʒ]|[tʃ] i [dʒ]|[tʃ] y [dʒ]
+it0c|Suonano come in «cena» e in «gelo». Davanti ad a, o, u suonano [k] e [ɡ].|Sonen coma era «ch» deth castelhan «chico» e coma era «j» de «joen». Dauant de a, o, u sonen [k] e [ɡ].|Sonen com la «tx» de «cotxe» i com la «tj» de «platja». Davant de a, o, u sonen [k] i [ɡ].|Suenan como la «ch» de «chent» y como una «y» muit marcada. Debant de a, o, u suenan [k] y [ɡ].
+it1a|ch e gh|ch e gh|ch i gh|ch y gh
+it1b|[k] e [ɡ]|[k] e [ɡ]|[k] i [ɡ]|[k] y [ɡ]
+it1c|Davanti a e, i conservano il suono duro: la «ch» italiana non suona mai come quella spagnola.|Dauant de e, i consèrven eth son fòrt: era «ch» italiana jamès sone coma era castelhana.|Davant de e, i conserven el so fort: la «ch» italiana no sona mai com la castellana.|Debant de e, i conservan lo son fuerte: la «ch» italiana nunca no suena como l'aragonesa.
+it2c|Come la «ll» del catalano «ull». Tra vocali è lunga.|Coma era «lh» de «hilh». Entre vocaus ei longa.|Com la «ll» de «ull». Entre vocals és llarga.|Como la «ll» de «fillo». Entre vocals ye larga.
+it3c|Come la «ñ» spagnola, ma più lunga tra vocali.|Coma era «nh» de «montanha», mès mès longa entre vocaus.|Com la «ny» de «muntanya», però més llarga entre vocals.|Como la «ny» de «montanya», pero mas larga entre vocals.
+it4a|sc davanti a e, i|sc dauant de e, i|sc davant de e, i|sc debant de e, i
+it4c|Come la «sc» di «scena». Davanti ad a, o, u suona [sk].|Coma era «sh» de «peish». Dauant de a, o, u sone [sk].|Com la «x» de «xocolata». Davant de a, o, u sona [sk].|Como la «x» de «peix». Debant de a, o, u suena [sk].
+it5b|[ts] o [dz]|[ts] o [dz]|[ts] o [dz]|[ts] u [dz]
+it5c|È una «t» o una «d» seguita da «s». Non suona mai come la «z» spagnola.|Ei ua «t» o ua «d» seguides de «s». Jamès sone coma era «z» castelhana.|És una «t» o una «d» seguides de «s». No sona mai com la «z» castellana.|Ye una «t» u una «d» seguidas de «s». Nunca no suena como la «z» aragonesa.
+it6a|Consonanti doppie|Consonantes dobles|Consonants dobles|Consonants doples
+it6c|Si allungano davvero e distinguono parole: «sete» è il bisogno di bere e «sette» è il numero.|S'alonguen de vertat e distinguissen paraules: «sete» ei set e «sette» ei sèt.|S'allarguen de veritat i distingeixen paraules: «sete» és set, de voler beure, i «sette» és el número set.|S'alargan de verdat y distinguen parolas: «sete» ye set y «sette» ye siet.
+it7c|I denti di sopra toccano il labbro di sotto. Non è una «b».|Es dents de naut tòquen eth pòt de baish. Non ei ua «b».|Les dents de dalt toquen el llavi de baix. No és una «b».|Los dients d'alto tocan lo labio de baixo. No ye una «b».
+it8a|Accento|Accent|Accent|Accento
+it8b|accento grave o acuto|accent grèu o agut|accent greu o agut|accento grieu u agudo
+it8c|Si scrive solo quando la forza cade sull'ultima vocale.|Sonque s'escriu quan era fòrça va ena darrèra vocau.|Només s'escriu quan la força va a l'última vocal.|Nomás s'escribe cuan la fuerza va en a zaguera vocal.
+ca0a|Vocale neutra|Vocau neutra|Vocal neutra|Vocal neutra
+ca0c|Nel catalano centrale, la «a» e la «e» senza accento tonico suonano come una vocale rilassata, tra la «a» e la «e».|En catalan centrau, era «a» e era «e» sense fòrça sonen coma ua vocau relaxada, entre era «a» e era «e».|En català central, la «a» i la «e» sense força sonen com una vocal relaxada, entre la «a» i la «e».|En catalán central, la «a» y la «e» sin fuerza suenan como una vocal relaixada, entre la «a» y la «e».
+ca1a|o senza accento tonico|o sense fòrça|o sense força|o sin fuerza
+ca1c|Fuori dalla sillaba forte, la «o» suona «u».|Dehòra dera sillaba fòrta, era «o» sone «u».|Fora de la síl·laba forta, la «o» sona «u».|Difuera d'a silaba fuerte, la «o» suena «u».
+ca2a|e aperta e chiusa|e dubèrta e barrada|e oberta i tancada|e ubierta y zarrada
+ca2b|[ɛ] ed [e]|[ɛ] e [e]|[ɛ] i [e]|[ɛ] y [e]
+ca2c|Sono due vocali diverse. L'accento lo indica quando si scrive: «è» aperta, «é» chiusa.|Son dues vocaus desparières. Er accent ac indique quan s'escriu: «è» dubèrta, «é» barrada.|Són dues vocals diferents. L'accent ho indica quan s'escriu: «è» oberta, «é» tancada.|Son dos vocals diferents. L'accento lo indica cuan s'escribe: «è» ubierta, «é» zarrada.
+ca3c|Come la «gn» di «montagna».|Coma era «ñ» castelhana.|Com la «ñ» castellana.|Como la «ñ» castellana.
+ca4c|La lingua si appoggia da un lato all'altro del palato, come nella «gl» di «figlio».|Era lengua s'apròpe de costat a costat deth cèu dera boca. Non ei ua «i».|La llengua es recolza de banda a banda del paladar. No és una «i».|La luenga s'apoya de canto a canto d'o paladar. No ye una «y».
+ca5c|Due elle separate da un punto a mezza altezza. Non si legge come «ll».|Dues èles desseparades per un punt a mieja nautada. Non se lieg coma «ll».|Dues eles separades per un punt a mitja altura. No es llegeix com «ll».|Dos eles deseparadas por un punto a meya altura. No se leye como «ll».
+ca6a|j e g davanti a e, i|j e g dauant de e, i|j i g davant de e, i|j y g debant de e, i
+ca6c|Una «sc» di «scena» con vibrazione della gola.|Ua «sh» damb vibracion dera gòrja.|Una «x» de «xocolata» amb vibració de la gola.|Una «x» de «peix» con vibración d'a garganta.
+ca7c|Come la «sc» di «scena».|Coma era «sh» de «show».|Com la «sh» de «show».|Como la «sh» de «show».
+ca8a|s tra vocali|s entre vocaus|s entre vocals|s entre vocals
+ca8c|Vibra come il ronzio di un'ape.|Vibre coma eth bronit d'ua abelha.|Vibra com el brunzit d'una abella.|Vibra como lo ruido d'una abella.
+ca9a|r finale|r finau|r final|r final
+ca9b|muta|muda|muda|muda
+ca9c|In molte parole non si pronuncia.|En fòrça paraules non se pronóncie.|En moltes paraules no es pronuncia.|En muitas parolas no se pronuncia.
+va0a|a ed e senza accento tonico|a e e sense fòrça|a i e sense força|a y e sin fuerza
+va0b|[a] ed [e]|[a] e [e]|[a] i [e]|[a] y [e]
+va0c|In valenciano restano chiare: non esiste la vocale neutra del catalano centrale.|En valencian se mantien clares: non existís era vocau neutra deth catalan centrau.|En valencià es mantenen clares: no existeix la vocal neutra del català central.|En valenciano se mantienen claras: no existe la vocal neutra d'o catalán central.
+va1c|Si mantiene come «o», non passa a «u».|Se manten coma «o», non passe a «u».|Es manté com a «o», no passa a «u».|Se mantiene como «o», no pasa a «u».
+va2c|Nella maggior parte del valenciano si pronuncia.|Ena màger part deth valencian se pronóncie.|En la major part del valencià es pronuncia.|En a mayor parte d'o valenciano se pronuncia.
+va3c|Suonano come la «g» italiana di «gente».|Sonen coma era «g» italiana de «gente».|Sonen com la «g» italiana de «gente».|Suenan como la «g» italiana de «gente».
+va4b|[v] o [b]|[v] o [b]|[v] o [b]|[v] u [b]
+va4c|Lo standard ammette di distinguerla dalla «b», come fanno varie comarche.|Er estandard admet distinguir-la dera «b», coma hèn diuèrses comarques.|L'estàndard admet distingir-la de la «b», com fan diverses comarques.|L'estandar admite distinguir-la d'a «b», como fan cuantas comarcas.
+va6c|La lingua si appoggia da un lato all'altro del palato.|Era lengua s'apròpe de costat a costat deth cèu dera boca.|La llengua es recolza de banda a banda del paladar.|La luenga s'apoya de canto a canto d'o paladar.
+va7c|Si sente una «i» breve prima di «sc».|S'enten ua «i» brèu abans dera «sh».|Se sent una «i» breu abans de la «sh».|Se siente una «i» breu antes d'a «sh».
+arn0a|a finale senza accento tonico|a finau sense fòrça|a final sense força|a final sin fuerza
+arn0c|In aranese si sente chiara, a differenza di altre parlate occitane che la avvicinano a una «o».|En aranés s'enten clara, a diferéncia d'auti parlars occitans que l'apròpen a ua «o».|En aranès se sent clara, a diferència d'altres parlars occitans que l'acosten a una «o».|En aranés se siente clara, a diferencia d'atras parlas occitanas que l'amanan a una «o».
+arn1a|o e ó|o e ó|o i ó|o y ó
+arn1c|La «o» senza accento di solito suona «u».|Era «o» sense accent sòl sonar «u».|La «o» sense accent sol sonar «u».|La «o» sin accento suele sonar «u».
+arn2c|Con l'accento grave è una «o» aperta.|Damb accent grèu ei ua «o» dubèrta.|Amb accent greu és una «o» oberta.|Con accento grieu ye una «o» ubierta.
+arn3c|Una «i» detta con le labbra a forma di «u», tranne dopo vocale, dove suona [w].|Ua «i» dita damb es pòts en forma de «u», exceptat dempús de vocau, a on sone [w].|Una «i» dita amb els llavis en forma de «u», excepte després de vocal, on sona [w].|Una «i» dita con os labios en forma de «u», fueras de dimpués de vocal, an suena [w].
+arn4c|Si aspira dolcemente. È un tratto guascone: dove altre lingue hanno «f», l'aranese ha «h».|S'aspire doçament. Ei un trèt gascon: a on d'autes lengües an «f», er aranés a «h».|S'aspira suaument. És un tret gascó: on altres llengües tenen «f», l'aranès té «h».|S'aspira suaument. Ye un trazo gascón: an que atras luengas tienen «f», l'aranés tiene «h».
+arn5c|Come la «gl» di «figlio».|Era «l» palatau, coma era «ll» deth catalan «ull».|La «ll» de «ull».|La «ll» de «fillo».
+arn7c|Come la «sc» di «scena». Spesso segue una «i» che non si sente.|Coma en «show». Soent va darrèr d'ua «i» que non s'enten.|Com a «show». Sovint va darrere d'una «i» que no se sent.|Como en «show». A ormino va dezaga d'una «i» que no se siente.
+arn8c|Una «t» seguita da «s».|Ua «t» seguida de «s».|Una «t» seguida de «s».|Una «t» seguida de «s».
+arn9a|n finale|n finau|n final|n final
+arn9c|Suona indietro, come la «n» di «lungo».|Sone darrèr, coma era «n» de «sang».|Sona enrere, com la «n» de «sang».|Suena dezaga, como la «n» de «luenga».
+arg0c|Come la «c» di «cena». Appare dove altre lingue hanno «j» o «g»: «chent» è gente.|Coma era «ch» deth castelhan «chico». Apareish a on d'autes lengües an «j» o «g»: «chent» ei gent.|Com la «tx» de «cotxe». Apareix on altres llengües tenen «j» o «g»: «chent» és gent.|Como en castellano. Apareixe an que atras luengas tienen «j» u «g»: «chent» ye lo castellano «gente».
+arg2c|Si scrive con «ny» ciò che in italiano è «gn».|S'escriu damb «ny» çò qu'en aranés ei «nh».|S'escriu amb «ny», igual que en català.|S'escribe con «ny» lo que en castellano ye «ñ».
+arg3c|Come la «gl» di «figlio»: «fillo» è, appunto, figlio.|Coma era «lh» de «hilh»: «fillo» ei hilh.|Com la «ll» de «ull»: «fillo» és fill.|Tamién apareixe an que lo castellano tiene «j»: «fillo» ye lo castellano «hijo».
+arg4c|Come la «th» dell'inglese «think».|Coma era «z» deth centre d'Espanha.|Com la «z» del centre d'Espanya.|Como la «z» d'o centro d'Espanya.
+arg5a|f iniziale|f iniciau|f inicial|f inicial
+arg5c|Si conserva dove lo spagnolo l'ha persa: «fambre» è fame.|Se consèrve a on eth castelhan la perdec: «fambre» ei hame.|Es conserva on el castellà la va perdre: «fambre» és fam.|Se conserva an que lo castellano la perdió: «fambre» ye lo castellano «hambre».
+arg6a|-t e -z finali|-t e -z finaus|-t i -z finals|-t y -z finals
+arg6b|si scrivono|s'escriuen|s'escriuen|s'escriben
+arg6c|Il plurale delle parole in «-t» si fa in «-z».|Eth plurau des paraules en «-t» se hè en «-z».|El plural de les paraules en «-t» es fa en «-z».|Lo plural d'as parolas en «-t» se fa en «-z».
+arg7a|Accento|Accent|Accent|Accento
+arg7b|accento grafico|accent grafic|accent gràfic|accento grafico
+arg7c|Segna la sillaba forte con regole simili a quelle dello spagnolo, con alcune differenze dell'ortografia del 2023.|Mèrque era sillaba fòrta damb règles semblables as deth castelhan, damb quauques diferéncies dera ortografia de 2023.|Marca la síl·laba forta amb regles semblants a les del castellà, amb algunes diferències de l'ortografia del 2023.|Marca la silaba fuerte con reglas pareixidas a las d'o castellano, con bellas diferencias d'a ortografía de 2023.

@@ -3,31 +3,32 @@
 const SINON = { coche: ['auto', 'carro'], ordenador: ['computadora', 'computador'], sueldo: ['salario'], médico: ['doctor'], pelo: ['cabello'], burro: ['asno'], cerdo: ['puerco'], jefe: ['director'], maestro: ['profesor'], alumno: ['estudiante'], billete: ['boleto', 'pasaje'], zorro: ['raposa'], habitación: ['cuarto'], enviar: ['mandar'], comprender: ['entender'], entender: ['comprender'], 'buenos días': ['buen día', 'hola'], adiós: ['hasta luego'], rápido: ['veloz'], fiesta: ['celebración'], tienda: ['comercio'], barato: ['económico'], cuidar: ['tener cuidado de'], correo: ['correo electrónico'], tormenta: ['tempestad'], herramienta: ['utensilio'], dinero: ['dineros'], nieve: [], colega: ['compañero'] };
 const par = l => l === 'ca' ? 'va' : l === 'va' ? 'ca' : null;
 const esDe = (l, w) => [...new Set(ENT.filter(x => x[l] && x[l][0] === w[l][0]).map(x => x.es).flatMap(e => [e, ...(SINON[e] || [])]))];
-const lSol = (l, w) => [w[l][0], ...ENT.filter(x => x[l] && x.es === w.es).map(x => x[l][0])].filter((x, i, a) => a.indexOf(x) === i);
+const solS = (l, w, k = LS(l)) => k === 'es' ? [w.es, ...esDe(l, w).filter(x => x !== w.es)] : [...new Set([w, ...ENT.filter(x => x[l] && x[l][0] === w[l][0])].flatMap(x => [enL(x, k), ...(par(k) && x[par(k)] ? [enL(x, par(k))] : [])]))];
+const lSol = (l, w) => [w[l][0], ...ENT.filter(x => x[l] && (x.es === w.es || sg(x, l) === sg(w, l))).map(x => x[l][0])].filter((x, i, a) => a.indexOf(x) === i);
 const finP = s => s.replace(/[.]$/, '');
 function distr(l, k, n, f) { /* palabras parecidas en categoría, con respuesta distinta */
   const w = palabra(k), yo = f(w), o = new Set([yo]), r = [];
   const p = k.split(':')[0], nu = uDe(k), otras = w.pack ? clavesPack(l, p) : CLAVES, todos = baraja(otras.filter(x => x !== k)); if (w.pack && !PACK[p].f) todos.push(...baraja(CLAVES).slice(0, 60));
   const ord = [...todos.filter(x => palabra(x).cat === w.cat && Math.abs(uDe(x) - nu) <= 2), ...todos.filter(x => palabra(x).cat === w.cat), ...todos];
-  for (const x of ord) { const v = palabra(x), t = f(v); if (o.has(t) || v[l][0] === w[l][0] || v.es === w.es) continue; o.add(t); r.push(t); if (r.length === n) break; }
+  for (const x of ord) { const v = palabra(x), t = f(v); if (o.has(t) || v[l][0] === w[l][0] || v.es === w.es || norma(sg(v, l)) === norma(sg(w, l))) continue; o.add(t); r.push(t); if (r.length === n) break; }
   return r;
 }
 const mezcla = (ok, mal) => { const ops = baraja([ok, ...mal]); return { ops, ok: ops.indexOf(ok) }; };
 const G = {
   op(l, k, dir = Math.random() < .5) {
-    const w = palabra(k); if (norma(w.es) === norma(w[l][0])) return G.au(l, k); /* se escriben igual: mejor de oído */
-    return dir ? { t: 'op', l, k, en: Tx('¿Qué significa?'), q: w[l][0], ql: l, ol: 'es', ...mezcla(w.es, distr(l, k, 3, x => x.es)) }
-      : { t: 'op', l, k, en: Tx`¿Cómo se dice en ${LG[l].en}?`, q: w.es, ql: 'es', ol: l, ...mezcla(w[l][0], distr(l, k, 3, x => x[l][0])) };
+    const w = palabra(k); if (norma(sg(w, l)) === norma(w[l][0])) return G.au(l, k); /* se escriben igual: mejor de oído */
+    return dir ? { t: 'op', l, k, en: Tx('¿Qué significa?'), q: w[l][0], ql: l, ol: LS(l), ...mezcla(sg(w, l), distr(l, k, 3, x => sg(x, l))) }
+      : { t: 'op', l, k, en: Tx`¿Cómo se dice en ${LG[l].en}?`, q: sg(w, l), ql: LS(l), ol: l, ...mezcla(w[l][0], distr(l, k, 3, x => x[l][0])) };
   },
   tp(l, k, aL = true) {
-    const w = palabra(k);
-    return aL ? { t: 'tx', sub: 'tp', l, k, en: Tx`Escribe en ${LG[l].en}`, q: w.es, ql: 'es', rl: l, largo: w.cat === 'f' ? 1 : 0, sol: lSol(l, w), alt: par(l) ? [w[par(l)][0]] : [] }
-      : { t: 'tx', sub: 'tp', l, k, en: Tx('Traduce al castellano'), q: w[l][0], ql: l, rl: 'es', largo: w.cat === 'f' ? 1 : 0, sol: [w.es, ...esDe(l, w).filter(x => x !== w.es)] };
+    const w = palabra(k); if (norma(sg(w, l)) === norma(w[l][0]) && (tieneAudio(l, w[l][0]) || (w[l][2] && !w.pack))) return G.di(l, k); /* se escriben igual: traducir no tendría gracia */
+    return aL ? { t: 'tx', sub: 'tp', l, k, en: Tx`Escribe en ${LG[l].en}`, q: sg(w, l), ql: LS(l), rl: l, largo: w.cat === 'f' ? 1 : 0, sol: lSol(l, w), alt: par(l) ? [w[par(l)][0]] : [] }
+      : { t: 'tx', sub: 'tp', l, k, en: LS(l) === 'es' ? Tx('Traduce al castellano') : Tx`Escribe en ${LG[LS(l)].en}`, q: w[l][0], ql: l, rl: LS(l), largo: w.cat === 'f' ? 1 : 0, sol: solS(l, w) };
   },
   tf(l, k, aL) {
     const e = palabra(k).e; if (!e) return G.tp(l, k, aL);
-    return aL ? { t: 'tx', sub: 'tf', l, k, en: Tx`Traduce la frase al ${LG[l].en}`, q: e.es, ql: 'es', rl: l, sol: [e[l]], alt: par(l) ? [e[par(l)]] : [], largo: 1 }
-      : { t: 'tx', sub: 'tf', l, k, en: Tx('Traduce la frase al castellano'), q: e[l], ql: l, rl: 'es', sol: [e.es], largo: 1 };
+    return aL ? { t: 'tx', sub: 'tf', l, k, en: Tx`Traduce la frase al ${LG[l].en}`, q: sg(e, l), ql: LS(l), rl: l, sol: [e[l]], alt: par(l) ? [e[par(l)]] : [], largo: 1 }
+      : { t: 'tx', sub: 'tf', l, k, en: LS(l) === 'es' ? Tx('Traduce la frase al castellano') : Tx`Traduce la frase al ${LG[LS(l)].en}`, q: e[l], ql: l, rl: LS(l), sol: [sg(e, l)], largo: 1 };
   },
   co(l, k) {
     const w = palabra(k); if (!w.e) return null; const e = w.e[l], tk = e.split(' '), b = norma(w[l][0]);
@@ -35,20 +36,20 @@ const G = {
     let i = tk.findIndex(x => norma(lim(x)) === b);
     if (i < 0) { const c = tk.map((x, j) => [lim(x), j]).filter(([x, j]) => x.length > 3 && (j > 0 || tk.length < 3) && !PROPIOS.has(x) && !x.includes("'") && !x.includes('-')); if (!c.length) return null; const p = c.find(([x]) => plano(norma(x)).slice(0, 3) === plano(b).slice(0, 3)); if (!p) return null; i = p[1]; }
     const s = lim(tk[i]), pos = tk[i].indexOf(s);
-    return { t: 'co', l, k, en: Tx('Completa la frase'), a: [...tk.slice(0, i), tk[i].slice(0, pos)].join(' '), z: [tk[i].slice(pos + s.length), ...tk.slice(i + 1)].join(' ').replace(/^ ?/, m => tk[i].slice(pos + s.length) ? '' : ' '), tr: w.e.es, pista: w.es, rl: l, sol: [s], ent: e };
+    return { t: 'co', l, k, en: Tx('Completa la frase'), a: [...tk.slice(0, i), tk[i].slice(0, pos)].join(' '), z: [tk[i].slice(pos + s.length), ...tk.slice(i + 1)].join(' ').replace(/^ ?/, m => tk[i].slice(pos + s.length) ? '' : ' '), tr: sg(w.e, l), pista: sg(w, l), rl: l, sol: [s], ent: e };
   },
   or(l, k, o) {
     const e = o || palabra(k).e || PACK[palabra(k).pack].w[+k.split(':')[1]], t = e[l].replace(/[.!?¡¿]/g, '').split(' ').filter(Boolean);
     if (t.length < 3 || t.length > 11) return null;
     if (!PROPIOS.has(t[0]) && !PROPIOS.has(t[0].replace(/,$/, ''))) t[0] = t[0][0].toLowerCase() + t[0].slice(1);
     let b = baraja(t); if (b.join() === t.join()) b = [...t].reverse();
-    return { t: 'or', l, k, en: Tx('Ordena las palabras'), q: e.es, ql: 'es', fichas: b, sol: [e[l]] };
+    return { t: 'or', l, k, en: Tx('Ordena las palabras'), q: sg(e, l), ql: LS(l), fichas: b, sol: [e[l]] };
   },
-  re(l, ks) { const p = ks.map(k => { const w = palabra(k); return [w[l][0], w.es, k]; }); const v = p.filter((x, i) => p.findIndex(y => y[0] === x[0] || y[1] === x[1]) === i); return { t: 're', l, en: Tx('Relaciona cada palabra con su significado'), p: v, d: baraja(v.map(x => x[1])), i: baraja(v.map(x => x[0])) }; },
+  re(l, ks) { const p = ks.map(k => { const w = palabra(k); return [w[l][0], sg(w, l), k]; }); const v = p.filter((x, i) => p.findIndex(y => y[0] === x[0] || y[1] === x[1]) === i); return { t: 're', l, en: Tx('Relaciona cada palabra con su significado'), p: v, d: baraja(v.map(x => x[1])), i: baraja(v.map(x => x[0])) }; },
   vo(l, k) {
     const w = palabra(k), g = w[l][1]; if (w.cat !== 'n' || !'mf'.includes(g) || !g) return null;
     const otras = CURSOS.filter(x => x !== l && w[x][1] && w[x][1] !== g).map(x => Tx`en ${LG[x].en} «${w[x][0]}» es ${w[x][1] === 'm' ? Tx('masculino') : Tx('femenino')}`);
-    return { t: 'op', sub: 'vo', l, k, en: Tx('¿Qué género tiene?'), q: w[l][0], ql: l, nota: w.es, ol: 'es', ops: [Tx('masculino'), Tx('femenino')], ok: g === 'm' ? 0 : 1, por: [Tx`«${w[l][0]}» es ${g === 'm' ? Tx('masculino') : Tx('femenino')} en ${LG[l].en}.`, ...(otras.length ? [Tx('Compara: ') + otras.join(' y ') + '.'] : [])] };
+    return { t: 'op', sub: 'vo', l, k, en: Tx('¿Qué género tiene?'), q: w[l][0], ql: l, nota: sg(w, l), ol: UI, ops: [Tx('masculino'), Tx('femenino')], ok: g === 'm' ? 0 : 1, por: [Tx`«${w[l][0]}» es ${g === 'm' ? Tx('masculino') : Tx('femenino')} en ${LG[l].en}.`, ...(otras.length ? [Tx('Compara: ') + otras.join(' y ') + '.'] : [])] };
   },
   gr(l, g, j) {
     const q = tema(l, g).Q[j], m = q[1].match(/\[([^\]]+)\]/), o = m[1].split('/'), [a, z] = q[1].split(m[0]);
@@ -63,18 +64,18 @@ const G = {
   cj(l, g) {
     const c = CONJ[l].filter(x => g ? x.g === g : true); if (!c.length) return null;
     const v = toma(c, 1)[0], f = toma(v.f, 1)[0];
-    return { t: 'tx', sub: 'cj', l, g: v.g, en: Tx`Conjuga el verbo «${v.v}»`, q: v.t, ql: 'es', nota: f[0], rl: l, sol: f[1] };
+    return { t: 'tx', sub: 'cj', l, g: v.g, en: Tx`Conjuga el verbo «${v.v}»`, q: v.t, ql: UI, nota: f[0], rl: l, sol: f[1] };
   },
   au(l, k) {
     const w = palabra(k), fr = w.e && Math.random() < .4;
     if (!AUD[l]) return G.fo(l, k);
-    if (fr) { const r = toma(CLAVES.filter(x => x !== k && palabra(x).e.es !== w.e.es && Math.abs(uDe(x) - uDe(k)) < 3), 2).map(x => palabra(x).e.es); return { t: 'op', sub: 'au', l, k, en: Tx('Escucha y elige el significado'), aud: w.e[l], ol: 'es', ...mezcla(w.e.es, r) }; }
+    if (fr) { const r = toma(CLAVES.filter(x => x !== k && sg(palabra(x).e, l) !== sg(w.e, l) && Math.abs(uDe(x) - uDe(k)) < 3), 2).map(x => sg(palabra(x).e, l)); return { t: 'op', sub: 'au', l, k, en: Tx('Escucha y elige el significado'), aud: w.e[l], ol: LS(l), ...mezcla(sg(w.e, l), r) }; }
     return { t: 'op', sub: 'au', l, k, en: Tx('Escucha y elige lo que oyes'), aud: w[l][0], ol: l, ...mezcla(w[l][0], distr(l, k, 3, x => x[l][0])) };
   },
-  fo(l, k) { const w = palabra(k); if (!w[l][2]) return G.tp(l, k, Math.random() < .5); const d = distr(l, k, 12, x => x[l][0]).filter(t => { const v = ENT.find(x => x[l] && x[l][0] === t); return v && v[l][2] !== w[l][2]; }).slice(0, 3); return { t: 'op', sub: 'fo', l, k, en: Tx('¿Qué palabra se pronuncia así?'), q: '[' + w[l][2] + ']', ql: 'fon', ol: l, ...mezcla(w[l][0], d), por: [Tx`«${w[l][0]}» se pronuncia [${w[l][2]}] y significa «${w.es}».`] }; },
-  di(l, k, frase) { const w = palabra(k), s = frase && w.e ? w.e[l] : w[l][0]; frase = frase && !!w.e; if (!tieneAudio(l, s)) return G.fo(l, k); return { t: 'tx', sub: 'di', l, k, en: Tx('Escribe lo que oyes'), aud: s, rl: l, sol: [s], largo: frase || w.cat === 'f' ? 1 : 0, tr: frase ? w.e.es : w.es }; },
-  pr(l, k) { const w = palabra(k); return { t: 'pr', l, k, en: Tx('Escribe una frase tuya con esta palabra'), q: w[l][0], ql: l, nota: w.es, mod: w.e[l], modes: w.e.es }; },
-  le(l, x, j) { const p = LV.l[x - 1].p[j]; return { t: 'op', sub: 'le', l, x, en: Tx('Lee el texto y responde'), txt: x, q: p[0], ql: 'es', ol: 'es', ...mezcla(p[1], p.slice(2)), id: `le${x}.${j}` }; }
+  fo(l, k) { const w = palabra(k); if (!w[l][2]) return G.tp(l, k, Math.random() < .5); const d = distr(l, k, 12, x => x[l][0]).filter(t => { const v = ENT.find(x => x[l] && x[l][0] === t); return v && v[l][2] !== w[l][2]; }).slice(0, 3); return { t: 'op', sub: 'fo', l, k, en: Tx('¿Qué palabra se pronuncia así?'), q: '[' + w[l][2] + ']', ql: 'fon', ol: l, ...mezcla(w[l][0], d), por: [Tx`«${w[l][0]}» se pronuncia [${w[l][2]}] y significa «${sg(w, l)}».`] }; },
+  di(l, k, frase) { const w = palabra(k), s = frase && w.e ? w.e[l] : w[l][0]; frase = frase && !!w.e; if (!tieneAudio(l, s)) return G.fo(l, k); return { t: 'tx', sub: 'di', l, k, en: Tx('Escribe lo que oyes'), aud: s, rl: l, sol: [s], largo: frase || w.cat === 'f' ? 1 : 0, tr: frase ? sg(w.e, l) : sg(w, l) }; },
+  pr(l, k) { const w = palabra(k); return { t: 'pr', l, k, en: Tx('Escribe una frase tuya con esta palabra'), q: w[l][0], ql: l, nota: sg(w, l), mod: w.e[l], modes: sg(w.e, l) }; },
+  le(l, x, j) { const p = LV.l[x - 1].p[j]; return { t: 'op', sub: 'le', l, x, en: Tx('Lee el texto y responde'), txt: x, q: p[0], ql: UI, ol: UI, ...mezcla(p[1], p.slice(2)), id: `le${x}.${j}` }; }
 };
 const ks = (u, a = 0, b = 16) => Array.from({ length: b - a }, (_, i) => u + '.' + (a + i));
 const ok1 = a => a.filter(Boolean);
@@ -153,9 +154,9 @@ function teclas(l) { const t = l !== 'es' ? LG[l].letras : 'áéíóúñü'; ret
 const campo = e => e.largo ? `<textarea id="resp" rows="2" ${lang(e.rl)} autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="${Tx`Tu respuesta`}" placeholder="${Tx`Escribe tu respuesta`}"></textarea>` : `<input id="resp" type="text" ${lang(e.rl)} autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="${Tx`Tu respuesta`}" placeholder="${Tx`Escribe tu respuesta`}">`;
 const preg = e => e.q ? `<div class="preg">${btAudio(e.ql, e.q)}<p ${lang(e.ql)}>${esc(e.q)}</p></div>${e.nota ? `<p class="nota">${esc(e.nota)}</p>` : ''}` : e.nota ? `<p class="nota">${esc(e.nota)}</p>` : '';
 const altavoz = e => e.aud ? `<div class="altavoces"><button class="bt-aud" data-a="son" data-l="${e.l}" data-t="${esc(e.aud)}" aria-label="${Tx`Escuchar`}">${ic('volume-2')}</button><button class="bt-aud lento" data-a="son" data-lento="1" data-l="${e.l}" data-t="${esc(e.aud)}" aria-label="${Tx`Escuchar despacio`}">${ic('turtle')}</button></div>` : '';
-const textoLec = (l, x, tr) => `<div class="texto" ${lang(l)}><h3>${esc(LV.l[x - 1].t)}</h3>${LV.l[x - 1].s.map((s, i) => `<p data-s="${i}">${tr ? btAudio(l, s[l]) : ''}<span>${tr ? s[l].split(' ').map(p => `<span class="tk" data-a="toca" data-s="${i}">${esc(p)}</span>`).join(' ') : esc(s[l])}${tr ? `<small lang="es" class="trad" hidden>${esc(s.es)}</small>` : ''}</span></p>`).join('')}</div>`;
+const textoLec = (l, x, tr) => `<div class="texto" ${lang(l)}><h3>${esc(LV.l[x - 1].t)}</h3>${LV.l[x - 1].s.map((s, i) => `<p data-s="${i}">${tr ? btAudio(l, s[l]) : ''}<span>${tr ? s[l].split(' ').map(p => `<span class="tk" data-a="toca" data-s="${i}">${esc(p)}</span>`).join(' ') : esc(s[l])}${tr ? `<small ${lang(LS(l))} class="trad" hidden>${esc(sg(s, l))}</small>` : ''}</span></p>`).join('')}</div>`;
 const PINTAE = {
-  ta(e) { const w = palabra(e.k), t = w[e.l]; if (!w.e) return `<div class="tarjeta basica"><span class="cat">${esc(PACK[w.pack].t)}</span><div class="grande ${w.cat === 'f' ? 'larga' : ''}">${btAudio(e.l, t[0])}<h2 ${lang(e.l)}>${esc(t[0])}</h2></div>${t[2] ? `<p class="fon">[${esc(t[2])}]</p>` : ''}<p class="sig">${esc(w.es)}</p>${compara(e.l, w)}</div>`; return `<div class="tarjeta"><span class="cat">${CAT[w.cat]}${t[1] ? (t[1] === 'm' ? Tx(' masculino') : t[1] === 'f' ? Tx(' femenino') : '') : ''}</span><div class="grande">${btAudio(e.l, t[0])}<h2 ${lang(e.l)}>${esc(t[0])}</h2></div><p class="fon">[${esc(t[2])}]</p><p class="sig">${esc(w.es)}</p><div class="ejem">${btAudio(e.l, w.e[e.l])}<div><p ${lang(e.l)}>${esc(w.e[e.l])}</p><p class="tr">${esc(w.e.es)}</p></div></div>${compara(e.l, w)}</div>`; },
+  ta(e) { const w = palabra(e.k), t = w[e.l]; if (!w.e) return `<div class="tarjeta basica"><span class="cat">${esc(PACK[w.pack].t)}</span><div class="grande ${w.cat === 'f' ? 'larga' : ''}">${btAudio(e.l, t[0])}<h2 ${lang(e.l)}>${esc(t[0])}</h2></div>${t[2] ? `<p class="fon">[${esc(t[2])}]</p>` : ''}<p class="sig" ${lang(LS(e.l))}>${esc(sg(w, e.l))}</p>${compara(e.l, w)}</div>`; return `<div class="tarjeta"><span class="cat">${CAT[w.cat]}${t[1] ? (t[1] === 'm' ? Tx(' masculino') : t[1] === 'f' ? Tx(' femenino') : '') : ''}</span><div class="grande">${btAudio(e.l, t[0])}<h2 ${lang(e.l)}>${esc(t[0])}</h2></div><p class="fon">[${esc(t[2])}]</p><p class="sig" ${lang(LS(e.l))}>${esc(sg(w, e.l))}</p><div class="ejem">${btAudio(e.l, w.e[e.l])}<div><p ${lang(e.l)}>${esc(w.e[e.l])}</p><p class="tr" ${lang(LS(e.l))}>${esc(sg(w.e, e.l))}</p></div></div>${compara(e.l, w)}</div>`; },
   te(e) { return `<div class="teoria">${teoria(e.l, e.g, true)}</div>`; },
   dg(e) { return dialogo(e.l, e.u); },
   lx(e) { return `<p class="tr">${Tx`Toca cualquier palabra para ver qué significa.`}</p><div class="s-acc iz">${AUD[e.l] ? `<button class="bt sec" data-a="oirtodo" data-v="${e.x}">${ic('play')}<span>${Tx`Escuchar todo`}</span></button>` : ''}<button class="bt sec" data-a="tradu">${ic('languages')}<span>${Tx`Mostrar traducción`}</span></button></div>` + textoLec(e.l, e.x, true) + '<div id="glosa" class="glosa" role="status" hidden></div>'; },
@@ -182,11 +183,11 @@ function muestra() {
 }
 function lee() { const e = SES.q[SES.i]; if (e.t === 'tx' || e.t === 'co' || e.t === 'pr') return $('#resp').value; if (e.t === 'or') return resp ? resp.map(i => e.fichas[i]).join(' ') : ''; return resp; }
 function juzga(e, r) {
-  if (e.t === 'op') { const ok = r === e.ok; let por = e.por || []; if (!ok && !e.por && e.sub !== 'le') { const o = e.ops[r], w = ENT.find(w => w[e.l] && (e.ol === 'es' ? w.es : w[e.l][0]) === o), b = palabra(e.k); por = []; if (w && r != null) por.push(e.ol === 'es' ? Tx`«${o}» se dice «${w[e.l][0]}».` : Tx`«${o}» significa «${w.es}».`); if (b.e && e.ops[e.ok] === b.e.es) por.push(Tx`Has oído: «${b.e[e.l]}».`); else por.push(Tx`«${b[e.l][0]}» significa «${b.es}».`); } if (e.sub === 'le' && !ok) por = [Tx('Vuelve al texto y busca la frase que lo dice.')]; return { ok, sol: e.ent || e.ops[e.ok], por: ok && !e.por ? [] : por }; }
+  if (e.t === 'op') { const ok = r === e.ok; let por = e.por || []; if (!ok && !e.por && e.sub !== 'le') { const o = e.ops[r], w = ENT.find(w => w[e.l] && (e.ol !== e.l ? enL(w, e.ol) : w[e.l][0]) === o), b = palabra(e.k); por = []; if (w && r != null) por.push(e.ol !== e.l ? Tx`«${o}» se dice «${w[e.l][0]}».` : Tx`«${o}» significa «${sg(w, e.l)}».`); if (b.e && e.ol !== e.l && e.ops[e.ok] === enL(b.e, e.ol)) por.push(Tx`Has oído: «${b.e[e.l]}».`); else por.push(Tx`«${b[e.l][0]}» significa «${sg(b, e.l)}».`); } if (e.sub === 'le' && !ok) por = [Tx('Vuelve al texto y busca la frase que lo dice.')]; return { ok, sol: e.ent || e.ops[e.ok], por: ok && !e.por ? [] : por }; }
   if (e.t === 'er') { const ok = e.mal.includes(r); return { ok, sol: e.ent, por: [...(ok ? [] : [r == null ? Tx`La palabra incorrecta es «${e.pal[e.mal[0]]}».` : Tx`«${e.pal[r]}» está bien. La incorrecta es «${e.pal[e.mal[0]]}».`]), ...e.por] }; }
   if (e.t === 're') return { ok: r === 0 || r === 1, sol: '', por: r > 1 ? [Tx`Has probado ${r} parejas equivocadas. Estas palabras volverán a salir.`] : [] };
-  const c = corrige(r || '', e.sol, e.rl || e.l), sol = e.t === 'co' ? e.ent : e.sol[0];
-  if (c.ok && c.casi && S.estricto && (e.rl || e.l) !== 'es') return { ok: false, sol, por: [...explica(r, c.sol, e.rl || e.l), Tx('Tienes activadas las tildes estrictas.')], tr: '' };
+  const c = corrige(r || '', e.sol, e.rl || e.l, !!e.rl && e.rl !== e.l), sol = e.t === 'co' ? e.ent : e.sol[0];
+  if (c.ok && c.casi && S.estricto && (e.rl || e.l) === e.l) return { ok: false, sol, por: [...explica(r, c.sol, e.rl || e.l), Tx('Tienes activadas las tildes estrictas.')], tr: '' };
   if (c.ok) return { ok: true, casi: c.casi, sol: e.t === 'co' ? e.ent : c.sol, por: c.casi ? explica(r, c.sol, e.rl || e.l) : [], tr: e.sub === 'di' ? e.tr : '' };
   if (e.alt && e.alt.length && corrige(r || '', e.alt, par(e.l)).ok) return { ok: true, casi: true, sol, por: [Tx`Tu respuesta es la forma ${e.l === 'ca' ? Tx('valenciana') : Tx('del catalán central')}, que también es correcta. En este curso se enseña «${sol}».`] };
   let por = r && r.trim() ? explica(r, e.sol[0], e.rl || e.l) : [Tx('La has dejado sin responder.')];
@@ -235,7 +236,7 @@ function panel(e, j) {
   const tit = j.libre ? (j.ok ? Tx('Buena frase') : Tx('Revísala')) : j.ok ? (j.casi ? Tx('Casi perfecto') : Tx('Correcto')) : Tx('No es correcto'), bravo = j.ok && !j.casi && !j.libre && SES.comb > 2 ? BRAVO[SES.l] : '', g = e.g || (e.k && !e.libre ? uDe(e.k) : 0);
   const pr = $('#spie'); pr.className = 's-pie ' + (j.libre ? 'info' : j.ok ? (j.casi ? 'casi' : 'ok') : 'ko');
   const verSol = j.sol && (!j.ok || j.casi || j.libre || e.t === 'er' || e.sub === 'gr' || e.sub === 'di');
-  pr.innerHTML = `<div class="res" role="status"><h2>${ic(j.ok ? 'check' : j.libre ? 'info' : 'x')}${tit}${bravo ? `<span class="bravo" ${lang(SES.l)}>${bravo}</span>` : ''}</h2>${verSol ? `<div class="sol">${btAudio(e.ol === 'es' || e.rl === 'es' ? 'es' : e.l, j.sol)}<div><span>${j.libre ? Tx('Modelo') : Tx('Solución')}</span><p ${lang(e.ol === 'es' || e.rl === 'es' ? 'es' : e.l)}>${esc(j.sol)}</p>${j.tr ? `<p class="tr">${esc(j.tr)}</p>` : ''}</div></div>` : ''}${j.por.length ? `<ul>${j.por.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}</div><div class="s-acc">${!j.ok && !j.libre && (e.g || e.sub === 'tf' || e.t === 'or' || e.t === 'co') && g ? `<button class="bt sec" data-a="regla" data-g="${g}">${Tx`Ver la regla`}</button>` : ''}${!j.ok && !j.libre && (e.sub === 'tf' || e.t === 'or') && SES.tipo !== 'prueba' ? `<button class="bt sec" data-a="valida">${Tx`La mía también vale`}</button>` : ''}<button class="bt pri" data-a="sigue" id="bsig">${Tx`Continuar`}</button></div>`;
+  pr.innerHTML = `<div class="res" role="status"><h2>${ic(j.ok ? 'check' : j.libre ? 'info' : 'x')}${tit}${bravo ? `<span class="bravo" ${lang(SES.l)}>${bravo}</span>` : ''}</h2>${verSol ? `<div class="sol">${btAudio(e.ent || j.libre ? e.l : e.ol || e.rl || e.l, j.sol)}<div><span>${j.libre ? Tx('Modelo') : Tx('Solución')}</span><p ${lang(e.ent || j.libre ? e.l : e.ol || e.rl || e.l)}>${esc(j.sol)}</p>${j.tr ? `<p class="tr">${esc(j.tr)}</p>` : ''}</div></div>` : ''}${j.por.length ? `<ul>${j.por.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}</div><div class="s-acc">${!j.ok && !j.libre && (e.g || e.sub === 'tf' || e.t === 'or' || e.t === 'co') && g ? `<button class="bt sec" data-a="regla" data-g="${g}">${Tx`Ver la regla`}</button>` : ''}${!j.ok && !j.libre && (e.sub === 'tf' || e.t === 'or') && SES.tipo !== 'prueba' ? `<button class="bt sec" data-a="valida">${Tx`La mía también vale`}</button>` : ''}<button class="bt pri" data-a="sigue" id="bsig">${Tx`Continuar`}</button></div>`;
   $('#bsig').focus({ preventScroll: true });
 }
 function valida() { /* la persona cree que su traducción también es buena: no cuenta como fallo */

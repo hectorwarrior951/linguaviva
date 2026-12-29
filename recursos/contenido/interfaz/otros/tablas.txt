@@ -1,0 +1,148 @@
+persona|persona|persona|persona|persona
+pronombre|pronome|pronòm|pronom|pronombre
+yo|io|jo|jo|yo
+tú|tu|tu|tu|tu
+él, ella, usted|lui, lei, Lei|eth, era, vosté|ell, ella, vostè|él, ella, vusté
+él, ella|lui, lei|eth, era|ell, ella|él, ella
+nosotros|noi|nosati|nosaltres|nusatros
+vosotros|voi|vosati|vosaltres|vusatros
+nosotros, nosotras|noi|nosati, nosates|nosaltres|nusatros, nusatras
+vosotros, vosotras|voi|vosati, vosates|vosaltres|vusatros, vusatras
+ellos, ellas|loro|eri, eres|ells, elles|ellos, ellas
+singular|singolare|singular|singular|singular
+plural|plurale|plurau|plural|plural
+masculino general|maschile generale|masculin generau|masculí general|masculino cheneral
+masculino ante s + cons., z|maschile davanti a s + cons., z|masculin dauant de s + cons., z|masculí davant de s + cons., z|masculino debant de s + cons., z
+masculino ante vocal|maschile davanti a vocale|masculin dauant de vocau|masculí davant de vocal|masculino debant de vocal
+masculino ante consonante|maschile davanti a consonante|masculin dauant de consonanta|masculí davant de consonant|masculino debant de consonant
+masculino|maschile|masculin|masculí|masculino
+femenino|femminile|femenin|femení|femenino
+femenino ante vocal|femminile davanti a vocale|femenin dauant de vocau|femení davant de vocal|femenino debant de vocal
+masculino, forma básica|maschile, forma di base|masculin, forma basica|masculí, forma bàsica|masculino, forma basica
+femenino, forma básica|femminile, forma di base|femenin, forma basica|femení, forma bàsica|femenino, forma basica
+masculino, forma reducida|maschile, forma ridotta|masculin, forma redusida|masculí, forma reduïda|masculino, forma reducida
+femenino, forma reducida|femminile, forma ridotta|femenin, forma redusida|femení, forma reduïda|femenino, forma reducida
+ante vocal|davanti a vocale|dauant de vocau|davant de vocal|debant de vocal
+neutro|neutro|neutre|neutre|neutro
+indeterminado|indeterminativo|indeterminat|indeterminat|indeterminau
+ejemplo|esempio|exemple|exemple|eixemplo
+vocal con tilde|vocale con accento|vocau damb accent|vocal amb accent|vocal con accento
+no cambia|non cambia|non càmbie|no canvia|no cambia
+infinitivo|infinito|infinitiu|infinitiu|infinitivo
+participio|participio|participi|participi|participio
+auxiliar|ausiliare|auxiliar|auxiliar|auxiliar
+presente|presente|present|present|present
+pasado|passato|passat|passat|pasau
+futuro|futuro|futur|futur|futuro
+indirecto|indiretto|indirècte|indirecte|indirecto
+directo|diretto|dirècte|directe|directo
+indirecto + directo|indiretto + diretto|indirècte + dirècte|indirecte + directe|indirecto + directo
+tu, negativo|tu, negativo|tu, negatiu|tu, negatiu|tu, negativo
+principal|principale|principau|principal|principal
+simultánea|contemporanea|simultanèa|simultània|simultania
+anterior|anteriore|anteriora|anterior|anterior
+tipo|tipo|tipe|tipus|tipo
+forma|forma|forma|forma|forma
+superioridad|superiorità|superioritat|superioritat|superioridat
+inferioridad|inferiorità|inferioritat|inferioritat|inferioridat
+igualdad|uguaglianza|egalitat|igualtat|igualdat
+superlativo relativo|superlativo relativo|superlatiu relatiu|superlatiu relatiu|superlativo relativo
+superlativo absoluto|superlativo assoluto|superlatiu absolut|superlatiu absolut|superlativo absoluto
+superlativo|superlativo|superlatiu|superlatiu|superlativo
+absoluto|assoluto|absolut|absolut|absoluto
+resultado|risultato|resultat|resultat|resultau
+real|reale|reau|real|real
+posible|possibile|possible|possible|posible
+irreal pasado|irreale passato|irreau passat|irreal passat|irreal pasau
+tiempo|tempo|temps|temps|tiempo
+activa|attiva|activa|activa|activa
+pasiva|passiva|passiva|passiva|pasiva
+con «andare»|con «andare»|damb «andare»|amb «andare»|con «andare»
+relación|relazione|relacion|relació|relación
+con indicativo|con indicativo|damb indicatiu|amb indicatiu|con indicativo
+con subjuntivo|con congiuntivo|damb subjontiu|amb subjuntiu|con subchuntivo
+causa|causa|causa|causa|causa
+concesión|concessione|concession|concessió|concesión
+finalidad|fine|finalitat|finalitat|finalidat
+condición|condizione|condicion|condició|condición
+consecuencia|conseguenza|conseqüéncia|conseqüència|consecuencia
+oposición|opposizione|oposicion|oposició|oposición
+modismo|modo di dire|locucion|frase feta|frase feita
+sentido|significato|sentit|sentit|sentiu
+buena suerte|buona fortuna|bona sòrt|bona sort|buena suerte
+tener muchas ganas|avere molta voglia|auer fòrça enveja|tenir moltes ganes|tener muitas ganas
+tomar el pelo|farsi beffe di qualcuno|trufar-se de quauquarrés|prendre el pèl|burlar-se de belún
+ser un manirroto|spendere senza misura|despéner sense mesura|gastar sense mesura|gastar sin mida
+guarda el secreto|mantieni il segreto|sauva eth secret|guarda el secret|alza lo secreto
+estar sin dinero|essere senza soldi|èster sense sòs|estar sense diners|estar sin diners
+regla|regola|règla|regla|regla
+-a pasa a -es|-a diventa -es|-a passe a -es|-a passa a -es|-a pasa a -es
+vocal tónica + ns|vocale tonica + ns|vocau tonica + ns|vocal tònica + ns|vocal tonica + ns
+-ns, forma tradicional valenciana|-ns, forma tradizionale valenciana|-ns, forma tradicionau valenciana|-ns, forma tradicional valenciana|-ns, forma tradicional valenciana
+preposición|preposizione|preposicion|preposició|preposición
+uso|uso|usatge|ús|uso
+dirección, lugar|direzione, luogo|direccion, lòc|direcció, lloc|dirección, puesto
+lugar, tiempo|luogo, tempo|lòc, temps|lloc, temps|puesto, tiempo
+compañía, medio|compagnia, mezzo|companhia, mejan|companyia, mitjà|companyía, medio
+causa, paso|causa, passaggio|causa, pas|causa, pas|causa, paso
+destinatario|destinatario|destinatari|destinatari|destinatario
+origen, límite|origine, limite|origina, limit|origen, límit|orichen, limite
+dirección, finalidad|direzione, fine|direccion, finalitat|direcció, finalitat|dirección, finalidat
+lugar|luogo|lòc|lloc|puesto
+origen|origine|origina|origen|orichen
+límite|limite|limit|límit|limite
+compañía, falta|compagnia, mancanza|companhia, manca|companyia, falta|companyía, falta
+delante, detrás|davanti, dietro|dauant, darrèr|davant, darrere|debant, dezaga
+delante|davanti|dauant|davant|debant
+perifrástico|perifrastico|perifrastic|perifràstic|perifrastico
+simple (parlar)|semplice (parlar)|simple (parlar)|simple (parlar)|simple (parlar)
+función|funzione|foncion|funció|función
+cantidad, de|quantità, de|quantitat, de|quantitat, de|cantidat, de
+cantidad|quantità|quantitat|quantitat|cantidat
+verbo|verbo|vèrb|verb|verbo
+este|questo|aguest|aquest|iste
+estos|questi|aguesti|aquests|istos
+ese|codesto (vicino a te)|aqueth (près de tu)|<aquest (prop de tu)~eixe>|ixe
+esos|codesti (vicino a te)|aqueri (près de tu)|<aquests (prop de tu)~eixos>|ixos
+aquel|quello|aqueth|aquell|aquell
+aquellos|quelli|aqueri|aquells|aquells
+conector|connettivo|connector|connector|connector
+construcción|costruzione|construccion|construcció|construcción
+obligación|obbligo|obligacion|obligació|obligación
+obligación impersonal|obbligo impersonale|obligacion impersonau|obligació impersonal|obligación impersonal
+obligación personal|obbligo personale|obligacion personau|obligació personal|obligación personal
+necesidad|necessità|necessitat|necessitat|necesidat
+probabilidad|probabilità|probabilitat|probabilitat|probabilidat
+repetición|ripetizione|repeticion|repetició|repetición
+acción en curso|azione in corso|accion en cors|acció en curs|acción en curso
+simultaneidad|contemporaneità|simultaneïtat|simultaneïtat|simultaneidat
+inicio|inizio|començament|inici|prencipio
+central|centrale|centrau|central|central
+valenciano|valenciano|valencian|valencià|valenciano
+castellano|italiano|aranés|<català~valencià>|aragonés
+aranés|aranese|aranés|aranès|aranés
+languedociano|linguadociano|lengadocian|llenguadocià|languedociano
+aragonés general|aragonese generale|aragonés generau|aragonès general|aragonés cheneral
+variante|variante|varianta|variant|variant
+vocal + s|vocale + s|vocau + s|vocal + s|vocal + s
+consonante + s|consonante + s|consonanta + s|consonant + s|consonant + s
+-t pasa a -z|-t diventa -z|-t passe a -z|-t passa a -z|-t pasa a -z
+participios|participi|participis|participis|participios
+-z pasa a -ces|-z diventa -ces|-z passe a -ces|-z passa a -ces|-z pasa a -ces
+hoy|oggi|aué|<avui~hui>|hue
+chico|ragazzo|gojat|<noi~xic>|mocet
+salir|uscire|gésser|sortir|salir
+espejo|specchio|miralh|<mirall~espill>|espiello
+tomate|pomodoro|tomata|<tomàquet~tomaca>|tomate
+fiesta|festa|hèsta|festa|fiesta
+hijo|figlio|hilh|fill|fillo
+luna|luna|lua|lluna|luna
+bonito|bello|bèth|bonic|polido
+el, la|il, la|eth, era|el, la|lo, la
+con|con|damb|amb|con
+gente|gente|gent|gent|chent
+cantado|cantato|cantat|cantat|cantau
+hacer|fare|hèr|fer|fer
+noche|notte|net|nit|nueit
+gent (benasqués)|gent (benasquese)|gent (benasqués)|gent (benasquès)|gent (benasqués)
+cantato (varias zonas)|cantato (varie zone)|cantato (diuèrses zònes)|cantato (diverses zones)|cantato (cuantas zonas)

@@ -11,7 +11,8 @@ const UI = (() => {
 })();
 const LOCAL = { es: 'es', it: 'it', arn: 'oc', ca: 'ca', va: 'ca', arg: 'an' }[UI];
 document.documentElement.lang = UIS.find(x => x[0] === UI)[2];
-if (UI !== 'es') document.write(`<script src="recursos/idiomas/${UI}.js"></` + 'script>');
+/* xx.js: interfaz. g-xx.js: gramática, lecturas, cultura, variedades y pronunciación */
+if (UI !== 'es') document.write(['', 'g-'].map(p => `<script src="recursos/idiomas/${p}${UI}.js"></` + 'script>').join(''));
 
 /* contracciones y apóstrofos ante un nombre que empieza por vocal: «de l'aranès», «dell'aragonese», «der aranés» */
 const UNE = {
@@ -33,7 +34,7 @@ function Tx(s, ...v) {
 }
 
 /* ---------- textos guardados (una lección a medias, los errores): pasan de un idioma a otro ---------- */
-const cargaIdi = u => u === 'es' || window.IDI[u] ? Promise.resolve() : new Promise((si, no) => { const s = document.createElement('script'); s.src = `recursos/idiomas/${u}.js`; s.onload = si; s.onerror = no; document.head.append(s); });
+const cargaIdi = u => u === 'es' ? Promise.resolve() : Promise.all([['', window.IDI], ['g-', window.IDG || {}]].map(([p, y]) => y[u] ? 0 : new Promise((si, no) => { const s = document.createElement('script'); s.src = `recursos/idiomas/${p}${u}.js`; s.onload = si; s.onerror = no; document.head.append(s); })));
 function traductor(de, a) {
   const D = window.IDI[de] || {}, A = window.IDI[a] || {}, claves = [...new Set([...Object.keys(D), ...Object.keys(A)])], rev = {}, pat = [];
   for (const k of claves) { const o = D[k] ?? k; rev[o] ??= k; if (/\{\d\}/.test(k) && k.replace(/\{\d\}/g, '').trim().length > 4) { const or = []; pat.push([new RegExp('^' + o.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/(?:([^\s{}]+) )?\{(\d)\}/g, (m, p, i) => { or.push(+i); const c = p && UNE[de]?.[p]; return p === undefined ? '(.+?)' : c ? `(?:${p} |${c})(.+?)` : p + ' (.+?)'; }) + '$'), k, or]); } }
@@ -46,9 +47,26 @@ function traductor(de, a) {
   };
   return va;
 }
+/* significados y explicaciones guardados dentro de un ejercicio */
+function pasaTextos(de, a) {
+  const G = window.IDG || {}, rev = {}, A = G[a] || {}, FR = [...U.flatMap(u => [...u.w.map(w => w.e), ...u.d]), ...LV.l.flatMap(x => x.s), ...LV.b.filter(b => b.f).flatMap(b => b.w)]; for (const k in G[de] || {}) rev[G[de][k]] ??= k;
+  const txI = (k, ...v) => rellena((window.IDI[a] || {})[k] ?? k, v, a), X = s => { const k = rev[s] ?? s; return A[k] ?? k; }, busca = (L, s, q) => L.find(o => o && enL(o, q) === s);
+  return e => {
+    if (!e || !e.l) return; const l = e.l, vie = LSde(de, l), nu = LSde(a, l), w = e.k ? palabra(e.k) : null, otra = q => q && q !== l && q !== 'fon';
+    const M = (s, q) => { if (!s) return s; for (const x of [q || vie, 'es']) { const o = busca([w, w && w.e], s, x) || busca(ENT, s, x) || busca(FR, s, x); if (o) return enL(o, nu); } const k = rev[s] ?? s; return nu === 'es' ? k : A[k] ?? k; };
+    if (Array.isArray(e.por)) e.por = e.por.map(x => rev[x] || A[x] ? X(x) : x);
+    if (e.sub === 'le') { e.q = X(e.q); e.ops = e.ops.map(X); e.ql = e.ol = a; return; }
+    if (e.sub === 'cj') { e.ql = a; return; }
+    if (otra(e.ql)) { e.q = M(e.q, e.ql); e.ql = nu; }
+    if (e.sub === 'vo') e.ol = a; else if (otra(e.ol)) { e.ops = e.ops.map(x => M(x, e.ol)); e.ol = nu; }
+    if (otra(e.rl)) { e.sol = !w ? e.sol.map(x => M(x, e.rl)) : e.sub === 'tf' ? [enL(w.e, nu)] : solS(l, w, nu); e.rl = nu; e.en = nu === 'es' ? txI(e.sub === 'tf' ? 'Traduce la frase al castellano' : 'Traduce al castellano') : txI(e.sub === 'tf' ? 'Traduce la frase al {0}' : 'Escribe en {0}', txI({ it: 'italiano', arn: 'aranés', ca: 'catalán', va: 'valenciano', arg: 'aragonés' }[nu])); }
+    for (const c of ['tr', 'pista', 'nota', 'modes']) if (e[c]) e[c] = M(e[c]);
+    if (e.t === 're') { e.p.forEach(p => { p[1] = enL(palabra(p[2]), nu); }); e.d = baraja(e.p.map(p => p[1])); }
+  };
+}
 function pasaEstado(o, de, a) {
   if (de === a) return o; const va = traductor(de, a), comp = (window.IDI[de] || {})['Compara:'] || 'Compara:';
-  const ej = e => { if (!e) return; e.en = va(e.en); if (e.sub === 'cj') e.q = va(e.q); if (e.sub === 'vo') { e.ops = e.ops.map(va); } if (Array.isArray(e.por)) e.por = e.por.filter(x => !String(x).startsWith(comp)).map(va); };
+  const tx = pasaTextos(de, a), ej = e => { if (!e) return; e.en = va(e.en); if (e.sub === 'cj') e.q = va(e.q); if (e.sub === 'vo') { e.ops = e.ops.map(va); } if (Array.isArray(e.por)) e.por = e.por.filter(x => !String(x).startsWith(comp)).map(va); try { tx(e); } catch (x) { /* un ejercicio que ya no existe se queda como estaba */ } };
   if (o.ses) { o.ses.titulo = va(o.ses.titulo); (o.ses.q || []).forEach(ej); (o.ses.res || []).forEach(r => { ej(r.e); if (Array.isArray(r.por)) r.por = r.por.map(va); }); }
   Object.values(o.cur || {}).forEach(c => (c.err || []).forEach(ej)); return o;
 }

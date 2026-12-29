@@ -39,8 +39,10 @@ IDIOMA DE LA WEB
 Los menús, botones y avisos están en español, italiano, aranés, catalán, valenciano y aragonés.
 Se cambia en Ajustes, «Idioma de la web», en la primera pantalla o en la ventana «Cambiar de curso».
 La primera vez se pone el idioma del navegador si es uno de los seis; si no, español.
-Los significados, las explicaciones de gramática, las lecturas en castellano y la cultura no cambian.
+También cambian los significados, la gramática, las preguntas de las lecturas, la cultura y las variedades.
+Si el idioma de la web es el que estudias, los significados salen en castellano para no dar la respuesta. Igual entre catalán y valenciano.
 Las traducciones están en recursos/contenido/interfaz. Después de editar: python recursos/contenido/interfaz.py
+Las de gramática, lecturas, cultura y pronunciación, en interfaz/gramatica e interfaz/otros. Después de editar: node recursos/contenido/gramatica.js
 
 CAMBIAR CONTENIDO
 Los textos están en recursos/contenido. Después de editar: python construir.py (necesita piper-tts).

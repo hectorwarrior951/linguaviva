@@ -150,7 +150,7 @@
 849|Fatta|Hèta|Feta|Feita
 850|Una scena con due parti|Ua scèna damb dus papèrs|Una escena amb dos papers|Una escena con dos papels
 851|Si apre con la prima lezione dell'unità|Se daurís damb era prumèra leçon dera unitat|S'obre amb la primera lliçó de la unitat|S'ubre con a primera lición d'a unidat|S'obri amb la primera lliçó de la unitat
-852|In spagnolo, un minuto|En castelhan, ua menuta|En castellà, un minut|En castellano, un menuto
+852|Un minuto di lettura|Ua menuta de lectura|Un minut de lectura|Un menuto de lectura
 853|Nessuna parola corrisponde alla ricerca.|Cap paraula coïncidís damb era recèrca.|Cap paraula coincideix amb la cerca.|Garra parola coincide con a busca.|Cap paraula coincidix amb la busca.
 854|Questa lista è vuota. Apri una parola e aggiungila dalla sua scheda.|Aguesta lista ei ueda. Daurís ua paraula e ahig-la des dera sua ficha.|Aquesta llista és buida. Obre una paraula i afegeix-la des de la seva fitxa.|Ista lista ye vueda. Ubre una parola y anyade-la dende la suya ficha.|Esta llista està buida. Obri una paraula i afig-la des de la seua fitxa.
 855|Non hai ancora preferite. Tocca la stella di una parola per salvarla qui.|Encara non as favorites. Tòca era estela d'ua paraula entà sauvar-la ací.|Encara no tens preferides. Toca l'estrella d'una paraula per desar-la aquí.|Encara no tiens favoritas. Toca la estrela d'una parola ta alzar-la aquí.|Encara no tens preferides. Toca l'estrela d'una paraula per a guardar-la ací.

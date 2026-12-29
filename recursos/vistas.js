@@ -17,7 +17,7 @@ function teoria(l, g, corta) {
   <ul class="ejemplos">${x.E.map(e => `<li>${btAudio(l, e[0])}<div><p ${lx}>${esc(e[0])}</p><p class="tr">${esc(e[1])}</p></div></li>`).join('')}</ul>
   ${x.C.map(p => `<div class="caja comp">${ic('languages')}<div><h3>${Tx`Compara`}</h3><p>${esc(p)}</p></div></div>`).join('')}${x.X.map(p => `<div class="caja exc">${ic('circle-alert')}<div><h3>${Tx`Ojo`}</h3><p>${esc(p)}</p></div></div>`).join('')}`;
 }
-function dialogo(l, u) { return `<div class="dialogo">${unidad(u).d.map((d, i) => `<div class="glo ${i % 2 ? 'b' : ''}">${btAudio(l, d[l])}<div><p ${lang(l)}>${esc(d[l])}</p><p class="tr">${esc(d.es)}</p></div></div>`).join('')}</div>`; }
+function dialogo(l, u) { return `<div class="dialogo">${unidad(u).d.map((d, i) => `<div class="glo ${i % 2 ? 'b' : ''}">${btAudio(l, d[l])}<div><p ${lang(l)}>${esc(d[l])}</p><p class="tr">${esc(sg(d, l))}</p></div></div>`).join('')}</div>`; }
 const sinVoz = l => AUD[l] && l !== 'va' ? '' : `<button class="caja voz" data-a="voz">${ic(l === 'va' ? 'volume-2' : 'volume-x')}<div><h3>${l === 'va' ? Tx('Voz valenciana sintética') : Tx`Sin voz fiable en ${LG[l].en}`}</h3><p>${Tx`${l === 'va' ? Tx('El audio usa el acento valenciano del proyecto AINA.') : Tx('No usamos una voz de otra lengua para imitarla.')} Toca para saber más.`}</p></div></button>`;
 const cabecera = (t, s, der = '') => `<header class="cab"><div><h1>${t}</h1>${s ? `<p>${s}</p>` : ''}</div>${der}</header>`;
 const selCurso = () => `<div class="cab-b">${marcaM()}<button class="bt-ic bt-busca" data-a="busca" aria-label="${Tx`Buscar`}" title="${Tx`Buscar (Ctrl K)`}">${ic('search')}</button>${btTema()}${btAjustes()}<button class="bt-curso" data-a="cursos" aria-label="${Tx`Cambiar de curso. Ahora: ${LG[S.curso].n}`}">${chapa(S.curso)}<span>${LG[S.curso].n}</span>${ic('shuffle')}</button></div>`;
@@ -48,7 +48,7 @@ function vInicio() {
 }
 function palabraDia() { /* la misma palabra para todos durante el día, dicha en las cinco lenguas */
   const [a, m, d] = hoy().split('-').map(Number), n = Math.round(Date.UTC(a, m - 1, d) / 864e5), w = palabra(CLAVES[n * 37 % CLAVES.length]);
-  return `<section class="pdia" aria-labelledby="hpd"><h2 id="hpd">${Tx`Palabra del día: ${esc(w.es)}`}</h2><ul>${CURSOS.map(x => `<li style="--agua:var(--${x});--agua-t:var(--${x}-t)"><small>${LG[x].n}</small><b ${lang(x)}>${esc(w[x][0])}</b><span class="fo">[${esc(w[x][2])}]</span>${btAudio(x, w[x][0], 'claro')}</li>`).join('')}</ul></section>`;
+  return `<section class="pdia" aria-labelledby="hpd"><h2 id="hpd">${Tx`Palabra del día: ${esc(sg(w))}`}</h2><ul>${CURSOS.map(x => `<li style="--agua:var(--${x});--agua-t:var(--${x}-t)"><small>${LG[x].n}</small><b ${lang(x)}>${esc(w[x][0])}</b><span class="fo">[${esc(w[x][2])}]</span>${btAudio(x, w[x][0], 'claro')}</li>`).join('')}</ul></section>`;
 }
 function recomienda(l) {
   const c = C(l), r = [], fg = {}; c.err.forEach(e => { const g = e.g || uDe(e.k); if (g) fg[g] = (fg[g] || 0) + 1; });
@@ -97,7 +97,7 @@ function vLeer(l) {
   const c = C(l);
   return `<div class="rejilla dos"><section><h2>${Tx`Lecturas`}</h2><ul class="lista">${LECT.map(x => { const a = abiertoNivel(l, x.nivel); return `<li><button data-a="lectura" data-v="${x.n}" ${a ? '' : 'disabled'}><span class="niv">${x.nivel}</span><span><b>${esc(x.t)}</b><small>${!a ? Tx`Se abre en ${x.nivel}` : c.lect[x.n] ? Tx`Leída, ${c.lect[x.n]} %` : Tx('Texto y tres preguntas')}</small></span>${ic(a ? (c.lect[x.n] ? 'check' : 'chevron-right') : 'lock')}</button></li>`; }).join('')}</ul></section>
   <section><h2>${Tx`Conversaciones`}</h2><ul class="lista">${U.map(u => { const a = lecHecha(l, u.n, 1) || pasada(l, u.n) || saltada(l, u.n) || aprob(c, u.nivel); return `<li><button data-a="charla" data-v="${u.n}" ${a ? '' : 'disabled'}><span class="niv">${u.nivel}</span><span><b>${esc(u.t)}</b><small>${a ? (c.dial[u.n] > 1 ? Tx('Hecha de memoria') : c.dial[u.n] ? Tx('Hecha') : Tx('Una escena con dos papeles')) : Tx('Se abre con la primera lección de la unidad')}</small></span>${ic(a ? (c.dial[u.n] ? 'check' : 'chevron-right') : 'lock')}</button></li>`; }).join('')}</ul></section>
-  <section class="ancho"><h2>${Tx`Cultura`}</h2><ul class="lista col3">${LV.c[l].map((x, i) => `<li><button data-a="cultura" data-v="${i}">${ic('landmark')}<span><b>${esc(x[0])}</b><small>${Tx`En castellano, un minuto`}</small></span>${ic('chevron-right')}</button></li>`).join('')}</ul></section></div>`;
+  <section class="ancho"><h2>${Tx`Cultura`}</h2><ul class="lista col3">${LV.c[l].map((x, i) => `<li><button data-a="cultura" data-v="${i}">${ic('landmark')}<span><b>${esc(x[0])}</b><small>${Tx`Un minuto de lectura`}</small></span>${ic('chevron-right')}</button></li>`).join('')}</ul></section></div>`;
 }
 
 /* ---- Vocabulario ---- */
@@ -106,7 +106,7 @@ function filtradas() {
   const r = todasClaves(l).filter(k => {
     const w = palabra(k), p = c.pal[k]; if (filtro.t !== '0' && (w.pack || String(uDe(k))) !== filtro.t) return false;
     if (li ? !li.has(k) : filtro.e === 'fav' ? !(p && p.fav) : filtro.e === 'apr' ? !['apr', 'cur'].includes(estado(l, k)) : filtro.e === 'dif' ? !(p && p.ko > 0 && p.ko >= p.ok * .4) : filtro.e !== 'todas' && estado(l, k) !== filtro.e) return false;
-    return !q || [w.es, w[l][0], w.ca?.[0], w.va?.[0]].some(x => x && plano(x.toLowerCase()).includes(q));
+    return !q || [sg(w, l), w[l][0], w.ca?.[0], w.va?.[0]].some(x => x && plano(x.toLowerCase()).includes(q));
   });
   if (filtro.o === 'az') r.sort((a, b) => quitaArt(l, norma(palabra(a)[l][0])).localeCompare(quitaArt(l, norma(palabra(b)[l][0])), 'es'));
   else if (filtro.o === 'fallos') r.sort((a, b) => (c.pal[b]?.ko || 0) - (c.pal[a]?.ko || 0));
@@ -114,7 +114,7 @@ function filtradas() {
 }
 function filas() {
   const l = S.curso, f = filtradas(), li = filtro.e[0] === '#'; if (!f.length) return `<div class="vacio">${gato(filtro.q ? 'duda' : 'duerme')}<p>${filtro.q ? Tx('Ninguna palabra coincide con la búsqueda.') : li ? Tx('Esta lista está vacía. Abre una palabra y añádela desde su ficha.') : filtro.e === 'fav' ? Tx('Todavía no tienes favoritas. Toca la estrella de una palabra para guardarla aquí.') : filtro.e === 'rep' ? Tx('Nada que repasar por ahora.') : filtro.e === 'apr' ? Tx('Aquí verás las palabras que vayas aprendiendo en las lecciones.') : filtro.e === 'dif' ? Tx('Aquí aparecerán las palabras que más se te resisten.') : Tx('Ninguna palabra coincide con estos filtros.')}</p>${filtro.q || filtro.t !== '0' || filtro.e !== 'todas' ? `<button class="bt sec" data-a="limpia">${Tx`Quitar filtros`}</button>` : ''}</div>`;
-  return `<ul class="pals">${f.map(k => { const w = palabra(k), t = w[l], e = estado(l, k), p = C(l).pal[k]; return `<li><button class="pal" data-a="pal" data-k="${k}"><i class="pt ${e}" title="${NEST[e]}"></i><span><b ${lang(l)}>${esc(t[0])}</b><small>${esc(w.es)}</small></span></button>${btAudio(l, t[0])}<button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita: ${esc(t[0])}`}">${estrella(p && p.fav)}</button></li>`; }).join('')}</ul>`;
+  return `<ul class="pals">${f.map(k => { const w = palabra(k), t = w[l], e = estado(l, k), p = C(l).pal[k]; return `<li><button class="pal" data-a="pal" data-k="${k}"><i class="pt ${e}" title="${NEST[e]}"></i><span><b ${lang(l)}>${esc(t[0])}</b><small>${esc(sg(w, l))}</small></span></button>${btAudio(l, t[0])}<button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita: ${esc(t[0])}`}">${estrella(p && p.fav)}</button></li>`; }).join('')}</ul>`;
 }
 const nFav = l => Object.keys(C(l).pal).filter(k => C(l).pal[k].fav && palabra(k)?.[l]).length;
 function vVocab() {
@@ -127,8 +127,8 @@ function vVocab() {
 const chipsListas = k => C().listas.map((x, i) => `<button data-a="enlista" data-k="${k}" data-v="${i}" aria-pressed="${x.k.includes(k)}">${esc(x.n)}</button>`).join('') + `<button class="nueva" data-a="nlista" data-k="${k}">${ic('plus')}${Tx`Nueva lista`}</button>`;
 function fichaPalabra(k) {
   const l = S.curso, w = palabra(k), t = w[l], p = C(l).pal[k], e = estado(l, k), g = t[1] === 'm' ? Tx(' masculino') : t[1] === 'f' ? Tx(' femenino') : '';
-  return `<div class="tarjeta"><span class="cat">${w.pack ? esc(PACK[w.pack].t) : `${CAT[w.cat]}${g}, ${esc(unidad(uDe(k)).tema.toLowerCase())}`}</span><div class="grande ${w.cat === 'f' ? 'larga' : ''}">${btAudio(l, t[0])}<h2 ${lang(l)}>${esc(t[0])}</h2><button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita`}">${estrella(p && p.fav)}</button></div>${t[2] ? `<p class="fon">[${esc(t[2])}]${t[3] ? ` <span>${Tx`acento: ${esc(t[3])}`}</span>` : ''}</p>` : ''}<p class="sig">${esc(w.es)}</p>
-  ${w.e ? `<div class="ejem">${btAudio(l, w.e[l])}<div><p ${lang(l)}>${esc(w.e[l])}</p><p class="tr">${esc(w.e.es)}</p></div></div>` : ''}${compara(l, w)}
+  return `<div class="tarjeta"><span class="cat">${w.pack ? esc(PACK[w.pack].t) : `${CAT[w.cat]}${g}, ${esc(unidad(uDe(k)).tema.toLowerCase())}`}</span><div class="grande ${w.cat === 'f' ? 'larga' : ''}">${btAudio(l, t[0])}<h2 ${lang(l)}>${esc(t[0])}</h2><button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita`}">${estrella(p && p.fav)}</button></div>${t[2] ? `<p class="fon">[${esc(t[2])}]${t[3] ? ` <span>${Tx`acento: ${esc(t[3])}`}</span>` : ''}</p>` : ''}<p class="sig">${esc(sg(w, l))}</p>
+  ${w.e ? `<div class="ejem">${btAudio(l, w.e[l])}<div><p ${lang(l)}>${esc(w.e[l])}</p><p class="tr">${esc(sg(w.e, l))}</p></div></div>` : ''}${compara(l, w)}
   <p class="est"><i class="pt ${e}"></i><span>${NEST[e]}${p && p.ok + p.ko ? Tx`. ${pl(p.ok, 'acierto')} y ${pl(p.ko, 'fallo')}. Próximo repaso: ${p.d <= hoy() ? Tx('hoy') : p.d.split('-').reverse().slice(0, 2).join('/')}` : ''}</span></p>${p && p.ok + p.ko ? (f => `<div class="fuerza"><span>${Tx`Probabilidad de que la recuerdes hoy`}</span><b>${f} %</b><i class="mini-b"><em style="width:${f}%"></em></i></div>`)(Math.round(fuerza(l, k) * 100)) : ''}
   <h3>${Tx`Mis listas`}</h3><div class="chips" id="chlistas" role="group" aria-label="${Tx`Mis listas`}">${chipsListas(k)}</div><label class="nota-l"><span>${Tx`Mi nota`}</span><textarea id="nota" data-k="${k}" rows="2" maxlength="300" placeholder="${Tx`Un truco para recordarla`}">${esc(C(l).notas[k] || '')}</textarea></label><p class="tr">${Tx`Transcripción fonética orientativa${l === 'arn' ? Tx(', hecha con las reglas de la gramática oficial') : ''}.`}</p></div>`;
 }

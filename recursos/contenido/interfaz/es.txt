@@ -423,7 +423,7 @@
 422 Empieza por «{0}»
 423 Palabra, tema, lectura
 424 Buscar en todo el curso
-425 Busca en {0} o en castellano. También encuentra gramática, lecturas, unidades y cultura.
+425 Busca en {0} o en {1}. También encuentra gramática, lecturas, unidades y cultura.
 426 Tema {0}, nivel {1}
 427 Unidades
 428 Unidad {0}, nivel {1}
@@ -627,8 +627,8 @@
 626 LinguaViva, ir a Inicio
 627 Como el dispositivo
 628 Por horario
-629 Cambia los menús, los botones y los avisos. Tu curso y tu progreso se quedan igual.
-630 Los significados, las explicaciones de gramática, las lecturas y la cultura siguen en castellano.
+629 Cambia los menús, los significados y las explicaciones. Tu curso y tu progreso se quedan igual.
+630 Si coincide con la lengua que estudias, los significados salen en castellano para que los ejercicios no se resuelvan solos. Pasa lo mismo entre catalán y valenciano.
 631 Oscuro desde
 632 Hasta
 633 También puedes cambiarlo con el sol o la luna de la parte de arriba.
@@ -850,7 +850,7 @@
 849 Hecha
 850 Una escena con dos papeles
 851 Se abre con la primera lección de la unidad
-852 En castellano, un minuto
+852 Un minuto de lectura
 853 Ninguna palabra coincide con la búsqueda.
 854 Esta lista está vacía. Abre una palabra y añádela desde su ficha.
 855 Todavía no tienes favoritas. Toca la estrella de una palabra para guardarla aquí.

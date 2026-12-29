@@ -1,0 +1,176 @@
+0|Il corso insegna l'italiano standard. In Italia convivono con esso accenti regionali e lingue proprie, come il sardo, il friulano o il napoletano, che non sono italiano parlato male.|Eth cors ensenhe er italian estandard. En Itàlia viuen ath sòn costat accents regionaus e lengües pròpries, coma eth sard, eth friolan o eth napolitan, que non son italian mau parlat.|El curs ensenya l'italià estàndard. A Itàlia hi conviuen accents regionals i llengües pròpies, com el sard, el friülà o el napolità, que no són italià mal parlat.|Lo curso amuestra l'italiano estandar. En Italia conviven con él accentos rechionals y luengas propias, como lo sardo, lo friulano u lo napolitano, que no son italiano mal charrau.
+1|Standard|Estandard|Estàndard|Estandar
+2|Uso regionale|Usatge regionau|Ús regional|Uso rechional
+3|passato di oggi|passat d'aué|passat d'avui|pasau de hue
+5|passato remoto frequente al sud|passato remoto frequent en sud|passato remoto freqüent al sud|passato remoto freqüent en o sud
+6|passato lontano|passat luenhant|passat llunyà|pasau luen
+8|passato prossimo al nord: sono andato|passato prossimo en nòrd: sono andato|passato prossimo al nord: sono andato|passato prossimo en o norte: sono andato
+9|anguria|melon d'aigua|síndria|melón d'augua
+10|anguria (nord) o cocomero (centro)|anguria (nòrd) o cocomero (centre)|anguria (nord) o cocomero (centre)|anguria (norte) u cocomero (centro)
+11|mellone in zone del sud|mellone en zònes deth sud|mellone en zones del sud|mellone en zonas d'o sud
+12|c tra vocali|c entre vocaus|c entre vocals|c entre vocals
+14|aspirata in Toscana: [la ˈhaːsa]|aspirada ena Toscana: [la ˈhaːsa]|aspirada a la Toscana: [la ˈhaːsa]|aspirada en Toscana: [la ˈhaːsa]
+15|Nord|Nòrd|Nord|Norte
+16|Piemonte, Lombardia, Veneto, Emilia|Piemont, Lombardia, Venèt, Emília|Piemont, Llombardia, Vèneto, Emília|Piamonte, Lombardía, Véneto, Emilia
+17|Le consonanti doppie si sentono meno marcate.|Es consonantes dobles s'entenen mens marcades.|Les consonants dobles se senten menys marcades.|Las consonants doples se sienten menos marcadas.
+18|Il passato prossimo sostituisce il remoto nel parlato.|Eth passato prossimo substituís eth remoto en parlar.|El passato prossimo substitueix el remoto en la parla.|Lo passato prossimo sustituye a lo remoto en charrar.
+20|Centro|Centre|Centre|Centro
+21|Toscana, Umbria, Roma|Toscana, Ombria, Roma|Toscana, Úmbria, Roma|Toscana, Umbría, Roma
+22|La gorgia toscana aspira la c tra vocali.|Era gorgia toscana aspire era c entre vocaus.|La gorgia toscana aspira la c entre vocals.|La gorgia toscana aspira la c entre vocals.
+23|Si usano i due passati.|S'empleguen es dus passats.|S'usen els dos passats.|S'emplegan los dos pasaus.
+25|Sud e Sicilia|Sud e Sicília|Sud i Sicília|Sud y Sicilia
+26|Campania, Puglia, Calabria, Sicilia|Campània, Polha, Calàbria, Sicília|Campània, Pulla, Calàbria, Sicília|Campania, Apulia, Calabria, Sicilia
+27|Consonanti doppie molto marcate, anche all'inizio di alcune parole.|Consonantes dobles fòrça marcades, tanben ath començament de quauques paraules.|Consonants dobles molt marcades, també a l'inici d'algunes paraules.|Consonants doples muit marcadas, tamién a lo prencipio de bellas parolas.
+28|Il passato remoto è abituale in Sicilia e in Calabria.|Eth passato remoto ei abituau en Sicília e en Calàbria.|El passato remoto és habitual a Sicília i a Calàbria.|Lo passato remoto ye habitual en Sicilia y en Calabria.
+29|Da rivedere.|Pendent de revision.|Pendent de revisió.|Pendient de revisión.
+32|L'aranese è la varietà del guascone che si parla nella Val d'Aran. Questo corso usa la norma dell'Institut d'Estudis Aranesi. All'interno della valle ci sono piccole differenze tra i paesi.|Er aranés ei era varietat deth gascon que se parle ena Val d'Aran. Aguest cors emplegue era nòrma der Institut d'Estudis Aranesi. Laguens dera val i a petites diferéncies entre pòbles.|L'aranès és la varietat del gascó que es parla a la Val d'Aran. Aquest curs usa la norma de l'Institut d'Estudis Aranesi. Dins de la vall hi ha petites diferències entre pobles.|L'aranés ye la variedat d'o gascón que se charra en a Val d'Aran. Iste curso emplega la norma de l'Institut d'Estudis Aranesi. Adentro d'a val i hai diferencias chicotas entre lugars.
+33|Aranese|Aranés|Aranès|Aranés
+34|Linguadociano|Lengadocian|Llenguadocià|Languedociano
+35|il, la|eth, era|el, la|lo, la
+38|festa|hèsta|festa|fiesta
+41|figlio|hilh|fill|fillo
+44|luna|lua|lluna|luna
+46|con|damb|amb|con
+49|non parlo|non parli|no <parlo~parle>|no charro
+52|bello|bèth|bonic|polido
+54|Aranese generale|Aranés generau|Aranès general|Aranés cheneral
+55|Vielha e il centro della valle|Vielha e eth centre dera val|Vielha i el centre de la vall|Vielha y lo centro d'a val
+56|La h aspirata si sente in hèsta, hilh, huec.|Era h aspirada s'enten en hèsta, hilh, huec.|La h aspirada sona en hèsta, hilh, huec.|La h aspirada se siente en hèsta, hilh, huec.
+57|La o senza accento suona [u].|Era o sense accent sone [u].|La o sense accent sona [u].|La o sin accento suena [u].
+58|La -r dell'infinito non si pronuncia.|Era -r der infinitiu non sone.|La -r de l'infinitiu no sona.|La -r de l'infinitivo no suena.
+59|Articoli eth, er, era, es.|Articles eth, er, era, es.|Articles eth, er, era, es.|Articlos eth, er, era, es.
+60|Plurale maschile in -i: polidi, aguesti.|Plurau masculin en -i: polidi, aguesti.|Plural masculí en -i: polidi, aguesti.|Plural masculino en -i: polidi, aguesti.
+62|Bausen e Canejan|Bausen e Canejan|Bausen i Canejan|Bausen y Canejan
+63|Estremo nord della valle|Extrèm nòrd dera val|Extrem nord de la vall|Extremo norte d'a val
+64|Da rivedere con registrazioni.|Pendent de revision damb enregistraments.|Pendent de revisió amb gravacions.|Pendient de revisión con grabacions.
+65|Usano forme rafforzate dei pronomi, come «em» o «et», secondo la grammatica ufficiale.|Empleguen formes refortilhades des pronòms, coma «em» o «et», segontes era gramatica oficiau.|Usen formes reforçades dels pronoms, com «em» o «et», segons la gramàtica oficial.|Emplegan formas reforzadas d'os pronombres, como «em» u «et», seguntes la gramatica oficial.
+66|Altre varietà occitane|D'autes varietats occitanes|Altres varietats occitanes|Atras variedaz occitanas
+67|Guascone di Francia, linguadociano, provenzale, limosino, alverniate, vivaroalpino|Gascon de França, lengadocian, provençau, lemosin, auvernhat, vivaroaupenc|Gascó de França, llenguadocià, provençal, llemosí, alvernès, vivaroalpí|Gascón de Francia, languedociano, provenzal, lemosín, auvernés, vivaroalpino
+68|Anche in guascone c'è h al posto della f latina; in linguadociano si mantiene la f.|En gascon i a tanben h en lòc dera f latina; en lengadocian se manten era f.|En gascó també hi ha h en lloc de la f llatina; en llenguadocià es manté la f.|En gascón tamién i hai h en cuenta d'a f latina; en languedociano se mantiene la f.
+69|Linguadociano e provenzale negano con pas dopo il verbo.|Lengadocian e provençau neguen damb pas darrèr deth vèrb.|Llenguadocià i provençal neguen amb pas darrere del verb.|Languedociano y provenzal niegan con pas dezaga d'o verbo.
+70|amb, lo filh, la filha in linguadociano|amb, lo filh, la filha en lengadocian|amb, lo filh, la filha en llenguadocià|amb, lo filh, la filha en languedociano
+73|Il corso insegna lo standard generale nella sua realizzazione centrale. Il catalano si divide in un blocco orientale (centrale, balearico, rossiglionese, algherese) e uno occidentale (nordoccidentale e valenciano). Nessuna varietà è un errore: qui vedi che cosa cambia in ogni zona.|Eth cors ensenhe er estandard generau ena sua realizacion centrau. Eth catalan se repartís en un blòc orientau (centrau, balear, rosselhonés, algarés) e un aute occidentau (nòrd-occidentau e valencian). Cap varietat ei un error: aciu ves qué càmbie en cada zòna.|El curs ensenya l'estàndard general en la seva realització central. El català es reparteix en un bloc oriental (central, balear, rossellonès, alguerès) i un altre d'occidental (nord-occidental i valencià). Cap varietat no és un error: aquí veus què canvia a cada zona.|Lo curso amuestra l'estandar cheneral en a suya realización central. Lo catalán se reparte en un bloque oriental (central, balear, rosellonés, alguerés) y atro occidental (noroccidental y valenciano). Garra variedat ye una error: aquí veyes qué cambia en cada zona.
+74|Centrale|Centrau|Central|Central
+75|Nordoccidentale|Nòrd-occidentau|Nord-occidental|Noroccidental
+76|Balearico|Balear|Balear|Balear
+77|Rossiglionese|Rosselhonés|Rossellonès|Rosellonés
+78|Algherese|Algarés|Alguerès|Alguerés
+79|Valenciano|Valencian|Valencià|Valenciano
+80|io canto|jo canti|jo <canto~cante>|yo canto
+85|ragazzo|gojat|<noi~xic>|mocet
+89|specchio|miralh|<mirall~espill>|espiello
+92|mia|mia|meva|mía
+95|il cane|eth gosset|el gos|lo can
+100|pomodoro|tomata|<tomàquet~tomaca>|tomate
+105|bambino|mainatge|<nen~xiquet>|nino
+109|Barcellona, Girona e buona parte di Tarragona|Barcelona, Girona e bona part de Tarragona|Barcelona, Girona i bona part de Tarragona|Barcelona, Girona y buena parte de Tarragona
+110|La a e la e atone suonano uguali: una vocale neutra [ə].|Era a e era e atònes sonen parières: ua vocau neutra [ə].|La a i la e àtones sonen igual: una vocal neutra [ə].|La a y la e atonas suenan igual: una vocal neutra [ə].
+111|La o atona suona [u]: «posar» si sente [puˈza].|Era o atòna sone [u]: «posar» s'enten [puˈza].|La o àtona sona [u]: «posar» se sent [puˈza].|La o atona suena [u]: «posar» se siente [puˈza].
+112|La -r finale dell'infinito non si pronuncia.|Era -r finau der infinitiu non sone.|La -r final de l'infinitiu no sona.|La -r final de l'infinitivo no suena.
+113|Prima persona in -o: canto.|Prumèra persona en -o: canto.|Primera persona en -o: canto.|Primera persona en -o: canto.
+114|Possessivi con la v: meva, teva, seva.|Possessius damb v: meva, teva, seva.|Possessius amb v: meva, teva, seva.|Posesivos con v: meva, teva, seva.
+115|Articolo personale: el Pere, la Maria.|Article personau: el Pere, la Maria.|Article personal: el Pere, la Maria.|Articlo personal: el Pere, la Maria.
+119|Lleida, Ponent, Alt Pirineu, Terres de l'Ebre, Frangia d'Aragona|Lhèida, Ponent, Alt Pirineu, Terres de l'Ebre, Franja d'Aragon|Lleida, Ponent, Alt Pirineu, Terres de l'Ebre, Franja d'Aragó|Lleida, Ponent, Alt Pirineu, Terres de l'Ebre, Francha d'Aragón
+120|Distingue a ed e atone, e anche o e u.|Distinguís a e e atònes, e tanben o e u.|Distingeix a i e àtones, i també o i u.|Distingue a y e atonas, y tamién o y u.
+121|La e iniziale atona può suonare a: «entendre» come [anˈtendɾe].|Era e iniciau atòna pòt sonar a: «entendre» coma [anˈtendɾe].|La e inicial àtona pot sonar a: «entendre» com [anˈtendɾe].|La e inicial atona puede sonar a: «entendre» como [anˈtendɾe].
+122|Articolo maschile lo, los nel parlato tradizionale: lo pare.|Article masculin lo, los en parlar tradicionau: lo pare.|Article masculí lo, los en la parla tradicional: lo pare.|Articlo masculino lo, los en a parla tradicional: lo pare.
+123|Congiuntivo con la o nel parlato di Lleida: que jo canto. Nella scrittura formale si usa «canti».|Subjontiu damb o en parlar de Lhèida: que jo canto. Ena escritura formau s'emplegue «canti».|Subjuntiu amb o en la parla de Lleida: que jo canto. En l'escriptura formal s'usa «canti».|Subchuntivo con o en a parla de Lleida: que jo canto. En a escritura formal s'emplega «canti».
+124|padrí, padrina (nonni)|padrí, padrina (pairs-sénhers)|padrí, padrina (avis)|padrí, padrina (lolos)
+125|bajoca (fagiolino)|bajoca (mongeta tendra)|bajoca (mongeta <tendra~tendra>)|bajoca (chudieta verda)
+126|despús-demà (dopodomani)|despús-demà (deman passat)|despús-demà (demà passat)|despús-demà (dimpués de manyana)
+127|Maiorca, Minorca, Ibiza e Formentera|Mallorca, Menorca, Eivissa e Formentera|Mallorca, Menorca, Eivissa i Formentera|Mallorca, Menorca, Ibiza y Formentera
+128|Vocale neutra anche in sillaba tonica in buona parte di Maiorca e in altre zone.|Vocau neutra tanben en sillaba tonica en bona part de Mallorca e en d'autes zònes.|Vocal neutra també en síl·laba tònica en bona part de Mallorca i en altres zones.|Vocal neutra tamién en silaba tonica en buena parte de Mallorca y en atras zonas.
+129|Mantiene la distinzione tra b e v.|Manten era distincion entre b e v.|Manté la distinció entre b i v.|Mantiene la distinción entre b y v.
+130|Prima persona senza vocale: jo cant. È normativa.|Prumèra persona sense vocau: jo cant. Ei normatiua.|Primera persona sense vocal: jo cant. És normativa.|Primera persona sin vocal: jo cant. Ye normativa.
+131|Articolo salat nel parlato: es, sa, ses. Nei testi formali, el, la, els, les.|Article salat en parlar: es, sa, ses. En tèxtes formaus, el, la, els, les.|Article salat en la parla: es, sa, ses. En textos formals, el, la, els, les.|Articlo salat en a parla: es, sa, ses. En textos formals, el, la, els, les.
+132|Forme cantam, cantau per nosaltres e vosaltres, ammesse dalla norma.|Formes cantam, cantau entà nosaltres e vosaltres, admetudes pera nòrma.|Formes cantam, cantau per a nosaltres i vosaltres, admeses per la norma.|Formas cantam, cantau ta nosaltres y vosaltres, admitidas por la norma.
+134|ca (cane)|ca (gosset)|ca (gos)|ca (can)
+135|moix (gatto)|moix (gat)|moix (gat)|moix (gato)
+136|horabaixa (pomeriggio)|horabaixa (tarde)|horabaixa (tarda)|horabaixa (tarde)
+137|Rossiglionese o settentrionale|Rosselhonés o septentrionau|Rossellonès o septentrional|Rosellonés u septentrional
+138|Catalunya Nord: Perpignano, Conflent, Vallespir|Catalunya Nord: Perpinhan, Conflent, Vallespir|Catalunya Nord: Perpinyà, Conflent, Vallespir|Catalunya Nord: Perpinyán, Conflent, Vallespir
+139|La o chiusa tonica suona [u]: «gos» si sente [gus].|Era o barrada tonica sone [u]: «gos» s'enten [gus].|La o tancada tònica sona [u]: «gos» se sent [gus].|La o zarrada tonica suena [u]: «gos» se siente [gus].
+140|Tende a evitare le sdrucciole: «música» suona [muˈzikə].|Tend a evitar es esdrúixoles: «música» sone [muˈzikə].|Tendeix a evitar les esdrúixoles: «música» sona [muˈzikə].|Tiende a evitar las esdruixolas: «música» suena [muˈzikə].
+141|Prima persona in -i: canti, parli.|Prumèra persona en -i: canti, parli.|Primera persona en -i: canti, parli.|Primera persona en -i: canti, parli.
+142|Negazione solo con pas: menja pas.|Negacion sonque damb pas: menja pas.|Negació només amb pas: menja pas.|Negación nomás con pas: menja pas.
+143|Pronomi pieni: me, te, se, nos, vos.|Pronòms plens: me, te, se, nos, vos.|Pronoms plens: me, te, se, nos, vos.|Pronombres plenos: me, te, se, nos, vos.
+144|crompar per comprar (metatesi popolare)|crompar per comprar (metatèsi populara)|crompar per comprar (metàtesi popular)|crompar por comprar (metatesi popular)
+145|llur, llurs sono ancora vivi|llur, llurs encara viuen|llur, llurs encara són vius|llur, llurs encara son vivos
+146|Città di Alghero, in Sardegna|Ciutat de l'Alguer, en Sardenha|Ciutat de l'Alguer, a Sardenya|Ciudat de l'Alguer, en Sardenya
+147|La d e la l tra vocali diventano r: «ala» suona [ˈara].|Era d e era l entre vocaus passen a r: «ala» sone [ˈara].|La d i la l entre vocals passen a r: «ala» sona [ˈara].|La d y la l entre vocals pasan a r: «ala» suena [ˈara].
+148|La r a fine sillaba diventa l: «barca» suona [ˈbalka].|Era r finau de sillaba passe a l: «barca» sone [ˈbalka].|La r final de síl·laba passa a l: «barca» sona [ˈbalka].|La r final de silaba pasa a l: «barca» suena [ˈbalka].
+149|Articolo lo, los; la, les.|Article lo, los; la, les.|Article lo, los; la, les.|Articlo lo, los; la, les.
+150|calça (calza)|calça (mieja)|calça (mitja)|calça (meya)
+151|forqueta (forchetta)|forqueta (forquilha)|forqueta (forquilla)|forqueta (forqueta)
+152|morro (labbro)|morro (pòt)|morro (llavi)|morro (labio)
+155|Viquipèdia, voci su ogni dialetto (confronto)|Viquipèdia, articles sus cada dialècte (contrast)|Viquipèdia, articles sobre cada dialecte (contrast)|Viquipèdia, articlos sobre cada dialecto (contraste)
+156|Il corso segue la norma dell'Acadèmia Valenciana de la Llengua. All'interno del territorio valenciano ci sono parlate diverse. Nella scrittura formale condividono quasi tutto; cambiano soprattutto la pronuncia, alcune desinenze e parte del lessico.|Eth cors seguís era nòrma dera Acadèmia Valenciana de la Llengua. Laguens deth territòri valencian i a parlars desparièrs. Ena escritura formau compartissen lèu tot; càmbien sustot era prononciacion, quauqui acabaments e part deth lexic.|El curs segueix la norma de l'Acadèmia Valenciana de la Llengua. Dins del territori valencià hi ha parlars diferents. En l'escriptura formal comparteixen quasi tot; canvien sobretot la pronunciació, algunes terminacions i part del lèxic.|Lo curso sigue la norma de l'Acadèmia Valenciana de la Llengua. Adentro d'o territorio valenciano i hai parlas diferents. En a escritura formal comparten cuasi tot; cambian sobre tot la pronunciación, bellas terminacions y parte d'o lexico.
+157|Settentrionale|Septentrionau|Septentrional|Septentrional
+158|Centrale (apitxat)|Centrau (apitxat)|Central (apitxat)|Central (apitxat)
+159|Meridionale|Meridionau|Meridional|Meridional
+160|Alicantino|Alacantin|Alacantí|Alicantino
+161|canto o cante|canto o cante|canto o cante|canto u cante
+162|se cantassi|se cantèssa|si <cantés~cantara>|si cantase
+163|cantara; -és in parte del nord|cantara; -és en part deth nòrd|cantara; -és en part del nord|cantara; -és en parte d'o norte
+165|passato abituale|passat abituau|passat habitual|pasau habitual
+167|cantí e vaig cantar|cantí e vaig cantar|cantí i vaig cantar|cantí y vaig cantar
+168|-r finale|-r finau|-r final|-r final
+169|cade nella zona nord|cai ena zòna nòrd|cau a la zona nord|cai en a zona norte
+170|si pronuncia|sone|sona|suena
+171|distinte in varie zone|distinguides en diuèrses zònes|distingides en diverses zones|distinguidas en cuantas zonas
+172|suonano uguali|sonen parièr|sonen igual|suenan igual
+173|distinte in molte zone|distinguides en fòrça zònes|distingides en moltes zones|distinguidas en muitas zonas
+174|distinte in parte|distinguides en part|distingides en part|distinguidas en parte
+175|Settentrionale o castellonense|Septentrionau o castelhonenc|Septentrional o castellonenc|Septentrional u castellonense
+177|La -r finale cade in buona parte della zona nord.|Era -r finau cai en bona part dera zòna nòrd.|La -r final cau en bona part de la zona nord.|La -r final cai en buena parte d'a zona norte.
+178|Transizione graduale verso il tortosino.|Transicion graduau de cap ath tortosin.|Transició gradual cap al tortosí.|Transición gradual enta lo tortosino.
+179|Prima persona in -o a Els Ports, Maestrat e Alcalatén: jo canto.|Prumèra persona en -o en Els Ports, Maestrat e Alcalatén: jo canto.|Primera persona en -o als Ports, el Maestrat i l'Alcalatén: jo canto.|Primera persona en -o en Els Ports, Maestrat y Alcalatén: jo canto.
+180|Congiuntivi in -és, -às a Els Ports e sulla costa del Baix Maestrat.|Subjontius en -és, -às en Els Ports e ena còsta deth Baix Maestrat.|Subjuntius en -és, -às als Ports i a la costa del Baix Maestrat.|Subchuntivos en -és, -às en Els Ports y en a costa d'o Baix Maestrat.
+182|Centrale o apitxat|Centrau o apitxat|Central o apitxat|Central u apitxat
+183|Città di València, Horta, Camp de Túria, Ribera Alta e comarche vicine|València ciutat, Horta, Camp de Túria, Ribera Alta e comarques pròches|València ciutat, Horta, Camp de Túria, Ribera Alta i comarques pròximes|València ciudat, Horta, Camp de Túria, Ribera Alta y comarcas cercanas
+184|Desonorizzazione: «casa» suona con s sorda e «gent» con la c di «cena».|Ensordiment: «casa» sone damb s sorda e «gent» damb ch.|Ensordiment: «casa» sona amb s sorda i «gent» amb tx.|Ensordimiento: «casa» suena con s sorda y «gent» con ch.
+185|Non distingue b e v.|Non distinguís b e v.|No distingeix b i v.|No distingue b y v.
+186|Conserva vivo il passato semplice: jo aní, jo cantí.|Consèrve viu eth passat simple: jo aní, jo cantí.|Conserva viu el passat simple: jo aní, jo cantí.|Conserva vivo lo pasau simple: jo aní, jo cantí.
+190|Mantiene le consonanti sonore: «casa» con s sonora.|Manten es consonantes sonores: «casa» damb s sonora.|Manté les consonants sonores: «casa» amb s sonora.|Mantiene las consonants sonoras: «casa» con s sonora.
+191|Armonia vocalica in molte località: «terra» suona [ˈtɛrɛ], «porta» [ˈpɔrtɔ].|Armonia vocalica en fòrça localitats: «terra» sone [ˈtɛrɛ], «porta» [ˈpɔrtɔ].|Harmonia vocàlica en moltes localitats: «terra» sona [ˈtɛrɛ], «porta» [ˈpɔrtɔ].|Harmonía vocalica en muitas localidaz: «terra» suena [ˈtɛrɛ], «porta» [ˈpɔrtɔ].
+192|Prima persona in -e: jo cante.|Prumèra persona en -e: jo cante.|Primera persona en -e: jo cante.|Primera persona en -e: jo cante.
+193|da rivedere: differenze tra comarche|pendent de revision: diferéncies per comarques|pendent de revisió: diferències per comarques|pendient de revisión: diferencias por comarcas
+195|Caduta molto diffusa della d tra vocali: «cadira» può suonare [kaˈiɾa].|Queiguda fòrça estenuda dera d entre vocaus: «cadira» pòt sonar [kaˈiɾa].|Caiguda molt estesa de la d entre vocals: «cadira» pot sonar [kaˈiɾa].|Cayida muit estendillada d'a d entre vocals: «cadira» puede sonar [kaˈiɾa].
+196|da rivedere: differenze tra località|pendent de revision: diferéncies per localitats|pendent de revisió: diferències per localitats|pendient de revisión: diferencias por localidaz
+197|Tortosino in terre valenciane|Tortosin en tèrres valencianes|Tortosí en terres valencianes|Tortosino en tierras valencianas
+198|Estremo nord, a contatto con le Terres de l'Ebre|Extrèm nòrd, en contacte damb es Terres de l'Ebre|Extrem nord, en contacte amb les Terres de l'Ebre|Extremo norte, en contacto con as Terres de l'Ebre
+199|Condivide tratti con il catalano nordoccidentale.|Compartís trèts damb eth catalan nòrd-occidentau.|Comparteix trets amb el català nord-occidental.|Comparte trazos con o catalán noroccidental.
+200|Prima persona in -o: jo canto.|Prumèra persona en -o: jo canto.|Primera persona en -o: jo canto.|Primera persona en -o: jo canto.
+201|Dimostrativi este, esta.|Demostratius este, esta.|Demostratius este, esta.|Demostrativos este, esta.
+203|Acadèmia Valenciana de la Llengua, Gramàtica normativa valenciana e Diccionari normatiu valencià|Acadèmia Valenciana de la Llengua, Gramàtica normativa valenciana e Diccionari normatiu valencià|Acadèmia Valenciana de la Llengua, Gramàtica normativa valenciana i Diccionari normatiu valencià|Acadèmia Valenciana de la Llengua, Gramàtica normativa valenciana y Diccionari normatiu valencià
+204|Materiali di dialettologia della XTEC (confronto)|Materiaus de dialectologia dera XTEC (contrast)|Materials de dialectologia de la XTEC (contrast)|Materials de dialectolochía d'a XTEC (contraste)
+205|Il corso usa l'ortografia ufficiale del 2023 e il livello neutro raccomandato dall'Estudio de Filolochía Aragonesa. Nelle valli vivono varietà con forme proprie, che lì sono corrette.|Eth cors emplegue era ortografia oficiau de 2023 e eth nivèu neutre que recomane er Estudio de Filolochía Aragonesa. Enes vals viuen varietats damb formes pròpries que son corrèctes aquiu.|El curs usa l'ortografia oficial del 2023 i el nivell neutre que recomana l'Estudio de Filolochía Aragonesa. A les valls viuen varietats amb formes pròpies que allà són correctes.|Lo curso emplega la ortografía oficial de 2023 y lo nivel neutro que recomienda l'Estudio de Filolochía Aragonesa. En as vals viven variedaz con formas propias que son correctas allí.
+206|Corso|Cors|Curs|Curso
+207|Variante|Varianta|Variant|Variant
+208|Zona|Zòna|Zona|Zona
+209|io trovavo|jo trapaua|jo trobava|yo trobaba
+214|Sobrarbe|Sobrarbe|Sobrarb|Sobrarbe
+215|andare|anar|anar|ir
+217|benasquese|benasqués|benasquès|benasqués
+218|gente|gent|gent|chent
+221|noi andiamo|nosati anam|nosaltres anem|nusatros imos
+224|tensino|tensin|tensí|tensino
+225|passato|passat|passat|pasau
+228|oriente|orient|orient|orient
+229|cantato|cantat|cantat|cantau
+232|varie zone|diuèrses zònes|diverses zones|cuantas zonas
+233|Occidentale|Occidentau|Occidental|Occidental
+235|Ansotano: imperfetto in -ai, trobabai, e futuro trobarei.|Ansotano: imperfècte en -ai, trobabai, e futur trobarei.|Ansotano: imperfet en -ai, trobabai, i futur trobarei.|Ansotano: imperfecto en -ai, trobabai, y futuro trobarei.
+236|Cheso: vo, ves, ve, al posto di voi, vas, va.|Cheso: vo, ves, ve, en lòc de voi, vas, va.|Cheso: vo, ves, ve, en lloc de voi, vas, va.|Cheso: vo, ves, ve, en cuenta de voi, vas, va.
+237|Valle de Tena, Panticosa, Bielsa, Vio, Puértolas|Val de Tena, Panticosa, Bielsa, Vio, Puértolas|Vall de Tena, Panticosa, Bielsa, Vio, Puértolas|Val de Tena, Panticosa, Bielsa, Vio, Puértolas
+238|In parte della zona si conservano sorde p, t, k tra vocali: participi in -ato.|En part dera zòna se consèrven sordes p, t, k entre vocaus: participis en -ato.|En part de la zona es conserven sordes p, t, k entre vocals: participis en -ato.|En parte d'a zona se conservan sordas p, t, k entre vocals: participios en -ato.
+239|Belsetán: se per si; condizionale trobarí nel Sobrarbe.|Belsetán: se per si; condicionau trobarí en Sobrarbe.|Belsetán: se per si; condicional trobarí al Sobrarb.|Belsetán: se por si; condicional trobarí en Sobrarbe.
+240|Panticosa: condizionale trobarba.|Panticosa: condicionau trobarba.|Panticosa: condicional trobarba.|Panticosa: condicional trobarba.
+241|Orientale|Orientau|Oriental|Oriental
+242|Chistau, La Fueva, Ribagorza, Benasque|Chistau, La Fueva, Ribagòrça, Benasc|Gistau, la Fova, Ribagorça, Benasc|Chistau, La Fueva, Ribagorza, Benás
+243|Benasquese: palatale in gent, rispetto a chent.|Benasqués: palatau en gent, en contrast damb chent.|Benasquès: palatal en gent, davant de chent.|Benasqués: palatal en gent, en contraste con chent.
+244|Passato perifrastico: va trobar.|Passat perifrastic: va trobar.|Passat perifràstic: va trobar.|Pasau perifrastico: va trobar.
+245|Chistabín: fom, foz, al posto di femos, fez.|Chistabín: fom, foz, en lòc de femos, fez.|Chistabín: fom, foz, en lloc de femos, fez.|Chistabín: fom, foz, en cuenta de femos, fez.
+246|Meridionale o somontano|Meridionau o somontano|Meridional o somontano|Meridional u somontano
+247|Somontano, Hoya de Huesca|Somontano, Hoya de Huesca|Somontano, Foia d'Osca|Semontano, Plana de Uesca
+248|Più influenzato dallo spagnolo.|Mès influït peth castelhan.|Més influït pel castellà.|Mas influyiu por o castellano.

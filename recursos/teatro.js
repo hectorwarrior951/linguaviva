@@ -21,13 +21,13 @@ function menuT() {
 const miTurno = j => j.modo !== 'oir' && j.i % 2 === j.rol;
 function pintaT() { /* escena, guion dicho hasta ahora y lo que toca hacer */
   const j = JG, D = unidad(j.u).d, l = j.l, n = j.i, ya = D.slice(0, n), ult = ya[n - 1], q = (n - 1) % 2;
-  const globo = ult ? `<div class="globo-t ${q ? 'der' : ''}"><p ${lang(l)}>${esc(ult[l])}</p>${j.trad ? `<p class="tr">${esc(ult.es)}</p>` : ''}</div>` : '';
-  const g = ya.slice(0, -1).map((d, i) => `<li class="${i % 2 ? 'b' : ''}">${btAudio(l, d[l], 'peq')}<span><b ${lang(l)}>${esc(d[l])}</b>${j.trad ? `<small>${esc(d.es)}</small>` : ''}</span></li>`).join('');
+  const globo = ult ? `<div class="globo-t ${q ? 'der' : ''}"><p ${lang(l)}>${esc(ult[l])}</p>${j.trad ? `<p class="tr">${esc(sg(ult, l))}</p>` : ''}</div>` : '';
+  const g = ya.slice(0, -1).map((d, i) => `<li class="${i % 2 ? 'b' : ''}">${btAudio(l, d[l], 'peq')}<span><b ${lang(l)}>${esc(d[l])}</b>${j.trad ? `<small>${esc(sg(d, l))}</small>` : ''}</span></li>`).join('');
   let toca = '', pie = '';
   if (n < D.length && miTurno(j)) {
     if (j.modo === 'papel') { if (!j.ops) { const nv = unidad(j.u).nivel, o = toma(U.filter(x => x.nivel === nv && x.n !== j.u), 2).map(x => x.d[j.rol + 2 * Math.floor(Math.random() * 2)]); j.ops = baraja([D[n], ...o]); }
-      toca = `<h2 class="enun2">${n ? Tx('¿Qué respondes?') : Tx`Empiezas tú. Dile: «${esc(D[0].es)}»`}</h2><div class="ops largas">${j.ops.map((o, i) => `<button class="op" data-a="turno" data-i="${i}" ${lang(l)}><kbd>${i + 1}</kbd><span>${esc(o[l])}</span></button>`).join('')}</div>`; }
-    else { toca = `<h2 class="enun2">${Tx`Te toca: «${esc(D[n].es)}»`}</h2>${campo({ largo: 1, rl: l })}${teclas(l)}<div id="tpor" role="status"></div>`; pie = `<div class="s-acc"><button class="bt sec" data-a="tver">${ic('eye')}${Tx`Ver la frase`}</button><button class="bt pri" data-a="tdice" id="bcomp" disabled>${Tx`Decirla`}</button></div>`; }
+      toca = `<h2 class="enun2">${n ? Tx('¿Qué respondes?') : Tx`Empiezas tú. Dile: «${esc(sg(D[0], l))}»`}</h2><div class="ops largas">${j.ops.map((o, i) => `<button class="op" data-a="turno" data-i="${i}" ${lang(l)}><kbd>${i + 1}</kbd><span>${esc(o[l])}</span></button>`).join('')}</div>`; }
+    else { toca = `<h2 class="enun2">${Tx`Te toca: «${esc(sg(D[n], l))}»`}</h2>${campo({ largo: 1, rl: l })}${teclas(l)}<div id="tpor" role="status"></div>`; pie = `<div class="s-acc"><button class="bt sec" data-a="tver">${ic('eye')}${Tx`Ver la frase`}</button><button class="bt pri" data-a="tdice" id="bcomp" disabled>${Tx`Decirla`}</button></div>`; }
   } else pie = `<div class="s-acc"><button class="bt sec" data-a="ttrad" aria-pressed="${j.trad}">${ic('languages')}<span>${j.trad ? Tx('Sin traducción') : Tx('Con traducción')}</span></button><button class="bt pri" data-a="tsig">${n >= D.length ? Tx('Terminar') : Tx('Seguir')}</button></div>`;
   marco(n / D.length * 100, Tx`${Math.min(n + (miTurno(j) ? 1 : 0), D.length) || 1} de ${D.length}`, `${escT(j, globo)}${toca}${g ? `<ol class="guion" aria-label="${Tx`Lo dicho hasta ahora`}">${g}</ol>` : ''}`, pie); $('#sesion .ej').classList.add('tea');
   const c = $('#resp'); if (c) { c.addEventListener('input', () => $('#bcomp').disabled = !c.value.trim()); if (matchMedia('(hover:hover) and (min-height:600px)').matches) c.focus(); }
@@ -47,7 +47,7 @@ function telon() {
 const ACCT = {
   tmodo: b => { const j = JG; j.modo = b.dataset.v; j.i = 0; j.f = 0; j.trad = j.modo !== 'memoria'; sigueT(); },
   trol: b => { JG.rol = +b.dataset.v; $$('[data-a=trol]').forEach(x => x.setAttribute('aria-pressed', x === b)); },
-  turno: b => { const j = JG, o = j.ops[+b.dataset.i], D = unidad(j.u).d; if (o === D[j.i]) { pip(true, j.i); gotasDe(b, 12); diceT(); } else { j.f++; b.classList.add('mal'); b.disabled = true; pip(false); aviso(Tx`Eso significa: «${o.es}». ${j.i ? Tx('No responde a lo que te han dicho.') : Tx('No es lo que querías decir.')}`); } },
+  turno: b => { const j = JG, o = j.ops[+b.dataset.i], D = unidad(j.u).d; if (o === D[j.i]) { pip(true, j.i); gotasDe(b, 12); diceT(); } else { j.f++; b.classList.add('mal'); b.disabled = true; pip(false); aviso(Tx`Eso significa: «${sg(o, j.l)}». ${j.i ? Tx('No responde a lo que te han dicho.') : Tx('No es lo que querías decir.')}`); } },
   tdice: () => { const j = JG, d = unidad(j.u).d[j.i], r = $('#resp').value, c = corrige(r, [d[j.l]], j.l); if (c.ok) { pip(true, j.i); gotasDe($('#bcomp'), 12); if (c.casi) aviso(explica(r, d[j.l], j.l)[0]); diceT(); } else { j.f++; pip(false); $('#tpor').innerHTML = `<div class="pista">${ic('lightbulb')}<ul>${explica(r, d[j.l], j.l).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`; $('#resp').focus({ preventScroll: true }); } },
   tver: () => { const j = JG, d = unidad(j.u).d[j.i]; j.f++; $('#tpor').innerHTML = `<div class="pista">${ic('eye')}<p ${lang(j.l)}>${esc(d[j.l])}</p></div>`; $('#resp').focus({ preventScroll: true }); $('#tpor').scrollIntoView({ block: 'nearest' }); },
   ttrad: () => { const j = JG; j.trad = !j.trad; const h = $('#esct .habla'), q = h && h.classList.contains('pd') ? 1 : 0; pintaT(); if (h) $$('#esct .persona')[q].classList.add('habla'); },

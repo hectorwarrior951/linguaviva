@@ -57,7 +57,7 @@ function saludo(l) { const h = new Date().getHours(), es = h >= 21 || h < 6 ? 'B
 const trio = a => `<dl class="trio">${a.map(([n, t]) => `<div><dd data-n="${n}">${n}</dd><dt>${t}</dt></div>`).join('')}</dl>`;
 function vistasHoy(s) {
   const k = Object.keys(s.vis || {}).filter(x => palabra(x)?.[s.l]); if (!k.length) return '';
-  return `<section class="vistas"><h2>${k.length === 1 ? Tx('La palabra de esta sesión') : Tx`Las ${k.length} palabras de esta sesión`}</h2><ul>${k.slice(0, 24).map(x => { const w = palabra(x), t = w[s.l][0], a = tieneAudio(s.l, t), d = `<i class="pt ${s.vis[x] ? 'apr' : 'rep'}"></i><span><b ${lang(s.l)}>${esc(t)}</b><small>${esc(w.es)}</small></span>`; return `<li>${a ? `<button data-a="son" data-l="${s.l}" data-t="${esc(t)}" aria-label="${Tx`Escuchar ${esc(t)}, ${esc(w.es)}. ${s.vis[x] ? Tx('Acertada') : Tx('Fallada')}`}">${d}</button>` : `<div>${d}</div>`}</li>`; }).join('')}</ul></section>`;
+  return `<section class="vistas"><h2>${k.length === 1 ? Tx('La palabra de esta sesión') : Tx`Las ${k.length} palabras de esta sesión`}</h2><ul>${k.slice(0, 24).map(x => { const w = palabra(x), t = w[s.l][0], a = tieneAudio(s.l, t), d = `<i class="pt ${s.vis[x] ? 'apr' : 'rep'}"></i><span><b ${lang(s.l)}>${esc(t)}</b><small>${esc(sg(w, s.l))}</small></span>`; return `<li>${a ? `<button data-a="son" data-l="${s.l}" data-t="${esc(t)}" aria-label="${Tx`Escuchar ${esc(t)}, ${esc(sg(w, s.l))}. ${s.vis[x] ? Tx('Acertada') : Tx('Fallada')}`}">${d}</button>` : `<div>${d}</div>`}</li>`; }).join('')}</ul></section>`;
 }
 function celebra(bien) {
   if (bien) gotas(0, 0, Math.min(90, Math.round(innerWidth / 11)), true); if (sinMov()) return;

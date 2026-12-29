@@ -173,6 +173,9 @@ const cuenta = (l, e) => (e === 'pend' ? CLAVES : Object.keys(C(l).pal)).filter(
 
 /* ---------- texto ---------- */
 const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/·/g, '');
+/* idioma de los significados: el de la web, salvo que sea el del curso (o catalán y valenciano entre sí): entonces, castellano */
+const LSde = (u, l) => u === 'es' || u === l || (/^(ca|va)$/.test(u) && /^(ca|va)$/.test(l)) ? 'es' : u, LS = l => LSde(UI, l);
+const enL = (o, k) => k === 'es' ? o.es : (Array.isArray(o[k]) ? o[k][0] : o[k]) || o.es, sg = (o, l) => enL(o, LS(l));
 const norma = s => s.toLowerCase().normalize('NFC').replace(/l[.•‧]l/g, 'l·l').replace(/[’‘´`]/g, "'").replace(/[.,;:!?¡¿«»"“”()…]/g, ' ').replace(/\s+/g, ' ').trim();
 const piezas = s => norma(s).replace(/'/g, "' ").replace(/-/g, ' -').split(' ').filter(Boolean);
 const lev = (a, b) => { const m = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { let p = m[0]; m[0] = i; for (let j = 1; j <= b.length; j++) { const t = m[j]; m[j] = Math.min(m[j] + 1, m[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = t; } } return m[b.length]; };
@@ -213,6 +216,21 @@ const huella = t => {
     });
   });
 })();
+/* explicaciones, frases de la gramática, lecturas, cultura, variedades y sonidos, en el idioma de la web */
+if (UI !== 'es') {
+  const D = (window.IDG || {})[UI] || {}, t = s => D[s] ?? s, m = a => a.map(t);
+  const COLT = { it: { 3: 1, 20: 1 }, ca: { 3: 2, 5: 1 }, va: { 3: 2, 5: 1 }, arg: { 3: 2, 5: 1, 20: 2 } }, GLO = { arn: 0, arg: 0, ca: 2, va: 2 }, FILARG = [1, 2, 11, 16, 17, 18, 19]; /* columnas en castellano, además de la primera fila y la primera columna */
+  CURSOS.forEach(l => {
+    const s = LS(l) !== 'es';
+    LV.g[l].forEach(g => {
+      g.T = m(g.T); g.R = m(g.R); g.C = m(g.C); g.X = m(g.X); if (s) g.E = g.E.map(e => [e[0], t(e[1])]); g.Q = g.Q.map(q => [q[0], q[1], s && q[0] === 'q' ? t(q[2]) : q[2], t(q[3])]);
+      g.B = g.B.map((f, r) => f.map((c, k) => g.n === 20 && GLO[l] === k ? (s ? t(c) : r ? c : Tx(c)) : r === 0 || (k === 0 && (l !== 'arg' || FILARG.includes(g.n))) || (COLT[l] && COLT[l][g.n] === k) ? t(c) : c));
+    });
+    LV.c[l] = LV.c[l].map(x => [t(x[0]), x[1], t(x[2])]); LV.p[l] = LV.p[l].map(r => [t(r[0]), t(r[1]), t(r[2]), r[3]]);
+    const v = LV.v[l]; v.intro = t(v.intro); v.fuentes = m(v.fuentes); v.tabla.cab = m(v.tabla.cab); v.tabla.filas = v.tabla.filas.map(f => f.map((c, k) => k === 0 || l === 'it' || l === 'va' || (l === 'arg' && k === 3) ? t(c) : c)); v.lista.forEach(x => { x.n = t(x.n); x.z = t(x.z); x.p = m(x.p); x.m = m(x.m); x.l = m(x.l); });
+  });
+  LV.l.forEach(x => { x.p = x.p.map(m); });
+}
 const conoce = (l, p) => LEX[l].has(p.replace(/^-/, '')) || LEX[l].has(p) || /^\d+$/.test(p) || LEX[l].has(p + "'");
 const deOtra = (l, p) => { if (conoce(l, p) || p.length < 2) return null; const o = ['es', 'ca', 'va', 'it', 'arn', 'arg'].filter(x => x !== l && LEX[x].has(p)); return o.length ? o : null; };
 /* equivalente en l de una palabra de otra lengua del diccionario */
@@ -221,7 +239,7 @@ const buscaConj = (l, p) => CONJ[l] ? CONJ[l].flatMap(c => c.f.filter(f => f[1].
 
 /* ---------- corrección ---------- */
 const quitaArt = (l, s) => s.replace(LG[l].art, '');
-const suj = /^(yo|tu|tú|él|ella|nosotros|nosotras|vosotros|vosotras|ellos|ellas|usted|ustedes) /;
+const suj = /^(yo|tu|tú|él|ella|nosotros|nosotras|vosotros|vosotras|ellos|ellas|usted|ustedes|io|lui|lei|noi|voi|loro|jo|ell|nosaltres|vosaltres|ells|elles|vostè|vosté|vostès|vostés|nosati|vosati|eri|eres|nusatros|vusatros|vusté) /;
 const FEM = { it: ['la', 'le', "l'", 'una', "un'"], arn: ['era', 'es', 'ua'], ca: ['la', 'les', "l'", 'una'], va: ['la', 'les', "l'", 'una'], arg: ['la', 'las', 'a', 'as', "l'", 'una'] };
 const MAS = { it: ['il', 'lo', 'i', 'gli', "l'", 'un', 'uno'], arn: ['eth', 'er', 'es', 'un'], ca: ['el', 'els', "l'", 'un'], va: ['el', 'els', "l'", 'un'], arg: ['lo', 'los', 'o', 'os', "l'", 'un'] };
 /* una palabra suelta vale también con su artículo, si el género es el suyo */
@@ -230,9 +248,9 @@ function artDeMas(l, r, n) {
   const art = r.slice(0, r.length - c.length).trim(), g = U.flatMap(u => u.w).filter(w => norma(w[l][0]) === n).map(w => w[l][1]);
   return !g.length ? false : g.some(x => x === 'f' ? FEM[l].includes(art) : x === 'm' ? MAS[l].includes(art) : false);
 }
-function corrige(resp, sols, l) {
+function corrige(resp, sols, l, sig = l === 'es') { /* sig: se corrige un significado, no la lengua del curso */
   const r = norma(resp); if (!r) return { ok: false, vacio: true };
-  const igual = (x, y) => x === y || artDeMas(l, x, y) || (l === 'es' && x.replace(suj, '') === y.replace(suj, '') && y.includes(' '));
+  const igual = (x, y) => x === y || artDeMas(l, x, y) || (sig && x.replace(suj, '') === y.replace(suj, '') && y.includes(' '));
   for (const s of sols) if (igual(r, norma(s))) return { ok: true, sol: s };
   /* solo falta una tilde: vale con aviso, salvo que lo escrito sea otra palabra (e / è, parlo / parlò) */
   for (const s of sols) { const n = norma(s); if (plano(r) === plano(n)) { const a = piezas(r), b = piezas(n), otra = l !== 'es' && a.length === b.length && a.some((x, i) => x !== b[i] && LEX[l].has(limpia(x))); if (!otra) return { ok: true, casi: true, sol: s }; } }

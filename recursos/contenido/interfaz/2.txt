@@ -93,7 +93,7 @@
 422|Comincia per «{0}»|Comence per «{0}»|Comença per «{0}»|Empieza por «{0}»
 423|Parola, tema, lettura|Paraula, tèma, lectura|Paraula, tema, lectura|Parola, tema, lectura
 424|Cerca in tutto il corso|Cercar en tot eth cors|Busca en tot el curs|Buscar en tot lo curso
-425|Cerca in {0} o in spagnolo. Trova anche grammatica, letture, unità e cultura.|Cèrca en {0} o en castelhan. Tanben trape gramatica, lectures, unitats e cultura.|Busca en {0} o en castellà. També troba gramàtica, lectures, unitats i cultura.|Busca en {0} u en castellano. Tamién troba gramatica, lecturas, unidaz y cultura.
+425|Cerca in {0} o in {1}. Trova anche grammatica, letture, unità e cultura.|Cèrca en {0} o en {1}. Tanben trape gramatica, lectures, unitats e cultura.|Busca en {0} o en {1}. També troba gramàtica, lectures, unitats i cultura.|Busca en {0} u en {1}. Tamién troba gramatica, lecturas, unidaz y cultura.
 426|Tema {0}, livello {1}|Tèma {0}, nivèu {1}|Tema {0}, nivell {1}|Tema {0}, nivel {1}
 427|Unità|Unitats|Unitats|Unidaz
 428|Unità {0}, livello {1}|Unitat {0}, nivèu {1}|Unitat {0}, nivell {1}|Unidat {0}, nivel {1}
@@ -297,8 +297,8 @@
 626|LinguaViva, vai all'Inizio|LinguaViva, anar a Inici|LinguaViva, ves a Inici|LinguaViva, ir a Inicio|LinguaViva, anar a Inici
 627|Come il dispositivo|Coma eth dispositiu|Com el dispositiu|Como lo dispositivo
 628|A orario|Per orari|Per horari|Por horario
-629|Cambia i menu, i pulsanti e gli avvisi. Il tuo corso e i tuoi progressi restano uguali.|Cambie es menús, es botons e es avisi. Eth tòn cors e eth tòn progrès se queden parièr.|Canvia els menús, els botons i els avisos. El teu curs i el teu progrés es queden igual.|Cambia los menús, los botons y los avisos. Lo tuyo curso y lo tuyo progreso se quedan igual.
-630|I significati, le spiegazioni di grammatica, le letture e la cultura restano in spagnolo.|Es significats, es explicacions de gramatica, es lectures e era cultura seguissen en castelhan.|Els significats, les explicacions de gramàtica, les lectures i la cultura continuen en castellà.|Los significaus, las explicacions de gramatica, las lecturas y la cultura siguen en castellano.
+629|Cambia i menu, i significati e le spiegazioni. Il tuo corso e i tuoi progressi restano uguali.|Càmbie es menús, es significats e es explicacions. Eth tòn cors e eth tòn progrès se queden parièr.|Canvia els menús, els significats i les explicacions. El teu curs i el teu progrés es queden igual.|Cambia los menús, los significaus y las explicacions. Lo tuyo curso y lo tuyo progreso se quedan igual.
+630|Se coincide con la lingua che studi, i significati appaiono in spagnolo, così gli esercizi non si risolvono da soli. Succede lo stesso tra catalano e valenciano.|Se coïncidís damb era lengua qu'estúdies, es significats gessen en castelhan entà qu'es exercicis non se resòlguen solets. Passe madeish entre catalan e valencian.|Si coincideix amb la llengua que estudies, els significats surten en castellà perquè els exercicis no es resolguin sols. Passa el mateix entre català i valencià.|Si coincide con a luenga que estudias, los significaus salen en castellano ta que los exercicios no se resuelvan solos. Pasa lo mesmo entre catalán y valenciano.|Si coincidix amb la llengua que estudies, els significats ixen en castellà perquè els exercicis no es resolguen sols. Passa el mateix entre català i valencià.
 631|Scuro dalle|Escur des des|Fosc des de|Fosco dende
 632|Alle|Enquia|Fins a|Dica
 633|Puoi cambiarla anche con il sole o la luna in alto.|Tanben ac pòs cambiar damb eth solei o era lua dera part de dessús.|També ho pots canviar amb el sol o la lluna de la part de dalt.|Tamién lo puez cambiar con o sol u la luna d'a parte d'alto.
