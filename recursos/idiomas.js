@@ -53,7 +53,7 @@ function pasaTextos(de, a) {
   const txI = (k, ...v) => rellena((window.IDI[a] || {})[k] ?? k, v, a), X = s => { const k = rev[s] ?? s; return A[k] ?? k; }, busca = (L, s, q) => L.find(o => o && enL(o, q) === s);
   return e => {
     if (!e || !e.l) return; const l = e.l, vie = LSde(de, l), nu = LSde(a, l), w = e.k ? palabra(e.k) : null, otra = q => q && q !== l && q !== 'fon';
-    const M = (s, q) => { if (!s) return s; for (const x of [q || vie, 'es']) { const o = busca([w, w && w.e], s, x) || busca(ENT, s, x) || busca(FR, s, x); if (o) return enL(o, nu); } const k = rev[s] ?? s; return nu === 'es' ? k : A[k] ?? k; };
+    const M = (s, q) => { if (!s) return s; for (const x of [q || vie, 'es']) { const o = busca([w, w && w.e], s, x) || busca(ENT, s, x) || busca(FR, s, x) || busca(PACK.cu.w, s, x); if (o) return enL(o, nu); } const k = rev[s] ?? s; return nu === 'es' ? k : A[k] ?? k; };
     if (Array.isArray(e.por)) e.por = e.por.map(x => rev[x] || A[x] ? X(x) : x);
     if (e.sub === 'le') { e.q = X(e.q); e.ops = e.ops.map(X); e.ql = e.ol = a; return; }
     if (e.sub === 'cj') { e.ql = a; return; }

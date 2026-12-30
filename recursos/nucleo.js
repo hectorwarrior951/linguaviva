@@ -44,6 +44,9 @@ const U = LV.u, unidad = n => U[n - 1], tema = (l, n) => LV.g[l][n - 1];
 const LECT = [...LV.l].sort((a, b) => NIV.indexOf(a.nivel) - NIV.indexOf(b.nivel) || a.n - b.n);
 const PACK = Object.fromEntries(LV.b.map(b => [b.id, b])), BAS = {};
 LV.b.forEach(b => b.w.forEach((w, i) => { const o = { es: w.es, cat: b.f ? 'f' : 'b', pack: b.id }; FORMAS.forEach(l => { if (w[l]) o[l] = [w[l], '', w.f ? w.f[l] : '']; }); BAS[b.id + ':' + i] = o; }));
+/* palabras cultas: claves «cu:n», en el orden de contenido/cultas.txt (el número se guarda con el progreso: las nuevas van al final del archivo) */
+PACK.cu = { id: 'cu', t: Tx('Palabras cultas'), ic: 'gem', f: true, w: [] };
+LV.k.forEach(t => t.w.forEach(w => { const e = {}; for (const l in w.e) e[l] = w.e[l].replace(/\[([^/]+)\/[^\]]+\]/, '$1'); e.es = e.cas; const o = { es: w.m.es, m: w.m, cat: 'c', pack: 'cu', tema: t.id, t: w.t, r: w.r, o: w.o, s: w.e, e }; FORMAS.forEach(l => { if (w[l]) o[l] = w[l]; }); BAS['cu:' + PACK.cu.w.length] = o; PACK.cu.w.push(o); }));
 const palabra = k => { if (k.includes(':')) return BAS[k]; const [u, i] = k.split('.'); return unidad(+u).w[+i]; };
 const uDe = k => k && !k.includes(':') ? +k.split('.')[0] : 0;
 const clavesPack = (l, id) => PACK[id].w.map((_, i) => id + ':' + i).filter(k => BAS[k][l]);
@@ -205,7 +208,7 @@ const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/�
 /* idioma de los significados: el de la web, salvo que sea el del curso (o catalán y valenciano entre sí): entonces, castellano.
    En el curso de español con la web en español, la lengua que se haya elegido */
 const LSde = (u, l) => l === 'cas' ? (u === 'es' ? S.desde || 'ca' : u) : u === 'es' || u === l || (/^(ca|va)$/.test(u) && /^(ca|va)$/.test(l)) ? 'es' : u, LS = l => LSde(UI, l);
-const enL = (o, k) => k === 'es' ? o.es : (Array.isArray(o[k]) ? o[k][0] : o[k]) || o.es, sg = (o, l) => enL(o, LS(l));
+const enL = (o, k) => o.m ? o.m[k] || o.es : k === 'es' ? o.es : (Array.isArray(o[k]) ? o[k][0] : o[k]) || o.es, sg = (o, l) => enL(o, o.m ? UI : LS(l));
 const norma = s => s.toLowerCase().normalize('NFC').replace(/l[.•‧]l/g, 'l·l').replace(/[’‘´`]/g, "'").replace(/[.,;:!?¡¿«»"“”()…]/g, ' ').replace(/\s+/g, ' ').trim();
 const piezas = s => norma(s).replace(/'/g, "' ").replace(/-/g, ' -').split(' ').filter(Boolean);
 const lev = (a, b) => { const m = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { let p = m[0]; m[0] = i; for (let j = 1; j <= b.length; j++) { const t = m[j]; m[j] = Math.min(m[j] + 1, m[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = t; } } return m[b.length]; };
@@ -232,6 +235,7 @@ const huella = t => {
   const frase = o => TODAS.forEach(l => { mete(l, o[l]); AUD[l]?.add(o[l]); });
   U.forEach(u => { u.w.forEach(w => { TODAS.forEach(l => { const t = l === 'es' ? w.es : w[l][0]; mete(l, t); AUD[l]?.add(t); }); frase(w.e); }); u.d.forEach(frase); });
   LV.l.forEach(x => x.s.forEach(frase));
+  PACK.cu.w.forEach(w => FORMAS.forEach(l => { if (w[l]) { mete(l, w[l][0]); AUD[l]?.add(w[l][0]); mete(l, w.e[l]); AUD[l]?.add(w.e[l]); mete(l, w.s[l].replace(/.*\/|\].*/g, '')); } }));
   LV.b.forEach(b => b.w.forEach(w => TODAS.forEach(l => { if (w[l]) { mete(l, w[l]); AUD[l]?.add(w[l]); } })));
   FORMAS.forEach(l => {
     CONJ[l] = [];

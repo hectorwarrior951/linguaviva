@@ -171,6 +171,22 @@ for ln in open('b.txt',encoding='utf8'):
         h=ln[2:].split('|'); X=dict(id=h[0],t=h[1],ic=h[2],f=len(h)>3,w=[]); D['b'].append(X); continue
     c=cols(ln); assert all(c.values()),ln
     X['w'].append({k:v for k,v in c.items() if v!='-'})
+# palabras cultas: W tipo|registro|lengua y étimo, c la palabra, e la frase con [culta/corriente], m el significado
+D['k']=[]
+for ln in open('cultas.txt',encoding='utf8'):
+    k,r=ln[0],ln[2:].rstrip('\n')
+    if k=='#': a,b,t=r.split('|'); KT=dict(id=a,ic=b,t=t,w=[]); D['k'].append(KT)
+    elif k=='W': a,b,o=r.split('|'); KW=dict(t=a,r=b,o=o); KT['w'].append(KW)
+    elif k=='c':
+        for l,x in cols(r).items():
+            if x!='-':
+                p=(x+'::').split('::'); KW['cas' if l=='es' else l]=[p[0],'',ipa(p[0],'cas' if l=='es' else l,KW['t']=='v')]+([p[1]] if p[1] else [])
+    elif k=='e':
+        KW['e']={('cas' if l=='es' else l):x for l,x in cols(r).items() if x!='-'}
+        for l,x in KW['e'].items(): assert re.fullmatch(r'[^\[\]]*\[[^\[\]/]+/[^\[\]/]+\][^\[\]]*',x),(l,x)
+        assert set(KW['e'])=={l for l in LC if l in KW},ln
+    elif k=='m': KW['m']=cols(r)
+for l in LC: assert len({w[l][0] for T_ in D['k'] for w in T_['w'] if l in w})==sum(l in w for T_ in D['k'] for w in T_['w']),l
 D['p']=json.load(open('pron.json',encoding='utf8'))
 FON={}
 for X in D['b']:
@@ -207,6 +223,7 @@ for l in ('it','ca','va','cas'):
     for g in D['g'][l]: S+=[e[0] for e in g['E']]
     for x in D['l']: S+=[d[es] for d in x['s']]
     for X in D['b']: S+=[w[es] for w in X['w'] if es in w]
+    S+=[x for T_ in D['k'] for w in T_['w'] if l in w for x in (w[l][0],re.sub(r'\[([^/]+)/[^\]]+\]',r'\1',w['e'][l]))]
     aud[l]={hashlib.md5(x.encode()).hexdigest()[:8]:x for x in S}
 if len(sys.argv)>1: json.dump(aud,open(sys.argv[1],'w',encoding='utf8'),ensure_ascii=False)
 print(len(s)//1024,'KB',{l:len(v) for l,v in aud.items()})

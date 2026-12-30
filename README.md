@@ -9,6 +9,7 @@ Funciona en ordenador, tablet y móvil. No pide registro ni lleva anuncios, y el
 ## Qué tiene
 
 - Cinco cursos separados, con 24 unidades cada uno, exámenes de nivel y prueba para saber por dónde empezar.
+- Palabras cultas: la palabra cuidada junto a la corriente, con su origen, su registro y ejercicios propios.
 - Lecturas, conversaciones para representar, gramática, verbos y variedades de cada lengua.
 - Juegos, manos libres, repasos justo antes de que olvides cada palabra y resumen de la semana.
 - En catalán eliges la variedad, oriental u occidental (valenciano), y la cambias sin perder el progreso.

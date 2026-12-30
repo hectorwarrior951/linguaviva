@@ -15,7 +15,7 @@ function reserva(l) {
   if (NIV.includes(ambito)) k = CLAVES.filter(x => unidad(uDe(x)).nivel === ambito);
   else if (ambito[0] === 'l') k = (c.listas[+ambito.slice(1)]?.k || []).filter(x => palabra(x)?.[l]);
   else if (ambito[0] === 'b' && PACK[ambito.slice(1)]) k = clavesPack(l, ambito.slice(1));
-  else k = Object.keys(c.pal).filter(x => palabra(x)?.[l] && palabra(x).cat !== 'f');
+  else k = Object.keys(c.pal).filter(x => palabra(x)?.[l] && !'fc'.includes(palabra(x).cat));
   if (k.length < 12) k = [...new Set([...k, ...CLAVES.slice((NIV.indexOf(nivelAct(l)) * 4) * 16)])].slice(0, 32);
   return k;
 }
@@ -34,8 +34,9 @@ const JUEGOS = [['cruci', Tx('Crucigrama'), Tx('Nuevo cada vez, con tus palabras
 function vPracticar() {
   const l = S.curso, sub = ruta[1] || 'modos', c = C(l);
   if (sub === 'basicos' && PACK[ruta[2]]) return vPack(l, ruta[2]);
-  const tabs = `<nav class="tabs" aria-label="${Tx`Secciones de Practicar`}">${[['modos', Tx('Modos')], ['basicos', Tx('Lo básico')], ['sonidos', Tx('Pronunciación')], ['comparar', Tx('Comparar lenguas')]].map(([k, t]) => `<a href="#/practicar/${k}" ${sub === k ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
+  const tabs = `<nav class="tabs" aria-label="${Tx`Secciones de Practicar`}">${[['modos', Tx('Modos')], ['basicos', Tx('Lo básico')], ['cultas', Tx('Palabras cultas')], ['sonidos', Tx('Pronunciación')], ['comparar', Tx('Comparar lenguas')]].map(([k, t]) => `<a href="#/practicar/${k}" ${sub === k ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
   if (sub === 'basicos') return cabecera(Tx('Lo básico'), Tx('Números, días, colores y frases para salir del paso.'), selCurso()) + tabs + vBasicos(l);
+  if (sub === 'cultas') return cabecera(Tx('Palabras cultas'), Tx('Para decir lo mismo con más precisión.'), selCurso()) + tabs + vCultas(l);
   if (sub === 'sonidos') return cabecera(Tx('Pronunciación'), Tx`Cómo se lee el ${LG[l].en}, letra por letra.`, selCurso()) + tabs + vSonidos(l);
   if (sub === 'comparar') return cabecera(Tx('Comparar lenguas'), Tx('La misma palabra en todas, lado a lado.'), selCurso()) + tabs + vComparar();
   const n = porRepasar(l).length, hay = Object.keys(c.pal).length;

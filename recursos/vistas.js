@@ -3,7 +3,7 @@
 const NAV = [['inicio', 'house', Tx('Inicio')], ['aprender', 'waves', Tx('Aprender')], ['practicar', 'dumbbell', Tx('Practicar')], ['vocabulario', 'library', Tx('Palabras')], ['gramatica', 'book-open-text', Tx('Gramática')], ['perfil', 'user', Tx('Perfil')]];
 const F0 = () => ({ q: '', t: '0', e: 'todas', o: 'curso' });
 let ruta = [], filtro = F0(), uniSel = 0, sucio = false;
-const todasClaves = l => [...CLAVES, ...LV.b.flatMap(b => clavesPack(l, b.id))];
+const todasClaves = l => [...CLAVES, ...LV.b.flatMap(b => clavesPack(l, b.id)), ...clavesPack(l, 'cu')];
 const ir = r => { if (location.hash === '#/' + r) pinta(); else location.hash = '#/' + r; };
 const estrella = f => ic('star', f ? 'llena' : '');
 const chapa = l => `<span class="chapa" style="--agua:var(--${l});--agua-t:var(--${l}-t)" aria-hidden="true">${{ it: 'It', arn: 'Ar', ca: 'Ca', va: 'Ca', arg: 'Ag', cas: 'Es' }[l]}</span>`;
@@ -41,6 +41,7 @@ function vInicio() {
    <section class="panel plan"><div class="plan-c"><h2>${Tx`Plan de hoy`}</h2><span>${d.plan ? Tx('Completo') : Tx`${[P.lec, P.rep, P.ext].filter(Boolean).length} de 3`}</span></div><ol>${plan.map(([ok, a, acc, txt]) => `<li class="${ok ? 'hecho' : ''}"><button data-a="${acc}" ${acc === t[3] ? `data-u="${t[4] || ''}" data-k="${t[5] || ''}"` : ''} ${acc === 'repasar' && !P.n ? 'disabled' : ''}><i>${ok ? ic('check') : ''}</i><span><b>${a}</b><small>${txt}</small></span></button></li>`).join('')}</ol></section>
    <section class="panel meta"><div class="vaso" role="img" aria-label="${Tx`Objetivo diario: ${d.xp} de ${S.meta} puntos`}"><i style="height:${pc}%"></i><b>${pc} %</b></div><div><h2>${Tx`Objetivo de hoy`}</h2><p>${Tx`${d.xp} de ${S.meta} puntos`}</p><p class="tr">${d.ej ? Tx`${pl(d.ej, 'ejercicio')}, ${Math.round(d.ok / d.ej * 100)} % de aciertos` : Tx('Aún no has hecho ejercicios.')}</p></div></section>
    ${palabraDia()}
+   ${cultaDia(l)}
    <section class="panel ancho"><h2>${Tx`Tus idiomas`}</h2><ul class="idiomas">${CURSOS.map(x => { const k = S.cur[x], on = k && k.xp > 0; return `<li><button data-a="curso" data-l="${vr(x)}" class="${x === cu(l) ? 'act' : ''}" style="--agua:var(--${vr(x)});--agua-t:var(--${vr(x)}-t)">${chapa(vr(x))}<span class="nom"><b>${LG[x].n}</b><small>${on ? (nivelDe(x) ? Tx`Nivel ${nivelDe(x)}` : Tx('Camino de A1')) : Tx('Sin empezar')}</small></span><span class="mini-b" aria-hidden="true"><i style="width:${on ? pctCurso(x) : 0}%"></i></span><span class="pc">${on ? pctCurso(x) : 0} %</span></button></li>`; }).join('')}</ul>${pcts.length > 1 ? `<p class="tr">${Tx`Progreso medio de los idiomas que estudias: ${gen} %`}</p>` : ''}</section>
    <section class="panel"><h2>${Tx`Retos de la semana`}</h2><ul class="retos">${retos().map(x => `<li class="${x.v >= x.m ? 'hecho' : ''}"><span>${esc(x.t)}</span><b>${x.v}/${x.m}</b><i><em style="width:${x.v / x.m * 100}%"></em></i></li>`).join('')}</ul></section>
    <section class="panel recom"><h2>${Tx`Te recomendamos`}</h2>${recomienda(l)}</section>
@@ -126,7 +127,7 @@ function vVocab() {
 }
 const chipsListas = k => C().listas.map((x, i) => `<button data-a="enlista" data-k="${k}" data-v="${i}" aria-pressed="${x.k.includes(k)}">${esc(x.n)}</button>`).join('') + `<button class="nueva" data-a="nlista" data-k="${k}">${ic('plus')}${Tx`Nueva lista`}</button>`;
 function fichaPalabra(k) {
-  const l = S.curso, w = palabra(k), t = w[l], p = C(l).pal[k], e = estado(l, k), g = t[1] === 'm' ? Tx(' masculino') : t[1] === 'f' ? Tx(' femenino') : '';
+  if (palabra(k).m) return fichaCulta(k); const l = S.curso, w = palabra(k), t = w[l], p = C(l).pal[k], e = estado(l, k), g = t[1] === 'm' ? Tx(' masculino') : t[1] === 'f' ? Tx(' femenino') : '';
   return `<div class="tarjeta"><span class="cat">${w.pack ? esc(PACK[w.pack].t) : `${CAT[w.cat]}${g}, ${esc(unidad(uDe(k)).tema.toLowerCase())}`}</span><div class="grande ${w.cat === 'f' ? 'larga' : ''}">${btAudio(l, t[0])}<h2 ${lang(l)}>${esc(t[0])}</h2><button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita`}">${estrella(p && p.fav)}</button></div>${t[2] ? `<p class="fon">[${esc(t[2])}]${t[3] ? ` <span>${Tx`acento: ${esc(t[3])}`}</span>` : ''}</p>` : ''}<p class="sig">${esc(sg(w, l))}</p>
   ${w.e ? `<div class="ejem">${btAudio(l, w.e[l])}<div><p ${lang(l)}>${esc(w.e[l])}</p><p class="tr">${esc(sg(w.e, l))}</p></div></div>` : ''}${compara(l, w)}
   <p class="est"><i class="pt ${e}"></i><span>${NEST[e]}${p && p.ok + p.ko ? Tx`. ${pl(p.ok, 'acierto')} y ${pl(p.ko, 'fallo')}. Próximo repaso: ${p.d <= hoy() ? Tx('hoy') : p.d.split('-').reverse().slice(0, 2).join('/')}` : ''}</span></p>${p && p.ok + p.ko ? (f => `<div class="fuerza"><span>${Tx`Probabilidad de que la recuerdes hoy`}</span><b>${f} %</b><i class="mini-b"><em style="width:${f}%"></em></i></div>`)(Math.round(fuerza(l, k) * 100)) : ''}
@@ -197,7 +198,7 @@ const eligeVari = () => modal(`<h2>${Tx`¿Qué catalán prefieres?`}</h2><ul cla
 
 /* el español con la web en español: hay que decir en qué lengua salen los significados */
 const DESDE = () => FORMAS.filter(x => x !== 'cas').map(x => [x, x === 'ca' ? `${LG.ca.n} (${VARI.ca.toLowerCase()})` : LG[x].n]);
-const eligeDesde = () => modal(`<h2>${Tx`¿Desde qué lengua aprendes español?`}</h2><p>${Tx`Los significados y las traducciones saldrán en esa lengua. Puedes cambiarla en Ajustes.`}</p><ul class="idiomas varis">${DESDE().map(([x, n]) => `<li><button data-a="desde" data-l="${x}" style="--agua:var(--${x});--agua-t:var(--${x}-t)">${chapa(x)}<span class="nom"><b>${n}</b></span></button></li>`).join('')}</ul>`);
+const eligeDesde = () => modal(`<h2>${Tx`¿Desde qué lengua aprendes español?`}</h2><p>${Tx`Los significados y las traducciones saldrán en esa lengua. Puedes cambiarla en Ajustes.`}</p><ul class="idiomas varis">${DESDE().map(([x, n]) => `<li><button data-a="desde" data-l="${x}" style="--agua:var(--${x});--agua-t:var(--${x}-t)">${chapa(x)}<span class="nom"><b>${n}</b></span></button></li>`).join('')}</ul><div class="s-acc iz"><button class="bt sec" data-a="sabees">${ic('gem')}${Tx`Ya hablo español: quiero palabras cultas`}</button></div>`);
 function ponDesde(v) { S.desde = v; S.curso = 'cas'; S.bien = S.bien || false; if (S.ses && S.ses.l === 'cas') S.ses = null; C(); guardar(); location.hash = '#/inicio'; location.reload(); }
 
 /* ---- diálogos modales ---- */
@@ -230,6 +231,8 @@ if (document.fonts) document.fonts.ready.then(() => rio());
 const ACC = {
   ...ACCAJ, ...ACCT, ...ACCJ, ...ACCR,
   son: b => suena(b.dataset.l, b.dataset.t, !!b.dataset.lento, b), mx: cierraModal,
+  cultas: b => empieza(sesionC(S.curso, b.dataset.v, b.dataset.m)),
+  sabees: () => { S.desde = S.desde || 'ca'; S.curso = 'cas'; S.bien = true; C(); guardar(); location.hash = '#/practicar/cultas'; location.reload(); },
   desde: b => ponDesde(b.dataset.l),
   curso: b => { if (b.dataset.l === 'cas' && UI === 'es' && !S.desde) { eligeDesde(); return; } if (cu(b.dataset.l) === 'ca' && !S.vari && !b.dataset.v) { eligeVari(); return; } const nuevo = !S.curso; S.curso = b.dataset.l; if (cu(S.curso) === 'ca') S.vari = S.curso; C(); uniSel = 0; filtro = F0(); ambito = 'mias'; if (S.ses && cu(S.ses.l) !== cu(S.curso)) S.ses = null; guardar(); cierraModal(); if (nuevo) { pasoB = 0; if (!S.bien) scrollTo(0, 0); else ir('inicio'); } pinta(); },
   vari: b => { const v = b.dataset.l, y = scrollY, m = $('#modal').open; if (v === S.curso) return; S.curso = S.vari = v; guardar(); pinta(); scrollTo(0, y); if (m) ACC.cursos(); $(`${m ? '#modal ' : ''}[data-a=vari][data-l=${v}]`)?.focus({ preventScroll: true }); aviso(Tx`Variedad cambiada: ${VARI[v]}.`); },

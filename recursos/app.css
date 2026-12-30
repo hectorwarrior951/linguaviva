@@ -361,5 +361,15 @@ dialog .tabla{border:1px solid var(--hondo)}dialog .caja{margin:0}dialog .glo:no
 .varis .nom{align-self:center}
 @media (min-width:600px) and (max-width:1040px){.hola-t{padding-right:210px;max-width:none}.hola li:nth-child(n+4) .escena{aspect-ratio:2.2}.hola li:nth-child(-n+3) .escena{aspect-ratio:1.5}}
 @media (min-width:600px) and (max-width:1040px) and (max-height:500px){.hola li:nth-child(n) .escena{aspect-ratio:3;min-height:70px}}
+/* palabras cultas */
+mark{background:color-mix(in srgb,var(--agua) 22%,transparent);color:inherit;border-radius:5px;padding:0 .22em}
+.culdia{grid-column:1/-1;background:var(--tinta);color:var(--fondo);border-radius:18px;padding:22px 24px;display:grid;gap:8px;justify-items:start}.culdia h2{font-size:1.05rem}.culdia .s-acc{margin-top:6px}
+.cul-p{display:flex;align-items:center;gap:14px;max-width:100%}.cul-w{font:700 clamp(2rem,1.4rem + 3.4vw,3.4rem)/1.05 var(--tit);letter-spacing:-.02em;overflow-wrap:anywhere;min-width:0}
+.cul-e{font-size:1.1rem}.cul-e s{opacity:.65}.culdia mark{background:var(--agua);color:var(--agua-t)}.culdia .bt.claro{background:transparent;color:inherit;border:1px solid color-mix(in srgb,var(--fondo) 45%,transparent)}.culdia .bt-son{color:inherit;background:color-mix(in srgb,var(--fondo) 16%,transparent)}
+.cul-d{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 16px;margin:4px 0 8px}.cul-d dd{font-weight:700;margin:0}
+.cul-m{margin:14px 0 26px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.cul-t{margin-bottom:28px}.cul-t header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}.cul-t h2{display:flex;align-items:center;gap:10px}
+.cul-m li{border:0!important}.culdia a.bt{text-decoration:none}
+@media(max-width:350px){.culta .grande{gap:8px}.culta .grande h2{font-size:1.45rem;overflow-wrap:anywhere;min-width:0}}
 @media (min-width:600px) and (max-width:1040px) and (min-height:501px){.hola li:nth-child(n) .h-t{min-height:112px}}
 @media (min-width:600px) and (max-height:500px){.hola li:nth-child(n) .escena{aspect-ratio:auto;height:220px;min-height:0;margin:-88px 0 -58px}.hola .h-t{position:relative;background:var(--agua)}}

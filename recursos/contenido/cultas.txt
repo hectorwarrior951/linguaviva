@@ -1,0 +1,245 @@
+# caracter|heart|Carácter y emociones
+W a|f|la loquax
+c locuaz|loquace|loquaç|-|-
+e Mi tío es muy [locuaz/hablador].|Mio zio è molto [loquace/chiacchierone].|El meu oncle és molt [loquaç/xerraire].|-|-
+m Que habla mucho.|Che parla molto.|Que parla molt.|Que parle fòrça.|Que charra muito.
+W a|l|la taciturnus
+c taciturno|taciturno|taciturn|-|-
+e Volvió de la guerra [taciturno/callado].|Tornò dalla guerra [taciturno/silenzioso].|Va tornar de la guerra [taciturn/callat].|-|-
+m Callado por costumbre o por tristeza.|Silenzioso per natura o per tristezza.|Callat per costum o per tristesa.|Carat per costum o per tristesa.|Callau por costumbre u por tristeza.
+W a|f|fr altruiste
+c altruista|altruista|altruista|altruïsta|altruista
+e Tu gesto fue muy [altruista/generoso].|Il tuo gesto è stato molto [altruista/generoso].|El teu gest va ser molt [altruista/generós].|Eth tòn gèst siguec fòrça [altruïsta/generós].|Lo tuyo chesto estió muit [altruista/cheneroso].
+m Que ayuda a los demás sin esperar nada.|Che aiuta gli altri senza aspettarsi nulla.|Que ajuda els altres sense esperar res.|Qu'ajude as auti sense demanar arren.|Que aduya a los demás sin asperar cosa.
+W a|l|la magnanimus
+c magnánimo|magnanimo|magnànim|-|magnanimo
+e El rey fue [magnánimo/generoso] con los vencidos.|Il re fu [magnanimo/generoso] con i vinti.|El rei va ser [magnànim/generós] amb els vençuts.|-|Lo rei estió [magnanimo/cheneroso] con os suyos enemigos.
+m Que perdona con grandeza.|Che perdona con grandezza.|Que perdona amb grandesa.|Que perdone damb grandesa.|Que perdona con cheneroso corazón.
+W a|f|la audax
+c audaz|audace|audaç|-|audaz
+e Fue un plan [audaz/valiente].|Fu un piano [audace/coraggioso].|Va ser un pla [audaç/valent].|-|Estió un plan [audaz/valient].
+m Que se atreve a lo difícil.|Che osa ciò che è difficile.|Que s'atreveix amb el que és difícil.|Que gause hèr causes dificiles.|Que s'atreve con lo dificil.
+W a|f|la temerarius
+c temerario|temerario|temerari|temerari|temerario
+e Adelantar en esa curva es [temerario/imprudente].|Sorpassare in quella curva è [temerario/imprudente].|Avançar en aquell revolt és [temerari/imprudent].|Auançar en aguesta corba ei [temerari/imprudent].|Adelantar en ixa curva ye [temerario/imprudent].
+m Que se arriesga sin pensar.|Che rischia senza pensare.|Que s'arrisca sense pensar.|Que s'arrisque sense pensar.|Que s'arrisca sin pensar.
+W a|f|la tenax
+c tenaz|tenace|tenaç|-|tenaz
+e Es una mujer [tenaz/constante].|È una donna [tenace/costante].|És una dona [tenaç/constant].|-|Ye una muller [tenaz/constant].
+m Que no se rinde hasta lograrlo.|Che non si arrende finché non ci riesce.|Que no es rendeix fins que ho aconsegueix.|Que non se rend enquia qu'ac artenh.|Que no se rinde dica que lo consigue.
+W a|f|la lucidus
+c lúcido|lucido|lúcid|lucid|lucido
+e Su juicio fue [lúcido/claro].|Il suo giudizio fu [lucido/chiaro].|El seu judici va ser [lúcid/clar].|Eth sòn judici siguec [lucid/clar].|Lo suyo chudicio estió [lucido/claro].
+m Que piensa y se expresa con claridad.|Che pensa e si esprime con chiarezza.|Que pensa i s'expressa amb claredat.|Que pense e s'exprèsse damb claretat.|Que piensa y s'expresa con claridat.
+W a|f|la hostilis
+c hostil|ostile|hostil|ostil|hostil
+e Entraron en territorio [hostil/enemigo].|Entrarono in territorio [ostile/nemico].|Van entrar en territori [hostil/enemic].|Entrèren en territòri [ostil/enemic].|Dentroron en territorio [hostil/enemigo].
+m Que se muestra como enemigo.|Che si mostra nemico.|Que es mostra com a enemic.|Que se mòstre coma enemic.|Que se muestra como enemigo.
+W n|f|la serenitas
+c serenidad|serenità|serenitat|serenitat|serenidat
+e Respondió con [serenidad/calma].|Rispose con [serenità/calma].|Va respondre amb [serenitat/calma].|Responec damb [serenitat/calma].|Respondió con [serenidat/calma].
+m Calma del ánimo en un momento difícil.|Calma dell'animo in un momento difficile.|Calma de l'ànim en un moment difícil.|Calma der anim en un moment dificil.|Calma de l'animo en un momento dificil.
+W n|l|gr melancholía
+c melancolía|malinconia|malenconia|-|malinconía
+e La música le daba [melancolía/tristeza].|La musica gli dava [malinconia/tristezza].|La música li feia sentir [malenconia/tristesa].|-|La mosica le daba [malinconía/tristeza].
+m Tristeza suave y sin causa clara.|Tristezza dolce e senza causa chiara.|Tristesa suau i sense causa clara.|Tristesa doça e sense causa clara.|Tristeza suau y sin causa clara.
+W n|f|gr euphoría
+c euforia|euforia|eufòria|euforia|euforia
+e Celebraron la victoria con [euforia/alegría].|Festeggiarono la vittoria con [euforia/allegria].|Van celebrar la victòria amb [eufòria/alegria].|Celebrèren era victòria damb [euforia/alegria].|Celebroron la victoria con [euforia/alegría].
+m Alegría muy intensa.|Gioia molto intensa.|Alegria molt intensa.|Alegria fòrça intensa.|Alegría muit intensa.
+# debate|messages-square|Debate y opinión
+W a|f|la ambiguus
+c ambiguo|ambiguo|ambigu|-|-
+e El texto de la ley es [ambiguo/confuso].|Il testo della legge è [ambiguo/confuso].|El text de la llei és [ambigu/confús].|-|-
+m Que puede entenderse de varias maneras.|Che si può capire in più modi.|Que es pot entendre de diverses maneres.|Que se pòt compréner de diuèrses manères.|Que se puede entender de cuantas maneras.
+W a|f|la cohaerens
+c coherente|coerente|coherent|coerent|coherent
+e Su discurso fue [coherente/lógico].|Il suo discorso fu [coerente/logico].|El seu discurs va ser [coherent/lògic].|Eth sòn discors siguec [coerent/logic].|Lo suyo discurso estió [coherent/lochico].
+m Que no se contradice.|Che non si contraddice.|Que no es contradiu.|Que non se contraditz.|Que no se contradice.
+W a|f|la concisus
+c conciso|conciso|concís|-|conciso
+e Escribió un informe [conciso/breve].|Scrisse un rapporto [conciso/breve].|Va escriure un informe [concís/breu].|-|Escribió un informe [conciso/breu].
+m Que dice mucho con pocas palabras.|Che dice molto con poche parole.|Que diu molt amb poques paraules.|Que ditz fòrça damb pòques paraules.|Que diz muito con pocas parolas.
+W a|f|la explicitus
+c explícito|esplicito|explícit|explicit|explicito
+e El mensaje era [explícito/claro].|Il messaggio era [esplicito/chiaro].|El missatge era [explícit/clar].|Eth messatge ère [explicit/clar].|Lo mensache yera [explicito/claro].
+m Dicho de forma clara y directa.|Detto in modo chiaro e diretto.|Dit de manera clara i directa.|Dit de manèra clara e dirècta.|Dito de forma clara y directa.
+W a|f|la implicitus
+c implícito|implicito|implícit|-|implicito
+e Había un reproche [implícito/oculto] en sus palabras.|C'era un rimprovero [implicito/nascosto] nelle sue parole.|Hi havia un retret [implícit/amagat] en les {seves~seues} paraules.|-|I heba un reproche [implicito/amagau] en as suyas parolas.
+m Que se entiende aunque no se diga.|Che si capisce anche se non si dice.|Que s'entén encara que no es {digui~diga}.|Que se compren encara que non se digue.|Que s'entiende encara que no se diga.
+W n|f|gr parádoxos
+c paradoja|paradosso|paradoxa|paradòxa|-
+e Es una [paradoja/contradicción] difícil de explicar.|È [un paradosso/una contraddizione] difficile da spiegare.|És una [paradoxa/contradicció] difícil d'explicar.|Ei ua [paradòxa/contradiccion] dificila d'explicar.|-
+m Idea que parece contradictoria, pero encierra una verdad.|Idea che sembra contraddittoria, ma racchiude una verità.|Idea que sembla contradictòria, però conté una veritat.|Idèa que semble contradictòria, mès qu'a ua vertat laguens.|Ideya que pareix contradictoria, pero tiene una verdat adintro.
+W n|f|gr dílēmma
+c dilema|dilemma|dilema|dilèma|dilema
+e Se enfrenta a [un dilema/una duda].|Affronta un [dilemma/dubbio].|S'enfronta a un [dilema/dubte].|A [un dilèma/un dobte] de mau resòlver.|Tien [un dilema/una duda].
+m Situación en la que hay que elegir entre dos malas opciones.|Situazione in cui bisogna scegliere tra due cattive opzioni.|Situació en què cal triar entre dues males opcions.|Situacion a on cau trigar entre dues opcions dolentes.|Situación en a que cal trigar entre dos opcions malas.
+W n|f|la elogium
+c elogio|elogio|elogi|elògi|-
+e Recibió [un elogio/una alabanza] del maestro.|Ricevette [un elogio/una lode] dal maestro.|Va rebre [un elogi/una lloança] del mestre.|Recebec [un elògi/ua laudança] deth mèstre.|-
+m Palabras que reconocen el valor de alguien.|Parole che riconoscono il valore di qualcuno.|Paraules que reconeixen el valor d'algú.|Paraules que reconeishen eth valor de quauquarrés.|Parolas que reconoixen la valor de belún.
+W v|f|la corroborare
+c corroborar|corroborare|corroborar|-|corroborar
+e Nadie pudo [corroborar/confirmar] su versión.|Nessuno poté [corroborare/confermare] la sua versione.|Ningú no va poder [corroborar/confirmar] la {seva~seua} versió.|-|Dengún podió [corroborar/confirmar] la suya versión.
+m Confirmar algo con nuevas pruebas.|Confermare qualcosa con nuove prove.|Confirmar una cosa amb proves noves.|Confirmar quauquarren damb pròves naues.|Confirmar bella cosa con prebas nuevas.
+W v|f|la discernere
+c discernir|discernere::discèrnere|discernir|-|discernir
+e Hay que [discernir/distinguir] lo cierto de lo falso.|Bisogna [discernere/distinguere] il vero dal falso.|Cal [discernir/distingir] el que és cert del que és fals.|-|Cal [discernir/distinguir] lo cierto d'o falso.
+m Distinguir una cosa de otra con el juicio.|Distinguere una cosa dall'altra con il giudizio.|Distingir una cosa d'una altra amb el judici.|Distinguir ua causa d'ua auta damb eth judici.|Distinguir una cosa d'unatra con o chudicio.
+W v|f|la eludere
+c eludir|eludere::elùdere|eludir|-|-
+e Intentó [eludir/evitar] la pregunta.|Cercò di [eludere/evitare] la domanda.|Va intentar [eludir/evitar] la pregunta.|-|-
+m Evitar algo con habilidad.|Evitare qualcosa con abilità.|Evitar una cosa amb habilitat.|Evitar quauquarren damb abiletat.|Evitar bella cosa con habilidat.
+W n|f|la fallacia
+c falacia|fallacia|fal·làcia|-|-
+e Su argumento escondía [una falacia/un engaño].|Il suo argomento nascondeva [una fallacia/un inganno].|El seu argument amagava [una fal·làcia/un engany].|-|-
+m Razonamiento falso que parece verdadero.|Ragionamento falso che sembra vero.|Raonament fals que sembla vertader.|Rasonament faus que semble vertadèr.|Razonamiento falso que pareix verdadero.
+# letras|feather|Letras y arte
+W n|f|gr epílogos
+c epílogo|epilogo|epíleg|epilòg|-
+e El [epílogo/final] del libro es muy triste.|[L'epilogo/Il finale] del libro è molto triste.|[L'epíleg/El final] del llibre és molt trist.|[Er epilòg/Eth finau] deth libre ei fòrça trist.|-
+m Parte añadida al final de una obra.|Parte aggiunta alla fine di un'opera.|Part afegida al final d'una obra.|Part ahijuda ath finau d'ua òbra.|Parte que se mete a la fin d'una obra.
+W n|f|la praeludium
+c preludio|preludio|preludi|preludi|-
+e Aquel ruido fue el [preludio/comienzo] de la tormenta.|Quel rumore fu [il preludio/l'inizio] della tempesta.|Aquell soroll va ser el [preludi/començament] de la tempesta.|Aqueth bronit siguec eth [preludi/començament] dera tempèsta.|-
+m Lo que anuncia o prepara algo.|Ciò che annuncia o prepara qualcosa.|El que anuncia o prepara una cosa.|Çò qu'anóncie o prepare quauquarren.|Lo que anuncia u prepara bella cosa.
+W n|f|la satira
+c sátira|satira::sàtira|sàtira|satira|-
+e La obra es una [sátira/burla] del poder.|L'opera è una [satira/burla] del potere.|L'obra és una [sàtira/burla] del poder.|Era òbra ei ua [satira/trufa] deth poder.|-
+m Obra que critica burlándose.|Opera che critica prendendo in giro.|Obra que critica tot burlant-se.|Òbra que critique en tot trufar-se.|Obra que critica fendo burla.
+W n|f|gr aínigma
+c enigma|enigma|enigma|enigma|enigma
+e Su muerte sigue siendo un [enigma/misterio].|La sua morte resta un [enigma/mistero].|La {seva~seua} mort continua sent un [enigma/misteri].|Era sua mòrt ei encara un [enigma/mistèri].|La suya muerte encara ye un [enigma/misterio].
+m Cosa que no se logra explicar.|Cosa che non si riesce a spiegare.|Cosa que no es pot explicar.|Causa que non se pòt explicar.|Cosa que no se puede explicar.
+W n|f|gr metaphorá
+c metáfora|metafora::metàfora|metàfora|metafòra|-
+e El río es una [metáfora/imagen] de la vida.|Il fiume è [una metafora/un'immagine] della vita.|El riu és una [metàfora/imatge] de la vida.|Er arriu ei ua [metafòra/imatge] dera vida.|-
+m Nombrar una cosa con el nombre de otra parecida.|Chiamare una cosa con il nome di un'altra simile.|Anomenar una cosa amb el nom d'una altra de semblant.|Balhar a ua causa eth nòm d'ua auta pariona.|Dar a una cosa lo nombre d'unatra pareixida.
+W n|f|gr rhētorikḗ
+c retórica|retorica::retòrica|retòrica|retorica|retorica
+e Dominaba la [retórica/palabra].|Dominava la [retorica/parola].|Dominava la [retòrica/paraula].|Dominaue era [retorica/paraula].|Dominaba la [retorica/parola].
+m Arte de hablar para convencer.|Arte di parlare per convincere.|Art de parlar per {convèncer~convéncer}.|Art de parlar entà convéncer.|Arte de charrar ta convencer.
+W v|l|la evocare
+c evocar|evocare|evocar|evocar|-
+e Quiso [evocar/recordar] su infancia.|Volle [evocare/ricordare] la sua infanzia.|Va voler [evocar/recordar] la {seva~seua} infància.|Volec [evocar/rebrembar] era sua mainadesa.|-
+m Traer algo a la memoria o a la imaginación.|Riportare qualcosa alla memoria o all'immaginazione.|Portar una cosa a la memòria o a la imaginació.|Portar quauquarren ara memòria o ara imaginacion.|Traer bella cosa a la memoria u a la imachinación.
+W a|f|la sollemnis
+c solemne|solenne|solemne|solemne|solemne
+e El acto fue muy [solemne/serio].|L'atto fu molto [solenne/serio].|L'acte va ser molt [solemne/seriós].|Er acte siguec fòrça [solemne/seriós].|L'acto estió muit [solemne/serio].
+m Que se celebra con gravedad y ceremonia.|Che si celebra con gravità e cerimonia.|Que se celebra amb gravetat i cerimònia.|Que se celèbre damb gravetat e ceremònia.|Que se celebra con ceremonia.
+W a|f|la memorabilis
+c memorable|memorabile::memoràbile|memorable|-|memorable
+e Fue un viaje [memorable/inolvidable].|Fu un viaggio [memorabile/indimenticabile].|Va ser un viatge [memorable/inoblidable].|-|Estió un viache [memorable/inolvidable].
+m Que merece ser recordado.|Che merita di essere ricordato.|Que mereix ser recordat.|Que merite èster rebrembat.|Que mereix estar recordau.
+W a|l|gr ephḗmeros
+c efímero|effimero::effìmero|efímer|-|-
+e El éxito fue [efímero/breve].|Il successo fu [effimero/breve].|L'èxit va ser [efímer/breu].|-|-
+m Que dura muy poco.|Che dura pochissimo.|Que dura molt poc.|Que dure fòrça pòc.|Que dura muit poco.
+W a|l|gr diaphanḗs
+c diáfano|diafano::diàfano|diàfan|-|diafano
+e El cielo estaba [diáfano/claro].|Il cielo era [diafano/chiaro].|El cel estava [diàfan/clar].|-|Lo cielo yera [diafano/claro].
+m Que deja pasar la luz.|Che lascia passare la luce.|Que deixa passar la llum.|Que dèishe passar era lum.|Que deixa pasar la luz.
+W a|l|la ineffabilis
+c inefable|ineffabile::ineffàbile|inefable|-|-
+e Sintió un placer [inefable/indescriptible].|Provò un piacere [ineffabile/indescrivibile].|Va sentir un plaer [inefable/indescriptible].|-|-
+m Que no se puede decir con palabras.|Che non si può dire a parole.|Que no es pot dir amb paraules.|Que non se pòt díder damb paraules.|Que no se puede decir con parolas.
+# ciencia|flask|Ciencia y tiempo
+W a|f|gr archaïkós
+c arcaico|arcaico::arcàico|arcaic|-|arcaico
+e Habla un dialecto [arcaico/antiguo].|Parla un dialetto [arcaico/antico].|Parla un dialecte [arcaic/antic].|-|Charra un dialecto [arcaico/antigo].
+m Muy antiguo, de una época lejana.|Molto antico, di un'epoca lontana.|Molt antic, d'una època llunyana.|Fòrça ancian, d'ua epòca luenhana.|Muit antigo, d'un tiempo muit luen.
+W n|f|la vestigium
+c vestigio|vestigio|vestigi|vestigi|-
+e No quedó ningún [vestigio/resto] del templo.|Non rimase alcun [vestigio/resto] del tempio.|No va quedar cap [vestigi/rastre] del temple.|Non demorèc cap [vestigi/rèste] deth temple.|-
+m Señal que queda de algo pasado.|Traccia che resta di qualcosa di passato.|Senyal que queda d'una cosa passada.|Senhau que demore de quauquarren passat.|Sinyal que queda de bella cosa pasada.
+W a|f|la insolitus
+c insólito|insolito::insòlito|insòlit|insolit|-
+e Ocurrió algo [insólito/raro].|Successe qualcosa di [insolito/strano].|Va passar un fet [insòlit/estrany].|Passèc un hèt [insolit/estranh].|-
+m Que casi nunca ocurre.|Che non succede quasi mai.|Que {gairebé~quasi} mai no passa.|Que lèu jamès non passe.|Que cuasi nunca pasa.
+W a|f|gr homogenḗs
+c homogéneo|omogeneo::omogèneo|homogeni|-|homochenio
+e Formaban un grupo [homogéneo/uniforme].|Formavano un gruppo [omogeneo/uniforme].|Formaven un grup [homogeni/uniforme].|-|Formaban un grupo [homochenio/uniforme].
+m De partes iguales o muy parecidas.|Di parti uguali o molto simili.|De parts iguals o molt semblants.|De parts parières o fòrça semblantes.|De partes iguals u muit pareixidas.
+W a|f|gr heterogenḗs
+c heterogéneo|eterogeneo::eterogèneo|heterogeni|-|heterochenio
+e Era un público [heterogéneo/variado].|Era un pubblico [eterogeneo/vario].|Era un públic [heterogeni/variat].|-|Yera un publico [heterochenio/variau].
+m De partes muy distintas entre sí.|Di parti molto diverse tra loro.|De parts molt diferents entre si.|De parts fòrça diferentes entre eres.|De partes muit diferents entre ellas.
+W n|f|gr antídoton
+c antídoto|antidoto::antìdoto|antídot|-|antidoto
+e Buscan un [antídoto/remedio] contra el veneno.|Cercano un [antidoto/rimedio] contro il veleno.|Busquen un [antídot/remei] contra el verí.|-|Buscan un [antidoto/remedio] contra lo veneno.
+m Sustancia que frena un veneno.|Sostanza che ferma un veleno.|Substància que atura un verí.|Remèdi contra ua substància dolenta.|Sustancia que atura un veneno.
+W a|l|la perennis
+c perenne|perenne|perenne|-|perenne
+e Las montañas guardan una nieve [perenne/eterna].|Le montagne conservano una neve [perenne/eterna].|Les muntanyes guarden una neu [perenne/eterna].|-|Las montanyas alzan una nieu [perenne/eterna].
+m Que dura siempre o muchos años.|Che dura sempre o molti anni.|Que dura sempre o molts anys.|Que dure tostemp o fòrça ans.|Que dura siempre u muitos anyos.
+W a|f|la genuinus
+c genuino|genuino|genuí|-|chenuino
+e Es un producto [genuino/auténtico] de la zona.|È un prodotto [genuino/autentico] della zona.|És un producte [genuí/autèntic] de la zona.|-|Ye un producto [chenuino/autentico] d'a zona.
+m Que es de verdad lo que dice ser.|Che è davvero ciò che dice di essere.|Que és de {debò~veritat} el que diu que és.|Qu'ei de vertat çò que ditz qu'ei.|Que ye de verdat lo que diz que ye.
+W a|f|gr nomás
+c nómada|nomade::nòmade|nòmada|nomada|nomada
+e Era un pueblo [nómada/viajero].|Era un popolo [nomade/viaggiatore].|Era un poble [nòmada/viatger].|Ère un pòble [nomada/viatjaire].|Yera un pueblo [nomada/viachero].
+m Que no vive en un lugar fijo.|Che non vive in un luogo fisso.|Que no viu en un lloc fix.|Que non viu en un lòc fixe.|Que no vive en un puesto fixo.
+W n|f|gr hypóthesis
+c hipótesis|ipotesi::ipòtesi|hipòtesi|ipotèsi|-
+e Su [hipótesis/suposición] resultó falsa.|La sua [ipotesi/supposizione] risultò falsa.|La {seva~seua} [hipòtesi/suposició] va resultar falsa.|Era sua [ipotèsi/suposicion] siguec faussa.|-
+m Idea que hay que comprobar.|Idea da verificare.|Idea que cal comprovar.|Idèa que cau comprovar.|Ideya que cal comprebar.
+W a|f|la obsoletus
+c obsoleto|obsoleto|obsolet|-|-
+e Usan un sistema [obsoleto/anticuado].|Usano un sistema [obsoleto/antiquato].|Usen un sistema [obsolet/antiquat].|-|-
+m Que ya no se usa porque ha quedado atrás.|Che non si usa più perché è superato.|Que ja no s'usa perquè ha quedat {enrere~arrere}.|Que ja non s'emplegue pr'amor qu'ei vielh.|Que ya no s'emplega porque ha quedau dezaga.
+W n|f|gr symbíōsis
+c simbiosis|simbiosi::simbiòsi|simbiosi|-|-
+e Viven en perfecta [simbiosis/unión].|Vivono in perfetta [simbiosi/unione].|Viuen en perfecta [simbiosi/unió].|-|-
+m Unión en la que las dos partes ganan.|Unione in cui entrambe le parti guadagnano.|Unió en què les dues parts hi guanyen.|Union que hè guanhar as dues parts.|Unión en a que las dos partes ganan.
+# derecho|scale|Derecho y sociedad
+W n|f|la litigium
+c litigio|litigio|litigi|litigi|-
+e Los vecinos mantienen [un litigio/una disputa] por el agua.|I vicini hanno [un litigio/una lite] per l'acqua.|Els veïns mantenen [un litigi/una disputa] per l'aigua.|Es vesins an [un litigi/ua disputa] per aigua.|-
+m Desacuerdo que decide un juez.|Disaccordo che decide un giudice.|Desacord que decideix un jutge.|Desacòrd que decidís un jutge.|Pleito que decide un chuez.
+W n|f|la veredictum
+c veredicto|verdetto|veredicte|verdicte|-
+e El jurado anunció [el veredicto/la decisión].|La giuria annunciò [il verdetto/la decisione].|El jurat va anunciar [el veredicte/la decisió].|Eth jurat anoncièc [eth verdicte/era decision].|-
+m Decisión de un jurado.|Decisione di una giuria.|Decisió d'un jurat.|Decision d'un jurat.|Decisión d'un churau.
+W n|f|la concordia
+c concordia|concordia|concòrdia|concòrdia|concordia
+e Después de la guerra volvió la [concordia/paz].|Dopo la guerra tornò la [concordia/pace].|Després de la guerra va tornar la [concòrdia/pau].|Dempús dera guèrra tornèc era [concòrdia/patz].|Dimpués d'a guerra tornó la [concordia/paz].
+m Acuerdo y buena relación entre las personas.|Accordo e buon rapporto tra le persone.|Acord i bona relació entre les persones.|Acòrd e bona relacion entre es persones.|Alcuerdo y buena relación entre as personas.
+W n|f|la discordia
+c discordia|discordia|discòrdia|discòrdia|discordia
+e El dinero sembró la [discordia/división].|Il denaro seminò la [discordia/divisione].|Els diners van sembrar la [discòrdia/divisió].|Es sòs semièren era [discòrdia/division].|Los diners sembroron la [discordia/división].
+m Falta de acuerdo que enfrenta a las personas.|Mancanza di accordo che divide le persone.|Falta d'acord que enfronta les persones.|Manca d'acòrd qu'opause as persones.|Falta d'alcuerdo que separa a las personas.
+W a|f|la unanimis
+c unánime|unanime::unànime|unànime|unanim|unanime
+e Fue un acuerdo [unánime/común].|Fu un accordo [unanime/comune].|Va ser un acord [unànime/comú].|Siguec un acòrd [unanim/comun].|Estió un alcuerdo [unanime/común].
+m Que todos aprueban sin excepción.|Che tutti approvano senza eccezioni.|Que tothom aprova sense excepció.|Que toti apròven sense excepcion.|Que toz apreban sin excepción.
+W n|f|la exilium
+c exilio|esilio|exili|exili|exilio
+e Murió [en el exilio/lejos de casa].|Morì [in esilio/lontano da casa].|Va morir [a l'exili/lluny de casa].|Moric [en exili/luenh de casa].|Morió [en l'exilio/luen de casa].
+m Vida obligada fuera del propio país.|Vita forzata fuori dal proprio paese.|Vida forçada fora del propi país.|Vida forçada dehòra deth pròpi país.|Vida difuera d'o propio país, por obligación.
+W n|f|gr ou tópos
+c utopía|utopia|utopia|utopia|-
+e Para muchos, la paz mundial es [una utopía/un sueño].|Per molti la pace mondiale è [un'utopia/un sogno].|Per a molts, la pau mundial és [una utopia/un somni].|Entà molti, era patz mondiau ei [ua utopia/un sòmi].|-
+m Proyecto ideal que parece imposible.|Progetto ideale che sembra impossibile.|Projecte ideal que sembla impossible.|Projècte ideau que semble impossible.|Prochecto ideal que pareix imposible.
+W v|f|la mitigare
+c mitigar|mitigare|mitigar|mitigar|-
+e La medicina ayudó a [mitigar/aliviar] el dolor.|La medicina aiutò a [mitigare/alleviare] il dolore.|La medicina va ajudar a [mitigar/alleujar] el dolor.|Era medecina ajudèc a [mitigar/aleugerir] eth mau.|-
+m Hacer algo menos duro o intenso.|Rendere qualcosa meno duro o intenso.|Fer una cosa menys dura o intensa.|Hèr quauquarren mens dur o intens.|Fer bella cosa menos dura u intensa.
+W n|f|la clementia
+c clemencia|clemenza|clemència|-|clemencia
+e El preso pidió [clemencia/piedad].|Il prigioniero chiese [clemenza/pietà].|El pres va demanar [clemència/pietat].|-|Lo preso demandó [clemencia/piedat].
+m Perdón o suavidad al castigar.|Perdono o mitezza nel punire.|Perdó o suavitat en castigar.|Perdon o doçor en castigar.|Perdón a la hora de castigar.
+W a|f|la vulnerabilis
+c vulnerable|vulnerabile::vulneràbile|vulnerable|-|vulnerable
+e Se sentía [vulnerable/débil].|Si sentiva [vulnerabile/debole].|Se sentia [vulnerable/feble].|-|Se sentiba [vulnerable/feble].
+m Que puede ser herido con facilidad.|Che può essere ferito facilmente.|Que pot ser ferit amb facilitat.|Que pòt èster herit damb facilitat.|Que puede estar feriu con facilidat.
+W v|f|la abolere
+c abolir|abolire|abolir|-|abolir
+e Votaron para [abolir/eliminar] esa ley.|Votarono per [abolire/eliminare] quella legge.|Van votar per [abolir/eliminar] aquella llei.|-|Votoron ta [abolir/eliminar] ixa lei.
+m Suprimir una ley o una costumbre.|Sopprimere una legge o un'usanza.|Suprimir una llei o un costum.|Suprimir ua lei o un costum.|Suprimir una lei u una costumbre.
+W n|f|la aequitas
+c equidad|equità|equitat|-|-
+e Repartió la herencia con [equidad/justicia].|Divise l'eredità con [equità/giustizia].|Va repartir l'herència amb [equitat/justícia].|-|-
+m Dar a cada uno lo que le corresponde.|Dare a ciascuno ciò che gli spetta.|Donar a {cadascú~cada u} el que li correspon.|Balhar a cadun çò que li correspon.|Dar a cadagún lo que le pertoca.
