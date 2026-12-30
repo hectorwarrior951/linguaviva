@@ -440,3 +440,65 @@ Q Qui cerque, [tròbe/trobe/troba].|Quien busca, encuentra.|El refrán de la gra
 Q Ac harè [de bon còr/de bon cor/de buen còr].|Lo haré de buen grado.|«Còr» lleva tilde grave.
 M Lo filh canta amb la filha.|Eth hilh cante damb era hilha.|La primera frase es occitano languedociano.
 M La nòsta lengua ei bèra.|Era nòsta lengua ei bèra.|El artículo femenino aranés es «era».
+## 21|Conceder y matizar ¦ Concedere e sfumare ¦ Concedir e matisar ¦ Concedir i matisar ¦ Conceder y matizar
+T «Encara que» y «per mès que» conceden algo sin cambiar de opinión; «mès» añade un matiz. ¦ «Encara que» e «per mès que» concedono qualcosa senza cambiare opinione; «mès» aggiunge una sfumatura. ¦ «Encara que» e «per mès que» concedissen quauquarren sense cambiar d'opinion; «mès» ahig un matís. ¦ «Encara que» i «per mès que» concedeixen una cosa sense canviar d'opinió; «mès» afegeix un matís. ¦ «Encara que» y «per mès que» conceden bella cosa sin de cambiar d'opinión; «mès» anyade un matiz.
+R «Senon» corrige una negación. «Pr'amor que» da la causa. ¦ «Senon» corregge una negazione. «Pr'amor que» dà la causa. ¦ «Senon» corregís ua negacion. «Pr'amor que» da era causa. ¦ «Senon» corregeix una negació. «Pr'amor que» dona la causa. ¦ «Senon» corriche una negación. «Pr'amor que» da la causa.
+B sentido;construcción
+B aunque;encara que
+B por más que;per mès que
+B sino;senon
+B porque;pr'amor que
+E Encara qu'ages rason, escota as auti.
+E Pr'amor que manquen recorsi.
+Q Encara qu'[ages/as/auràs] rason, escota as auti.|Se admite algo posible: subjuntivo. ¦ Si ammette qualcosa di possibile: congiuntivo. ¦ S'admet quauquarren possible: subjontiu. ¦ S'admet una cosa possible: subjuntiu. ¦ S'admite bella cosa posible: subchuntivo.
+Q Alavetz comprenec que non mancaue ua paraula, [senon/mès/encara] un silenci.|Corrige una negación: «senon». ¦ Corregge una negazione: «senon». ¦ Corregís ua negacion: «senon». ¦ Corregeix una negació: «senon». ¦ Corriche una negación: «senon».
+Q Non i a [cap/garra/ningun] de dobte dera sua bona fe.|«Ninguno» se dice «cap», aquí con «de». ¦ «Nessuno» si dice «cap», qui con «de». ¦ Damb un nòm se ditz «cap», aciu damb «de». ¦ «Cap» es diu igual, aquí amb «de». ¦ «Garra» se diz «cap», aquí con «de».
+Q [Arrés/Dengun/Ningú] pòt remir qu'eth problèma existís.|«Nadie» se dice «arrés». ¦ «Nessuno» si dice «arrés». ¦ Entà persones se ditz «arrés». ¦ «Ningú» es diu «arrés». ¦ «Dengún» se diz «arrés».
+M Eth sòn argument ei solid, però no me convenç.|Eth sòn argument ei solid, mès non me convenç.|En aranés, «mès» y «non». ¦ In aranese, «mès» e «non». ¦ En aranés, «mès» e «non». ¦ En aranès, «mès» i «non». ¦ En aranés, «mès» y «non».
+M Porque manquen recorsi.|Pr'amor que manquen recorsi.|La causa se introduce con «pr'amor que». ¦ La causa si introduce con «pr'amor que». ¦ Era causa s'introdusís damb «pr'amor que». ¦ La causa s'introdueix amb «pr'amor que». ¦ La causa s'introduce con «pr'amor que».
+## 22|Cómo se forman las palabras ¦ Come si formano le parole ¦ Com se formen es paraules ¦ Com es formen les paraules ¦ Cómo se forman las parolas
+T Los sufijos -esa, -ment y -cion forman nombres: ric, riquesa; pensar, pensament; investigar, investigacion. ¦ I suffissi -esa, -ment e -cion formano nomi: ric, riquesa; pensar, pensament; investigar, investigacion. ¦ Es sufixes -esa, -ment e -cion formen nòms: ric, riquesa; pensar, pensament; investigar, investigacion. ¦ Els sufixos -esa, -ment i -cion formen noms: ric, riquesa; pensar, pensament; investigar, investigacion. ¦ Los sufixos -esa, -ment y -cion forman nombres: ric, riquesa; pensar, pensament; investigar, investigacion.
+R Los nombres en -cion y -esa son femeninos y llevan «era»; los nombres en -ment, «eth». ¦ I nomi in -cion e -esa sono femminili e vogliono «era»; quelli in -ment, «eth». ¦ Es nòms en -cion e -esa son femenins e pòrten «era»; es nòms en -ment, «eth». ¦ Els noms en -cion i -esa són femenins i porten «era»; els noms en -ment, «eth». ¦ Los nombres en -cion y -esa son femeninos y levan «era»; los nombres en -ment, «eth».
+B adjetivo;nombre
+B ric;riquesa
+B praube;praubesa
+B bèth;beresa
+E Era praubesa non ei sonque manca de sòs.
+E Non i a desvolopament sense educacion.
+Q Era [praubesa/pobresa/praubetat] non ei sonque manca de sòs.|De «praube» se forma «praubesa». ¦ Da «praube» si forma «praubesa». ¦ De «praube» se forme «praubesa». ¦ De «praube» es forma «praubesa». ¦ De «praube» se forma «praubesa».
+Q Era [beresa/bellesa/belesa] deth tèxte ei en çò que care.|La -ll- latina pasa a -r-: «beresa». ¦ La -ll- latina diventa -r-: «beresa». ¦ Era -ll- latina passe a -r-: «beresa». ¦ La -ll- llatina passa a -r-: «beresa». ¦ La -ll- latina pasa a -r-: «beresa».
+Q Era [majoritat/mayoria/majoridat] votèc en contra.|La forma del curso es «majoritat». ¦ La forma del corso è «majoritat». ¦ Era forma deth cors ei «majoritat». ¦ La forma del curs és «majoritat». ¦ La forma d'o curso ye «majoritat».
+Q Eth sòn [pensament/pensamiento/pensacion] influic en tota ua generacion.|De «pensar» se forma «pensament». ¦ Da «pensar» si forma «pensament». ¦ De «pensar» se forme «pensament». ¦ De «pensar» es forma «pensament». ¦ De «pensar» se forma «pensament».
+M Eth riquesa ei mau repartida.|Era riquesa ei mau repartida.|Los nombres en -esa son femeninos. ¦ I nomi in -esa sono femminili. ¦ Es nòms en -esa son femenins. ¦ Els noms en -esa són femenins. ¦ Los nombres en -esa son femeninos.
+M Non i a desarrollo sense educacion.|Non i a desvolopament sense educacion.|«Desarrollo» es castellano. ¦ «Desarrollo» è spagnolo. ¦ «Desarrollo» ei castelhan. ¦ «Desarrollo» és castellà. ¦ «Desarrollo» ye castellano.
+## 23|Infinitivo y participio ¦ Infinito e participio ¦ Infinitiu e participi ¦ Infinitiu i participi ¦ Infinitivo y participio
+T «En tot» e infinitivo dice cómo se hace algo: «en tot corregir». Equivale al gerundio castellano. ¦ «En tot» e l'infinito dice come si fa qualcosa: «en tot corregir». Equivale al gerundio italiano. ¦ «En tot» e infinitiu ditz com se hè quauquarren: «en tot corregir». ¦ «En tot» i infinitiu diu com es fa una cosa: «en tot corregir». Equival al gerundi català. ¦ «En tot» y infinitivo diz cómo se fa bella cosa: «en tot corregir». Equivale a lo cherundio aragonés.
+R El participio concuerda cuando acompaña al nombre: ua tèrra repartida. ¦ Il participio concorda quando accompagna il nome: ua tèrra repartida. ¦ Eth participi concòrde quan acompanhe ath nòm: ua tèrra repartida. ¦ El participi concorda quan acompanya el nom: ua tèrra repartida. ¦ Lo participio concuerda cuan acompanya a lo nombre: ua tèrra repartida.
+B infinitivo;participio
+B parlar;parlat
+B corregir;corregit
+B existir;existit
+E Era sciéncia auance en tot corregir es sues pròpies errors.
+E Podem discutir sense auçar era votz.
+Q Era sciéncia auance [en tot/en/per tot] corregir es sues pròpies errors.|La manera se dice con «en tot» e infinitivo. ¦ Il modo si dice con «en tot» e l'infinito. ¦ Era manèra se ditz damb «en tot» e infinitiu. ¦ La manera es diu amb «en tot» i infinitiu. ¦ La manera se diz con «en tot» y infinitivo.
+Q Podem discutir sense [auçar/auçant/auçat] era votz.|Tras «sense» va el infinitivo. ¦ Dopo «sense» va l'infinito. ¦ Darrèr de «sense» va er infinitiu. ¦ Després de «sense» va l'infinitiu. ¦ Dimpués de «sense» va l'infinitivo.
+Q Era riquesa ei mau [repartida/repartit/repartidi].|Concuerda con «riquesa», femenino singular. ¦ Concorda con «riquesa», femminile singolare. ¦ Concòrde damb «riquesa», femenin singular. ¦ Concorda amb «riquesa», femení singular. ¦ Concuerda con «riquesa», femenino singular.
+Q Eth nombre de sòcis non pare de [créisher/creishent/creishut].|«Parar de» va con infinitivo. ¦ «Parar de» vuole l'infinito. ¦ «Parar de» va damb infinitiu. ¦ «Parar de» va amb infinitiu. ¦ «Parar de» va con infinitivo.
+M Augmentèren es impòsti sense dant explicacions.|Augmentèren es impòsti sense dar explicacions.|Tras preposición va el infinitivo. ¦ Dopo una preposizione va l'infinito. ¦ Darrèr de preposicion va er infinitiu. ¦ Després de preposició va l'infinitiu. ¦ Dimpués de preposición va l'infinitivo.
+M D'aquera crisi gessérem mès unit.|D'aquera crisi gessérem mès unidi.|El plural masculino aranés es -i: unidi. ¦ Il plurale maschile aranese è -i: unidi. ¦ Eth plurau masculin aranés ei -i: unidi. ¦ El plural masculí aranès és -i: unidi. ¦ Lo plural masculino aranés ye -i: unidi.
+## 24|El registro cuidado ¦ Il registro curato ¦ Eth registre suenhat ¦ El registre acurat ¦ Lo rechistro cudiau
+T Escribir bien en aranés es elegir lo propio: «quauquarren» y no «algo», «arrés» y no «ningú», «entà» y no «para». ¦ Scrivere bene in aranese è scegliere ciò che è proprio: «quauquarren» e non «algo», «arrés» e non «ningú», «entà» e non «para». ¦ Escríuer ben en aranés ei causir çò de pròpi: «quauquarren» e non «algo», «arrés» e non «ningú», «entà» e non «para». ¦ Escriure bé en aranès és triar el que és propi: «quauquarren» i no «algo», «arrés» i no «ningú», «entà» i no «para». ¦ Escribir bien en aranés ye trigar lo propio: «quauquarren» y no «algo», «arrés» y no «ningú», «entà» y no «para».
+R «Çò que» recoge una idea; «çò de» va delante de un adjetivo o de un participio. ¦ «Çò que» riprende un'idea; «çò de» va davanti a un aggettivo o a un participio. ¦ «Çò que» repren ua idèa; «çò de» va dauant d'un adjectiu o d'un participi. ¦ «Çò que» recull una idea; «çò de» va davant d'un adjectiu o d'un participi. ¦ «Çò que» replega una ideya; «çò de» va debant d'un adchectivo u d'un participio.
+B castellano;aranés
+B algo;quauquarren
+B nadie;arrés
+B para;entà
+B lo que;çò que
+E Qu'auram aprenut quauquarren.
+E Tot saber a un limit.
+Q Er ahèr ei mès complèx de [çò que/lo que/ço] semble.|«Lo que» se dice «çò que». ¦ «Ciò che» si dice «çò que». ¦ Eth relatiu neutre ei «çò que». ¦ «El que» es diu «çò que». ¦ «Lo que» se diz «çò que».
+Q Aquerò ei çò [de/que/deth] bon: i cap mès d'un sens.|Ante adjetivo, «çò de». ¦ Davanti ad aggettivo, «çò de». ¦ Dauant d'adjectiu, «çò de». ¦ Davant d'adjectiu, «çò de». ¦ Debant d'adchectivo, «çò de».
+Q Qu'auram aprenut [quauquarren/algo/quauqu'un].|«Algo» se dice «quauquarren». ¦ «Qualcosa» si dice «quauquarren». ¦ Entà ua causa se ditz «quauquarren». ¦ «Alguna cosa» es diu «quauquarren». ¦ «Bella cosa» se diz «quauquarren».
+Q Era metafòra ditz ua causa [entà/para/per a] que n'entenem ua auta.|La finalidad se dice con «entà que». ¦ Il fine si dice con «entà que». ¦ Era finalitat se ditz damb «entà que». ¦ La finalitat es diu amb «entà que». ¦ La finalidat se diz con «entà que».
+M Eth debat s'alonguèc mès de lo previst.|Eth debat s'alonguèc mès de çò de previst.|«Lo previsto» se dice «çò de previst». ¦ «Il previsto» si dice «çò de previst». ¦ Eth neutre ei «çò de previst». ¦ «El previst» es diu «çò de previst». ¦ «Lo previsto» se diz «çò de previst».
+M Ningú previec es conseqüéncies d'aquera decision.|Arrés previec es conseqüéncies d'aquera decision.|«Ningú» es catalán; en aranés, «arrés». ¦ «Ningú» è catalano; in aranese, «arrés». ¦ «Ningú» ei catalan; en aranés, «arrés». ¦ «Ningú» és català; en aranès, «arrés». ¦ «Ningú» ye catalán; en aranés, «arrés».

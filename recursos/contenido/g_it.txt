@@ -440,3 +440,63 @@ Q Non ho soldi: sono al [verde/rosso/bianco].|No tengo dinero: estoy sin blanca.
 Q Gentile signora, [Le/ti/vi] scrivo per il lavoro.|Estimada señora, le escribo por el trabajo.|En el registro formal se usa «Le».
 M Mi stai prendendo il pelo?|Mi stai prendendo in giro?|«Tomar el pelo» se dice «prendere in giro».
 M Mangio pane e mantequilla.|Mangio pane e burro.|«Mantequilla» es castellano; en italiano es «burro».
+## 21|Congiuntivo y conectores de matiz ¦ Congiuntivo e connettivi di sfumatura ¦ Congiuntivo e connectors de matís ¦ Congiuntivo i connectors de matís ¦ Congiuntivo y connectors de matiz
+T Benché, sebbene, purché, affinché y a meno che piden siempre el congiuntivo. ¦ Benché, sebbene, purché, affinché e a meno che vogliono sempre il congiuntivo. ¦ Benché, sebbene, purché, affinché e a meno che demanen tostemp eth subjontiu. ¦ Benché, sebbene, purché, affinché i a meno che demanen sempre el subjuntiu. ¦ Benché, sebbene, purché, affinché y a meno che demandan siempre lo subchuntivo.
+R «Anche se» va con indicativo cuando habla de un hecho, aunque signifique lo mismo que «benché». ¦ «Anche se» va con l'indicativo quando parla di un fatto, pur significando lo stesso di «benché». ¦ «Anche se» va damb indicatiu quan parle d'un hèt, encara que signifique çò de madeish que «benché». ¦ «Anche se» va amb indicatiu quan parla d'un fet, encara que signifiqui el mateix que «benché». ¦ «Anche se» va con indicativo cuan charra d'un feito, encara que signifique lo mesmo que «benché».
+B sentido;construcción
+B aunque;benché + congiuntivo
+B para que;affinché + congiuntivo
+B a no ser que;a meno che + congiuntivo
+E Anche se hai ragione, ascolta gli altri.
+E Per quanto ci provasse, non riuscì a convincerci.
+Q Nessuno può negare che il problema [esista/esiste/esisterebbe].|«Negare che» pide congiuntivo. ¦ «Negare che» vuole il congiuntivo. ¦ «Negare che» demane subjontiu. ¦ «Negare che» demana subjuntiu. ¦ «Negare che» demanda subchuntivo.
+Q Manca una prova che lo [dimostri/dimostra/dimostrerà].|La prueba aún no existe: congiuntivo. ¦ La prova non esiste ancora: congiuntivo. ¦ Era pròva encara non existís: subjontiu. ¦ La prova encara no existeix: subjuntiu. ¦ La preba encara no existe: subchuntivo.
+Q La questione è più complessa di quanto [sembri/sembrare/sembrando].|Tras «di quanto» es propio el congiuntivo. ¦ Dopo «di quanto» è proprio il congiuntivo. ¦ Darrèr de «di quanto» ei pròpi eth subjontiu. ¦ Després de «di quanto» és propi el subjuntiu. ¦ Dimpués de «di quanto» ye propio lo subchuntivo.
+Q È evidente che nessuno [aveva/avesse/avrebbe] letto il rapporto.|«È evidente che» afirma: va con indicativo. ¦ «È evidente che» afferma: vuole l'indicativo. ¦ «È evidente che» afirme: va damb indicatiu. ¦ «È evidente che» afirma: va amb indicatiu. ¦ «È evidente che» afirma: va con indicativo.
+M Se l'ipotesi sarebbe vera, il risultato sarebbe un altro.|Se l'ipotesi fosse vera, il risultato sarebbe un altro.|Tras «se» hipotético no va el condicional. ¦ Dopo il «se» ipotetico non va il condizionale. ¦ Darrèr deth «se» ipotetic non va eth condicionau. ¦ Després del «se» hipotètic no va el condicional. ¦ Dimpués d'o «se» hipotetico no va lo condicional.
+M Credo che il silenzio è la risposta.|Credo che il silenzio sia la risposta.|«Credere che» pide congiuntivo en el registro cuidado. ¦ «Credere che» vuole il congiuntivo nel registro curato. ¦ «Credere che» demane subjontiu en registre suenhat. ¦ «Credere che» demana subjuntiu en el registre acurat. ¦ «Credere che» demanda subchuntivo en o rechistro cudiau.
+## 22|Cómo se forman las palabras ¦ Come si formano le parole ¦ Com se formen es paraules ¦ Com es formen les paraules ¦ Cómo se forman las parolas
+T Los sufijos -ezza, -ità y -zione forman nombres: bello, bellezza; povero, povertà; soluto, soluzione. ¦ I suffissi -ezza, -ità e -zione formano nomi: bello, bellezza; povero, povertà; soluto, soluzione. ¦ Es sufixes -ezza, -ità e -zione formen nòms: bello, bellezza; povero, povertà; soluto, soluzione. ¦ Els sufixos -ezza, -ità i -zione formen noms: bello, bellezza; povero, povertà; soluto, soluzione. ¦ Los sufixos -ezza, -ità y -zione forman nombres: bello, bellezza; povero, povertà; soluto, soluzione.
+R Los sufijos -ino, -one y -accio cambian el tamaño o el aprecio: libro, librino, librone, libraccio. ¦ I suffissi -ino, -one e -accio cambiano la grandezza o l'apprezzamento: libro, librino, librone, libraccio. ¦ Es sufixes -ino, -one e -accio càmbien era grandor o er apreci: libro, librino, librone, libraccio. ¦ Els sufixos -ino, -one i -accio canvien la mida o l'estima: libro, librino, librone, libraccio. ¦ Los sufixos -ino, -one y -accio cambian la grandaria u l'apreciación: libro, librino, librone, libraccio.
+B adjetivo;nombre
+B bello;bellezza
+B ricco;ricchezza
+B povero;povertà
+E La ricchezza è mal distribuita.
+E Questo fenomeno non ha ancora una spiegazione.
+Q La [povertà/poverezza/poverità] non è solo mancanza di denaro.|De «povero» se forma «povertà». ¦ Da «povero» si forma «povertà». ¦ De «povero» se forme «povertà». ¦ De «povero» es forma «povertà». ¦ De «povero» se forma «povertà».
+Q La [bellezza/bellità/bellione] del testo sta in ciò che tace.|De «bello» se forma «bellezza». ¦ Da «bello» si forma «bellezza». ¦ De «bello» se forme «bellezza». ¦ De «bello» es forma «bellezza». ¦ De «bello» se forma «bellezza».
+Q La [popolazione/popolamenta/popolità] invecchia anno dopo anno.|El nombre en -zione es femenino. ¦ Il nome in -zione è femminile. ¦ Eth nòm en -zione ei femenin. ¦ El nom en -zione és femení. ¦ Lo nombre en -zione ye femenino.
+Q La [maggioranza/maggiorità/maggiorezza] votò contro.|«Mayoría» se dice «maggioranza». ¦ Il nome che viene da «maggiore» è «maggioranza». ¦ «Majoritat» se ditz «maggioranza». ¦ «Majoria» es diu «maggioranza». ¦ «Mayoría» se diz «maggioranza».
+M Un divisione giusta evita molti conflitti.|Una divisione giusta evita molti conflitti.|Los nombres en -zione y -sione son femeninos. ¦ I nomi in -zione e -sione sono femminili. ¦ Es nòms en -zione e -sione son femenins. ¦ Els noms en -zione i -sione són femenins. ¦ Los nombres en -zione y -sione son femeninos.
+M Non c'è sviluppamento senza istruzione.|Non c'è sviluppo senza istruzione.|«Sviluppo» se forma sin sufijo. ¦ «Sviluppo» si forma senza suffisso. ¦ «Sviluppo» se forme sense sufix. ¦ «Sviluppo» es forma sense sufix. ¦ «Sviluppo» se forma sin sufixo.
+## 23|Gerundio, participio e infinito ¦ Gerundio, participio e infinito ¦ Gerondiu, participi e infinitiu ¦ Gerundi, participi i infinitiu ¦ Cherundio, participio y infinitivo
+T El participio puede abrir la frase por sí solo: «Letto ad alta voce, si sente il ritmo». ¦ Il participio può aprire la frase da solo: «Letto ad alta voce, si sente il ritmo». ¦ Eth participi pòt daurir era frasa tot solet: «Letto ad alta voce, si sente il ritmo». ¦ El participi pot obrir la frase tot sol: «Letto ad alta voce, si sente il ritmo». ¦ Lo participio puede ubrir la frase él solo: «Letto ad alta voce, si sente il ritmo».
+R Tras preposición va siempre el infinitivo: senza dare, per pagare. ¦ Dopo una preposizione va sempre l'infinito: senza dare, per pagare. ¦ Darrèr de preposicion va tostemp er infinitiu: senza dare, per pagare. ¦ Després de preposició va sempre l'infinitiu: senza dare, per pagare. ¦ Dimpués de preposición va siempre l'infinitivo: senza dare, per pagare.
+B infinitivo;gerundio;participio
+B parlare;parlando;parlato
+B leggere;leggendo;letto
+B dire;dicendo;detto
+E La scienza avanza correggendo i propri errori.
+E Letto ad alta voce, si sente il ritmo.
+Q Aumentarono le tasse senza [dare/dando/dato] spiegazioni.|Tras «senza» va el infinitivo. ¦ Dopo «senza» va l'infinito. ¦ Darrèr de «senza» va er infinitiu. ¦ Després de «senza» va l'infinitiu. ¦ Dimpués de «senza» va l'infinitivo.
+Q La scienza avanza [correggendo/correggando/corregendo] i propri errori.|El gerundio de -ere acaba en -endo. ¦ Il gerundio di -ere finisce in -endo. ¦ Eth gerondiu de -ere acabe en -endo. ¦ El gerundi de -ere acaba en -endo. ¦ Lo cherundio de -ere remata en -endo.
+Q [Letto/Leggiuto/Leggendo] ad alta voce, si sente il ritmo.|El participio de «leggere» es «letto». ¦ Il participio di «leggere» è «letto». ¦ Eth participi de «leggere» ei «letto». ¦ El participi de «leggere» és «letto». ¦ Lo participio de «leggere» ye «letto».
+Q Il numero dei soci non smette [di/a/da] crescere.|«Smettere» lleva «di» e infinitivo. ¦ «Smettere» vuole «di» e l'infinito. ¦ «Smettere» pòrte «di» e infinitiu. ¦ «Smettere» porta «di» i infinitiu. ¦ «Smettere» leva «di» y infinitivo.
+M Ci misero dieci anni pagando il debito.|Ci misero dieci anni a pagare il debito.|«Metterci» lleva «a» e infinitivo. ¦ «Metterci» vuole «a» e l'infinito. ¦ «Metterci» pòrte «a» e infinitiu. ¦ «Metterci» porta «a» i infinitiu. ¦ «Metterci» leva «a» y infinitivo.
+M Possiamo discutere senza alzando la voce.|Possiamo discutere senza alzare la voce.|Una preposición nunca lleva gerundio detrás. ¦ Dopo una preposizione non va mai il gerundio. ¦ Darrèr d'ua preposicion jamès va eth gerondiu. ¦ Després d'una preposició no va mai el gerundi. ¦ Dimpués d'una preposición nunca va lo cherundio.
+## 24|El registro cuidado ¦ Il registro curato ¦ Eth registre suenhat ¦ El registre acurat ¦ Lo rechistro cudiau
+T En la prosa cuidada aparecen «ciò che» por «quello che», el passato remoto y verbos precisos como «cogliere». ¦ Nella prosa curata compaiono «ciò che» per «quello che», il passato remoto e verbi precisi come «cogliere». ¦ Ena pròsa suenhada apareishen «ciò che» en lòc de «quello che», eth passato remoto e vèrbs precisi coma «cogliere». ¦ En la prosa acurada apareixen «ciò che» per «quello che», el passato remoto i verbs precisos com «cogliere». ¦ En a prosa cudiada apareixen «ciò che» por «quello che», lo passato remoto y verbos precisos como «cogliere».
+R Para poner algo de relieve se parte la frase con «è... che»: È questo il punto che conta. ¦ Per mettere in rilievo qualcosa si spezza la frase con «è... che»: È questo il punto che conta. ¦ Entà méter quauquarren de relèu se partís era frasa damb «è... che»: È questo il punto che conta. ¦ Per posar una cosa en relleu es parteix la frase amb «è... che»: È questo il punto che conta. ¦ Ta meter bella cosa de relieu se parte la frase con «è... che»: È questo il punto che conta.
+B corriente;cuidado
+B quello che;ciò che
+B capire;cogliere
+B però;tuttavia
+E Non colse l'ironia e si offese.
+E Ogni sapere ha un limite.
+Q C'è una contraddizione tra [ciò/che/cui] che dice e ciò che fa.|«Lo que» se dice «ciò che». ¦ La forma curata di «quello che» è «ciò che». ¦ «Çò que» se ditz «ciò che». ¦ «El que» es diu «ciò che». ¦ «Lo que» se diz «ciò che».
+Q Non [colse/cogliò/coglié] l'ironia e si offese.|«Cogliere» es irregular: colse. ¦ «Cogliere» è irregolare: colse. ¦ «Cogliere» ei irregular: colse. ¦ «Cogliere» és irregular: colse. ¦ «Cogliere» ye irregular: colse.
+Q L'autore lascia che sia il lettore [a/di/per] decidere.|«Essere... a» señala quién hace la acción. ¦ «Essere... a» indica chi compie l'azione. ¦ «Essere... a» indique qui hè era accion. ¦ «Essere... a» assenyala qui fa l'acció. ¦ «Essere... a» indica qui fa l'acción.
+Q Fu l'unico discorso che tutti [ricordarono/ricordorono/ricordaro] per intero.|El passato remoto de -are acaba en -arono. ¦ Il passato remoto di -are finisce in -arono. ¦ Eth passato remoto de -are acabe en -arono. ¦ El passato remoto de -are acaba en -arono. ¦ Lo passato remoto de -are remata en -arono.
+M Alcuni la prenderono per ironia; altri piansero.|Alcuni la presero per ironia; altri piansero.|«Prendere» es irregular: presero. ¦ «Prendere» è irregolare: presero. ¦ «Prendere» ei irregular: presero. ¦ «Prendere» és irregular: presero. ¦ «Prendere» ye irregular: presero.
+M Ogni saperi ha un limite.|Ogni sapere ha un limite.|«Ogni» va siempre con singular. ¦ «Ogni» va sempre con il singolare. ¦ «Ogni» va tostemp damb singular. ¦ «Ogni» va sempre amb singular. ¦ «Ogni» va siempre con singular.

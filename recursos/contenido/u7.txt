@@ -52,7 +52,7 @@ E Ningún personaje es del todo bueno.|Nessun personaggio è del tutto buono.|Ca
 W capítulo:n|capitolo:m:capìtolo|capítol:m|capítol:m|capítol:m
 E El último capítulo me emocionó.|L'ultimo capitolo mi ha commosso.|L'últim capítol em va emocionar.|Eth darrèr capítol m'esmoiguec.|Lo zaguer capítol me emocionó.
 W autor:n|autore:m:autóre|autor:m|autor:m|autor:m
-E El autor quería que el lector dudara.|L'autore voleva che il lettore dubitasse.|L'autor volia que el lector {dubtés~dubtara}.|Er autor volie qu'eth lector dobtèsse.|L'autor quereba que lo lector dubdase.
+E El autor quería que el lector dudara.|L'autore voleva che il lettore dubitasse.|L'autor volia que el lector {dubtés~dubtara}.|Er autor volie qu'eth lector dobtèsse.|L'autor quereba que lo lector dudase.
 W poema:n|poesia:f:poeṡìa|poema:m|poèma:m|poema:m
 E Aprendí el poema de memoria.|Ho imparato la poesia a memoria.|Vaig aprendre el poema de memòria.|Aprení eth poèma de memòria.|Aprendié lo poema de memoria.
 W título:n|titolo:m:tìtolo|títol:m|títol:m|títol:m

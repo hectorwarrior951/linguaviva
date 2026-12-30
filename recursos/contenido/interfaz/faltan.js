@@ -1,0 +1,9 @@
+/* textos de la web que aún no están en es.txt: node recursos/contenido/interfaz/faltan.js */
+const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..', '..'), hay = new Set(fs.readFileSync(path.join(__dirname, 'es.txt'), 'utf8').split('\n').filter(Boolean).map(l => l.replace(/^\d+ /, '').replace(/\\n/g, '\n').replace(/\r$/, ''))), f = new Set();
+for (const a of ['titulos.txt', 'textos.txt']) fs.readFileSync(path.join(__dirname, a), 'utf8').split('\n').forEach(l => hay.add(l.split('|')[0]));
+/* un Tx`…` puede llevar dentro otros Tx`…` */
+function plantilla(s, i) { let k = '', n = 0; for (; s[i] !== '`'; i++) { if (s[i] === '\\') { i++; k += s[i] === 'n' ? '\n' : s[i]; continue; } if (s[i] === '$' && s[i + 1] === '{') { k += `{${n++}}`; let p = 1; i += 2; for (; p; i++) { if (s[i] === '`') i = plantilla(s, i + 1)[1]; else if (s[i] === "'" || s[i] === '"') { const c = s[i]; for (i++; s[i] !== c; i++) if (s[i] === '\\') i++; } else if (s[i] === '{') p++; else if (s[i] === '}') p--; } i--; continue; } k += s[i]; } return [k, i]; }
+for (const a of fs.readdirSync(R).filter(x => x.endsWith('.js') && x !== 'iconos.js')) { const s = fs.readFileSync(path.join(R, a), 'utf8'); for (const m of s.matchAll(/\bTx`/g)) f.add(plantilla(s, m.index + 3)[0]); for (const m of s.matchAll(/\bTx\('((?:[^'\\]|\\.)*)'\)/g)) f.add(m[1].replace(/\\n/g, '\n').replace(/\\(.)/g, '$1')); }
+global.window = {}; require(path.join(R, 'datos/datos.js')); const L = window.LV;
+L.u.forEach(u => { f.add(u.t); f.add(u.tema); }); L.l.forEach(x => f.add(x.t)); L.b.forEach(b => f.add(b.t)); L.k.forEach(k => f.add(k.t)); for (const l in L.g) L.g[l].forEach(g => f.add(g.t));
+const no = [...new Set([...f].map(x => x.trim().replace(/[^\S\n]+/g, " ")))].filter(x => x && !hay.has(x)); console.log(no.join('\n')); console.error(no.length, 'sin traducir');

@@ -111,7 +111,7 @@ function saca(b) {
 const vozEs = l => { const b = { es: 'es', it: 'it', ca: 'ca', va: 'ca' }[LS(l)]; return b && window.speechSynthesis ? speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(b) && v.localService) : null; };
 const diceSig = l => !!(AUD[LS(l)] || vozEs(l)); /* el significado se dice con el audio grabado o, si no lo hay, con la voz del dispositivo */
 function libres(l) {
-  if (!AUD[l]) { modal(vozInfo(l)); return; } const ks = [...new Set([...porRepasar(l), ...baraja(reserva(l))])].filter(k => tieneAudio(l, palabra(k)[l][0])).slice(0, 40);
+  if (!conVoz(l)) { modal(vozInfo(l)); return; } const ks = [...new Set([...porRepasar(l), ...baraja(reserva(l))])].filter(k => tieneAudio(l, palabra(k)[l][0])).slice(0, 40);
   abreJuego({ m: 'libres', q: ks, i: 0, paso: 0, on: true, es: diceSig(l), oidas: 0, cierra: () => { clearTimeout(esperaL); if (window.speechSynthesis) speechSynthesis.cancel(); if (navigator.mediaSession) { navigator.mediaSession.playbackState = 'none'; for (const a of ['play', 'pause', 'nexttrack', 'previoustrack']) try { navigator.mediaSession.setActionHandler(a, null); } catch (e) { } } if (JG && JG.sue) JG.sue.release().catch(() => { }); }, tecla: t => { if (t === ' ' || t === 'Enter') pausaL(); else if (t === 'ArrowRight') vaL(1); else if (t === 'ArrowLeft') vaL(-1); } });
   if (navigator.wakeLock) { const j = JG; navigator.wakeLock.request('screen').then(w => { if (JG === j) j.sue = w; else w.release(); }).catch(() => { }); }
   if (navigator.mediaSession) for (const [a, f] of [['play', () => JG && !JG.on && pausaL()], ['pause', () => JG && JG.on && pausaL()], ['nexttrack', () => vaL(1)], ['previoustrack', () => vaL(-1)]]) try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { }
@@ -135,7 +135,7 @@ function vaL(d) { const j = JG; if (!j || j.m !== 'libres') return; clearTimeout
 
 /* ---------- comprobar la pronunciación con el navegador (opcional) ---------- */
 const DICTA = window.SpeechRecognition || window.webkitSpeechRecognition;
-const puedeDictar = l => S.dictado && !!DICTA && (l === 'it' || l === 'ca');
+const puedeDictar = l => S.dictado && !!DICTA && (l === 'it' || l === 'ca' || l === 'cas');
 function dictar() {
   const j = JG, b = $('#bdicta'), s = $('#dtxt'), w = palabra(j.q[j.i])[j.l][0]; if (j.dic) { j.dic.stop(); return; } if (audioEl) audioEl.pause(); const r = j.dic = new DICTA(); r.lang = LG[j.l].voz; r.maxAlternatives = 5; r.interimResults = false; let hay = false; b.classList.add('rec'); s.textContent = Tx('Te escucho.');
   r.onresult = e => { hay = true; if (JG !== j || !s.isConnected) return; const A = [...e.results[0]].map(x => x.transcript), n = letras(w), d = A.map(x => [lev(letras(x), n), x]).sort((a, c) => a[0] - c[0])[0], ok = d[0] === 0, casi = !ok && d[0] <= Math.max(1, Math.floor(n.length / 4)); s.innerHTML = ok ? `<b class="bu">${Tx`Se ha entendido «${esc(w)}».`}</b>` : `${Tx`${casi ? Tx('Casi. ') : ''}El navegador ha entendido «`}<span ${lang(j.l)}>${esc(d[1])}</span>».`; pip(ok || casi, ok ? 3 : 0); if (ok) gotasDe(b, 14); };

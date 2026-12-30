@@ -2,7 +2,7 @@
 /* El gato que acompaña, sus reacciones, su armario, las gotas y los finales de sesión */
 const sinMov = () => S.quieto || matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* «muy bien» en cada lengua, con palabras que ya están en el curso */
-const BRAVO = { it: 'Molto bene', arn: 'Fòrça ben', ca: 'Molt bé', va: 'Molt bé', arg: 'Muit bien' };
+const BRAVO = { it: 'Molto bene', arn: 'Fòrça ben', ca: 'Molt bé', va: 'Molt bé', arg: 'Muit bien', cas: 'Muy bien' };
 
 /* ---------- armario: se dibuja sobre el lienzo del gato (512 × 512) ---------- */
 const ROPA = [

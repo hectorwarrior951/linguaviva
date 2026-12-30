@@ -48,4 +48,14 @@
 ["z","[θ]","Como la «z» del centro de España.",["zarrar"]],
 ["f inicial","[f]","Se conserva donde el castellano la perdió: «fambre» es hambre.",["fambre","fuella"]],
 ["-t y -z finales","se escriben","El plural de las palabras en «-t» se hace en «-z».",["leit","nueit"]],
-["Acento","tilde","Marca la sílaba fuerte con reglas parecidas a las del castellano, con algunas diferencias de la ortografía de 2023.",[]]]}
+["Acento","tilde","Marca la sílaba fuerte con reglas parecidas a las del castellano, con algunas diferencias de la ortografía de 2023.",[]]],
+"cas":[
+["c ante e, i, y z","[θ]","La lengua se asoma entre los dientes. En Andalucía, Canarias y toda América suele sonar [s], y es igual de correcto.",["corazón","cielo","cerdo"]],
+["j, y g ante e, i","[x]","Es un roce fuerte en el fondo de la boca. No suena como la «j» catalana ni como la italiana.",["hijo","gente","ojo"]],
+["ll e y","[ʝ]","Hoy casi todo el mundo las pronuncia igual. Algunas zonas aún distinguen la «ll», que suena como la «gli» italiana.",["llave","lluvia","calle"]],
+["ñ","[ɲ]","Es el sonido que el catalán escribe «ny»; el aranés, «nh»; y el italiano, «gn».",["niño","montaña"]],
+["r y rr","[r] y [ɾ]","Vibra varias veces a comienzo de palabra y cuando es doble; entre vocales, una sola vez.",["río","perro","dinero"]],
+["b y v","[b] y [β]","Las dos letras suenan igual. Entre vocales los labios no llegan a cerrarse.",["vino","lobo","huevo"]],
+["h","no suena","Se escribe, pero nunca se pronuncia. Solo suena cuando va con la «c»: «ch», [tʃ].",["hambre","hoja","leche"]],
+["Las cinco vocales","[a e i o u]","Son siempre cinco y no cambian aunque no lleven la fuerza de la palabra.",["mano","fuego","pueblo"]],
+["Acento","tilde aguda","La tilde marca la sílaba fuerte cuando la palabra no sigue la regla general.",["corazón","árbol","médico"]]]}

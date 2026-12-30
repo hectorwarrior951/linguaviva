@@ -450,3 +450,63 @@ Qv En valenciano, «hoy» se dice [hui/avui dia/hoi].|Elige la forma valenciana.
 Q De mica en mica s'omple la [pica/pila/boca].|Poco a poco se consigue todo.|El refrán dice «la pica».
 M Bueno, nos veiem demà.|Bé, ens veiem demà.|«Bueno» y «nos» son castellanismos en este contexto.
 M Vale, d'acord amb tu.|D'acord, tens raó.|En el registro formal se evita «vale».
+## 21|Conceder y matizar ¦ Concedere e sfumare ¦ Concedir e matisar ¦ Concedir i matisar ¦ Conceder y matizar
+T «Encara que», «per més que» y «malgrat que» conceden algo sin cambiar de opinión. ¦ «Encara que», «per més que» e «malgrat que» concedono qualcosa senza cambiare opinione. ¦ «Encara que», «per més que» e «malgrat que» concedissen quauquarren sense cambiar d'opinion. ¦ «Encara que», «per més que» i «malgrat que» concedeixen una cosa sense canviar d'opinió. ¦ «Encara que», «per més que» y «malgrat que» conceden bella cosa sin de cambiar d'opinión.
+R «Sinó» corrige una negación; «si no» plantea una condición. ¦ «Sinó» corregge una negazione; «si no» pone una condizione. ¦ «Sinó» corregís ua negacion; «si no» pause ua condicion. ¦ «Sinó» corregeix una negació; «si no» planteja una condició. ¦ «Sinó» corriche una negación; «si no» plantea una condición.
+B sentido;construcción
+B aunque;encara que
+B por más que;per més que
+B sino;sinó
+E Per més que ho va intentar, no ens va poder {convèncer~convéncer}.
+E Ningú pot negar que el problema existeix.
+Q Falta una prova que ho {[demostri/demostra/demostrarà]~[demostre/demostra/demostrarà]}.|La prueba aún no existe: subjuntivo. ¦ La prova non esiste ancora: congiuntivo. ¦ Era pròva encara non existís: subjontiu. ¦ La prova encara no existeix: subjuntiu. ¦ La preba encara no existe: subchuntivo.
+Q Llavors va comprendre que no faltava una paraula, [sinó/si no/però que] un silenci.|Corrige una negación: «sinó», junto. ¦ Corregge una negazione: «sinó», unito. ¦ Corregís ua negacion: «sinó», amassa. ¦ Corregeix una negació: «sinó», junt. ¦ Corriche una negación: «sinó», chunto.
+Q No hi ha [cap/ningú/res] dubte de la {seva~seua} bona fe.|«Ninguno» se dice «cap». ¦ «Nessuno», con un nome, si dice «cap». ¦ «Cap» se ditz parièr qu'en aranés. ¦ Amb un nom, la negació es fa amb «cap». ¦ «Garra» se diz «cap».
+Q Convé no confondre la causa [amb/en/ab] l'efecte.|La preposición de compañía es «amb». ¦ La preposizione di compagnia è «amb». ¦ Era preposicion de companhia ei «amb». ¦ La preposició de companyia és «amb». ¦ La preposición de companyía ye «amb».
+M El seu argument és sòlid, sinó no em convenç.|El seu argument és sòlid, però no em convenç.|Para añadir un matiz se usa «però». ¦ Per aggiungere una sfumatura si usa «però». ¦ Entà ahíger un matís s'emplegue «però». ¦ Per afegir un matís s'usa «però». ¦ Ta anyader un matiz s'emplega «però».
+M El debat es va allargar més de lo previst.|El debat es va allargar més del previst.|«Lo» neutro no es normativo: «del previst». ¦ Il «lo» neutro non è normativo: «del previst». ¦ Eth «lo» neutre non ei normatiu: «del previst». ¦ El «lo» neutre no és normatiu: «del previst». ¦ Lo «lo» neutro no ye normativo: «del previst».
+## 22|Cómo se forman las palabras ¦ Come si formano le parole ¦ Com se formen es paraules ¦ Com es formen les paraules ¦ Cómo se forman las parolas
+T Los sufijos -esa, -ment y -ció forman nombres: bell, bellesa; pensar, pensament; investigar, investigació. ¦ I suffissi -esa, -ment e -ció formano nomi: bell, bellesa; pensar, pensament; investigar, investigació. ¦ Es sufixes -esa, -ment e -ció formen nòms: bell, bellesa; pensar, pensament; investigar, investigació. ¦ Els sufixos -esa, -ment i -ció formen noms: bell, bellesa; pensar, pensament; investigar, investigació. ¦ Los sufixos -esa, -ment y -ció forman nombres: bell, bellesa; pensar, pensament; investigar, investigació.
+R Los nombres en -ció y -esa son femeninos; los nombres en -ment, masculinos. ¦ I nomi in -ció e -esa sono femminili; quelli in -ment, maschili. ¦ Es nòms en -ció e -esa son femenins; es nòms en -ment, masculins. ¦ Els noms en -ció i -esa són femenins; els noms en -ment, masculins. ¦ Los nombres en -ció y -esa son femeninos; los nombres en -ment, masculinos.
+B adjetivo;nombre
+B bell;bellesa
+B pobre;pobresa
+B ric;riquesa
+E No hi ha desenvolupament sense educació.
+E La població envelleix any rere any.
+Q La [pobresa/pobreza/pobretat] no és només falta de diners.|El sufijo catalán es -esa, con s. ¦ Il suffisso catalano è -esa, con la s. ¦ Eth sufix catalan ei -esa, damb s. ¦ El sufix català és -esa, amb s. ¦ Lo sufixo catalán ye -esa, con s.
+Q El seu [pensament/pensamiento/pensació] va influir en tota una generació.|De «pensar» se forma «pensament». ¦ Da «pensar» si forma «pensament». ¦ De «pensar» se forme «pensament». ¦ De «pensar» es forma «pensament». ¦ De «pensar» se forma «pensament».
+Q La [bellesa/belleza/belledat] del text està en el que calla.|De «bell» se forma «bellesa». ¦ Da «bell» si forma «bellesa». ¦ De «bell» se forme «bellesa». ¦ De «bell» es forma «bellesa». ¦ De «bell» se forma «bellesa».
+Q La [majoria/mayoria/majoría] va votar en contra.|«Majoria» se escribe con j. ¦ «Majoria» si scrive con la j. ¦ «Majoria» s'escriu damb j. ¦ «Majoria» s'escriu amb j. ¦ «Majoria» s'escribe con j.
+M No hi ha desarrollo sense educació.|No hi ha desenvolupament sense educació.|«Desarrollo» es castellano. ¦ «Desarrollo» è spagnolo. ¦ «Desarrollo» ei castelhan. ¦ «Desarrollo» és castellà. ¦ «Desarrollo» ye castellano.
+M El riquesa està mal repartida.|La riquesa està mal repartida.|Los nombres en -esa son femeninos. ¦ I nomi in -esa sono femminili. ¦ Es nòms en -esa son femenins. ¦ Els noms en -esa són femenins. ¦ Los nombres en -esa son femeninos.
+## 23|Infinitivo, gerundio y participio ¦ Infinito, gerundio e participio ¦ Infinitiu, gerondiu e participi ¦ Infinitiu, gerundi i participi ¦ Infinitivo, cherundio y participio
+T El gerundio dice cómo se hace algo; no debe usarse para una acción posterior. ¦ Il gerundio dice come si fa qualcosa; non si usa per un'azione successiva. ¦ Eth gerondiu ditz com se hè quauquarren; non a d'èster emplegat entà ua accion posteriora. ¦ El gerundi diu com es fa una cosa; no s'ha d'usar per a una acció posterior. ¦ Lo cherundio diz cómo se fa bella cosa; no ha d'emplegar-se ta una acción posterior.
+R Tras preposición va el infinitivo: sense alçar la veu. ¦ Dopo una preposizione va l'infinito: sense alçar la veu. ¦ Darrèr de preposicion va er infinitiu: sense alçar la veu. ¦ Després de preposició va l'infinitiu: sense alçar la veu. ¦ Dimpués de preposición va l'infinitivo: sense alçar la veu.
+B infinitivo;gerundio;participio
+B parlar;parlant;parlat
+B llegir;llegint;llegit
+B dir;dient;dit
+E La ciència avança corregint els seus propis errors.
+E Llegit en veu alta, se'n nota el ritme.
+Q Podem discutir sense [alçar/alçant/alçat] la veu.|Tras «sense» va el infinitivo. ¦ Dopo «sense» va l'infinito. ¦ Darrèr de «sense» va er infinitiu. ¦ Després de «sense» va l'infinitiu. ¦ Dimpués de «sense» va l'infinitivo.
+Q La ciència avança [corregint/corregent/corrigint] els seus propis errors.|Los verbos en -ir hacen el gerundio en -int. ¦ I verbi in -ir fanno il gerundio in -int. ¦ Es vèrbs en -ir hèn eth gerondiu en -int. ¦ Els verbs en -ir fan el gerundi en -int. ¦ Los verbos en -ir fan lo cherundio en -int.
+Q El nombre de socis no para de [créixer/creixent/crescut].|«Parar de» va con infinitivo. ¦ «Parar de» vuole l'infinito. ¦ «Parar de» va damb infinitiu. ¦ «Parar de» va amb infinitiu. ¦ «Parar de» va con infinitivo.
+Q Van tardar deu anys [a/en/per] pagar el deute.|«Tardar» lleva «a» delante del infinitivo. ¦ «Tardar» vuole «a» davanti all'infinito. ¦ «Tardar» pòrte «a» dauant der infinitiu. ¦ «Tardar» porta «a» davant de l'infinitiu. ¦ «Tardar» leva «a» debant de l'infinitivo.
+M Van apujar els impostos sense donant explicacions.|Van apujar els impostos sense donar explicacions.|Una preposición nunca lleva gerundio detrás. ¦ Dopo una preposizione non va mai il gerundio. ¦ Darrèr d'ua preposicion jamès va eth gerondiu. ¦ Després d'una preposició no va mai el gerundi. ¦ Dimpués d'una preposición nunca va lo cherundio.
+M Llegint en veu alta, se'n nota el ritme.|Llegit en veu alta, se'n nota el ritme.|Es el texto lo que se lee: participio. ¦ È il testo a essere letto: participio. ¦ Ei eth tèxte çò que se lieg: participi. ¦ És el text el que es llegeix: participi. ¦ Ye lo texto lo que se leye: participio.
+## 24|El registro cuidado ¦ Il registro curato ¦ Eth registre suenhat ¦ El registre acurat ¦ Lo rechistro cudiau
+T En el registro cuidado se conservan los pronombres «en» y «hi» y se evitan calcos del castellano. ¦ Nel registro curato si conservano i pronomi «en» e «hi» e si evitano i calchi dallo spagnolo. ¦ En registre suenhat se sauven es pronòms «en» e «hi» e s'eviten es cauques deth castelhan. ¦ En el registre acurat es conserven els pronoms «en» i «hi» i s'eviten els calcs del castellà. ¦ En o rechistro cudiau se conservan los pronombres «en» y «hi» y s'evitan calcos d'o castellano.
+R Las preposiciones «a», «de», «en» y «amb» caen delante de «que»: convençuda que no hi havia cap recurs. ¦ Le preposizioni «a», «de», «en» e «amb» cadono davanti a «que»: convençuda que no hi havia cap recurs. ¦ Es preposicions «a», «de», «en» e «amb» càden dauant de «que»: convençuda que no hi havia cap recurs. ¦ Les preposicions «a», «de», «en» i «amb» cauen davant de «que»: convençuda que no hi havia cap recurs. ¦ Las preposicions «a», «de», «en» y «amb» cayen debant de «que»: convençuda que no hi havia cap recurs.
+B corriente;cuidado
+B tenir que fer;haver de fer
+B lo que diu;el que diu
+B convençut de que;convençut que
+E No va captar la ironia i es va ofendre.
+E Tot té el seu preu, fins i tot el silenci.
+Q La majoria va votar a favor, convençuda [que/de que/en que] no hi havia cap altre recurs.|La preposición cae delante de «que». ¦ La preposizione cade davanti a «que». ¦ Era preposicion cad dauant de «que». ¦ La preposició cau davant de «que». ¦ La preposición caye debant de «que».
+Q Una anciana va [demanar/preguntar/pedir] la paraula i va parlar sense alçar la veu.|«Pedir» es «demanar»; «preguntar» es hacer una pregunta. ¦ «Chiedere» per ottenere è «demanar»; per sapere è «preguntar». ¦ Entà obtier s'emplegue «demanar»; entà saber, «preguntar». ¦ Per obtenir s'usa «demanar»; per saber, «preguntar». ¦ Ta obtener s'emplega «demanar»; ta saber, «preguntar».
+Q Això és el bo: [hi/ho/en] cap més d'un sentit.|El lugar se recoge con «hi». ¦ Il luogo si riprende con «hi». ¦ Eth lòc se repren damb «hi». ¦ El lloc es recull amb «hi». ¦ Lo puesto se torna a dicir con «hi».
+Q D'aquella crisi vam {[sortir/salir/sortit]~[eixir/salir/eixit]} més units.|«Vam» va con infinitivo. ¦ «Vam» vuole l'infinito. ¦ «Vam» va damb infinitiu. ¦ «Vam» va amb infinitiu. ¦ «Vam» va con infinitivo.
+M Hi ha una contradicció entre lo que diu i lo que fa.|Hi ha una contradicció entre el que diu i el que fa.|«Lo que» no es normativo: «el que». ¦ «Lo que» non è normativo: «el que». ¦ «Lo que» non ei normatiu: «el que». ¦ «Lo que» no és normatiu: «el que». ¦ «Lo que» no ye normativo: «el que».
+M Hi ha que reduir les despeses sense perdre qualitat.|Cal reduir les despeses sense perdre qualitat.|«Hi ha que» es un castellanismo. ¦ «Hi ha que» è un calco dallo spagnolo. ¦ «Hi ha que» ei un castelhanisme. ¦ «Hi ha que» és un castellanisme. ¦ «Hi ha que» ye un castellanismo.

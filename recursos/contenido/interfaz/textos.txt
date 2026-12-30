@@ -1,0 +1,74 @@
+# es|it|arn|ca|arg|va (la última, solo si no sale de la catalana). Los títulos de gramática están en titulos.txt
+Adjetivo|Aggettivo|Adjectiu|Adjectiu|Adchectivo
+Aprende desde las primeras palabras hasta el nivel C2. Elige por dónde empezar. Puedes cambiar cuando quieras y cada idioma guarda su propio progreso.|Impara dalle prime parole fino al livello C2. Scegli da dove cominciare. Puoi cambiare quando vuoi e ogni lingua conserva i propri progressi.|Apren des des prumères paraules enquiath nivèu C2. Tria per a on començar. Pòs cambiar quan volgues e cada lengua sauve eth sòn pròpri progrès.|Aprèn des de les primeres paraules fins al nivell C2. Tria per on començar. Pots canviar quan vulguis i cada llengua desa el seu propi progrés.|Aprende dende las primeras parolas dica lo nivel C2. Tría por án prencipiar. Puez cambiar cuan quieras y cada luenga alza lo suyo propio progreso.|Aprén des de les primeres paraules fins al nivell C2. Tria per on començar. Pots canviar quan vulgues i cada llengua guarda el seu propi progrés.
+Aprender más|Impara di più|Apréner mès|Aprèn-ne més|Aprender más|Aprén-ne més
+Aprueba un examen de C2|Supera un esame di C2|Aprèva un examen de C2|Aprova un examen de C2|Apreba un examen de C2
+Cada palabra culta va junto a la corriente, con su origen y un ejemplo. Son de nivel avanzado, pero puedes empezar cuando quieras. Has visto {0} de {1}.|Ogni parola colta sta accanto a quella comune, con la sua origine e un esempio. Sono di livello avanzato, ma puoi cominciare quando vuoi. Ne hai viste {0} su {1}.|Cada paraula culta va ath costat dera corrent, damb eth sòn origen e un exemple. Son de nivèu auançat, mès pòs començar quan volgues. N'as vist {0} de {1}.|Cada paraula culta va al costat de la corrent, amb el seu origen i un exemple. Són de nivell avançat, però pots començar quan vulguis. N'has vist {0} de {1}.|Cada parola culta va a lo canto d'a corrient, con lo suyo orichen y un eixemplo. Son de nivel abanzau, pero puez prencipiar cuan quieras. N'has visto {0} de {1}.|Cada paraula culta va al costat de la corrent, amb el seu origen i un exemple. Són de nivell avançat, però pots començar quan vulgues. N'has vist {0} de {1}.
+Cambia la palabra marcada por una culta|Sostituisci la parola evidenziata con una colta|Cambia era paraula mercada per ua de culta|Canvia la paraula marcada per una de culta|Cambia la parola marcada por una culta
+Cambiar|Sostituire|Cambiar|Canviar|Cambiar
+Carta formal|Lettera formale|Carta formau|Carta formal|Carta formal
+Carácter y emociones|Carattere ed emozioni|Caractèr e emocions|Caràcter i emocions|Caracter y emocions
+Ciencia|Scienza|Sciéncia|Ciència|Sciencia
+Ciencia y pensamiento|Scienza e pensiero|Sciéncia e pensament|Ciència i pensament|Sciencia y pensamiento
+Ciencia y tiempo|Scienza e tempo|Sciéncia e temps|Ciència i temps|Sciencia y tiempo
+Cinco lenguas, cinco ríos|Cinque lingue, cinque fiumi|Cinc lengües, cinc arrius|Cinc llengües, cinc rius|Cinco luengas, cinco ríos
+Cinco ríos|Cinque fiumi|Cinc arrius|Cinc rius|Cinco ríos
+Debate|Dibattito|Debat|Debat|Debat
+Debate y opinión|Dibattito e opinione|Debat e opinion|Debat i opinió|Debat y opinión
+Debatir con matices|Discutere con le sfumature|Debàter damb matissi|Debatre amb matisos|Debatir con matices
+Derecho y sociedad|Diritto e società|Dret e societat|Dret i societat|Dreito y sociedat
+Economía|Economia|Economia|Economia|Economía
+Economía y sociedad|Economia e società|Economia e societat|Economia i societat|Economía y sociedat
+El arte de decir|L'arte di dire|Er art de díder|L'art de dir|L'arte de dicir
+El discurso más corto|Il discorso più breve|Eth discors mès cuert|El discurs més curt|Lo discurso más curto
+El español usa la voz española de tu dispositivo. Aquí no hemos encontrado ninguna, así que verás la transcripción fonética.|Lo spagnolo usa la voce spagnola del tuo dispositivo. Qui non ne abbiamo trovata nessuna, quindi vedrai la trascrizione fonetica.|Er espanhòu emplegue era votz espanhòla deth tòn dispositiu. Aciu non n'auem trapat cap, atau que veiràs era transcripcion fonetica.|L'espanyol fa servir la veu espanyola del teu dispositiu. Aquí no n'hem trobat cap, així que veuràs la transcripció fonètica.|L'espanyol fa servir la voz espanyola d'o tuyo dispositivo. Aquí no n'hemos trobau garra, asinas que veyerás la transcripción fonetica.|L'espanyol usa la veu espanyola del teu dispositiu. Ací no n'hem trobat cap, així que voràs la transcripció fonètica.
+El pueblo que votó dos veces|Il paese che votò due volte|Eth pòble que votèc dus còps|El poble que va votar dues vegades|Lo lugar que votó dos vegadas|El poble que va votar dos vegades
+En lugar de|Al posto di|En lòc de|En lloc de|En cuenta de
+En lugar de «{0}». Empieza por «{1}».|Al posto di «{0}». Comincia per «{1}».|En lòc de «{0}». Comence per «{1}».|En lloc de «{0}». Comença per «{1}».|En cuenta de «{0}». Prencipia por «{1}».
+En {0} solo están las que aparecen en un diccionario o en textos oficiales.|In {0} ci sono solo quelle che compaiono in un dizionario o in testi ufficiali.|En {0} sonque i son es que apareishen en un diccionari o en tèxtes oficiaus.|En {0} només hi ha les que surten en un diccionari o en textos oficials.|En {0} nomás i son las que amaneixen en un diccionario u en textos oficials.|En {0} només hi ha les que ixen en un diccionari o en textos oficials.
+En «Pronunciar» aparece un botón que escucha tu palabra y te dice qué ha entendido. Funciona en italiano, catalán y español.|In «Pronunciare» compare un pulsante che ascolta la tua parola e ti dice che cosa ha capito. Funziona in italiano, catalano e spagnolo.|En «Prononciar» apareish un boton qu'escote era tua paraula e te ditz qué a comprenut. Foncione en italian, catalan e espanhòu.|A «Pronunciar» surt un botó que escolta la teva paraula i et diu què ha entès. Funciona en italià, català i espanyol.|En «Pronunciar» amaneixe un botón que escuita la tuya parola y te diz qué ha entendiu. Funciona en italiano, catalán y espanyol.|A «Pronunciar» ix un botó que escolta la teua paraula i et diu què ha entés. Funciona en italià, català i espanyol.
+Escribe la palabra culta|Scrivi la parola colta|Escriu era paraula culta|Escriu la paraula culta|Escribe la parola culta
+Escribes una carta formal. ¿Qué frase eliges?|Scrivi una lettera formale. Quale frase scegli?|Escriues ua carta formau. Quina frasa tries?|Escrius una carta formal. Quina frase tries?|Escribes una carta formal. ¿Qué frase trías?
+Español|Spagnolo|Espanhòu|Espanyol|Espanyol
+español|spagnolo|espanhòu|espanyol|espanyol
+Español general de España|Spagnolo generale di Spagna|Espanhòu generau d'Espanha|Espanyol general d'Espanya|Espanyol cheneral d'Espanya
+Estudia los cinco idiomas|Studia le cinque lingue|Estudia es cinc lengües|Estudia les cinc llengües|Estudia las cinco luengas
+Expresión|Espressione|Expression|Expressió|Expresión
+Formal|Formale|Formau|Formal|Formal
+Hablar y escribir con más cuidado|Parlare e scrivere con più cura|Parlar e escríuer damb mès suenh|Parlar i escriure amb més cura|Charrar y escribir con más cudiau
+La corriente por la culta|La comune con la colta|Era corrent pera culta|La corrent per la culta|La corrient por la culta
+La frase que mejor encaja|La frase più adatta|Era frasa que mielhor i quede|La frase que hi escau més|La frase que millor i queda|La frase que millor encaixa
+La misma palabra en todas, lado a lado.|La stessa parola in tutte, fianco a fianco.|Era madeisha paraula en totes, costat per costat.|La mateixa paraula en totes, de costat.|La mesma parola en todas, canto a canto.
+La palabra que faltaba|La parola che mancava|Era paraula que mancaua|La paraula que faltava|La parola que faltaba
+La voz del español|La voce dello spagnolo|Era votz der espanhòu|La veu de l'espanyol|La voz de l'espanyol
+Lengua de los significados|Lingua dei significati|Lengua des significats|Llengua dels significats|Luenga d'os significaus
+Letras y arte|Lettere e arte|Letres e art|Lletres i art|Letras y arte
+Literaria|Letteraria|Literària|Literària|Literaria
+Los significados y las traducciones saldrán en esa lengua. Puedes cambiarla en Ajustes.|I significati e le traduzioni appariranno in questa lingua. Puoi cambiarla nelle Impostazioni.|Es significats e es traduccions apareisheràn en aguesta lengua. La pòs cambiar en Opcions.|Els significats i les traduccions sortiran en aquesta llengua. La pots canviar a Configuració.|Los significaus y las traduccions saldrán en ixa luenga. La puez cambiar en Achustes.|Els significats i les traduccions eixiran en esta llengua. La pots canviar en Configuració.
+Mar abierto|Mare aperto|Mar dubèrta|Mar obert|Mar ubierto|Mar oberta
+Origen|Origine|Origen|Origen|Orichen
+Palabra culta|Parola colta|Paraula culta|Paraula culta|Parola culta
+Palabra culta del día|Parola colta del giorno|Paraula culta deth dia|Paraula culta del dia|Parola culta d'o día
+Palabras cultas|Parole colte|Paraules cultes|Paraules cultes|Parolas cultas
+Palabras cultas: {0}|Parole colte: {0}|Paraules cultes: {0}|Paraules cultes: {0}|Parolas cultas: {0}
+Para decir lo mismo con más precisión.|Per dire la stessa cosa con più precisione.|Entà díder çò de madeish damb mès precision.|Per dir el mateix amb més precisió.|Pa dicir lo mesmo con más precisión.
+Parejas|Coppie|Parelhs|Parelles|Parellas
+Puedes instalar una en los ajustes de voz de tu móvil u ordenador.|Puoi installarne una nelle impostazioni vocali del tuo telefono o computer.|En pòs installar ua enes opcions de votz deth tòn mobil o ordinador.|En pots instal·lar una a la configuració de veu del mòbil o de l'ordinador.|En puez instalar una en los achustes de voz d'o tuyo mobil u ordinador.
+Registro|Registro|Registre|Registre|Rechistro
+Texto|Testo|Tèxte|Text|Texto
+Todas las cultas|Tutte le parole colte|Totes es cultes|Totes les cultes|Todas las cultas
+Una hipótesis equivocada|Un'ipotesi sbagliata|Ua ipotèsi enganhada|Una hipòtesi equivocada|Una hipotesi entivocada
+Une cada culta con la corriente|Unisci ogni parola colta a quella comune|Junh cada culta damb era corrent|Uneix cada culta amb la corrent|Une cada culta con la corrient|Unix cada culta amb la corrent
+Une cada palabra culta con la corriente|Unisci ogni parola colta a quella comune|Junh cada paraula culta damb era corrent|Uneix cada paraula culta amb la corrent|Une cada parola culta con la corrient|Unix cada paraula culta amb la corrent
+Ver la ficha|Vedi la scheda|Veir era ficha|Mostra la fitxa|Veyer la ficha
+Viene del francés «{0}»|Viene dal francese «{0}»|Ven deth francés «{0}»|Ve del francès «{0}»|Viene d'o francés «{0}»|Ve del francés «{0}»
+Viene del griego «{0}»|Viene dal greco «{0}»|Ven deth grèc «{0}»|Ve del grec «{0}»|Viene d'o griego «{0}»
+Viene del latín «{0}»|Viene dal latino «{0}»|Ven deth latin «{0}»|Ve del llatí «{0}»|Viene d'o latín «{0}»
+¿Cuál viene del francés «{0}»?|Quale viene dal francese «{0}»?|Quina ven deth francés «{0}»?|Quina ve del francès «{0}»?|¿Quála viene d'o francés «{0}»?|Quina ve del francés «{0}»?
+¿Cuál viene del griego «{0}»?|Quale viene dal greco «{0}»?|Quina ven deth grèc «{0}»?|Quina ve del grec «{0}»?|¿Quála viene d'o griego «{0}»?
+¿Cuál viene del latín «{0}»?|Quale viene dal latino «{0}»?|Quina ven deth latin «{0}»?|Quina ve del llatí «{0}»?|¿Quála viene d'o latín «{0}»?
+¿Desde qué lengua aprendes español?|Da quale lingua impari lo spagnolo?|Des de quina lengua aprenes espanhòu?|Des de quina llengua aprens espanyol?|¿Dende qué luenga aprendes espanyol?
+Ya hablo español: quiero palabras cultas|Parlo già spagnolo: voglio parole colte|Ja parli espanhòu: voi paraules cultes|Ja parlo espanyol: vull paraules cultes|Ya charro espanyol: quiero parolas cultas|Ja parle espanyol: vull paraules cultes
+el Duero|il Duero|eth Duero|el Duero|lo Duero
+{0} de {1} representadas|{0} su {1} rappresentate|{0} de {1} representades|{0} de {1} representades|{0} de {1} representadas
+{0} de {1} temas dominados.|{0} argomenti su {1} padroneggiati.|{0} de {1} tèmes dominats.|{0} de {1} temes dominats.|{0} de {1} temas dominaus.

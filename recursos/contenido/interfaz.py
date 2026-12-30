@@ -24,6 +24,15 @@ for f in ('1', '2', '3'):
                 if sorted(set(re.findall(r'\{\d\}', t))) != sorted(set(re.findall(r'\{\d\}', es[n]))): print('MARCAS', u, n, t)
                 if re.search(r'[.:?]$', es[n]) and t[-1] != es[n][-1]: print('FINAL', u, n, t)
                 T[u][es[n]] = t
+# textos que no llevan número: la clave es la primera columna
+for f in ('titulos.txt', 'textos.txt'):
+    for l in open(os.path.join(D, f), encoding='utf8'):
+        if not l.strip() or l[0] == '#': continue
+        k, *v = l.rstrip('\n').split('|'); v += [va(v[2])] if len(v) == 4 else []; assert len(v) == 5, l
+        for u, t in zip(L, v):
+            if sorted(set(re.findall(r'\{\d\}', t))) != sorted(set(re.findall(r'\{\d\}', k))): print('MARCAS', u, t)
+            if re.search(r'[.:?]$', k) and t[-1] != k[-1]: print('FINAL', u, t)
+            T[u].setdefault(k, t)
 print('faltan', sorted(set(es) - vistos), 'textos', len(es))
 os.makedirs(OUT, exist_ok=True)
 for u in L: open(os.path.join(OUT, u + '.js'), 'w', encoding='utf8', newline='\n').write(f"window.IDI.{u}=" + json.dumps(T[u], ensure_ascii=False, separators=(',', ':')) + ';\n')

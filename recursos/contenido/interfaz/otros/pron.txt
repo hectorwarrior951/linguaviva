@@ -68,3 +68,30 @@ arg6c|Il plurale delle parole in «-t» si fa in «-z».|Eth plurau des paraules
 arg7a|Accento|Accent|Accent|Accento
 arg7b|accento grafico|accent grafic|accent gràfic|accento grafico
 arg7c|Segna la sillaba forte con regole simili a quelle dello spagnolo, con alcune differenze dell'ortografia del 2023.|Mèrque era sillaba fòrta damb règles semblables as deth castelhan, damb quauques diferéncies dera ortografia de 2023.|Marca la síl·laba forta amb regles semblants a les del castellà, amb algunes diferències de l'ortografia del 2023.|Marca la silaba fuerte con reglas pareixidas a las d'o castellano, con bellas diferencias d'a ortografía de 2023.
+cas0a|c davanti a e, i, e z|c dauant de e, i, e z|c davant de e, i, i z|c debant de e, i, y z
+cas0b|[θ]|[θ]|[θ]|[θ]
+cas0c|La lingua si affaccia tra i denti. In Andalusia, alle Canarie e in tutta l'America di solito suona [s], ed è altrettanto corretto.|Era lengua gésse entre es dents. En Andalosia, Canàries e tota America acostume a sonar [s], e ei tan corrècte.|La llengua surt entre les dents. A Andalusia, les Canàries i tota Amèrica sol sonar [s], i és igual de correcte.|La luenga sale entre los dients. En Andalucía, Canarias y toda America gosa sonar [s], y ye igual de correcto.
+cas1a|j, e g davanti a e, i|j, e g dauant de e, i|j, i g davant de e, i|j, y g debant de e, i
+cas1b|[x]|[x]|[x]|[x]
+cas1c|È uno sfregamento forte in fondo alla bocca. Non suona come la «g» di «gelo».|Ei un frec fòrt en hons dera boca. Non sone coma era «j» aranesa.|És un fregament fort al fons de la boca. No sona com la «j» catalana.|Ye un fregamiento fuerte en o fondo d'a boca. No suena como la «ch» de «chent».
+cas2a|ll e y|ll e y|ll i y|ll y y
+cas2b|[ʝ]|[ʝ]|[ʝ]|[ʝ]
+cas2c|Oggi quasi tutti le pronunciano uguali. Alcune zone distinguono ancora la «ll», che suona come «gli».|Aué lèu toti les prononcien parièr. Quauques zònes encara distinguissen era «ll», que sone coma era «lh» aranesa.|Avui gairebé tothom les pronuncia igual. Algunes zones encara distingeixen la «ll», que sona com la «ll» catalana.|Hue cuasi tot lo mundo las pronuncia igual. Bellas zonas encara distinguen la «ll», que suena como la «ll» aragonesa.
+cas3a|ñ|ñ|ñ|ñ
+cas3b|[ɲ]|[ɲ]|[ɲ]|[ɲ]
+cas3c|È il suono che l'italiano scrive «gn».|Ei eth son qu'er aranés escriu «nh».|És el so que el català escriu «ny».|Ye lo son que l'aragonés escribe «ny».
+cas4a|r e rr|r e rr|r i rr|r y rr
+cas4b|[r] e [ɾ]|[r] e [ɾ]|[r] i [ɾ]|[r] y [ɾ]
+cas4c|Vibra più volte a inizio di parola e quando è doppia; tra vocali, una volta sola.|Vibre diuèrsi còps ath començament de paraula e quan ei dobla; entre vocaus, un solet còp.|Vibra diverses vegades a començament de paraula i quan és doble; entre vocals, una sola vegada.|Vibra cuantas vegadas a lo prencipio de parola y cuan ye doble; entre vocals, una sola vegada.
+cas5a|b e v|b e v|b i v|b y v
+cas5b|[b] e [β]|[b] e [β]|[b] i [β]|[b] y [β]
+cas5c|Le due lettere suonano uguali. Tra vocali le labbra non arrivano a chiudersi.|Es dues letres sonen parièr. Entre vocaus es pòts non s'arriben a barrar.|Les dues lletres sonen igual. Entre vocals els llavis no s'arriben a tancar.|Las dos letras suenan igual. Entre vocals los labios no pleguan a zarrar-se.
+cas6a|h|h|h|h
+cas6b|non suona|non sone|no sona|no suena
+cas6c|Si scrive, ma non si pronuncia mai. Suona solo insieme alla «c»: «ch», [tʃ].|S'escriu, mès jamès se prononcie. Sonque sone quan va damb era «c»: «ch», [tʃ].|S'escriu, però mai no es pronuncia. Només sona quan va amb la «c»: «ch», [tʃ].|S'escribe, pero nunca se pronuncia. Nomás suena cuan va con a «c»: «ch», [tʃ].
+cas7a|Le cinque vocali|Es cinc vocaus|Les cinc vocals|Las cinco vocals
+cas7b|[a e i o u]|[a e i o u]|[a e i o u]|[a e i o u]
+cas7c|Sono sempre cinque e non cambiano nemmeno quando non portano l'accento.|Son tostemp cinc e non càmbien encara que non pòrten era fòrça dera paraula.|Són sempre cinc i no canvien encara que no portin la força de la paraula.|Son siempre cinco y no cambian encara que no leven la fuerza d'a parola.
+cas8a|Accento|Accent|Accent|Accento
+cas8b|accento acuto|accent agut|accent agut|accento agudo
+cas8c|L'accento scritto segna la sillaba forte quando la parola non segue la regola generale.|Er accent mèrque era sillaba fòrta quan era paraula non seguís era règla generau.|L'accent marca la síl·laba forta quan la paraula no segueix la regla general.|L'accento marca la silaba fuerte cuan la parola no sigue la regla cheneral.

@@ -1,0 +1,152 @@
+# 21|C2|Debatir con matices|Debate|⚖️
+W argumento:n|argomento:m:argoménto|argument:m|argument:m|argumento:m
+E Su argumento es sólido, pero no me convence.|Il suo argomento è solido, ma non mi convince.|El seu argument és sòlid, però no em convenç.|Eth sòn argument ei solid, mès non me convenç.|Lo suyo argumento ye solido, pero no me convence.
+W debate:n|dibattito:m:dibàttito|debat:m|debat:m|debat:m
+E El debate se alargó más de lo previsto.|Il dibattito si prolungò più del previsto.|El debat es va allargar més del previst.|Eth debat s'alonguèc mès de çò de previst.|Lo debat s'alargó más d'o previsto.
+W opinión:n|opinione:f:opinióne|opinió:f|opinion:f|opinión:f
+E Cambiar de opinión no es una derrota.|Cambiare opinione non è una sconfitta.|Canviar d'opinió no és una derrota.|Cambiar d'opinion non ei ua pèrta.|Cambiar d'opinión no ye una redota.
+W razón:n|ragione:f:ragióne|raó:f|rason:f|razón:f
+E Aunque tengas razón, escucha a los demás.|Anche se hai ragione, ascolta gli altri.|Encara que {tinguis~tingues} raó, escolta els altres.|Encara qu'ages rason, escota as auti.|Encara que tiengas razón, escucha a los demás.
+W duda:n|dubbio:m|dubte:m|dobte:m|duda:f
+E No cabe ninguna duda de su buena fe.|Non c'è alcun dubbio sulla sua buona fede.|No hi ha cap dubte de la seva bona fe.~No hi ha cap dubte de la seua bona fe.|Non i a cap de dobte dera sua bona fe.|No i hai garra duda d'a suya buena fe.
+W prueba:n|prova:f:pròva|prova:f|pròva:f|preba:f
+E Sin pruebas, la acusación no se sostiene.|Senza prove, l'accusa non regge.|Sense proves, l'acusació no se sosté.|Sense pròves, era acusacion non se sosten.|Sin prebas, l'acusación no se sostiene.
+W conclusión:n|conclusione:f:conclusióne|conclusió:f|conclusion:f|conclusión:f
+E Llegamos a la misma conclusión por caminos distintos.|Siamo arrivati alla stessa conclusione per strade diverse.|Arribem a la mateixa conclusió per camins diferents.|Arribam ara madeisha conclusion per camins diferents.|Plegamos a la mesma conclusión por camins diferents.
+W matiz:n|sfumatura:f|matís:m|matís:m|matiz:m
+E Ese matiz cambia el sentido de toda la frase.|Quella sfumatura cambia il senso di tutta la frase.|Aquest matís canvia el sentit de tota la frase.~Eixe matís canvia el sentit de tota la frase.|Aqueth matís càmbie eth sens de tota era frasa.|Ixe matiz cambia lo sentiu de toda la frase.
+W contradicción:n|contraddizione:f:contraddizióne|contradicció:f|contradiccion:f|contradicción:f
+E Hay una contradicción entre lo que dice y lo que hace.|C'è una contraddizione tra ciò che dice e ciò che fa.|Hi ha una contradicció entre el que diu i el que fa.|I a ua contradiccion entre çò que ditz e çò que hè.|I hai una contradicción entre lo que diz y lo que fa.
+W crítica:n|critica:f:crìtica|crítica:f|critica:f|critica:f
+E Una crítica justa ayuda más que un elogio falso.|Una critica giusta aiuta più di un falso elogio.|Una crítica justa ajuda més que un fals elogi.|Ua critica justa ajude mès qu'un faus elògi.|Una critica chusta aduya más que un falso elochio.
+W convencer:v|convincere::convìncere|convèncer~convéncer|convéncer|convencer
+E Por más que lo intentó, no logró convencernos.|Per quanto ci provasse, non riuscì a convincerci.|Per més que ho va intentar, no ens va poder convèncer.~Per més que ho va intentar, no ens va poder convéncer.|Per mès qu'ac sagèc, non mos podec convéncer.|Por muito que lo prebó, no nos podió convencer.
+W negar:v|negare|negar|remir|negar
+E Nadie puede negar que el problema existe.|Nessuno può negare che il problema esista.|Ningú pot negar que el problema existeix.|Arrés pòt remir qu'eth problèma existís.|Dengún puede negar que lo problema existe.
+W admitir:v|ammettere::amméttere|admetre|adméter|admitir
+E Le costó admitir que se había equivocado.|Ha fatto fatica ad ammettere di essersi sbagliato.|Li va costar admetre que s'havia equivocat.|Li costèc adméter que s'auie enganhat.|Le costó admitir que s'heba entivocau.
+W demostrar:v|dimostrare|demostrar|demostrar|demostrar
+E Los hechos demostraron que estábamos en un error.|I fatti dimostrarono che eravamo in errore.|Els fets van demostrar que estàvem en un error.|Es hèts demostrèren qu'èrem en ua error.|Los feitos demostroron que yéranos en una error.
+W evidente:adj|evidente::evidènte|evident|evident|evident
+E Es evidente que nadie había leído el informe.|È evidente che nessuno aveva letto il rapporto.|És evident que ningú havia llegit l'informe.|Ei evident qu'arrés auie liejut er informe.|Ye evident que dengún heba leyiu l'informe.
+W discutir:v|discutere::discùtere|discutir|discutir|discutir
+E Podemos discutir sin levantar la voz.|Possiamo discutere senza alzare la voce.|Podem discutir sense alçar la veu.|Podem discutir sense auçar era votz.|Podemos discutir sin de alzar la voz.
+D No comparto tu opinión, pero la respeto.|Non condivido la tua opinione, ma la rispetto.|No {comparteixo~compartisc} la {teva~teua} opinió, però la {respecto~respecte}.|Non compartisqui era tua opinion, mès la respècti.|No comparto la tuya opinión, pero la respeto.
+D Dime en qué no estás de acuerdo.|Dimmi su cosa non sei d'accordo.|Digue'm en què no estàs d'acord.|Ditz-me en qué non ès d'acòrd.|Di-me en qué no yes d'acuerdo.
+D Falta una prueba que lo demuestre.|Manca una prova che lo dimostri.|Falta una prova que ho {demostri~demostre}.|Manque ua pròva qu'ac demòstre.|Falta una preba que lo demuestre.
+D Admito que es el punto más débil.|Ammetto che è il punto più debole.|{Admeto~Admet} que és el punt més feble.|Admeti qu'ei eth punt mès fèble.|Admito que ye lo punto más feble.
+D Entonces no estamos tan lejos.|Allora non siamo così lontani.|Aleshores no estem tan lluny.~Llavors no estem tan lluny.|Alavetz non èm tan luenh.|Alavez no somos tan luen.
+# 22|C2|Ciencia y pensamiento|Ciencia|🔬
+W ciencia:n|scienza:f:sciènza|ciència:f|sciéncia:f|ciencia:f
+E La ciencia avanza corrigiendo sus propios errores.|La scienza avanza correggendo i propri errori.|La ciència avança corregint els seus propis errors.|Era sciéncia auance en tot corregir es sues pròpies errors.|La ciencia abanza corrichindo las suyas propias errors.
+W hipótesis:n|ipotesi:f:ipòteṡi|hipòtesi:f|ipotèsi:f|hipotesi:f
+E Si la hipótesis fuera cierta, el resultado sería otro.|Se l'ipotesi fosse vera, il risultato sarebbe un altro.|Si la hipòtesi {fos~fora} certa, el resultat seria un altre.|S'era ipotèsi siguesse vertadèra, eth resultat serie un aute.|Si la hipotesi estase verdadera, lo resultau sería unatro.
+W teoría:n|teoria:f:teorìa|teoria:f|teoria:f|teoría:f
+E En teoría es sencillo; en la práctica, no tanto.|In teoria è semplice; in pratica, non tanto.|En teoria és senzill; a la pràctica, no tant.|En teoria ei simple; ena practica, non tant.|En teoría ye simple; en a practica, no tanto.
+W investigación:n|ricerca:f:ricérca|investigació:f|investigacion:f|investigación:f
+E La investigación exige paciencia y medios.|La ricerca richiede pazienza e mezzi.|La investigació exigeix paciència i mitjans.|Era investigacion exigís paciéncia e mieis.|La investigación exiche paciencia y meyos.
+W método:n|metodo:m:mètodo|mètode:m|metòde:m|metodo:m
+E Cambiaron de método a mitad del estudio.|Cambiarono metodo a metà dello studio.|Van canviar de mètode a meitat de l'estudi.|Cambièren de metòde ara mitat der estudi.|Cambioron de metodo a metat d'o estudio.
+W fenómeno:n|fenomeno:m:fenòmeno|fenomen:m|fenomèn:m|fenomeno:m
+E Este fenómeno aún no tiene explicación.|Questo fenomeno non ha ancora una spiegazione.|{Aquest~Este} fenomen encara no té explicació.|Aguest fenomèn encara non a explicacion.|Iste fenomeno encara no tiene explicación.
+W causa:n|causa:f:càuṡa|causa:f|causa:f|causa:f
+E Conviene no confundir la causa con el efecto.|È bene non confondere la causa con l'effetto.|Convé no confondre la causa amb l'efecte.|Conven non confóner era causa damb er efècte.|Conviene no confundir la causa con l'efecto.
+W consecuencia:n|conseguenza:f:conseguènza|conseqüència:f|conseqüéncia:f|consecuencia:f
+E Nadie previó las consecuencias de aquella decisión.|Nessuno previde le conseguenze di quella decisione.|Ningú va preveure les conseqüències d'aquella decisió.|Arrés previec es conseqüéncies d'aquera decision.|Dengún previó las consecuencias d'aquella decisión.
+W límite:n|limite:m:lìmite|límit:m|limit:m|limite:m
+E Todo saber tiene un límite.|Ogni sapere ha un limite.|Tot saber té un límit.|Tot saber a un limit.|Tot saber tiene un limite.
+W energía:n|energia:f:energìa|energia:f|energia:f|enerchía:f
+E La energía del agua mueve la fábrica.|L'energia dell'acqua muove la fabbrica.|L'energia de l'aigua mou la fàbrica.|Era energia dera aigua botge era fabrica.|L'enerchía de l'augua mueve la fabrica.
+W observar:v|osservare|observar|observar|observar
+E Quien observa sin prisa ve más.|Chi osserva senza fretta vede di più.|Qui observa sense pressa veu més.|Qui obsèrve sense prèssa ve mès.|Qui observa sin prisa veye más.
+W descubrir:v|scoprire|descobrir|descurbir|descubrir
+E Descubrieron el error cuando ya era tarde.|Scoprirono l'errore quando era ormai tardi.|Van descobrir l'error quan ja era tard.|Descurbiren era error quan ja ère tard.|Descubrioron la error cuan ya yera tarde.
+W pensamiento:n|pensiero:m:pensièro|pensament:m|pensament:m|pensamiento:m
+E Su pensamiento influyó en toda una generación.|Il suo pensiero influenzò un'intera generazione.|El seu pensament va influir en tota una generació.|Eth sòn pensament influic en tota ua generacion.|Lo suyo pensamiento influyó en toda una cheneración.
+W conciencia:n|coscienza:f:cosciènza|consciència:f|consciéncia:f|consciencia:f
+E Tengo la conciencia tranquila.|Ho la coscienza tranquilla.|Tinc la consciència tranquil·la.|È era consciéncia tranquilla.|Tiengo la consciencia tranquila.
+W complejo:adj|complesso::complèsso|complex|complèx|complexo
+E El asunto es más complejo de lo que parece.|La questione è più complessa di quanto sembri.|L'assumpte és més complex del que sembla.~L'assumpte és més complex del que pareix.|Er ahèr ei mès complèx de çò que semble.|L'afer ye más complexo d'o que pareix.
+W universo:n|universo:m:univèrso|univers:m|univèrs:m|universo:m
+E Somos una parte minúscula del universo.|Siamo una parte minuscola dell'universo.|Som una part minúscula de l'univers.|Èm ua part minuscula der univèrs.|Somos una parte minuscula de l'universo.
+D ¿Qué ocurre si la hipótesis falla?|Che cosa succede se l'ipotesi non regge?|Què passa si la hipòtesi falla?|Qué se passe s'era ipotèsi non foncione?|Qué pasa si la hipotesi falla?
+D Que habremos aprendido algo.|Che avremo imparato qualcosa.|Que haurem après alguna cosa.|Qu'auram aprenut quauquarren.|Que habremos apreso bella cosa.
+D ¿Y si no encontramos la causa?|E se non troviamo la causa?|I si no trobem la causa?|E se non trobam era causa?|Y si no trobamos la causa?
+D Entonces cambiaremos de método.|Allora cambieremo metodo.|Llavors canviarem de mètode.|Alavetz cambiaram de metòde.|Alavez cambiaremos de metodo.
+D La paciencia también es ciencia.|Anche la pazienza è scienza.|La paciència també és ciència.|Era paciéncia tanben ei sciéncia.|La paciencia tamién ye ciencia.
+# 23|C2|Economía y sociedad|Economía|📈
+W economía:n|economia:f:economìa|economia:f|economia:f|economía:f
+E La economía del valle depende del turismo.|L'economia della valle dipende dal turismo.|L'economia de la vall depèn del turisme.~L'economia de la vall depén del turisme.|Era economia dera val depen deth torisme.|La economía d'a val depende d'o turismo.
+W impuesto:n|tassa:f|impost:m|impòst:m|impuesto:m
+E Subieron los impuestos sin dar explicaciones.|Aumentarono le tasse senza dare spiegazioni.|Van apujar els impostos sense donar explicacions.|Augmentèren es impòsti sense dar explicacions.|Puyoron los impuestos sin de dar explicacions.
+W deuda:n|debito:m:débito|deute:m|deute:m|deuda:f
+E Tardaron diez años en pagar la deuda.|Ci misero dieci anni a pagare il debito.|Van tardar deu anys a pagar el deute.|Tardèren dètz ans a pagar eth deute.|Tardoron diez anyos en pagar la deuda.
+W riqueza:n|ricchezza:f:ricchézza|riquesa:f|riquesa:f|riqueza:f
+E La riqueza está mal repartida.|La ricchezza è mal distribuita.|La riquesa està mal repartida.|Era riquesa ei mau repartida.|La riqueza ye mal repartida.
+W pobreza:n|povertà:f|pobresa:f|praubesa:f|pobreza:f
+E La pobreza no es solo falta de dinero.|La povertà non è solo mancanza di denaro.|La pobresa no és només falta de diners.|Era praubesa non ei sonque manca de sòs.|La pobreza no ye nomás falta de diners.
+W crisis:n|crisi:f:crìṡi|crisi:f|crisi:f|crisi:f
+E De aquella crisis salimos más unidos.|Da quella crisi uscimmo più uniti.|D'aquella crisi vam {sortir~eixir} més units.|D'aquera crisi gessérem mès unidi.|D'aquella crisi saliemos más unius.
+W comercio:n|commercio:m:commèrcio|comerç:m|comèrç:m|comercio:m
+E El pequeño comercio da vida al barrio.|Il piccolo commercio dà vita al quartiere.|El petit comerç dona vida al barri.|Eth petit comèrç da vida ath barri.|Lo chicot comercio da vida a lo barrio.
+W inversión:n|investimento:m:investiménto|inversió:f|inversion:f|inversión:f
+E Sin inversión pública, el hospital habría cerrado.|Senza investimenti pubblici, l'ospedale avrebbe chiuso.|Sense inversió pública, l'hospital hauria tancat.|Sense inversion publica, er espitau aurie barrat.|Sin inversión publica, l'hospital habría zarrau.
+W precio:n|prezzo:m:prèzzo|preu:m|prètz:m|precio:m
+E Todo tiene su precio, incluso el silencio.|Tutto ha il suo prezzo, perfino il silenzio.|Tot té el seu preu, fins i tot el silenci.|Tot a eth sòn prètz, autanplan eth silenci.|Tot tiene lo suyo precio, mesmo lo silencio.
+W población:n|popolazione:f:popolazióne|població:f|poblacion:f|población:f
+E La población envejece año tras año.|La popolazione invecchia anno dopo anno.|La població envelleix any rere any.|Era poblacion envielhís an darrèr an.|La población se fa viella anyo dimpués d'anyo.
+W desarrollo:n|sviluppo:m|desenvolupament:m|desvolopament:m|desembolique:m
+E No hay desarrollo sin educación.|Non c'è sviluppo senza istruzione.|No hi ha desenvolupament sense educació.|Non i a desvolopament sense educacion.|No i hai desembolique sin educación.
+W mayoría:n|maggioranza:f|majoria:f|majoritat:f|mayoría:f
+E La mayoría votó en contra.|La maggioranza votò contro.|La majoria va votar en contra.|Era majoritat votèc en contra.|La mayoría votó en contra.
+W reducir:v|ridurre|reduir|redusir|reducir
+E Hay que reducir los gastos sin perder calidad.|Bisogna ridurre le spese senza perdere qualità.|Cal reduir les despeses sense perdre qualitat.|Cau redusir es despenes sense pèrder qualitat.|Cal reducir los gastos sin de perder calidat.
+W crecer:v|crescere::créscere|créixer~créixer|créisher|creixer
+E El número de socios no deja de crecer.|Il numero dei soci non smette di crescere.|El nombre de socis no para de créixer.|Eth nombre de sòcis non pare de créisher.|Lo numero de socios no para de creixer.
+W justo:adj|giusto|just|just|chusto
+E Un reparto justo evita muchos conflictos.|Una divisione giusta evita molti conflitti.|Un repartiment just evita molts conflictes.|Un repartiment just evite fòrça conflictes.|Un repartimiento chusto evita muitos conflictos.
+W recurso:n|risorsa:f:risórsa|recurs:m|recors:m|recurso:m
+E El agua es un recurso que se agota.|L'acqua è una risorsa che si esaurisce.|L'aigua és un recurs que s'esgota.|Era aigua ei un recors que s'agòte.|L'augua ye un recurso que s'acaba.
+D ¿Por qué suben los precios?|Perché aumentano i prezzi?|Per què pugen els preus?|Per qué pugen es prètzi?|Per qué puyan los precios?
+D Porque faltan recursos.|Perché mancano le risorse.|Perquè falten recursos.|Pr'amor que manquen recorsi.|Porque faltan recursos.
+D La mayoría no lo nota todavía.|La maggioranza non se ne accorge ancora.|La majoria encara no ho nota.|Era majoritat encara non ac nòte.|La mayoría encara no lo nota.
+D Lo notará cuando llegue la crisis.|Se ne accorgerà quando arriverà la crisi.|Ho notarà quan {arribi~arribe} la crisi.|Ac notarà quan arribe era crisi.|Lo notará cuan plegue la crisi.
+D Ojalá te equivoques.|Magari ti sbagliassi.|Tant de bo {t'equivoquis~t'equivoques}.|Tant de bon que t'enganhes.|Tant de bueno que t'entivoques.
+# 24|C2|El arte de decir|Expresión|🪶
+W discurso:n|discorso:m:discórso|discurs:m|discors:m|discurso:m
+E Su discurso fue breve y certero.|Il suo discorso fu breve e preciso.|El seu discurs va ser breu i precís.|Eth sòn discors siguec brèu e precís.|Lo suyo discurso estió breu y preciso.
+W metáfora:n|metafora:f:metàfora|metàfora:f|metafòra:f|metafora:f
+E La metáfora dice una cosa para que entendamos otra.|La metafora dice una cosa perché ne capiamo un'altra.|La metàfora diu una cosa perquè n'entenguem una altra.|Era metafòra ditz ua causa entà que n'entenem ua auta.|La metafora diz una cosa ta que en entendamos unatra.
+W ironía:n|ironia:f:ironìa|ironia:f|ironia:f|ironía:f
+E No captó la ironía y se ofendió.|Non colse l'ironia e si offese.|No va captar la ironia i es va ofendre.|Non comprenec era ironia e s'ofensèc.|No entendió la ironía y s'ofendió.
+W silencio:n|silenzio:m:silènzio|silenci:m|silenci:m|silencio:m
+E A veces el silencio es la mejor respuesta.|A volte il silenzio è la risposta migliore.|De vegades el silenci és la millor resposta.~A vegades el silenci és la millor resposta.|A viatges eth silenci ei era melhor responsa.|A vegadas lo silencio ye la millor respuesta.
+W sentido:n|senso:m:sènso|sentit:m|sens:m|sentiu:m
+E Una coma puede cambiar el sentido de la frase.|Una virgola può cambiare il senso della frase.|Una coma pot canviar el sentit de la frase.|Ua coma pòt cambiar eth sens dera frasa.|Una coma puede cambiar lo sentiu d'a frase.
+W expresión:n|espressione:f:espressióne|expressió:f|expression:f|expresión:f
+E Es una expresión que ya casi nadie usa.|È un'espressione che ormai quasi nessuno usa.|És una expressió que ja quasi ningú fa servir.~És una expressió que ja quasi ningú usa.|Ei ua expression que ja lèu arrés emplegue.|Ye una expresión que ya cuasi dengún emplega.
+W lector:n|lettore:m:lettóre|lector:m|lector:m|lector:m
+E El autor deja que el lector decida.|L'autore lascia che sia il lettore a decidere.|L'autor deixa que el lector {decideixi~decidisca}.|Er autor dèishe qu'eth lector decidisque.|L'autor deixa que lo lector decida.
+W voz:n|voce:f:vóce|veu:f|votz:f|voz:f
+E Leyó el poema en voz baja.|Lesse la poesia a voce bassa.|Va llegir el poema en veu baixa.|Liegec eth poèma en votz baisha.|Leyó lo poema en voz baixa.
+W significado:n|significato:m|significat:m|significat:m|significau:m
+E El significado de una palabra cambia con el tiempo.|Il significato di una parola cambia con il tempo.|El significat d'una paraula canvia amb el temps.|Eth significat d'ua paraula càmbie damb eth temps.|Lo significau d'una parola cambia con o tiempo.
+W interpretar:v|interpretare|interpretar|interpretar|interpretar
+E Cada generación interpreta los clásicos a su manera.|Ogni generazione interpreta i classici a modo suo.|Cada generació interpreta els clàssics a la seva manera.~Cada generació interpreta els clàssics a la seua manera.|Cada generacion interprète es classics ara sua manèra.|Cada cheneración interpreta los clasicos a la suya manera.
+W sugerir:v|suggerire|suggerir|suggerir|sucherir
+E El final sugiere más de lo que cuenta.|Il finale suggerisce più di quanto racconti.|El final suggereix més del que explica.~El final suggerix més del que conta.|Eth finau suggerís mès de çò que conde.|La fin suchiere más d'o que cuenta.
+W sutil:adj|sottile|subtil|subtil|sotil
+E Entre los dos sinónimos hay una diferencia sutil.|Tra i due sinonimi c'è una differenza sottile.|Entre els dos sinònims hi ha una diferència subtil.|Entre es dus sinonims i a ua diferéncia subtila.|Entre los dos sinonimos i hai una diferencia sotil.
+W eterno:adj|eterno::etèrno|etern|etèrn|eterno
+E Aquella tarde de verano parecía eterna.|Quel pomeriggio d'estate sembrava eterno.|Aquella tarda d'estiu semblava eterna.~Aquella vesprada d'estiu pareixia eterna.|Aquera tarde d'ostiu semblaue etèrna.|Aquella tarde de verano pareixeba eterna.
+W belleza:n|bellezza:f:bellézza|bellesa:f|beresa:f|polideza:f
+E La belleza del texto está en lo que calla.|La bellezza del testo sta in ciò che tace.|La bellesa del text està en el que calla.|Era beresa deth tèxte ei en çò que care.|La polideza d'o texto ye en o que calla.
+W ritmo:n|ritmo:m|ritme:m|ritme:m|ritmo:m
+E Leído en voz alta, se nota el ritmo.|Letto ad alta voce, si sente il ritmo.|Llegit en veu alta, se'n nota el ritme.|Liejut en votz nauta, se nòte eth ritme.|Leyiu en voz alta, se nota lo ritmo.
+W símbolo:n|simbolo:m:sìmbolo|símbol:m|simbèu:m|simbolo:m
+E El río es un símbolo del tiempo que pasa.|Il fiume è un simbolo del tempo che passa.|El riu és un símbol del temps que passa.|Er arriu ei un simbèu deth temps que passe.|Lo río ye un simbolo d'o tiempo que pasa.
+D ¿Cómo interpretas el final?|Come interpreti il finale?|Com interpretes el final?|Com interprètes eth finau?|Cómo interpretas la fin?
+D Creo que el silencio es la respuesta.|Credo che il silenzio sia la risposta.|{Crec~Crec} que el silenci és la resposta.|Creigui qu'eth silenci ei era responsa.|Creigo que lo silencio ye la respuesta.
+D A mí me pareció pura ironía.|A me è sembrata pura ironia.|A mi em va semblar pura ironia.~A mi em va paréixer pura ironia.|A jo me semblèc pura ironia.|A yo me pareixió pura ironía.
+D Eso es lo bueno: cabe más de un sentido.|È questo il bello: c'è posto per più di un senso.|Això és el bo: hi cap més d'un sentit.|Aquerò ei çò de bon: i cap mès d'un sens.|Ixo ye lo bueno: i cabe más d'un sentiu.
+D Y el lector tiene la última palabra.|E il lettore ha l'ultima parola.|I el lector té l'última paraula.|E eth lector a era darrèra paraula.|Y lo lector tiene la zaguera parola.

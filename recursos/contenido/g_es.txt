@@ -1,0 +1,395 @@
+## 1|«Ser» y «estar» ¦ «Ser» ed «estar» ¦ «Ser» e «estar» ¦ «Ser» i «estar» ¦ «Ser» y «estar»
+T «Ser» dice qué es algo; «estar» dice cómo o dónde está. ¦ «Ser» dice che cos'è qualcosa; «estar» dice come o dove si trova. ¦ «Ser» ditz qué ei quauquarren; «estar» ditz com o a on ei. ¦ «Ser» diu què és una cosa; «estar» diu com o on està. ¦ «Ser» diz qué ye bella cosa; «estar» diz cómo u án ye.
+R El pronombre sujeto suele omitirse: la terminación del verbo ya indica la persona. ¦ Il pronome soggetto di solito si omette: la desinenza del verbo indica già la persona. ¦ Eth pronòm subjècte normaument s'omet: er acabament deth vèrb ja indique era persona. ¦ El pronom subjecte se sol ometre: la terminació del verb ja indica la persona. ¦ Lo pronombre subchecto normalment s'omite: la terminación d'o verbo ya indica la persona.
+B persona;ser;estar
+B yo;soy;estoy
+B tú;eres;estás
+B él, ella, usted;es;está
+B nosotros;somos;estamos
+B vosotros;sois;estáis
+B ellos, ellas;son;están
+E Mi amigo es italiano.
+E El niño está contento.
+Q La mujer [es/está/eres] amable.|Una cualidad se expresa con «ser». ¦ Una qualità si esprime con «ser». ¦ Ua qualitat s'exprimís damb «ser». ¦ Una qualitat s'expressa amb «ser». ¦ Una cualidat s'expresa con «ser».
+Q La tía [está/es/estás] en casa.|El lugar pide «estar». ¦ Il luogo vuole «estar». ¦ Eth lòc demane «estar». ¦ El lloc demana «estar». ¦ Lo puesto demanda «estar».
+Q [Somos/Sois/Estamos] jóvenes.|Es la forma de «nosotros». ¦ È la forma di «nosotros». ¦ Ei era forma de «nosotros». ¦ És la forma de «nosotros». ¦ Ye la forma de «nosotros».
+Q La puerta [está/es/están] abierta.|Un estado se expresa con «estar». ¦ Uno stato si esprime con «estar». ¦ Un estat s'exprimís damb «estar». ¦ Un estat s'expressa amb «estar». ¦ Un estau s'expresa con «estar».
+M Mi hermana está joven.|Mi hermana es joven.|La edad es una característica: va con «ser». ¦ L'età è una caratteristica: vuole «ser». ¦ Era edat ei ua caracteristica: va damb «ser». ¦ L'edat és una característica: va amb «ser». ¦ La edat ye una caracteristica: va con «ser».
+M El espejo es en la habitación.|El espejo está en la habitación.|El lugar de un objeto se dice con «estar». ¦ Il luogo di un oggetto si dice con «estar». ¦ Eth lòc d'un objècte se ditz damb «estar». ¦ El lloc d'un objecte es diu amb «estar». ¦ Lo puesto d'un obchecto se diz con «estar».
+## 2|Los artículos y «tener» ¦ Gli articoli e «tener» ¦ Es articles e «tener» ¦ Els articles i «tener» ¦ Los articlos y «tener»
+T El artículo concuerda con el nombre: el, la, los, las; un, una, unos, unas. ¦ L'articolo concorda con il nome: el, la, los, las; un, una, unos, unas. ¦ Er article concòrde damb eth nòm: el, la, los, las; un, una, unos, unas. ¦ L'article concorda amb el nom: el, la, los, las; un, una, unos, unas. ¦ L'articlo concuerda con o nombre: el, la, los, las; un, una, unos, unas.
+R «Tener» sirve para la posesión, la edad, el hambre y la sed. ¦ «Tener» serve per il possesso, l'età, la fame e la sete. ¦ «Tener» servís entara possession, era edat, era hame e era set. ¦ «Tener» serveix per a la possessió, l'edat, la fam i la set. ¦ «Tener» sirve ta la posesión, la edat, la fambre y la set.
+B persona;tener
+B yo;tengo
+B tú;tienes
+B él, ella, usted;tiene
+B nosotros;tenemos
+B vosotros;tenéis
+B ellos, ellas;tienen
+E Tengo un hermano.
+E Su hijo tiene dos años.
+Q Mi tío [tiene/tienes/tenemos] tres hijos.|«Mi tío» equivale a «él». ¦ «Mi tío» equivale a «él». ¦ «Mi tío» equivau a «él». ¦ «Mi tío» equival a «él». ¦ «Mi tío» equivale a «él».
+Q [Tengo/Soy/Estoy] mucha hambre.|El hambre y la sed van con «tener». ¦ La fame e la sete vogliono «tener». ¦ Era hame e era set van damb «tener». ¦ La fam i la set van amb «tener». ¦ La fambre y la set van con «tener».
+Q [La/El/Los] casa tiene tres habitaciones.|«Casa» es femenino singular. ¦ «Casa» è femminile singolare. ¦ «Casa» ei femenin singular. ¦ «Casa» és femení singular. ¦ «Casa» ye femenino singular.
+Q [Las/Los/La] llaves están en la mesa.|«Llaves» es femenino plural. ¦ «Llaves» è femminile plurale. ¦ «Llaves» ei femenin plurau. ¦ «Llaves» és femení plural. ¦ «Llaves» ye femenino plural.
+M ¿Eres sed?|¿Tienes sed?|La sed se tiene, no se es. ¦ Per la sete si usa «tener», non «ser». ¦ Entara set s'emplegue «tener», non pas «ser». ¦ Per a la set s'usa «tener», no «ser». ¦ Ta la set s'emplega «tener», no «ser».
+M No tengo el llave de casa.|No tengo la llave de casa.|«Llave» es femenino. ¦ «Llave» è femminile. ¦ «Llave» ei femenin. ¦ «Llave» és femení. ¦ «Llave» ye femenino.
+## 3|Género, número y «hay» ¦ Genere, numero e «hay» ¦ Genre, nombre e «hay» ¦ Gènere, nombre i «hay» ¦ Chenero, numero y «hay»
+T El plural añade -s tras vocal y -es tras consonante: casa, casas; ciudad, ciudades. ¦ Il plurale aggiunge -s dopo vocale ed -es dopo consonante: casa, casas; ciudad, ciudades. ¦ Eth plurau ahig -s darrèr de vocau e -es darrèr de consonanta: casa, casas; ciudad, ciudades. ¦ El plural afegeix -s després de vocal i -es després de consonant: casa, casas; ciudad, ciudades. ¦ Lo plural anyade -s dimpués de vocal y -es dimpués de consonant: casa, casas; ciudad, ciudades.
+R «Hay» presenta algo que existe y no cambia en plural. ¦ «Hay» presenta qualcosa che esiste e non cambia al plurale. ¦ «Hay» presente quauquarren qu'existís e non càmbie en plurau. ¦ «Hay» presenta una cosa que existeix i no canvia en plural. ¦ «Hay» presenta bella cosa que existe y no cambia en plural.
+B singular;plural
+B el gato;los gatos
+B la ciudad;las ciudades
+B el pez;los peces
+E Hay dos ventanas en la cocina.
+E En el valle hay osos.
+Q [Hay/Están/Son] cuatro sillas.|Para decir que algo existe se usa «hay». ¦ Per dire che qualcosa esiste si usa «hay». ¦ Entà díder que quauquarren existís s'emplegue «hay». ¦ Per dir que una cosa existeix s'usa «hay». ¦ Ta dicir que bella cosa existe s'emplega «hay».
+Q La cocina está [limpia/limpio/limpias].|El adjetivo concuerda con «cocina». ¦ L'aggettivo concorda con «cocina». ¦ Er adjectiu concòrde damb «cocina». ¦ L'adjectiu concorda amb «cocina». ¦ L'adchectivo concuerda con «cocina».
+Q Tiene los ojos [verdes/verde/verdas].|Los adjetivos en -e hacen el plural en -es. ¦ Gli aggettivi in -e fanno il plurale in -es. ¦ Es adjectius en -e hèn eth plurau en -es. ¦ Els adjectius en -e fan el plural en -es. ¦ Los adchectivos en -e fan lo plural en -es.
+Q En el río había muchos [peces/pezes/pez].|La z pasa a c delante de e. ¦ La z diventa c davanti a e. ¦ Era z passe a c dauant de e. ¦ La z passa a c davant de e. ¦ La z pasa a c debant de e.
+M Hayn tres habitaciones.|Hay tres habitaciones.|«Hay» no tiene plural. ¦ «Hay» non ha plurale. ¦ «Hay» non a plurau. ¦ «Hay» no té plural. ¦ «Hay» no tiene plural.
+M Está fuego en la chimenea.|Hay fuego en la chimenea.|Lo que se nombra por primera vez va con «hay». ¦ Ciò che si nomina per la prima volta vuole «hay». ¦ Çò que se nomente per prumèr còp va damb «hay». ¦ El que s'anomena per primera vegada va amb «hay». ¦ Lo que se nombra por primera vegada va con «hay».
+## 4|El presente regular ¦ Il presente regolare ¦ Eth present regular ¦ El present regular ¦ Lo present regular
+T Hay tres grupos de verbos: -ar, -er, -ir. Cada uno tiene sus terminaciones. ¦ Ci sono tre gruppi di verbi: -ar, -er, -ir. Ognuno ha le sue desinenze. ¦ I a tres grops de vèrbs: -ar, -er, -ir. Cadun a es sòns acabaments. ¦ Hi ha tres grups de verbs: -ar, -er, -ir. Cadascun té les seves terminacions. ¦ I hai tres grupos de verbos: -ar, -er, -ir. Cadagún tiene las suyas terminacions.
+R Algunos verbos cambian la vocal cuando lleva el acento: quiero, pero queremos; vuelvo, pero volvemos. ¦ Alcuni verbi cambiano la vocale quando porta l'accento: quiero, ma queremos; vuelvo, ma volvemos. ¦ Quauqui vèrbs càmbien era vocau quan pòrte er accent: quiero, mès queremos; vuelvo, mès volvemos. ¦ Alguns verbs canvien la vocal quan porta l'accent: quiero, però queremos; vuelvo, però volvemos. ¦ Bells verbos cambian la vocal cuan leva l'accento: quiero, pero queremos; vuelvo, pero volvemos.
+B persona;hablar;comer;vivir
+B yo;hablo;como;vivo
+B tú;hablas;comes;vives
+B él, ella, usted;habla;come;vive
+B nosotros;hablamos;comemos;vivimos
+B vosotros;habláis;coméis;vivís
+B ellos, ellas;hablan;comen;viven
+E Vivo con mis padres.
+E Comemos fruta todos los días.
+Q El hombre [habla/hablas/hablan] con la mujer.|«El hombre» pide la tercera persona del singular. ¦ «El hombre» vuole la terza persona singolare. ¦ «El hombre» demane era tresau persona deth singular. ¦ «El hombre» demana la tercera persona del singular. ¦ «El hombre» demanda la tercera persona d'o singular.
+Q [Bebemos/Bebimos/Bebamos] agua.|El presente de «nosotros» en -er acaba en -emos. ¦ Il presente di «nosotros» in -er finisce in -emos. ¦ Eth present de «nosotros» en -er acabe en -emos. ¦ El present de «nosotros» en -er acaba en -emos. ¦ Lo present de «nosotros» en -er remata en -emos.
+Q Mi abuelo [vive/vivo/viven] en el pueblo.|«Mi abuelo» equivale a «él». ¦ «Mi abuelo» equivale a «él». ¦ «Mi abuelo» equivau a «él». ¦ «Mi abuelo» equival a «él». ¦ «Mi abuelo» equivale a «él».
+Q [Quiero/Quero/Queremos] dos huevos.|Con «yo», la e acentuada pasa a ie. ¦ Con «yo», la e accentata diventa ie. ¦ Damb «yo», era e accentuada passe a ie. ¦ Amb «yo», la e accentuada passa a ie. ¦ Con «yo», la e accentuada pasa a ie.
+M En esta tienda vende libros.|En esta tienda venden libros.|Sin sujeto concreto se usa la tercera persona del plural. ¦ Senza un soggetto preciso si usa la terza persona plurale. ¦ Sense subjècte concrèt s'emplegue era tresau persona deth plurau. ¦ Sense subjecte concret s'usa la tercera persona del plural. ¦ Sin subchecto concreto s'emplega la tercera persona d'o plural.
+M La niña come un manzana.|La niña come una manzana.|«Manzana» es femenino. ¦ «Manzana» è femminile. ¦ «Manzana» ei femenin. ¦ «Manzana» és femení. ¦ «Manzana» ye femenino.
+## 5|Preposiciones: a, en, de ¦ Preposizioni: a, en, de ¦ Preposicions: a, en, de ¦ Preposicions: a, en, de ¦ Preposicions: a, en, de
+T «A» marca la dirección, «en» el lugar y «de» el origen o la materia. ¦ «A» indica la direzione, «en» il luogo e «de» l'origine o la materia. ¦ «A» indique era direccion, «en» eth lòc e «de» era origina o era matèria. ¦ «A» marca la direcció, «en» el lloc i «de» l'origen o la matèria. ¦ «A» marca l'adreza, «en» lo puesto y «de» l'orichen u la materia.
+R A + el = al; de + el = del. Son las dos únicas contracciones. ¦ A + el = al; de + el = del. Sono le uniche due contrazioni. ¦ A + el = al; de + el = del. Son es dues soletes contraccions. ¦ A + el = al; de + el = del. Són les dues úniques contraccions. ¦ A + el = al; de + el = del. Son las dos solas contraccions.
+B ;el;la
+B a;al;a la
+B de;del;de la
+B en;en el;en la
+E Voy al mercado con mi madre.
+E El mercado está en la plaza.
+Q La tienda abre [a las/en las/de las] nueve.|La hora se dice con «a». ¦ L'ora si dice con «a». ¦ Era ora se ditz damb «a». ¦ L'hora es diu amb «a». ¦ La hora se diz con «a».
+Q Compramos fruta [en el/al/del] mercado.|El lugar de la acción lleva «en». ¦ Il luogo dell'azione vuole «en». ¦ Eth lòc dera accion pòrte «en». ¦ El lloc de l'acció porta «en». ¦ Lo puesto de l'acción leva «en».
+Q La casa es [de/en/a] piedra.|La materia se dice con «de». ¦ La materia si dice con «de». ¦ Era matèria se ditz damb «de». ¦ La matèria es diu amb «de». ¦ La materia se diz con «de».
+Q [Me/Mi/Yo] gusta esta ciudad.|«Gustar» lleva me, te, le, nos, os, les. ¦ «Gustar» vuole me, te, le, nos, os, les. ¦ «Gustar» pòrte me, te, le, nos, os, les. ¦ «Gustar» porta me, te, le, nos, os, les. ¦ «Gustar» leva me, te, le, nos, os, les.
+M En agosto iremos en la playa.|En agosto iremos a la playa.|Con verbos de movimiento, el destino lleva «a». ¦ Con i verbi di movimento, la destinazione vuole «a». ¦ Damb es vèrbs de movement, era destinacion pòrte «a». ¦ Amb verbs de moviment, la destinació porta «a». ¦ Con verbos de movimiento, lo destín leva «a».
+M El barco salió de el puerto.|El barco salió del puerto.|«De el» se contrae en «del». ¦ «De el» si contrae in «del». ¦ «De el» se contrè en «del». ¦ «De el» es contrau en «del». ¦ «De el» se contraye en «del».
+## 6|El pretérito perfecto ¦ Il «pretérito perfecto» ¦ Eth «pretérito perfecto» ¦ El «pretérito perfecto» ¦ Lo «pretérito perfecto»
+T Se forma con «haber» y el participio, que no cambia. Habla de un pasado unido al presente. ¦ Si forma con «haber» e il participio, che non cambia. Parla di un passato legato al presente. ¦ Se forme damb «haber» e eth participi, que non càmbie. Parle d'un passat unit ath present. ¦ Es forma amb «haber» i el participi, que no canvia. Parla d'un passat unit al present. ¦ Se forma con «haber» y lo participio, que no cambia. Charra d'un pasau uniu a lo present.
+R Participios irregulares: hecho, dicho, visto, escrito, puesto, vuelto, roto, abierto. ¦ Participi irregolari: hecho, dicho, visto, escrito, puesto, vuelto, roto, abierto. ¦ Participis irregulars: hecho, dicho, visto, escrito, puesto, vuelto, roto, abierto. ¦ Participis irregulars: hecho, dicho, visto, escrito, puesto, vuelto, roto, abierto. ¦ Participios irregulars: hecho, dicho, visto, escrito, puesto, vuelto, roto, abierto.
+B persona;haber
+B yo;he
+B tú;has
+B él, ella, usted;ha
+B nosotros;hemos
+B vosotros;habéis
+B ellos, ellas;han
+E Ha llovido toda la noche.
+E Este verano hemos viajado mucho.
+Q Hoy no [he/ha/soy] salido de casa.|Con «yo», el auxiliar es «he». ¦ Con «yo», l'ausiliare è «he». ¦ Damb «yo», er auxiliar ei «he». ¦ Amb «yo», l'auxiliar és «he». ¦ Con «yo», l'auxiliar ye «he».
+Q La primavera ha [llegado/llegada/llegando] pronto.|El participio no concuerda con el sujeto. ¦ Il participio non concorda con il soggetto. ¦ Eth participi non concòrde damb eth subjècte. ¦ El participi no concorda amb el subjecte. ¦ Lo participio no concuerda con o subchecto.
+Q Esta mañana ha [hecho/hacido/hecha] frío.|El participio de «hacer» es «hecho». ¦ Il participio di «hacer» è «hecho». ¦ Eth participi de «hacer» ei «hecho». ¦ El participi de «hacer» és «hecho». ¦ Lo participio de «hacer» ye «hecho».
+Q [Ha/Han/Es] habido una tormenta.|«Haber», cuando significa que algo existe, va siempre en singular. ¦ «Haber», quando significa che qualcosa esiste, va sempre al singolare. ¦ «Haber», quan vò díder que quauquarren existís, va tostemp en singular. ¦ «Haber», quan vol dir que una cosa existeix, va sempre en singular. ¦ «Haber», cuan significa que bella cosa existe, va siempre en singular.
+M Se ha rompido el brazo.|Se ha roto el brazo.|El participio de «romper» es «roto». ¦ Il participio di «romper» è «roto». ¦ Eth participi de «romper» ei «roto». ¦ El participi de «romper» és «roto». ¦ Lo participio de «romper» ye «roto».
+M Hace frío y es nevado.|Hace frío y ha nevado.|El único auxiliar es «haber». ¦ L'unico ausiliare è «haber». ¦ Er unic auxiliar ei «haber». ¦ L'únic auxiliar és «haber». ¦ Lo solo auxiliar ye «haber».
+## 7|Verbos con «se» y «doler» ¦ Verbi con «se» e «doler» ¦ Vèrbs damb «se» e «doler» ¦ Verbs amb «se» i «doler» ¦ Verbos con «se» y «doler»
+T En levantarse, lavarse o llamarse, el pronombre cambia con la persona. ¦ In levantarse, lavarse o llamarse, il pronome cambia con la persona. ¦ En levantarse, lavarse o llamarse, eth pronòm càmbie damb era persona. ¦ En levantarse, lavarse o llamarse, el pronom canvia amb la persona. ¦ En levantarse, lavarse u llamarse, lo pronombre cambia con a persona.
+R «Doler» concuerda con lo que duele, y las partes del cuerpo llevan artículo, no posesivo. ¦ «Doler» concorda con ciò che fa male, e le parti del corpo vogliono l'articolo, non il possessivo. ¦ «Doler» concòrde damb çò que hè mau, e es parts deth còs pòrten article, non possessiu. ¦ «Doler» concorda amb el que fa mal, i les parts del cos porten article, no possessiu. ¦ «Doler» concuerda con o que fa mal, y las partes d'o cuerpo levan articlo, no posesivo.
+B persona;levantarse
+B yo;me levanto
+B tú;te levantas
+B él, ella, usted;se levanta
+B nosotros;nos levantamos
+B vosotros;os levantáis
+B ellos, ellas;se levantan
+E Me levanto a las siete.
+E Me duele la cabeza.
+Q [Me/Se/Te] lavo las manos.|Con «yo», el pronombre es «me». ¦ Con «yo», il pronome è «me». ¦ Damb «yo», eth pronòm ei «me». ¦ Amb «yo», el pronom és «me». ¦ Con «yo», lo pronombre ye «me».
+Q Me [duelen/duele/duelo] las piernas.|Duelen «las piernas», en plural. ¦ Fanno male «las piernas», al plurale. ¦ Hèn mau «las piernas», en plurau. ¦ Fan mal «las piernas», en plural. ¦ Fan mal «las piernas», en plural.
+Q Los niños [se/les/nos] lavan los dientes.|Tercera persona: «se». ¦ Terza persona: «se». ¦ Tresau persona: «se». ¦ Tercera persona: «se». ¦ Tercera persona: «se».
+Q [La/Mi/Una] espalda me duele mucho.|El pronombre «me» ya dice de quién es. ¦ Il pronome «me» dice già di chi è. ¦ Eth pronòm «me» ja ditz de qui ei. ¦ El pronom «me» ja diu de qui és. ¦ Lo pronombre «me» ya diz de qui ye.
+M ¿A qué hora te has levantada?|¿A qué hora te has levantado?|Con «haber», el participio no cambia. ¦ Con «haber», il participio non cambia. ¦ Damb «haber», eth participi non càmbie. ¦ Amb «haber», el participi no canvia. ¦ Con «haber», lo participio no cambia.
+M Mi duele la espalda.|Me duele la espalda.|Se dice «me»; «mi» es posesivo. ¦ Si dice «me»; «mi» è possessivo. ¦ Se ditz «me»; «mi» ei possessiu. ¦ Es diu «me»; «mi» és possessiu. ¦ Se diz «me»; «mi» ye posesivo.
+## 8|El imperfecto ¦ L'imperfetto ¦ Er imperfècte ¦ L'imperfet ¦ L'imperfecto
+T Describe el pasado y cuenta costumbres: cómo eran las cosas, qué se hacía siempre. ¦ Descrive il passato e racconta abitudini: com'erano le cose, che cosa si faceva sempre. ¦ Descriu eth passat e conde costums: com èren es causes, qué se hège tostemp. ¦ Descriu el passat i explica costums: com eren les coses, què es feia sempre. ¦ Describe lo pasau y cuenta costumbres: cómo yeran las cosas, qué se feba siempre.
+R Solo hay tres irregulares: ser (era), ir (iba) y ver (veía). ¦ Ci sono solo tre irregolari: ser (era), ir (iba) e ver (veía). ¦ Sonque i a tres irregulars: ser (era), ir (iba) e ver (veía). ¦ Només hi ha tres irregulars: ser (era), ir (iba) i ver (veía). ¦ Nomás i hai tres irregulars: ser (era), ir (iba) y ver (veía).
+B persona;hablar;tener;vivir;ser
+B yo;hablaba;tenía;vivía;era
+B tú;hablabas;tenías;vivías;eras
+B él, ella, usted;hablaba;tenía;vivía;era
+B nosotros;hablábamos;teníamos;vivíamos;éramos
+B vosotros;hablabais;teníais;vivíais;erais
+B ellos, ellas;hablaban;tenían;vivían;eran
+E De pequeño tenía un perro.
+E Las vacas comían hierba.
+Q El gato [dormía/dormiba/durmía] en la cama.|Los verbos en -ir hacen el imperfecto en -ía. ¦ I verbi in -ir fanno l'imperfetto in -ía. ¦ Es vèrbs en -ir hèn er imperfècte en -ía. ¦ Els verbs en -ir fan l'imperfet en -ía. ¦ Los verbos en -ir fan l'imperfecto en -ía.
+Q Los pájaros [cantaban/cantavan/cantaba] en el árbol.|El imperfecto en -aba se escribe con b. ¦ L'imperfetto in -aba si scrive con la b. ¦ Er imperfècte en -aba s'escriu damb b. ¦ L'imperfet en -aba s'escriu amb b. ¦ L'imperfecto en -aba s'escribe con b.
+Q ¿[Tenías/Tenía/Tuvías] animales de pequeña?|Con «tú» acaba en -s. ¦ Con «tú» finisce in -s. ¦ Damb «tú» acabe en -s. ¦ Amb «tú» acaba en -s. ¦ Con «tú» remata en -s.
+Q El burro no [quería/queria/quiería] caminar.|La i lleva tilde. ¦ La i porta l'accento. ¦ Era i pòrte accent. ¦ La i porta accent. ¦ La i leva accento.
+M Sí, y mi abuela hacia queso.|Sí, y mi abuela hacía queso.|«Hacía» es verbo; «hacia» indica dirección. ¦ «Hacía» è un verbo; «hacia» indica direzione. ¦ «Hacía» ei vèrb; «hacia» indique direccion. ¦ «Hacía» és verb; «hacia» indica direcció. ¦ «Hacía» ye verbo; «hacia» indica adreza.
+M El lobo tuve hambre.|El lobo tenía hambre.|Una situación del pasado va en imperfecto. ¦ Una situazione del passato va all'imperfetto. ¦ Ua situacion deth passat va en imperfècte. ¦ Una situació del passat va en imperfet. ¦ Una situación d'o pasau va en imperfecto.
+## 9|El futuro ¦ Il futuro ¦ Eth futur ¦ El futur ¦ Lo futuro
+T Se añade la terminación al infinitivo entero: hablar + é. Es la misma para los tres grupos. ¦ Si aggiunge la desinenza all'infinito intero: hablar + é. È la stessa per i tre gruppi. ¦ S'ahig er acabament ar infinitiu sancer: hablar + é. Ei eth madeish entàs tres grops. ¦ S'afegeix la terminació a l'infinitiu sencer: hablar + é. És la mateixa per als tres grups. ¦ S'anyade la terminación a l'infinitivo entero: hablar + é. Ye la mesma ta los tres grupos.
+R Irregulares: haré, diré, tendré, saldré, vendré, podré, habrá. ¦ Irregolari: haré, diré, tendré, saldré, vendré, podré, habrá. ¦ Irregulars: haré, diré, tendré, saldré, vendré, podré, habrá. ¦ Irregulars: haré, diré, tendré, saldré, vendré, podré, habrá. ¦ Irregulars: haré, diré, tendré, saldré, vendré, podré, habrá.
+B persona;hablar;hacer
+B yo;hablaré;haré
+B tú;hablarás;harás
+B él, ella, usted;hablará;hará
+B nosotros;hablaremos;haremos
+B vosotros;hablaréis;haréis
+B ellos, ellas;hablarán;harán
+E Compraremos los billetes mañana.
+E Haré la maleta esta noche.
+Q El viaje [será/serà/sera] largo.|La tilde española es siempre aguda: á. ¦ L'accento spagnolo è sempre acuto: á. ¦ Er accent espanhòu ei tostemp agut: á. ¦ L'accent espanyol és sempre agut: á. ¦ L'accento espanyol ye siempre agudo: á.
+Q El autobús [saldrá/salirá/saldré] a las ocho.|«Salir» pierde la i y gana una d. ¦ «Salir» perde la i e prende una d. ¦ «Salir» pèrd era i e guanhe ua d. ¦ «Salir» perd la i i guanya una d. ¦ «Salir» pierde la i y gana una d.
+Q Sin mapa os [perderéis/perderás/perdéis].|Con «vosotros» acaba en -éis. ¦ Con «vosotros» finisce in -éis. ¦ Damb «vosotros» acabe en -éis. ¦ Amb «vosotros» acaba en -éis. ¦ Con «vosotros» remata en -éis.
+Q ¿Dónde [iréis/ireis/iráis] este verano?|«Iréis» lleva tilde en la e. ¦ «Iréis» porta l'accento sulla e. ¦ «Iréis» pòrte accent ena e. ¦ «Iréis» porta accent a la e. ¦ «Iréis» leva accento en a e.
+M En vacaciones descansaro.|En vacaciones descansaré.|La primera persona acaba en -é. ¦ La prima persona finisce in -é. ¦ Era prumèra persona acabe en -é. ¦ La primera persona acaba en -é. ¦ La primera persona remata en -é.
+M El hotel estaré cerca de la playa.|El hotel estará cerca de la playa.|«El hotel» pide la tercera persona. ¦ «El hotel» vuole la terza persona. ¦ «El hotel» demane era tresau persona. ¦ «El hotel» demana la tercera persona. ¦ «El hotel» demanda la tercera persona.
+## 10|El pretérito indefinido ¦ Il passato semplice ¦ Eth passat simple ¦ El passat simple ¦ Lo pasau simple
+T Cuenta hechos acabados: ayer, el año pasado, en 1990. ¦ Racconta fatti conclusi: ayer, el año pasado, en 1990. ¦ Conde hèts acabadi: ayer, el año pasado, en 1990. ¦ Explica fets acabats: ayer, el año pasado, en 1990. ¦ Cuenta feitos acabaus: ayer, el año pasado, en 1990.
+R Irregulares frecuentes: fui, hice, tuve, estuve, dije, vine, pude. ¦ Irregolari frequenti: fui, hice, tuve, estuve, dije, vine, pude. ¦ Irregulars frequents: fui, hice, tuve, estuve, dije, vine, pude. ¦ Irregulars freqüents: fui, hice, tuve, estuve, dije, vine, pude. ¦ Irregulars freqüents: fui, hice, tuve, estuve, dije, vine, pude.
+B persona;hablar;comer;subir;ser
+B yo;hablé;comí;subí;fui
+B tú;hablaste;comiste;subiste;fuiste
+B él, ella, usted;habló;comió;subió;fue
+B nosotros;hablamos;comimos;subimos;fuimos
+B vosotros;hablasteis;comisteis;subisteis;fuisteis
+B ellos, ellas;hablaron;comieron;subieron;fueron
+E Perdí el autobús ayer.
+E El barco salió del puerto.
+Q [Esperé/Espero/Esperó] media hora.|La primera persona de -ar acaba en -é. ¦ La prima persona di -ar finisce in -é. ¦ Era prumèra persona de -ar acabe en -é. ¦ La primera persona de -ar acaba en -é. ¦ La primera persona de -ar remata en -é.
+Q Durante la guerra, muchas familias [huyeron/huieron/huyaron].|En -ir, el plural es -ieron o, tras vocal, -yeron. ¦ In -ir, il plurale è -ieron o, dopo vocale, -yeron. ¦ En -ir, eth plurau ei -ieron o, darrèr de vocau, -yeron. ¦ En -ir, el plural és -ieron o, després de vocal, -yeron. ¦ En -ir, lo plural ye -ieron u, dimpués de vocal, -yeron.
+Q Sí, [subí/subió/subía] el año pasado con mi hermano.|«El año pasado» es un tiempo cerrado: primera persona, «subí». ¦ «El año pasado» è un tempo concluso: prima persona, «subí». ¦ «El año pasado» ei un temps barrat: prumèra persona, «subí». ¦ «El año pasado» és un temps tancat: primera persona, «subí». ¦ «El año pasado» ye un tiempo zarrau: primera persona, «subí».
+Q El fuego [destruyó/destruió/destruyé] medio pueblo.|Entre vocales, la i pasa a y. ¦ Tra vocali, la i diventa y. ¦ Entre vocaus, era i passe a y. ¦ Entre vocals, la i passa a y. ¦ Entre vocals, la i pasa a y.
+M Mis compañeros me ayudaran mucho.|Mis compañeros me ayudaron mucho.|La tercera persona del plural acaba en -aron. ¦ La terza persona plurale finisce in -aron. ¦ Era tresau persona deth plurau acabe en -aron. ¦ La tercera persona del plural acaba en -aron. ¦ La tercera persona d'o plural remata en -aron.
+M Me escribó una carta muy larga.|Me escribió una carta muy larga.|En -er e -ir la terminación es -ió. ¦ In -er e -ir la desinenza è -ió. ¦ En -er e -ir er acabament ei -ió. ¦ En -er i -ir la terminació és -ió. ¦ En -er y -ir la terminación ye -ió.
+## 11|Los pronombres lo, la, le, se ¦ I pronomi lo, la, le, se ¦ Es pronòms lo, la, le, se ¦ Els pronoms lo, la, le, se ¦ Los pronombres lo, la, le, se
+T «Lo, la, los, las» sustituyen a lo que recibe la acción; «le, les», a la persona a quien se da o se dice algo. ¦ «Lo, la, los, las» sostituiscono ciò che riceve l'azione; «le, les», la persona a cui si dà o si dice qualcosa. ¦ «Lo, la, los, las» substituïssen çò que recep era accion; «le, les», ara persona ara quau se da o se ditz quauquarren. ¦ «Lo, la, los, las» substitueixen el que rep l'acció; «le, les», la persona a qui es dona o es diu una cosa. ¦ «Lo, la, los, las» substituyen a lo que recibe l'acción; «le, les», a la persona a qui se da u se diz bella cosa.
+R Delante de «lo, la», «le» pasa a «se»: se lo doy. ¦ Davanti a «lo, la», «le» diventa «se»: se lo doy. ¦ Dauant de «lo, la», «le» passe a «se»: se lo doy. ¦ Davant de «lo, la», «le» passa a «se»: se lo doy. ¦ Debant de «lo, la», «le» pasa a «se»: se lo doy.
+B singular;plural
+B me;nos
+B te;os
+B lo, la;los, las
+B le;les
+E No, lo he dejado en casa.
+E Dale un beso a la abuela.
+Q No, [los/les/las] compraremos mañana.|«Los» sustituye a «los billetes». ¦ «Los» sostituisce «los billetes». ¦ «Los» substituís a «los billetes». ¦ «Los» substitueix «los billetes». ¦ «Los» substituye a «los billetes».
+Q [La/Le/Lo] llevaron al hospital.|La persona llevada es una mujer: «la». ¦ La persona portata è una donna: «la». ¦ Era persona portada ei ua hemna: «la». ¦ La persona portada és una dona: «la». ¦ La persona levada ye una muller: «la».
+Q [Le/Lo/La] han hecho un análisis de sangre.|A quien se le hace algo: «le». ¦ A chi si fa qualcosa: «le». ¦ Ath que se hè quauquarren: «le». ¦ A qui es fa una cosa: «le». ¦ A qui se fa bella cosa: «le».
+Q Te [enviaré/enviaré lo/lo enviar] un correo mañana.|El pronombre va delante del verbo conjugado. ¦ Il pronome va davanti al verbo coniugato. ¦ Eth pronòm va dauant deth vèrb conjugat. ¦ El pronom va davant del verb conjugat. ¦ Lo pronombre va debant d'o verbo conchugau.
+M Las máquinas no pueden lo hacer todo.|Las máquinas no lo pueden hacer todo.|El pronombre va delante del verbo conjugado o unido al infinitivo. ¦ Il pronome va davanti al verbo coniugato o unito all'infinito. ¦ Eth pronòm va dauant deth vèrb conjugat o unit ar infinitiu. ¦ El pronom va davant del verb conjugat o unit a l'infinitiu. ¦ Lo pronombre va debant d'o verbo conchugau u uniu a l'infinitivo.
+M Me se ha pinchado una rueda.|Se me ha pinchado una rueda.|«Se» va siempre delante de «me» y «te». ¦ «Se» va sempre davanti a «me» e «te». ¦ «Se» va tostemp dauant de «me» e «te». ¦ «Se» va sempre davant de «me» i «te». ¦ «Se» va siempre debant de «me» y «te».
+## 12|El imperativo ¦ L'imperativo ¦ Er imperatiu ¦ L'imperatiu ¦ L'imperativo
+T Con «tú» coincide con la tercera persona del presente: habla, come, abre. ¦ Con «tú» coincide con la terza persona del presente: habla, come, abre. ¦ Damb «tú» coïncidís damb era tresau persona deth present: habla, come, abre. ¦ Amb «tú» coincideix amb la tercera persona del present: habla, come, abre. ¦ Con «tú» coincide con a tercera persona d'o present: habla, come, abre.
+R En negativo se usa el subjuntivo, y el pronombre pasa delante: levántate, no te levantes. ¦ Al negativo si usa il congiuntivo, e il pronome passa davanti: levántate, no te levantes. ¦ En negatiu s'emplegue eth subjontiu, e eth pronòm passe dauant: levántate, no te levantes. ¦ En negatiu s'usa el subjuntiu, i el pronom passa davant: levántate, no te levantes. ¦ En negativo s'emplega lo subchuntivo, y lo pronombre pasa debant: levántate, no te levantes.
+B persona;sí;no
+B tú;habla;no hables
+B usted;hable;no hable
+B vosotros;hablad;no habléis
+B ustedes;hablen;no hablen
+E Respira despacio.
+E Abre la boca, por favor.
+Q [Lávate/Te lava/Lávase] la herida con agua limpia.|En afirmativo, el pronombre va unido al final. ¦ All'affermativo, il pronome va unito alla fine. ¦ En afirmatiu, eth pronòm va unit ara fin. ¦ En afirmatiu, el pronom va unit al final. ¦ En afirmativo, lo pronombre va uniu a la fin.
+Q No [firmes/firma/firmas] el contrato sin leerlo.|La orden negativa usa el subjuntivo. ¦ L'ordine negativo usa il congiuntivo. ¦ Er orde negatiu emplegue eth subjontiu. ¦ L'ordre negativa usa el subjuntiu. ¦ L'orden negativa emplega lo subchuntivo.
+Q [Tome/Toma/Tomas] esta medicina y descanse.|Con «usted»: tome, descanse. ¦ Con «usted»: tome, descanse. ¦ Damb «usted»: tome, descanse. ¦ Amb «usted»: tome, descanse. ¦ Con «usted»: tome, descanse.
+Q No [olvides/olvida/olvidas] nunca tu lengua.|Con «no», subjuntivo. ¦ Con «no», congiuntivo. ¦ Damb «no», subjontiu. ¦ Amb «no», subjuntiu. ¦ Con «no», subchuntivo.
+M No llora, que todo se arreglará.|No llores, que todo se arreglará.|La orden negativa de «tú» es «no llores». ¦ L'ordine negativo di «tú» è «no llores». ¦ Er orde negatiu de «tú» ei «no llores». ¦ L'ordre negativa de «tú» és «no llores». ¦ L'orden negativa de «tú» ye «no llores».
+M Escribes las palabras nuevas en el cuaderno.|Escribe las palabras nuevas en el cuaderno.|El imperativo de «tú» no lleva -s. ¦ L'imperativo di «tú» non ha la -s. ¦ Er imperatiu de «tú» non pòrte -s. ¦ L'imperatiu de «tú» no porta -s. ¦ L'imperativo de «tú» no leva -s.
+## 13|El subjuntivo presente ¦ Il congiuntivo presente ¦ Eth subjontiu present ¦ El subjuntiu present ¦ Lo subchuntivo present
+T Aparece tras deseo, duda, emoción o necesidad: quiero que, dudo que, me alegra que. ¦ Si usa dopo desiderio, dubbio, emozione o necessità: quiero que, dudo que, me alegra que. ¦ Apareish darrèr de desir, dobte, emocion o necessitat: quiero que, dudo que, me alegra que. ¦ Apareix després de desig, dubte, emoció o necessitat: quiero que, dudo que, me alegra que. ¦ Apareixe dimpués de deseyo, duda, emoción u necesidat: quiero que, dudo que, me alegra que.
+R Se intercambian las vocales: -ar toma e, y -er e -ir toman a. ¦ Le vocali si scambiano: -ar prende e, -er e -ir prendono a. ¦ Es vocaus s'escàmbien: -ar pren e, e -er e -ir prenen a. ¦ Les vocals s'intercanvien: -ar pren e, i -er i -ir prenen a. ¦ Las vocals s'intercambian: -ar prene e, y -er y -ir prenen a.
+B persona;hablar;comer;tener
+B yo;hable;coma;tenga
+B tú;hables;comas;tengas
+B él, ella, usted;hable;coma;tenga
+B nosotros;hablemos;comamos;tengamos
+B vosotros;habléis;comáis;tengáis
+B ellos, ellas;hablen;coman;tengan
+E Espero que encuentres trabajo pronto.
+E Es posible que mañana haya huelga.
+Q El jefe no quiere que [lleguemos/llegamos/llegaremos] tarde.|«Querer que» pide subjuntivo. ¦ «Querer que» vuole il congiuntivo. ¦ «Querer que» demane subjontiu. ¦ «Querer que» demana subjuntiu. ¦ «Querer que» demanda subchuntivo.
+Q Necesitamos herramientas que [funcionen/funcionan/funcionaron].|Se busca algo que aún no se conoce: subjuntivo. ¦ Si cerca qualcosa che ancora non si conosce: congiuntivo. ¦ Se cèrque quauquarren qu'encara non se coneish: subjontiu. ¦ Es busca una cosa que encara no es coneix: subjuntiu. ¦ Se busca bella cosa que encara no se conoixe: subchuntivo.
+Q Cuando [llegues/llegas/llegarás] a la oficina, llámame.|«Cuando» con valor de futuro lleva subjuntivo. ¦ «Cuando» con valore di futuro vuole il congiuntivo. ¦ «Cuando» damb valor de futur pòrte subjontiu. ¦ «Cuando» amb valor de futur porta subjuntiu. ¦ «Cuando» con valor de futuro leva subchuntivo.
+Q No creo que [valga/vale/valdrá] la pena tanto esfuerzo.|«Creer» en negativo pide subjuntivo. ¦ «Creer» al negativo vuole il congiuntivo. ¦ «Creer» en negatiu demane subjontiu. ¦ «Creer» en negatiu demana subjuntiu. ¦ «Creer» en negativo demanda subchuntivo.
+M Es una lástima que se pierde este oficio.|Es una lástima que se pierda este oficio.|Una valoración con «que» lleva subjuntivo. ¦ Una valutazione con «que» vuole il congiuntivo. ¦ Ua valoracion damb «que» pòrte subjontiu. ¦ Una valoració amb «que» porta subjuntiu. ¦ Una valoración con «que» leva subchuntivo.
+M Me alegra que has venido.|Me alegra que hayas venido.|Una emoción con «que» lleva subjuntivo. ¦ Un'emozione con «que» vuole il congiuntivo. ¦ Ua emocion damb «que» pòrte subjontiu. ¦ Una emoció amb «que» porta subjuntiu. ¦ Una emoción con «que» leva subchuntivo.
+## 14|El condicional ¦ Il condizionale ¦ Eth condicionau ¦ El condicional ¦ Lo condicional
+T Expresa lo que haríamos, un consejo o una petición amable. ¦ Esprime ciò che faremmo, un consiglio o una richiesta gentile. ¦ Exprimís çò que haríem, un conselh o ua demana amabla. ¦ Expressa el que faríem, un consell o una petició amable. ¦ Expresa lo que faríanos, un consello u una petición amable.
+R Usa la misma raíz que el futuro: haré, haría; tendré, tendría. ¦ Usa la stessa radice del futuro: haré, haría; tendré, tendría. ¦ Emplegue era madeisha arraïtz qu'eth futur: haré, haría; tendré, tendría. ¦ Usa la mateixa arrel que el futur: haré, haría; tendré, tendría. ¦ Emplega la mesma radiz que lo futuro: haré, haría; tendré, tendría.
+B persona;hablar;hacer
+B yo;hablaría;haría
+B tú;hablarías;harías
+B él, ella, usted;hablaría;haría
+B nosotros;hablaríamos;haríamos
+B vosotros;hablaríais;haríais
+B ellos, ellas;hablarían;harían
+E Iría en bicicleta, pero llueve.
+E Te esperaría en la estación.
+Q [Tendrías/Tendrás/Tenerías] que descansar más.|Un consejo amable va en condicional. ¦ Un consiglio gentile va al condizionale. ¦ Un conselh amable va en condicionau. ¦ Un consell amable va en condicional. ¦ Un consello amable va en condicional.
+Q Si tuviera coche, [iría/fuera/iré] más a menudo.|La consecuencia de una hipótesis va en condicional. ¦ La conseguenza di un'ipotesi va al condizionale. ¦ Era conseqüéncia d'ua ipotèsi va en condicionau. ¦ La conseqüència d'una hipòtesi va en condicional. ¦ La consecuencia d'una hipotesi va en condicional.
+Q Si pudiera votar, lo [haría/hacería/hará].|«Hacer» en condicional es «haría». ¦ «Hacer» al condizionale è «haría». ¦ «Hacer» en condicionau ei «haría». ¦ «Hacer» en condicional és «haría». ¦ «Hacer» en condicional ye «haría».
+Q Si las piedras hablaran, [contarían/contarán/contaran] muchas historias.|Tercera persona del plural: -ían. ¦ Terza persona plurale: -ían. ¦ Tresau persona deth plurau: -ían. ¦ Tercera persona del plural: -ían. ¦ Tercera persona d'o plural: -ían.
+M Si tendría coche, iría más a menudo.|Si tuviera coche, iría más a menudo.|Tras «si» no va el condicional. ¦ Dopo «si» non va il condizionale. ¦ Darrèr de «si» non va eth condicionau. ¦ Després de «si» no va el condicional. ¦ Dimpués de «si» no va lo condicional.
+M Tienes razón. Yo tampoco irería.|Tienes razón. Yo tampoco iría.|El condicional de «ir» es «iría». ¦ Il condizionale di «ir» è «iría». ¦ Eth condicionau de «ir» ei «iría». ¦ El condicional de «ir» és «iría». ¦ Lo condicional de «ir» ye «iría».
+## 15|El subjuntivo imperfecto ¦ Il congiuntivo imperfetto ¦ Er imperfècte de subjontiu ¦ L'imperfet de subjuntiu ¦ L'imperfecto de subchuntivo
+T Se usa tras «si» en hipótesis y tras un verbo en pasado que pide subjuntivo. ¦ Si usa dopo «si» nelle ipotesi e dopo un verbo al passato che vuole il congiuntivo. ¦ S'emplegue darrèr de «si» enes ipotèsis e darrèr d'un vèrb en passat que demane subjontiu. ¦ S'usa després de «si» en hipòtesis i després d'un verb en passat que demana subjuntiu. ¦ S'emplega dimpués de «si» en hipotesis y dimpués d'un verbo en pasau que demanda subchuntivo.
+R Sale de la tercera persona del plural del pasado: tuvieron, tuviera. También vale -se: tuviese. ¦ Si ricava dalla terza persona plurale del passato: tuvieron, tuviera. Va bene anche -se: tuviese. ¦ Ven dera tresau persona deth plurau deth passat: tuvieron, tuviera. Tanben vau -se: tuviese. ¦ Surt de la tercera persona del plural del passat: tuvieron, tuviera. També val -se: tuviese. ¦ Sale d'a tercera persona d'o plural d'o pasau: tuvieron, tuviera. Tamién vale -se: tuviese.
+B persona;hablar;comer;tener
+B yo;hablara;comiera;tuviera
+B tú;hablaras;comieras;tuvieras
+B él, ella, usted;hablara;comiera;tuviera
+B nosotros;habláramos;comiéramos;tuviéramos
+B vosotros;hablarais;comierais;tuvierais
+B ellos, ellas;hablaran;comieran;tuvieran
+E El maestro nos pidió que leyéramos en voz alta.
+E Me gustaría que cantaras con nosotros.
+Q Me pidió que le [enviara/envíe/envió] una foto.|El verbo principal está en pasado: subjuntivo imperfecto. ¦ Il verbo principale è al passato: congiuntivo imperfetto. ¦ Eth vèrb principau ei en passat: imperfècte de subjontiu. ¦ El verb principal està en passat: imperfet de subjuntiu. ¦ Lo verbo prencipal ye en pasau: imperfecto de subchuntivo.
+Q Preferiría que [fuéramos/vamos/iríamos] al cine.|El imperfecto de subjuntivo de «ir» es «fuera». ¦ L'imperfetto del congiuntivo di «ir» è «fuera». ¦ Er imperfècte de subjontiu de «ir» ei «fuera». ¦ L'imperfet de subjuntiu de «ir» és «fuera». ¦ L'imperfecto de subchuntivo de «ir» ye «fuera».
+Q Si [hubieran/habrían/han] ganado la batalla, todo sería diferente.|Tras «si» irreal, «hubieran», nunca «habrían». ¦ Dopo un «si» irreale, «hubieran», mai «habrían». ¦ Darrèr de «si» irreau, «hubieran», jamès «habrían». ¦ Després de «si» irreal, «hubieran», mai «habrían». ¦ Dimpués de «si» irreal, «hubieran», nunca «habrían».
+Q Es una lástima que no [viniera/venía/vino] más gente.|«Es una lástima que» pide subjuntivo. ¦ «Es una lástima que» vuole il congiuntivo. ¦ «Es una lástima que» demane subjontiu. ¦ «Es una lástima que» demana subjuntiu. ¦ «Es una lástima que» demanda subchuntivo.
+M El autor quería que el lector dudaba.|El autor quería que el lector dudara.|«Quería que» lleva subjuntivo imperfecto. ¦ «Quería que» vuole il congiuntivo imperfetto. ¦ «Quería que» pòrte imperfècte de subjontiu. ¦ «Quería que» porta imperfet de subjuntiu. ¦ «Quería que» leva imperfecto de subchuntivo.
+M Si no habría llovido, la fiesta habría durado más.|Si no hubiera llovido, la fiesta habría durado más.|Tras «si» no va el condicional. ¦ Dopo «si» non va il condizionale. ¦ Darrèr de «si» non va eth condicionau. ¦ Després de «si» no va el condicional. ¦ Dimpués de «si» no va lo condicional.
+## 16|Adverbios y comparación ¦ Avverbi e confronti ¦ Advèrbis e comparacion ¦ Adverbis i comparació ¦ Adverbios y comparación
+T Se compara con más... que, menos... que y tan... como. ¦ Si confronta con más... que, menos... que e tan... como. ¦ Se compare damb más... que, menos... que e tan... como. ¦ Es compara amb más... que, menos... que i tan... como. ¦ Se compara con más... que, menos... que y tan... como.
+R «Muy» va con adjetivos y adverbios; «mucho», con verbos y nombres. ¦ «Muy» va con aggettivi e avverbi; «mucho», con verbi e nomi. ¦ «Muy» va damb adjectius e advèrbis; «mucho», damb vèrbs e nòms. ¦ «Muy» va amb adjectius i adverbis; «mucho», amb verbs i noms. ¦ «Muy» va con adchectivos y adverbios; «mucho», con verbos y nombres.
+B normal;más;el más
+B bueno;mejor;el mejor
+B malo;peor;el peor
+B alto;más alto;el más alto
+E Tu primo es más alto que tú.
+E El avión es más rápido que el tren.
+Q Tu coche es [muy/mucho/mucha] rápido.|Ante adjetivo, «muy». ¦ Davanti ad aggettivo, «muy». ¦ Dauant d'adjectiu, «muy». ¦ Davant d'adjectiu, «muy». ¦ Debant d'adchectivo, «muy».
+Q Mi madre trabaja [mucho/muy/mucha].|Con un verbo, «mucho». ¦ Con un verbo, «mucho». ¦ Damb un vèrb, «mucho». ¦ Amb un verb, «mucho». ¦ Con un verbo, «mucho».
+Q Es el edificio más antiguo [de/que/en] la ciudad.|El superlativo se completa con «de». ¦ Il superlativo si completa con «de». ¦ Eth superlatiu se complète damb «de». ¦ El superlatiu es completa amb «de». ¦ Lo superlativo se completa con «de».
+Q La abuela cocina muy [bien/buena/bueno].|Con un verbo va el adverbio «bien». ¦ Con un verbo va l'avverbio «bien». ¦ Damb un vèrb va er advèrbi «bien». ¦ Amb un verb va l'adverbi «bien». ¦ Con un verbo va l'adverbio «bien».
+M En aquella época la vida era más duro.|En aquella época la vida era más dura.|El adjetivo concuerda con «vida», femenino. ¦ L'aggettivo concorda con «vida», femminile. ¦ Er adjectiu concòrde damb «vida», femenin. ¦ L'adjectiu concorda amb «vida», femení. ¦ L'adchectivo concuerda con «vida», femenino.
+M Este autobús es demasiada lento.|Este autobús es demasiado lento.|Ante adjetivo, «demasiado» no cambia. ¦ Davanti ad aggettivo, «demasiado» non cambia. ¦ Dauant d'adjectiu, «demasiado» non càmbie. ¦ Davant d'adjectiu, «demasiado» no canvia. ¦ Debant d'adchectivo, «demasiado» no cambia.
+## 17|Demostrativos y relativos ¦ Dimostrativi e relativi ¦ Demostratius e relatius ¦ Demostratius i relatius ¦ Demostrativos y relativos
+T Hay tres distancias: este (aquí), ese (ahí), aquel (allí). ¦ Ci sono tre distanze: este (aquí), ese (ahí), aquel (allí). ¦ I a tres distàncies: este (aquí), ese (ahí), aquel (allí). ¦ Hi ha tres distàncies: este (aquí), ese (ahí), aquel (allí). ¦ I hai tres distancias: este (aquí), ese (ahí), aquel (allí).
+R «Que» es el relativo general; «quien» es para personas; «cuyo» concuerda con lo poseído. ¦ «Que» è il relativo generale; «quien» è per le persone; «cuyo» concorda con la cosa posseduta. ¦ «Que» ei eth relatiu generau; «quien» ei entà persones; «cuyo» concòrde damb çò de possedit. ¦ «Que» és el relatiu general; «quien» és per a persones; «cuyo» concorda amb el que es posseeix. ¦ «Que» ye lo relativo cheneral; «quien» ye ta personas; «cuyo» concuerda con o que se posede.
+B singular;plural
+B este, esta;estos, estas
+B ese, esa;esos, esas
+B aquel, aquella;aquellos, aquellas
+E El escritor, cuya obra es extensa, murió joven.
+E Quien tiene poder tiene responsabilidad.
+Q [Este/Esta/Esto] hotel no es barato.|«Hotel» es masculino. ¦ «Hotel» è maschile. ¦ «Hotel» ei masculin. ¦ «Hotel» és masculí. ¦ «Hotel» ye masculino.
+Q Quedan pocos testigos de [aquella/aquel/aquello] época.|«Época» es femenino. ¦ «Época» è femminile. ¦ «Época» ei femenin. ¦ «Época» és femení. ¦ «Época» ye femenino.
+Q Es una canción [que/quien/cuya] se canta desde hace siglos.|«Que» sirve para cosas y personas. ¦ «Que» serve per cose e persone. ¦ «Que» servís entà causes e persones. ¦ «Que» serveix per a coses i persones. ¦ «Que» sirve ta cosas y personas.
+Q Buscamos personas [que/quienes/las cuales] tengan experiencia.|Sin preposición ni coma, «que». ¦ Senza preposizione né virgola, «que». ¦ Sense preposicion ne coma, «que». ¦ Sense preposició ni coma, «que». ¦ Sin preposición ni coma, «que».
+M Estos datos no es correctos.|Estos datos no son correctos.|El verbo va en plural, como «estos datos». ¦ Il verbo va al plurale, come «estos datos». ¦ Eth vèrb va en plurau, coma «estos datos». ¦ El verb va en plural, com «estos datos». ¦ Lo verbo va en plural, como «estos datos».
+M Qué tiene poder tiene responsabilidad.|Quien tiene poder tiene responsabilidad.|Para personas en general se usa «quien». ¦ Per le persone in generale si usa «quien». ¦ Entà persones en generau s'emplegue «quien». ¦ Per a persones en general s'usa «quien». ¦ Ta personas en cheneral s'emplega «quien».
+## 18|Conectores ¦ Connettivi ¦ Connectors ¦ Connectors ¦ Connectors
+T Unen ideas: sin embargo (contraste), por lo tanto (consecuencia), además (suma), aunque (obstáculo). ¦ Uniscono le idee: sin embargo (contrasto), por lo tanto (conseguenza), además (aggiunta), aunque (ostacolo). ¦ Unissen idèes: sin embargo (contrast), por lo tanto (conseqüéncia), además (ahijuda), aunque (obstacle). ¦ Uneixen idees: sin embargo (contrast), por lo tanto (conseqüència), además (suma), aunque (obstacle). ¦ Unen ideyas: sin embargo (contraste), por lo tanto (consecuencia), además (suma), aunque (obstaclo).
+R «Aunque» con indicativo habla de un hecho; con subjuntivo, de algo posible. ¦ «Aunque» con l'indicativo parla di un fatto; con il congiuntivo, di qualcosa di possibile. ¦ «Aunque» damb indicatiu parle d'un hèt; damb subjontiu, de quauquarren possible. ¦ «Aunque» amb indicatiu parla d'un fet; amb subjuntiu, d'una cosa possible. ¦ «Aunque» con indicativo charra d'un feito; con subchuntivo, de bella cosa posible.
+B sentido;construcción
+B contraste;sin embargo
+B consecuencia;por lo tanto
+B causa;porque
+E Sin embargo, la tradición no ha desaparecido.
+E Por lo tanto, hay que llegar a un acuerdo.
+Q [Aunque/Porque/Además] el teatro era pequeño, siempre estaba lleno.|Hay un obstáculo que no impide: «aunque». ¦ C'è un ostacolo che non impedisce: «aunque». ¦ I a un obstacle que non empedís: «aunque». ¦ Hi ha un obstacle que no impedeix: «aunque». ¦ I hai un obstaclo que no impide: «aunque».
+Q No vino [porque/aunque/sin embargo] estaba enfermo.|Se da la causa: «porque». ¦ Si dà la causa: «porque». ¦ Se da era causa: «porque». ¦ Es dona la causa: «porque». ¦ Se da la causa: «porque».
+Q [Además/Aunque/Porque], el teatro estaba medio vacío.|Se añade una idea: «además». ¦ Si aggiunge un'idea: «además». ¦ S'ahig ua idèa: «además». ¦ S'afegeix una idea: «además». ¦ S'anyade una ideya: «además».
+Q [Mientras/Aunque/Sin embargo] haya vida, habrá esperanza.|«Mientras» indica que dos cosas duran a la vez. ¦ «Mientras» indica che due cose durano insieme. ¦ «Mientras» indique que dues causes duren ath còp. ¦ «Mientras» indica que dues coses duren alhora. ¦ «Mientras» indica que dos cosas duran a la vegada.
+M No vino por que estaba enfermo.|No vino porque estaba enfermo.|La causa se escribe junta: «porque». ¦ La causa si scrive unita: «porque». ¦ Era causa s'escriu amassa: «porque». ¦ La causa s'escriu junta: «porque». ¦ La causa s'escribe chunta: «porque».
+M Su estilo es sencillo sino preciso.|Su estilo es sencillo pero preciso.|«Sino» solo corrige una negación. ¦ «Sino» corregge solo una negazione. ¦ «Sino» sonque corregís ua negacion. ¦ «Sino» només corregeix una negació. ¦ «Sino» nomás corriche una negación.
+## 19|Pasiva, «se» y perífrasis ¦ Passivo, «se» e perifrasi ¦ Passiva, «se» e perifrasis ¦ Passiva, «se» i perífrasis ¦ Pasiva, «se» y perifrasis
+T La pasiva va con «ser» y participio concordado; al hablar se prefiere «se». ¦ Il passivo si fa con «ser» e il participio concordato; nel parlato si preferisce «se». ¦ Era passiva va damb «ser» e participi concordat; en parlar se preferís «se». ¦ La passiva va amb «ser» i participi concordat; en parlar es prefereix «se». ¦ La pasiva va con «ser» y participio concordau; en charrar se prefiere «se».
+R Obligación: hay que (general), tener que (de alguien). «Deber de» indica probabilidad. ¦ Obbligo: hay que (generale), tener que (di qualcuno). «Deber de» indica probabilità. ¦ Obligacion: hay que (generau), tener que (de quauquarrés). «Deber de» indique probabilitat. ¦ Obligació: hay que (general), tener que (d'algú). «Deber de» indica probabilitat. ¦ Obligación: hay que (cheneral), tener que (de belún). «Deber de» indica probabilidat.
+B sentido;construcción
+B obligación impersonal;hay que + inf.
+B obligación personal;tener que + inf.
+B repetición;volver a + inf.
+E El baile fue organizado por los jóvenes.
+E Hay que proteger el patrimonio.
+Q La ley fue [aprobada/aprobado/aprobadas] por mayoría.|El participio concuerda con «la ley». ¦ Il participio concorda con «la ley». ¦ Eth participi concòrde damb «la ley». ¦ El participi concorda amb «la ley». ¦ Lo participio concuerda con «la ley».
+Q El puente fue [construido/construyido/construida] en el siglo trece.|«Puente» es masculino. ¦ «Puente» è maschile. ¦ «Puente» ei masculin. ¦ «Puente» és masculí. ¦ «Puente» ye masculino.
+Q [Tenemos/Tienemos/Debemos] que cuidar la tierra.|«Tener que» dice quién tiene la obligación. ¦ «Tener que» dice chi ha l'obbligo. ¦ «Tener que» ditz qui a era obligacion. ¦ «Tener que» diu qui té l'obligació. ¦ «Tener que» diz qui tiene la obligación.
+Q Tienes razón. No volverá [a/de/en] pasar.|«Volver a» indica repetición. ¦ «Volver a» indica ripetizione. ¦ «Volver a» indique repeticion. ¦ «Volver a» indica repetició. ¦ «Volver a» indica repetición.
+M La paz se firmaron en primavera.|La paz se firmó en primavera.|Con «se», el verbo concuerda con «la paz». ¦ Con «se», il verbo concorda con «la paz». ¦ Damb «se», eth vèrb concòrde damb «la paz». ¦ Amb «se», el verb concorda amb «la paz». ¦ Con «se», lo verbo concuerda con «la paz».
+M Hay de proteger el patrimonio.|Hay que proteger el patrimonio.|La construcción es «hay que». ¦ La costruzione è «hay que». ¦ Era construccion ei «hay que». ¦ La construcció és «hay que». ¦ La construcción ye «hay que».
+## 20|Tildes que distinguen ¦ Accenti che distinguono ¦ Accents que distinguissen ¦ Accents que distingeixen ¦ Accentos que distinguen
+T Hay parejas que solo se distinguen por la tilde: tú y tu, él y el, mí y mi, sí y si, qué y que. ¦ Ci sono coppie che si distinguono solo per l'accento: tú e tu, él e el, mí e mi, sí e si, qué e que. ¦ I a parelhs que sonque se distinguissen per accent: tú e tu, él e el, mí e mi, sí e si, qué e que. ¦ Hi ha parelles que només es distingeixen per l'accent: tú i tu, él i el, mí i mi, sí i si, qué i que. ¦ I hai parellas que nomás se distinguen por l'accento: tú y tu, él y el, mí y mi, sí y si, qué y que.
+R Llevan tilde las agudas acabadas en vocal, n o s, las llanas que no acaban así y todas las esdrújulas. ¦ Hanno l'accento scritto le tronche che finiscono in vocale, n o s, le piane che non finiscono così e tutte le sdrucciole. ¦ Pòrten accent es agudes acabades en vocau, n o s, es planes que non acaben atau e totes es esdrúishules. ¦ Porten accent les agudes acabades en vocal, n o s, les planes que no acaben així i totes les esdrúixoles. ¦ Levan accento las agudas acabadas en vocal, n u s, las planas que no rematan asinas y todas las esdruchulas.
+B con tilde;sin tilde
+B tú;tu
+B él;el
+B mí;mi
+B sí;si
+E ¿Qué es lo que más te gustó?
+E A mí me parece que el silencio es el verdadero protagonista.
+Q [Tu/Tú/Tus] familia es muy grande.|Es el posesivo: sin tilde. ¦ È il possessivo: senza accento. ¦ Ei eth possessiu: sense accent. ¦ És el possessiu: sense accent. ¦ Ye lo posesivo: sin accento.
+Q [Sí/Si/Se], y ojalá la hubiera leído antes.|La afirmación lleva tilde. ¦ L'affermazione porta l'accento. ¦ Era afirmacion pòrte accent. ¦ L'afirmació porta accent. ¦ L'afirmación leva accento.
+Q ¿[Qué/Que/Cuál] quiere decir esta palabra?|Al preguntar, «qué» lleva tilde. ¦ Nelle domande, «qué» porta l'accento. ¦ En preguntar, «qué» pòrte accent. ¦ En preguntar, «qué» porta accent. ¦ En preguntar, «qué» leva accento.
+Q El último [capítulo/capitulo/capituló] me emocionó.|Es esdrújula: siempre con tilde. ¦ È sdrucciola: sempre con l'accento. ¦ Ei esdrúishula: tostemp damb accent. ¦ És esdrúixola: sempre amb accent. ¦ Ye esdruchula: siempre con accento.
+M El autor dejó que él lector decida.|El autor deja que el lector decida.|El artículo «el» no lleva tilde. ¦ L'articolo «el» non porta l'accento. ¦ Er article «el» non pòrte accent. ¦ L'article «el» no porta accent. ¦ L'articlo «el» no leva accento.
+M Si, tengo dos hermanas.|Sí, tengo dos hermanas.|«Sí», al afirmar, lleva tilde. ¦ «Sí», per affermare, porta l'accento. ¦ «Sí», en afirmar, pòrte accent. ¦ «Sí», en afirmar, porta accent. ¦ «Sí», en afirmar, leva accento.
+## 21|Conceder y matizar ¦ Concedere e sfumare ¦ Concedir e matisar ¦ Concedir i matisar ¦ Conceder y matizar
+T «Aunque», «por más que» y «por mucho que» conceden algo sin cambiar de opinión. ¦ «Aunque», «por más que» e «por mucho que» concedono qualcosa senza cambiare opinione. ¦ «Aunque», «por más que» e «por mucho que» concedissen quauquarren sense cambiar d'opinion. ¦ «Aunque», «por más que» i «por mucho que» concedeixen una cosa sense canviar d'opinió. ¦ «Aunque», «por más que» y «por mucho que» conceden bella cosa sin de cambiar d'opinión.
+R Con un hecho comprobado va el indicativo; si es supuesto o ya lo sabemos los dos, el subjuntivo. ¦ Con un fatto accertato va l'indicativo; se è supposto o noto a entrambi, il congiuntivo. ¦ Damb un hèt comprovat va er indicatiu; s'ei supausat o ja ac sabem es dus, eth subjontiu. ¦ Amb un fet comprovat va l'indicatiu; si és suposat o ja ho sabem tots dos, el subjuntiu. ¦ Con un feito comprebau va l'indicativo; si ye suposau u ya lo sabemos los dos, lo subchuntivo.
+B sentido;construcción
+B hecho;aunque + indicativo
+B posibilidad;aunque + subjuntivo
+E Aunque tengas razón, escucha a los demás.
+E Por más que lo intentó, no logró convencernos.
+Q Aunque [trabaje/trabajará/trabajando] mucho, gana poco.|Se admite el hecho sin discutirlo: subjuntivo. ¦ Si ammette il fatto senza discuterlo: congiuntivo. ¦ S'admet eth hèt sense discutir-lo: subjontiu. ¦ S'admet el fet sense discutir-lo: subjuntiu. ¦ S'admite lo feito sin de discutir-lo: subchuntivo.
+Q No comparto tu opinión, [pero/sino/aunque que] la respeto.|«Pero» añade un matiz; «sino» corrige. ¦ «Pero» aggiunge una sfumatura; «sino» corregge. ¦ «Pero» ahig un matís; «sino» corregís. ¦ «Pero» afegeix un matís; «sino» corregeix. ¦ «Pero» anyade un matiz; «sino» corriche.
+Q Nadie puede negar que el problema [existe/existir/existiendo].|Tras «que» va un verbo conjugado. ¦ Dopo «que» va un verbo coniugato. ¦ Darrèr de «que» va un vèrb conjugat. ¦ Després de «que» va un verb conjugat. ¦ Dimpués de «que» va un verbo conchugau.
+Q Cambiar [de/la/en] opinión no es una derrota.|Se dice «cambiar de» para pasar de una cosa a otra. ¦ Si dice «cambiar de» per passare da una cosa a un'altra. ¦ Se ditz «cambiar de» entà passar d'ua causa a ua auta. ¦ Es diu «cambiar de» per passar d'una cosa a una altra. ¦ Se diz «cambiar de» ta pasar d'una cosa a unatra.
+M Es evidente que nadie hubiera leído el informe.|Es evidente que nadie había leído el informe.|«Es evidente que» afirma: va con indicativo. ¦ «Es evidente que» afferma: vuole l'indicativo. ¦ «Es evidente que» afirme: va damb indicatiu. ¦ «Es evidente que» afirma: va amb indicatiu. ¦ «Es evidente que» afirma: va con indicativo.
+M Falta una prueba que lo demuestra.|Falta una prueba que lo demuestre.|La prueba aún no existe: subjuntivo. ¦ La prova non esiste ancora: congiuntivo. ¦ Era pròva encara non existís: subjontiu. ¦ La prova encara no existeix: subjuntiu. ¦ La preba encara no existe: subchuntivo.
+## 22|Cómo se forman las palabras ¦ Come si formano le parole ¦ Com se formen es paraules ¦ Com es formen les paraules ¦ Cómo se forman las parolas
+T Los sufijos crean familias: hermoso, hermosura; pobre, pobreza; investigar, investigación. ¦ I suffissi creano famiglie: hermoso, hermosura; pobre, pobreza; investigar, investigación. ¦ Es sufixes creen familhes: hermoso, hermosura; pobre, pobreza; investigar, investigación. ¦ Els sufixos creen famílies: hermoso, hermosura; pobre, pobreza; investigar, investigación. ¦ Los sufixos creyan familias: hermoso, hermosura; pobre, pobreza; investigar, investigación.
+R Los prefijos cambian el sentido: in- niega (injusto), re- repite (releer), des- deshace (descubrir). ¦ I prefissi cambiano il senso: in- nega (injusto), re- ripete (releer), des- disfa (descubrir). ¦ Es prefixes càmbien eth sens: in- negue (injusto), re- repetís (releer), des- desfè (descubrir). ¦ Els prefixos canvien el sentit: in- nega (injusto), re- repeteix (releer), des- desfà (descubrir). ¦ Los prefixos cambian lo sentiu: in- niega (injusto), re- repite (releer), des- desfá (descubrir).
+B adjetivo;nombre
+B bello;belleza
+B igual;igualdad
+B triste;tristeza
+E Este fenómeno aún no tiene explicación.
+E La investigación exige paciencia y medios.
+Q La [igualdad/igualeza/igualción] ante la ley es un principio básico.|De «igual» se forma «igualdad». ¦ Da «igual» si forma «igualdad». ¦ De «igual» se forme «igualdad». ¦ De «igual» es forma «igualdad». ¦ De «igual» se forma «igualdad».
+Q La [tristeza/tristedad/tristeción] pasa con el tiempo.|De «triste» se forma «tristeza». ¦ Da «triste» si forma «tristeza». ¦ De «triste» se forme «tristeza». ¦ De «triste» es forma «tristeza». ¦ De «triste» se forma «tristeza».
+Q Su [pensamiento/pensación/pensadura] influyó en toda una generación.|Muchos nombres de acción acaban en -miento. ¦ Molti nomi d'azione finiscono in -miento. ¦ Fòrça nòms d'accion acaben en -miento. ¦ Molts noms d'acció acaben en -miento. ¦ Muitos nombres d'acción rematan en -miento.
+Q [Descubrieron/Descubieron/Discubrieron] el error cuando ya era tarde.|«Descubrir» es des- más «cubrir». ¦ «Descubrir» è des- più «cubrir». ¦ «Descubrir» ei des- mès «cubrir». ¦ «Descubrir» és des- més «cubrir». ¦ «Descubrir» ye des- más «cubrir».
+M La pobredad no es solo falta de dinero.|La pobreza no es solo falta de dinero.|De «pobre» se forma «pobreza». ¦ Da «pobre» si forma «pobreza». ¦ De «pobre» se forme «pobreza». ¦ De «pobre» es forma «pobreza». ¦ De «pobre» se forma «pobreza».
+M Sin imaginamiento no hay literatura.|Sin imaginación no hay literatura.|«Imaginar» forma el nombre en -ción. ¦ «Imaginar» forma il nome in -ción. ¦ «Imaginar» forme eth nòm en -ción. ¦ «Imaginar» forma el nom en -ción. ¦ «Imaginar» forma lo nombre en -ción.
+## 23|Infinitivo, gerundio y participio ¦ Infinito, gerundio e participio ¦ Infinitiu, gerondiu e participi ¦ Infinitiu, gerundi i participi ¦ Infinitivo, cherundio y participio
+T El infinitivo puede ser nombre: «Traducir es elegir». Tras preposición, el verbo va siempre en infinitivo. ¦ L'infinito può fare da nome: «Traducir es elegir». Dopo una preposizione, il verbo va sempre all'infinito. ¦ Er infinitiu pòt èster nòm: «Traducir es elegir». Darrèr de preposicion, eth vèrb va tostemp en infinitiu. ¦ L'infinitiu pot ser nom: «Traducir es elegir». Després de preposició, el verb va sempre en infinitiu. ¦ L'infinitivo puede estar nombre: «Traducir es elegir». Dimpués de preposición, lo verbo va siempre en infinitivo.
+R El gerundio dice cómo se hace algo y no debe expresar una acción posterior. ¦ Il gerundio dice come si fa qualcosa e non deve esprimere un'azione successiva. ¦ Eth gerondiu ditz com se hè quauquarren e non a d'exprimir ua accion posteriora. ¦ El gerundi diu com es fa una cosa i no ha d'expressar una acció posterior. ¦ Lo cherundio diz cómo se fa bella cosa y no ha d'expresar una acción posterior.
+B infinitivo;gerundio;participio
+B hablar;hablando;hablado
+B leer;leyendo;leído
+B decir;diciendo;dicho
+E La ciencia avanza corrigiendo sus propios errores.
+E Leído en voz alta, se nota el ritmo.
+Q Podemos discutir sin [levantar/levantando/levantado] la voz.|Tras «sin» va el infinitivo. ¦ Dopo «sin» va l'infinito. ¦ Darrèr de «sin» va er infinitiu. ¦ Després de «sin» va l'infinitiu. ¦ Dimpués de «sin» va l'infinitivo.
+Q La ciencia avanza [corrigiendo/corregiendo/corregir] sus propios errores.|La e de «corregir» pasa a i. ¦ La e di «corregir» diventa i. ¦ Era e de «corregir» passe a i. ¦ La e de «corregir» passa a i. ¦ La e de «corregir» pasa a i.
+Q [Leído/Leyido/Leyendo] en voz alta, se nota el ritmo.|El participio de «leer» es «leído». ¦ Il participio di «leer» è «leído». ¦ Eth participi de «leer» ei «leído». ¦ El participi de «leer» és «leído». ¦ Lo participio de «leer» ye «leído».
+Q El número de socios no deja de [crecer/creciendo/crecido].|«Dejar de» va con infinitivo. ¦ «Dejar de» vuole l'infinito. ¦ «Dejar de» va damb infinitiu. ¦ «Dejar de» va amb infinitiu. ¦ «Dejar de» va con infinitivo.
+M Tardaron diez años en pagando la deuda.|Tardaron diez años en pagar la deuda.|Tras «en» va el infinitivo. ¦ Dopo «en» va l'infinito. ¦ Darrèr de «en» va er infinitiu. ¦ Després de «en» va l'infinitiu. ¦ Dimpués de «en» va l'infinitivo.
+M Subieron los impuestos sin dando explicaciones.|Subieron los impuestos sin dar explicaciones.|Una preposición nunca lleva gerundio detrás. ¦ Dopo una preposizione non va mai il gerundio. ¦ Darrèr d'ua preposicion jamès va eth gerondiu. ¦ Després d'una preposició no va mai el gerundi. ¦ Dimpués d'una preposición nunca va lo cherundio.
+## 24|El registro cuidado ¦ Il registro curato ¦ Eth registre suenhat ¦ El registre acurat ¦ Lo rechistro cudiau
+T Al escribir con cuidado se eligen palabras precisas, se evita repetir y se ordena la frase según lo que importa. ¦ Quando si scrive con cura si scelgono parole precise, si evita di ripetere e si ordina la frase secondo ciò che conta. ¦ En escríuer damb compde se trien paraules precises, s'evite repetir e s'ordene era frasa segontes çò qu'impòrte. ¦ En escriure amb cura es trien paraules precises, s'evita repetir i s'ordena la frase segons el que importa. ¦ En escribir con cudiau se trían parolas precisas, s'evita repetir y s'ordena la frase seguntes lo que importa.
+R Dos trampas del registro culto: «la mayoría de que» no existe, y «pienso de que» es un error. ¦ Due trappole del registro colto: «la mayoría de que» non esiste e «pienso de que» è un errore. ¦ Dus tramps deth registre cultivat: «la mayoría de que» non existís, e «pienso de que» ei ua error. ¦ Dues trampes del registre culte: «la mayoría de que» no existeix, i «pienso de que» és un error. ¦ Dos trampas d'o rechistro culto: «la mayoría de que» no existe, y «pienso de que» ye una error.
+B corriente;cuidado
+B hacer una carta;redactar una carta
+B poner un ejemplo;citar un ejemplo
+B decir que no;negarse
+E A veces el silencio es la mejor respuesta.
+E Todo saber tiene un límite.
+Q Es evidente [que/de que/el que] nadie había leído el informe.|«Es evidente que» va sin «de». ¦ «Es evidente que» va senza «de». ¦ «Es evidente que» va sense «de». ¦ «Es evidente que» va sense «de». ¦ «Es evidente que» va sin «de».
+Q El presidente se negó [a/de/que] responder.|«Negarse» lleva «a». ¦ «Negarse» vuole «a». ¦ «Negarse» pòrte «a». ¦ «Negarse» porta «a». ¦ «Negarse» leva «a».
+Q Tengo miedo [de que/que/a que de] se pierda.|«Tener miedo» conserva «de» delante de «que». ¦ «Tener miedo» conserva «de» davanti a «que». ¦ «Tener miedo» sauve «de» dauant de «que». ¦ «Tener miedo» conserva «de» davant de «que». ¦ «Tener miedo» conserva «de» debant de «que».
+Q El asunto es más complejo [de lo que/que lo que/del que] parece.|Al comparar con una frase se usa «de lo que». ¦ Nel confronto con una frase si usa «de lo que». ¦ En comparar damb ua frasa s'emplegue «de lo que». ¦ En comparar amb una frase s'usa «de lo que». ¦ En comparar con una frase s'emplega «de lo que».
+M Dudo de que esto funciona.|Dudo que esto funcione.|La duda pide subjuntivo. ¦ Il dubbio vuole il congiuntivo. ¦ Eth dobte demane subjontiu. ¦ El dubte demana subjuntiu. ¦ La duda demanda subchuntivo.
+M Creo de que el silencio es la respuesta.|Creo que el silencio es la respuesta.|«Creo de que» es un error frecuente, llamado dequeísmo. ¦ «Creo de que» è un errore frequente, chiamato «dequeísmo». ¦ «Creo de que» ei ua error frequenta, aperada «dequeísmo». ¦ «Creo de que» és un error freqüent, anomenat «dequeísmo». ¦ «Creo de que» ye una error freqüent, clamada «dequeísmo».

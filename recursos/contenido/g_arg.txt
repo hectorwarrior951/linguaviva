@@ -442,3 +442,65 @@ Q «Gente» se escribe [chent/gent/jent] en aragonés general.|Elige la forma ge
 Q [Prou que/Claro que/Pro que] sí!|¡Claro que sí!|La expresión propia es «prou que sí».
 M Ziudat antigua.|Ciudat antiga.|La grafía oficial es «ciudat», y el adjetivo, «antiga».
 M Hacer la fayena.|Fer la fayena.|El aragonés conserva la f-: fer.
+## 21|Conceder y matizar ¦ Concedere e sfumare ¦ Concedir e matisar ¦ Concedir i matisar ¦ Conceder y matizar
+T «Encara que» y «por muito que» conceden algo sin cambiar de opinión; «pero» añade un matiz. ¦ «Encara que» e «por muito que» concedono qualcosa senza cambiare opinione; «pero» aggiunge una sfumatura. ¦ «Encara que» e «por muito que» concedissen quauquarren sense cambiar d'opinion; «pero» ahig un matís. ¦ «Encara que» i «por muito que» concedeixen una cosa sense canviar d'opinió; «pero» afegeix un matís. ¦ «Encara que» y «por muito que» conceden bella cosa sin de cambiar d'opinión; «pero» anyade un matiz.
+R «Sino» corrige una negación. «Garra» acompaña a un nombre en frases negativas. ¦ «Sino» corregge una negazione. «Garra» accompagna un nome nelle frasi negative. ¦ «Sino» corregís ua negacion. «Garra» acompanhe a un nòm en frases negatiues. ¦ «Sino» corregeix una negació. «Garra» acompanya un nom en frases negatives. ¦ «Sino» corriche una negación. «Garra» acompanya a un nombre en frases negativas.
+B sentido;construcción
+B aunque;encara que
+B por más que;por muito que
+B ninguno;garra
+B nadie;dengún
+E Encara que tiengas razón, escucha a los demás.
+E Dengún puede negar que lo problema existe.
+Q Encara que [tiengas/tiens/tendrás] razón, escucha a los demás.|Se admite algo posible: subjuntivo. ¦ Si ammette qualcosa di possibile: congiuntivo. ¦ S'admet quauquarren possible: subjontiu. ¦ S'admet una cosa possible: subjuntiu. ¦ S'admite bella cosa posible: subchuntivo.
+Q No i hai [garra/dengún/res] duda d'a suya buena fe.|Con un nombre, «ninguno» se dice «garra». ¦ Con un nome, «nessuno» si dice «garra». ¦ Damb un nòm, «cap» se ditz «garra». ¦ Amb un nom, «cap» es diu «garra». ¦ Con un nombre se diz «garra».
+Q [Dengún/Garra/Arrés] previó las consecuencias d'aquella decisión.|«Nadie» se dice «dengún». ¦ «Nessuno» si dice «dengún». ¦ «Arrés» se ditz «dengún». ¦ «Ningú» es diu «dengún». ¦ Ta personas se diz «dengún».
+Q Alavez entendió que no faltaba una parola, [sino/pero/encara] un silencio.|Corrige una negación: «sino». ¦ Corregge una negazione: «sino». ¦ Corregís ua negacion: «sino». ¦ Corregeix una negació: «sino». ¦ Corriche una negación: «sino».
+M Aunque tiengas razón, escucha a los demás.|Encara que tiengas razón, escucha a los demás.|«Aunque» es castellano; en este curso, «encara que». ¦ «Aunque» è spagnolo; in questo corso, «encara que». ¦ «Aunque» ei castelhan; en aguest cors, «encara que». ¦ «Aunque» és castellà; en aquest curs, «encara que». ¦ «Aunque» ye castellano; en iste curso, «encara que».
+M Nadie puede negar que lo problema existe.|Dengún puede negar que lo problema existe.|«Nadie» es castellano; en aragonés, «dengún». ¦ «Nadie» è spagnolo; in aragonese, «dengún». ¦ «Nadie» ei castelhan; en aragonés, «dengún». ¦ «Nadie» és castellà; en aragonès, «dengún». ¦ «Nadie» ye castellano; en aragonés, «dengún».
+## 22|Cómo se forman las palabras ¦ Come si formano le parole ¦ Com se formen es paraules ¦ Com es formen les paraules ¦ Cómo se forman las parolas
+T Los sufijos -eza, -miento y -ción forman nombres: polida, polideza; pensar, pensamiento; investigar, investigación. ¦ I suffissi -eza, -miento e -ción formano nomi: polida, polideza; pensar, pensamiento; investigar, investigación. ¦ Es sufixes -eza, -miento e -ción formen nòms: polida, polideza; pensar, pensamiento; investigar, investigación. ¦ Els sufixos -eza, -miento i -ción formen noms: polida, polideza; pensar, pensamiento; investigar, investigación. ¦ Los sufixos -eza, -miento y -ción forman nombres: polida, polideza; pensar, pensamiento; investigar, investigación.
+R Los nombres en -idat acaban en t: identidat, responsabilidat. Los nombres en -ción hacen el plural en -cions. ¦ I nomi in -idat finiscono in t: identidat, responsabilidat. I nomi in -ción fanno il plurale in -cions. ¦ Es nòms en -idat acaben en t: identidat, responsabilidat. Es nòms en -ción hèn eth plurau en -cions. ¦ Els noms en -idat acaben en t: identidat, responsabilidat. Els noms en -ción fan el plural en -cions. ¦ Los nombres en -idat rematan en t: identidat, responsabilidat. Los nombres en -ción fan lo plural en -cions.
+B adjetivo;nombre
+B polida;polideza
+B pobre;pobreza
+B rico;riqueza
+E La pobreza no ye nomás falta de diners.
+E Puyoron los impuestos sin de dar explicacions.
+Q La [polideza/polidat/polidura] d'o texto ye en o que calla.|De «polida» se forma «polideza». ¦ Da «polida» si forma «polideza». ¦ De «polida» se forme «polideza». ¦ De «polida» es forma «polideza». ¦ De «polida» se forma «polideza».
+Q Puyoron los impuestos sin de dar [explicacions/explicaciones/explicazions].|El plural de -ción es -cions. ¦ Il plurale di -ción è -cions. ¦ Eth plurau de -ción ei -cions. ¦ El plural de -ción és -cions. ¦ Lo plural de -ción ye -cions.
+Q Cal reducir los gastos sin de perder [calidat/calidad/calitat].|El sufijo aragonés acaba en -t: «calidat». ¦ Il suffisso aragonese finisce in -t: «calidat». ¦ Eth sufix aragonés acabe en -t: «calidat». ¦ El sufix aragonès acaba en -t: «calidat». ¦ Lo sufixo aragonés remata en -t: «calidat».
+Q Lo suyo [pensamiento/pensament/pensación] influyó en toda una cheneración.|De «pensar» se forma «pensamiento». ¦ Da «pensar» si forma «pensamiento». ¦ De «pensar» se forme «pensamiento». ¦ De «pensar» es forma «pensamiento». ¦ De «pensar» se forma «pensamiento».
+M No i hai desarrollo sin educación.|No i hai desembolique sin educación.|«Desarrollo» es castellano; en este curso, «desembolique». ¦ «Desarrollo» è spagnolo; in questo corso, «desembolique». ¦ «Desarrollo» ei castelhan; en aguest cors, «desembolique». ¦ «Desarrollo» és castellà; en aquest curs, «desembolique». ¦ «Desarrollo» ye castellano; en iste curso, «desembolique».
+M La energía de l'augua mueve la fabrica.|L'enerchía de l'augua mueve la fabrica.|«Enerchía» se escribe con ch y lleva «l'». ¦ «Enerchía» si scrive con ch e vuole «l'». ¦ «Enerchía» s'escriu damb ch e pòrte «l'». ¦ «Enerchía» s'escriu amb ch i porta «l'». ¦ «Enerchía» s'escribe con ch y leva «l'».
+## 23|Infinitivo, gerundio y participio ¦ Infinito, gerundio e participio ¦ Infinitiu, gerondiu e participi ¦ Infinitiu, gerundi i participi ¦ Infinitivo, cherundio y participio
+T El gerundio dice cómo se hace algo: corrichindo, charrando. ¦ Il gerundio dice come si fa qualcosa: corrichindo, charrando. ¦ Eth gerondiu ditz com se hè quauquarren: corrichindo, charrando. ¦ El gerundi diu com es fa una cosa: corrichindo, charrando. ¦ Lo cherundio diz cómo se fa bella cosa: corrichindo, charrando.
+R Tras «sin» se usa a menudo «de» y el infinitivo: sin de perder. ¦ Dopo «sin» si usa spesso «de» e l'infinito: sin de perder. ¦ Darrèr de «sin» s'emplegue soent «de» e er infinitiu: sin de perder. ¦ Després de «sin» s'usa sovint «de» i l'infinitiu: sin de perder. ¦ Dimpués de «sin» s'emplega a ormino «de» y l'infinitivo: sin de perder.
+B infinitivo;gerundio;participio
+B charrar;charrando;charrau
+B leyer;leyendo;leyiu
+B corrichir;corrichindo;corrichiu
+E La ciencia abanza corrichindo las suyas propias errors.
+E Leyiu en voz alta, se nota lo ritmo.
+Q Podemos discutir sin [de alzar/alzando/d'alzada] la voz.|Tras «sin» va «de» e infinitivo. ¦ Dopo «sin» va «de» e l'infinito. ¦ Darrèr de «sin» va «de» e infinitiu. ¦ Després de «sin» va «de» i infinitiu. ¦ Dimpués de «sin» va «de» y infinitivo.
+Q La ciencia abanza [corrichindo/corrichendo/corrigiendo] las suyas propias errors.|Los verbos en -ir hacen el gerundio en -indo. ¦ I verbi in -ir fanno il gerundio in -indo. ¦ Es vèrbs en -ir hèn eth gerondiu en -indo. ¦ Els verbs en -ir fan el gerundi en -indo. ¦ Los verbos en -ir fan lo cherundio en -indo.
+Q [Leyiu/Leído/Leyida] en voz alta, se nota lo ritmo.|El participio de «leyer» es «leyiu». ¦ Il participio di «leyer» è «leyiu». ¦ Eth participi de «leyer» ei «leyiu». ¦ El participi de «leyer» és «leyiu». ¦ Lo participio de «leyer» ye «leyiu».
+Q Lo numero de socios no para de [creixer/creixendo/creixiu].|«Parar de» va con infinitivo. ¦ «Parar de» vuole l'infinito. ¦ «Parar de» va damb infinitiu. ¦ «Parar de» va amb infinitiu. ¦ «Parar de» va con infinitivo.
+M Le costó admitir que s'heba entivocada.|Le costó admitir que s'heba entivocau.|Con «haber», el participio no cambia. ¦ Con «haber», il participio non cambia. ¦ Damb «haber», eth participi non càmbie. ¦ Amb «haber», el participi no canvia. ¦ Con «haber», lo participio no cambia.
+M La riqueza ye mal repartiu.|La riqueza ye mal repartida.|Con «estar», el participio concuerda. ¦ Con «estar», il participio concorda. ¦ Damb «estar», eth participi concòrde. ¦ Amb «estar», el participi concorda. ¦ Con «estar», lo participio concuerda.
+## 24|El registro cuidado ¦ Il registro curato ¦ Eth registre suenhat ¦ El registre acurat ¦ Lo rechistro cudiau
+T Escribir bien en aragonés es elegir lo propio: «parola», «luenga», «polideza», y seguir una sola norma ortográfica. ¦ Scrivere bene in aragonese è scegliere ciò che è proprio: «parola», «luenga», «polideza», e seguire una sola norma ortografica. ¦ Escríuer ben en aragonés ei causir çò de pròpi: «parola», «luenga», «polideza», e seguir ua soleta nòrma ortografica. ¦ Escriure bé en aragonès és triar el que és propi: «parola», «luenga», «polideza», i seguir una sola norma ortogràfica. ¦ Escribir bien en aragonés ye trigar lo propio: «parola», «luenga», «polideza», y seguir una sola norma ortografica.
+R «En» recoge algo ya nombrado: «ta que en entendamos unatra». «I» recoge un lugar. ¦ «En» riprende qualcosa di già nominato: «ta que en entendamos unatra». «I» riprende un luogo. ¦ «En» repren quauquarren ja nomentat: «ta que en entendamos unatra». «I» repren un lòc. ¦ «En» recull una cosa ja anomenada: «ta que en entendamos unatra». «I» recull un lloc. ¦ «En» replega bella cosa ya nombrada: «ta que en entendamos unatra». «I» replega un puesto.
+B castellano;aragonés
+B algo;bella cosa
+B nadie;dengún
+B para;ta
+B además;amás
+E Que habremos apreso bella cosa.
+E Tot saber tiene un limite.
+Q Que habremos apreso [bella cosa/algo/garra cosa].|«Algo» se dice «bella cosa». ¦ «Qualcosa» si dice «bella cosa». ¦ «Quauquarren» se ditz «bella cosa». ¦ «Alguna cosa» es diu «bella cosa». ¦ Ta una cosa sin de concretar se diz «bella cosa».
+Q La metafora diz una cosa ta que [en/i/lo] entendamos unatra.|«En» recoge «cosa», ya nombrada. ¦ «En» riprende «cosa», già nominata. ¦ «En» repren «cosa», ja nomentada. ¦ «En» recull «cosa», ja anomenada. ¦ «En» replega «cosa», ya nombrada.
+Q Ixo ye lo bueno: [i/en/lo] cabe más d'un sentiu.|El lugar se recoge con «i». ¦ Il luogo si riprende con «i». ¦ Eth lòc se repren damb «i». ¦ El lloc es recull amb «i». ¦ Lo puesto se replega con «i».
+Q L'afer ye más complexo [d'o que/que lo que/del que] pareix.|Al comparar con una frase se usa «d'o que». ¦ Nel confronto con una frase si usa «d'o que». ¦ En comparar damb ua frasa s'emplegue «d'o que». ¦ En comparar amb una frase s'usa «d'o que». ¦ En comparar con una frase s'emplega «d'o que».
+M Y lo lector tiene la última palabra.|Y lo lector tiene la zaguera parola.|En aragonés, «zaguera» y «parola». ¦ In aragonese, «zaguera» e «parola». ¦ En aragonés, «zaguera» e «parola». ¦ En aragonès, «zaguera» i «parola». ¦ En aragonés, «zaguera» y «parola».
+M Lo suyo discurso fue breu y preciso.|Lo suyo discurso estió breu y preciso.|El pasado de «estar» es «estió»; «fue» es de «ir». ¦ Il passato di «estar» è «estió»; «fue» è di «ir». ¦ Eth passat de «estar» ei «estió»; «fue» ei de «ir». ¦ El passat de «estar» és «estió»; «fue» és de «ir». ¦ Lo pasau de «estar» ye «estió»; «fue» ye de «ir».

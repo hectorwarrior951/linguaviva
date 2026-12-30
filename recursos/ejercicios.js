@@ -68,7 +68,7 @@ const G = {
   },
   au(l, k) {
     const w = palabra(k), fr = w.e && Math.random() < .4;
-    if (!AUD[l]) return G.fo(l, k);
+    if (!conVoz(l)) return G.fo(l, k);
     if (fr) { const r = toma(CLAVES.filter(x => x !== k && sg(palabra(x).e, l) !== sg(w.e, l) && Math.abs(uDe(x) - uDe(k)) < 3), 2).map(x => sg(palabra(x).e, l)); return { t: 'op', sub: 'au', l, k, en: Tx('Escucha y elige el significado'), aud: w.e[l], ol: LS(l), ...mezcla(sg(w.e, l), r) }; }
     return { t: 'op', sub: 'au', l, k, en: Tx('Escucha y elige lo que oyes'), aud: w[l][0], ol: l, ...mezcla(w[l][0], distr(l, k, 3, x => x[l][0])) };
   },
@@ -108,10 +108,10 @@ function examen(l, n) {
   const gj = baraja(us.flatMap(g => [0, 1, 2, 3].map(j => [g, j]))).slice(0, 6).map(([g, j]) => G.gr(l, g, j)), ge = baraja(us.flatMap(g => [4, 5].map(j => [g, j]))).slice(0, 2).map(([g, j]) => G.er(l, g, j));
   const cg = CONJ[l].filter(c => us.includes(c.g)), gc = [0, 1].map(() => cg.length ? G.cj(l, toma(cg, 1)[0].g) : G.cj(l));
   const le = toma(LV.l.filter(x => x.nivel === n), 2).flatMap(x => x.p.map((_, j) => G.le(l, x.n, j)));
-  const o = baraja(w).slice(0, 6), au = AUD[l] ? [...o.slice(0, 3).map(k => G.au(l, k)), ...o.slice(3).map((k, i) => G.di(l, k, i > 0 && n !== 'A1'))] : o.map(k => G.fo(l, k));
+  const o = baraja(w).slice(0, 6), au = conVoz(l) ? [...o.slice(0, 3).map(k => G.au(l, k)), ...o.slice(3).map((k, i) => G.di(l, k, i > 0 && n !== 'A1'))] : o.map(k => G.fo(l, k));
   return { id: 'e' + n, tipo: 'examen', l, n, titulo: Tx`Examen ${n}`, q: [...P('voc', v), ...P('gra', [...gj, ...ge, ...gc]), ...P('lec', le), ...P('aud', au)] };
 }
-const PARTE = l => ({ voc: Tx('Vocabulario'), gra: Tx('Gramática'), lec: Tx('Comprensión lectora'), aud: AUD[l] ? Tx('Comprensión auditiva') : Tx('Pronunciación y ortografía') });
+const PARTE = l => ({ voc: Tx('Vocabulario'), gra: Tx('Gramática'), lec: Tx('Comprensión lectora'), aud: conVoz(l) ? Tx('Comprensión auditiva') : Tx('Pronunciación y ortografía') });
 function repaso(l, lista) {
   const q = lista.map((k, i) => { const p = C(l).pal[k], n = p ? p.n : 0; if (n === 0) return G.op(l, k); if (n < 3) return i % 3 === 0 ? G.au(l, k) : G.tp(l, k, i % 2 === 0); return i % 3 === 0 ? (G.co(l, k) || G.tp(l, k)) : i % 3 === 1 ? G.tf(l, k, true) : G.tp(l, k); });
   return { id: 'r', tipo: 'repaso', l, titulo: Tx('Repaso de palabras'), q };
@@ -128,7 +128,7 @@ function basico(l, id) {
   q.push(...baraja(w).map((k, i) => fr && i % 2 ? G.or(l, k) || G.tp(l, k) : G.tp(l, k, i % 3 !== 2)));
   return { id: 'b' + id, tipo: 'basico', l, bid: id, titulo: PACK[id].t, q: ok1(q) };
 }
-const ejOido = (l, ks) => ({ id: 'o', tipo: 'oido', l, titulo: AUD[l] ? Tx('Entrena el oído') : Tx('Sonido y escritura'), q: toma(ks, 12).map((k, i) => AUD[l] ? (i % 3 === 0 ? G.au(l, k) : G.di(l, k, i % 3 === 2)) : G.fo(l, k)) });
+const ejOido = (l, ks) => ({ id: 'o', tipo: 'oido', l, titulo: conVoz(l) ? Tx('Entrena el oído') : Tx('Sonido y escritura'), q: toma(ks, 12).map((k, i) => conVoz(l) ? (i % 3 === 0 ? G.au(l, k) : G.di(l, k, i % 3 === 2)) : G.fo(l, k)) });
 const ejEscribe = (l, ks) => ({ id: 'w', tipo: 'escribe', l, titulo: Tx('Escritura'), q: toma(ks, 12).map((k, i) => i % 3 === 0 ? G.tp(l, k) : i % 3 === 1 ? G.tf(l, k, true) : G.co(l, k) || G.tp(l, k)) });
 const sonidos = l => ({ id: 's', tipo: 'oido', l, titulo: Tx('Sonidos y letras'), q: baraja(LV.p[l].flatMap(r => r[3].map(e => e[0]))).map(t => CLAVES.concat(Object.keys(BAS)).find(k => palabra(k)[l] && palabra(k)[l][0] === t)).filter(Boolean).slice(0, 12).map(k => G.fo(l, k)) });
 /* prueba de nivel: seis preguntas por nivel; se para donde empieza a costar */
@@ -149,7 +149,7 @@ function empieza(s) {
 const evalua = e => !['ta', 'te', 'dg', 'lx', 'pr'].includes(e.t);
 function abreSesion() { document.body.classList.add('en-sesion'); $('#sesion').hidden = false; $('#app').inert = true; $('#sesion').style.setProperty('--agua', `var(--${SES.l})`); $('#sesion').style.setProperty('--agua-t', `var(--${SES.l}-t)`); muestra(); }
 function cierraSesion() { seca(); if (audioEl) audioEl.pause(); window.SES = null; S.ses = null; guardar(); document.body.classList.remove('en-sesion'); $('#sesion').hidden = true; $('#sesion').innerHTML = ''; $('#app').inert = false; pinta(); }
-const lang = l => l === 'fon' ? 'class="fon"' : `lang="${l === 'va' ? 'ca' : l === 'arn' ? 'oc' : l === 'arg' ? 'an' : l}"`;
+const lang = l => l === 'fon' ? 'class="fon"' : `lang="${l === 'va' ? 'ca' : l === 'arn' ? 'oc' : l === 'arg' ? 'an' : l === 'cas' ? 'es' : l}"`;
 function teclas(l) { const t = l !== 'es' ? LG[l].letras : 'áéíóúñü'; return `<div class="teclas" aria-label="${Tx`Letras especiales`}">${[...t].map(c => `<button type="button" data-a="letra" data-t="${c === '·' ? 'l·l' : c}" tabindex="-1">${c === '·' ? 'l·l' : c}</button>`).join('')}</div>`; }
 const campo = e => e.largo ? `<textarea id="resp" rows="2" ${lang(e.rl)} autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="${Tx`Tu respuesta`}" placeholder="${Tx`Escribe tu respuesta`}"></textarea>` : `<input id="resp" type="text" ${lang(e.rl)} autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="${Tx`Tu respuesta`}" placeholder="${Tx`Escribe tu respuesta`}">`;
 const preg = e => e.q ? `<div class="preg">${btAudio(e.ql, e.q)}<p ${lang(e.ql)}>${esc(e.q)}</p></div>${e.nota ? `<p class="nota">${esc(e.nota)}</p>` : ''}` : e.nota ? `<p class="nota">${esc(e.nota)}</p>` : '';
@@ -159,7 +159,7 @@ const PINTAE = {
   ta(e) { const w = palabra(e.k), t = w[e.l]; if (!w.e) return `<div class="tarjeta basica"><span class="cat">${esc(PACK[w.pack].t)}</span><div class="grande ${w.cat === 'f' ? 'larga' : ''}">${btAudio(e.l, t[0])}<h2 ${lang(e.l)}>${esc(t[0])}</h2></div>${t[2] ? `<p class="fon">[${esc(t[2])}]</p>` : ''}<p class="sig" ${lang(LS(e.l))}>${esc(sg(w, e.l))}</p>${compara(e.l, w)}</div>`; return `<div class="tarjeta"><span class="cat">${CAT[w.cat]}${t[1] ? (t[1] === 'm' ? Tx(' masculino') : t[1] === 'f' ? Tx(' femenino') : '') : ''}</span><div class="grande">${btAudio(e.l, t[0])}<h2 ${lang(e.l)}>${esc(t[0])}</h2></div><p class="fon">[${esc(t[2])}]</p><p class="sig" ${lang(LS(e.l))}>${esc(sg(w, e.l))}</p><div class="ejem">${btAudio(e.l, w.e[e.l])}<div><p ${lang(e.l)}>${esc(w.e[e.l])}</p><p class="tr" ${lang(LS(e.l))}>${esc(sg(w.e, e.l))}</p></div></div>${compara(e.l, w)}</div>`; },
   te(e) { return `<div class="teoria">${teoria(e.l, e.g, true)}</div>`; },
   dg(e) { return dialogo(e.l, e.u); },
-  lx(e) { return `<p class="tr">${Tx`Toca cualquier palabra para ver qué significa.`}</p><div class="s-acc iz">${AUD[e.l] ? `<button class="bt sec" data-a="oirtodo" data-v="${e.x}">${ic('play')}<span>${Tx`Escuchar todo`}</span></button>` : ''}<button class="bt sec" data-a="tradu">${ic('languages')}<span>${Tx`Mostrar traducción`}</span></button></div>` + textoLec(e.l, e.x, true) + '<div id="glosa" class="glosa" role="status" hidden></div>'; },
+  lx(e) { return `<p class="tr">${Tx`Toca cualquier palabra para ver qué significa.`}</p><div class="s-acc iz">${conVoz(e.l) ? `<button class="bt sec" data-a="oirtodo" data-v="${e.x}">${ic('play')}<span>${Tx`Escuchar todo`}</span></button>` : ''}<button class="bt sec" data-a="tradu">${ic('languages')}<span>${Tx`Mostrar traducción`}</span></button></div>` + textoLec(e.l, e.x, true) + '<div id="glosa" class="glosa" role="status" hidden></div>'; },
   op(e) {
     const f = e.a !== undefined ? `<p class="frase" ${lang(e.l)}>${esc(e.a)}<span class="hueco" id="hueco">&nbsp;</span>${esc(e.z)}</p><p class="tr">${esc(e.tr)}</p>` : '';
     return `${e.txt ? textoLec(e.l, e.txt) : ''}${altavoz(e)}${preg(e)}${f}<div class="ops ${e.ops.some(o => o.length > 22) ? 'largas' : ''}" role="radiogroup" aria-label="${Tx`Opciones`}">${e.ops.map((o, i) => `<button role="radio" aria-checked="false" class="op" data-a="op" data-i="${i}" ${lang(e.ol)}><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>`;
@@ -225,7 +225,7 @@ function comprueba(saltar) {
 /* destreza que entrena cada ejercicio, para las estadísticas */
 const HAB = e => e.sub === 'le' ? 'lec' : ['au', 'di'].includes(e.sub) ? 'aud' : e.sub === 'tf' || e.t === 'or' ? 'fra' : ['gr', 'er', 'cj', 'vo'].includes(e.sub) || e.t === 'er' ? 'gra' : 'voc';
 const NHAB = { voc: Tx('Vocabulario'), gra: Tx('Gramática'), fra: Tx('Frases'), aud: Tx('Oído'), lec: Tx('Lectura') };
-function siguienteNivel(s) { const n = s.q[s.i].tn; if (s.i < s.q.length - 1) return; const b = s.res.filter(r => r.n === n && r.ok).length, i = NIV.indexOf(n); s.hasta = b >= 5 ? i + 1 : i; if (b >= 5 && i < 4) s.q.push(...tandaNivel(s.l, NIV[i + 1])); }
+function siguienteNivel(s) { const n = s.q[s.i].tn; if (s.i < s.q.length - 1) return; const b = s.res.filter(r => r.n === n && r.ok).length, i = NIV.indexOf(n); s.hasta = b >= 5 ? i + 1 : i; if (b >= 5 && i < NIV.length - 1) s.q.push(...tandaNivel(s.l, NIV[i + 1])); }
 const idE = e => e.id || (e.t + (e.sub || '') + (e.k || '') + (e.q || '') + (e.nota || ''));
 function guardaError(l, e, ok) { const c = C(l), i = c.err.findIndex(x => idE(x) === idE(e)); if (ok) { if (i >= 0 && SES.tipo === 'errores') c.err.splice(i, 1); } else if (i < 0) { const x = { ...e }; delete x.rep; delete x.parte; c.err.push(x); if (c.err.length > 40) c.err.shift(); } }
 function panel(e, j) {

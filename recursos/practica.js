@@ -23,7 +23,7 @@ function mixta(l) { /* repaso inteligente: lo que toca, lo que se falla y la des
   const c = C(l), due = porRepasar(l).slice(0, 10), q = due.length ? repaso(l, due).q : repaso(l, toma(Object.keys(c.pal).filter(k => palabra(k)?.[l]), 8)).q;
   q.push(...errores(l).q.slice(0, 5));
   const h = Object.entries(c.hab).filter(x => x[1][1] >= 5).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1])[0], ks = reserva(l), ti = U.filter(u => lecHecha(l, u.n, 3)).map(u => u.n);
-  if (h && h[0] === 'aud' && AUD[l]) q.push(...ejOido(l, ks).q.slice(0, 4)); else if (h && h[0] === 'fra') q.push(...toma(ks, 4).map(k => G.tf(l, k, true))); else if (ti.length) q.push(...toma(ti, 2).flatMap(g => [G.gr(l, g, 0), G.gr(l, g, 1)]));
+  if (h && h[0] === 'aud' && conVoz(l)) q.push(...ejOido(l, ks).q.slice(0, 4)); else if (h && h[0] === 'fra') q.push(...toma(ks, 4).map(k => G.tf(l, k, true))); else if (ti.length) q.push(...toma(ti, 2).flatMap(g => [G.gr(l, g, 0), G.gr(l, g, 1)]));
   return { id: 'm', tipo: 'repaso', l, titulo: Tx('Repaso inteligente'), q: ok1(q).slice(0, 20) };
 }
 
@@ -37,13 +37,13 @@ function vPracticar() {
   const tabs = `<nav class="tabs" aria-label="${Tx`Secciones de Practicar`}">${[['modos', Tx('Modos')], ['basicos', Tx('Lo básico')], ['sonidos', Tx('Pronunciación')], ['comparar', Tx('Comparar lenguas')]].map(([k, t]) => `<a href="#/practicar/${k}" ${sub === k ? 'aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
   if (sub === 'basicos') return cabecera(Tx('Lo básico'), Tx('Números, días, colores y frases para salir del paso.'), selCurso()) + tabs + vBasicos(l);
   if (sub === 'sonidos') return cabecera(Tx('Pronunciación'), Tx`Cómo se lee el ${LG[l].en}, letra por letra.`, selCurso()) + tabs + vSonidos(l);
-  if (sub === 'comparar') return cabecera(Tx('Comparar lenguas'), Tx('La misma palabra en las cinco, lado a lado.'), selCurso()) + tabs + vComparar();
+  if (sub === 'comparar') return cabecera(Tx('Comparar lenguas'), Tx('La misma palabra en todas, lado a lado.'), selCurso()) + tabs + vComparar();
   const n = porRepasar(l).length, hay = Object.keys(c.pal).length;
   return `${cabecera(Tx('Practicar'), Tx('Entrena lo que quieras, sin tocar el recorrido.'), selCurso())}${tabs}
   <section class="intel"><div><h2>${Tx`Repaso inteligente`}</h2><p>${hay ? Tx`Mezcla ${n ? pl(Math.min(n, 10), 'palabra') + Tx(' que toca repasar') : Tx('palabras que ya conoces')}${fallos(l).length ? Tx(', tus últimos fallos') : ''} y lo que peor llevas.` : Tx('Se activa al terminar la primera lección.')}</p></div><div class="s-acc iz"><button class="bt inv" data-a="mixta" ${hay ? '' : 'disabled'}>${ic('brain')}${Tx`Empezar`}</button>${fallos(l).length ? `<button class="bt lin" data-a="errores">${Tx`Solo mis fallos (${fallos(l).length})`}</button>` : ''}</div></section>
   <label class="ambito"><span>${Tx`Practicar con`}</span><select id="fambito">${ambitos(l).map(([v, t]) => `<option value="${v}" ${ambito === v ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>
   <div class="zonas"><section><h2>${Tx`Juegos`}</h2><ul class="juegos">${(o => `<li class="gran"><button data-a="modo" data-v="oculta">${arte('oculta')}<span><b>${Tx`Palabra oculta de hoy`}</b><small>${o && o.d === hoy() && o.fin ? (o.fin === 1 ? Tx`Descubierta en ${pl(o.g.length, 'intento')}. Mañana hay otra` : Tx('Se te ha escapado. Mañana hay otra')) : Tx('Seis intentos para dar con ella. Cambia cada día y en cada lengua')}</small><em>${o && o.jug ? Tx`${pl(o.gan, 'acertada')} de ${o.jug}` : Tx('Sin jugar')}</em></span></button></li>`)(c.oculta)}${JUEGOS.map(([k, t, d, r]) => `<li><button data-a="modo" data-v="${k}">${arte(k)}<span><b>${t}</b><small>${d}</small><em>${c.rec[k] ? r(c.rec[k]) : Tx('Sin jugar')}</em></span></button></li>`).join('')}</ul></section>
-  <section><h2>${Tx`A tu ritmo`}</h2><ul class="modos"><li><a href="#/aprender/leer">${ic('drama')}<span><b>${Tx`Conversaciones en escena`}</b><small>${Tx`${U.filter(u => c.dial[u.n]).length} de 20 representadas`}</small></span></a></li>${MODOS.filter(m => m[0] !== 'libres' || AUD[l]).map(([k, i, t, d]) => `<li><button data-a="modo" data-v="${k}">${ic(k === 'oido' && !AUD[l] ? 'eye' : i)}<span><b>${k === 'oido' && !AUD[l] ? Tx('Sonido y letra') : t}</b><small>${k === 'oido' && !AUD[l] ? Tx('Relaciona la fonética con la palabra') : k === 'pronunciar' && !AUD[l] ? Tx('Grábate leyendo la fonética') : d}</small></span></button></li>`).join('')}</ul></section></div>`;
+  <section><h2>${Tx`A tu ritmo`}</h2><ul class="modos"><li><a href="#/aprender/leer">${ic('drama')}<span><b>${Tx`Conversaciones en escena`}</b><small>${Tx`${U.filter(u => c.dial[u.n]).length} de ${U.length} representadas`}</small></span></a></li>${MODOS.filter(m => m[0] !== 'libres' || conVoz(l)).map(([k, i, t, d]) => `<li><button data-a="modo" data-v="${k}">${ic(k === 'oido' && !conVoz(l) ? 'eye' : i)}<span><b>${k === 'oido' && !conVoz(l) ? Tx('Sonido y letra') : t}</b><small>${k === 'oido' && !conVoz(l) ? Tx('Relaciona la fonética con la palabra') : k === 'pronunciar' && !conVoz(l) ? Tx('Grábate leyendo la fonética') : d}</small></span></button></li>`).join('')}</ul></section></div>`;
 }
 const vistosPack = (l, id) => clavesPack(l, id).filter(k => C(l).pal[k]).length;
 function vBasicos(l) {
@@ -60,7 +60,7 @@ function vSonidos(l) {
 }
 let comp = { q: '', t: '1' };
 function filasComp() {
-  const q = plano(comp.q.toLowerCase().trim()), F = CURSOS.map(vr), otraV = (w, l) => { const o = l === 'ca' ? 'va' : 'ca'; return cu(l) === 'ca' && w[o] && w[o][0] !== w[l][0] ? `<small class="ov">${o === 'va' ? LG.va.n : VARI.ca}: ${esc(w[o][0])}</small>` : ''; }, L = q ? ENT.filter(w => [w.es, ...FORMAS.map(l => w[l]?.[0])].some(x => x && plano(x.toLowerCase()).includes(q))).slice(0, 30) : PACK[comp.t] ? BAS && LV.b.find(b => b.id === comp.t).w.map((_, i) => BAS[comp.t + ':' + i]) : unidad(+comp.t).w;
+  const q = plano(comp.q.toLowerCase().trim()), F = CURSOS.filter(x => x !== 'cas').map(vr), otraV = (w, l) => { const o = l === 'ca' ? 'va' : 'ca'; return cu(l) === 'ca' && w[o] && w[o][0] !== w[l][0] ? `<small class="ov">${o === 'va' ? LG.va.n : VARI.ca}: ${esc(w[o][0])}</small>` : ''; }, L = q ? ENT.filter(w => [w.es, ...FORMAS.map(l => w[l]?.[0])].some(x => x && plano(x.toLowerCase()).includes(q))).slice(0, 30) : PACK[comp.t] ? BAS && LV.b.find(b => b.id === comp.t).w.map((_, i) => BAS[comp.t + ':' + i]) : unidad(+comp.t).w;
   if (!L.length) return `<div class="vacio">${gato('duda')}<p>${Tx`Ninguna palabra coincide con «${esc(comp.q)}».`}</p></div>`;
   return `<div class="cmp" role="table" aria-label="${Tx`Comparación`}"><div class="cmp-c" role="row"><span role="columnheader">${Tx`Castellano`}</span>${F.map(l => `<span role="columnheader" style="--agua:var(--${l})">${LG[cu(l)].n}</span>`).join('')}</div>${L.map(w => `<div class="cmp-f" role="row"><b role="rowheader">${esc(w.es)}</b>${F.map(l => `<span role="cell" style="--agua:var(--${l})"><small aria-hidden="true">${LG[cu(l)].n}</small>${w[l] ? `<span ${lang(l)}>${esc(w[l][0])}${otraV(w, l)}</span>${btAudio(l, w[l][0], 'peq')}` : `<span class="tr">${Tx`sin verificar`}</span>`}</span>`).join('')}</div>`).join('')}</div>`;
 }
@@ -121,7 +121,7 @@ function carta(i) {
 function tandaLengua() {
   const r = [], uso = {}; for (const w of baraja(U.filter(u => abiertoNivel(S.curso, u.nivel) || u.n < 9).flatMap(u => u.w))) for (const l of baraja(CURSOS.map(vr))) {
     if ((uso[l] || 0) >= 3) continue; const fr = r.length % 2 === 1, f = x => norma(fr ? w.e[x] : w[x][0]), t = f(l);
-    if (FORMAS.some(x => cu(x) !== cu(l) && f(x) === t) || t === norma(fr ? w.e.es : w.es) || (!fr && FORMAS.some(x => cu(x) !== cu(l) && LEX[x].has(t)))) continue;
+    if (FORMAS.some(x => cu(x) !== cu(l) && f(x) === t) || (!fr && FORMAS.some(x => cu(x) !== cu(l) && LEX[x].has(t)))) continue;
     uso[l] = (uso[l] || 0) + 1; r.push({ w, l, fr }); break; }
   return baraja(r.slice(0, 10));
 }
@@ -140,7 +140,7 @@ function sueltaMicro() { if (graba && graba.state === 'recording') { graba.onsto
 function pronuncia() {
   const j = JG, l = j.l; if (j.i >= j.q.length) { finJuego(Tx('Buena práctica'), Tx`Has dicho ${pl(j.n, 'palabra')} en voz alta.`, 5 + j.n); return; }
   const w = palabra(j.q[j.i]), t = w[l], puede = !!(navigator.mediaDevices && window.MediaRecorder);
-  marco(j.i / j.q.length * 100, Tx`${j.i + 1} de ${j.q.length}`, `<h1 class="enun">${Tx`Dilo en voz alta`}</h1><div class="grande"><h2 ${lang(l)}>${esc(t[0])}</h2>${btAudio(l, t[0])}</div>${t[2] ? `<p class="fon">[${esc(t[2])}]${t[3] ? ` <span>${Tx`acento: ${esc(t[3])}`}</span>` : ''}</p>` : ''}<p>${esc(sg(w, l))}</p>${puede ? `<div class="grabar"><button class="bt-aud" id="bgraba" data-a="graba" aria-label="${Tx`Grabar`}">${ic('mic')}</button><p id="gtxt">${Tx`Toca para grabarte`}</p></div><p class="tr">${Tx`La grabación se queda en este dispositivo y se borra al pasar de palabra.`}</p>` : `<p class="tr">${Tx`Este navegador no permite grabar. Escucha el modelo y repítelo en voz alta.`}</p>`}${puedeDictar(l) ? `<div class="grabar"><button class="bt-aud lento" id="bdicta" data-a="dicta" aria-label="${Tx`Comprobar mi pronunciación`}">${ic('audio-lines')}</button><p id="dtxt" role="status">${Tx`Comprobar si se entiende`}</p></div>` : ''}${AUD[l] ? '' : `<p class="tr">${Tx`En ${LG[l].en} no hay voz modelo. Guíate por la fonética.`}</p>`}`, `<div class="s-acc"><button class="bt sec" data-a="dicha" data-v="0">${Tx`Repasarla`}</button><button class="bt pri" data-a="dicha" data-v="1">${Tx`Me ha salido bien`}</button></div>`);
+  marco(j.i / j.q.length * 100, Tx`${j.i + 1} de ${j.q.length}`, `<h1 class="enun">${Tx`Dilo en voz alta`}</h1><div class="grande"><h2 ${lang(l)}>${esc(t[0])}</h2>${btAudio(l, t[0])}</div>${t[2] ? `<p class="fon">[${esc(t[2])}]${t[3] ? ` <span>${Tx`acento: ${esc(t[3])}`}</span>` : ''}</p>` : ''}<p>${esc(sg(w, l))}</p>${puede ? `<div class="grabar"><button class="bt-aud" id="bgraba" data-a="graba" aria-label="${Tx`Grabar`}">${ic('mic')}</button><p id="gtxt">${Tx`Toca para grabarte`}</p></div><p class="tr">${Tx`La grabación se queda en este dispositivo y se borra al pasar de palabra.`}</p>` : `<p class="tr">${Tx`Este navegador no permite grabar. Escucha el modelo y repítelo en voz alta.`}</p>`}${puedeDictar(l) ? `<div class="grabar"><button class="bt-aud lento" id="bdicta" data-a="dicta" aria-label="${Tx`Comprobar mi pronunciación`}">${ic('audio-lines')}</button><p id="dtxt" role="status">${Tx`Comprobar si se entiende`}</p></div>` : ''}${conVoz(l) ? '' : `<p class="tr">${Tx`En ${LG[l].en} no hay voz modelo. Guíate por la fonética.`}</p>`}`, `<div class="s-acc"><button class="bt sec" data-a="dicha" data-v="0">${Tx`Repasarla`}</button><button class="bt pri" data-a="dicha" data-v="1">${Tx`Me ha salido bien`}</button></div>`);
   if (S.auto) suena(l, t[0]);
 }
 async function grabar() {
@@ -155,7 +155,7 @@ function oyeme() { if (!JG || !JG.url) return; if (!audioEl) audioEl = new Audio
 
 /* ---------- prueba de nivel ---------- */
 function finNivel() {
-  const s = SES, l = s.l, h = Math.min(s.hasta || 0, 4), n = NIV[h]; S.ses = null; guardar(); fase = 'fin';
+  const s = SES, l = s.l, h = Math.min(s.hasta || 0, NIV.length - 1), n = NIV[h]; S.ses = null; guardar(); fase = 'fin';
   $('#sesion').innerHTML = `<main class="s-fin" tabindex="-1" id="scu">${escena(l, oscuro(), 'fondo-fin')}<div class="fin">${gato('feliz')}<h1>${Tx`Empieza en ${n}`}</h1><p>${Tx`Has acertado ${s.ok} de ${s.res.length}. ${h ? Tx`Se abren los tramos anteriores a ${n} para que entres donde quieras.` : Tx('Lo mejor es empezar por el nacimiento del río.')}`}</p><p class="tr">${Tx`Es una recomendación. El nivel solo se consigue aprobando su examen.`}</p><div class="s-acc">${h ? `<button class="bt sec" data-a="cierra">${Tx`Empezar desde A1`}</button>` : ''}<button class="bt pri" data-a="ponini" data-v="${h}" id="bfin">${Tx`Empezar en ${n}`}</button></div></div></main>`; $('#bfin').focus({ preventScroll: true });
 }
 
@@ -166,7 +166,7 @@ function glosaDe(l, crudo) {
   const p = piezas(crudo).sort((a, b) => b.length - a.length)[0]; if (!p) return null; const q = limpia(p);
   const w = ENT.find(w => w[l] && piezas(w[l][0]).length <= 2 && piezas(quitaArt(l, norma(w[l][0]))).join(' ') === q); if (w) return { t: w[l][0], s: sg(w, l), f: w[l][2] };
   const c = buscaConj(l, q)[0]; if (c) { const v = ENT.find(w => w[l] && norma(w[l][0]) === norma(c.v)); return { t: q, s: `${v ? Tx`de «${c.v}», ${sg(v, l)}` : Tx`forma de «${c.v}»`} (${c.t}, ${c.p})` }; }
-  const m = FAM[l][q]; if (m) { const v = ENT.find(w => w[l] && w[l][0] === m); if (v) return { t: q, s: Tx`de la familia de «${m}», ${sg(v, l)}` }; }
+  const m = FAM[l]?.[q]; if (m) { const v = ENT.find(w => w[l] && w[l][0] === m); if (v) return { t: q, s: Tx`de la familia de «${m}», ${sg(v, l)}` }; }
   return null;
 }
 function toca(b) {

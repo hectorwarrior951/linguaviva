@@ -5,7 +5,8 @@ const PAL = {
   arn: { a: '#b5dbf3', b: '#eef6f5', sol: '#fff3c4', f: '#8eaecb', m: '#54808f', n: '#2c5b50', p: '#e9e1d2', s: '#c1b5a1', t: '#47566a', w: '#357fc0', o: '#1e4740' },
   ca: { a: '#f7c3b6', b: '#fdeadb', sol: '#ee7f68', f: '#c195a4', m: '#926f84', n: '#566c52', p: '#f2cf98', s: '#d59d6d', t: '#9c4236', w: '#4d8f98', o: '#3d4f3b' },
   va: { a: '#ffcf8b', b: '#fff0cb', sol: '#f0803a', f: '#d6a273', m: '#a7b964', n: '#6d963f', p: '#fefaee', s: '#e2d6ba', t: '#b2824a', w: '#58aeb4', o: '#3f6a2c' },
-  arg: { a: '#f0dfb2', b: '#fbf5e2', sol: '#e9b43c', f: '#cda66f', m: '#939e59', n: '#59713c', p: '#dcc294', s: '#b99663', t: '#85563a', w: '#3a99a8', o: '#3f5429' }
+  arg: { a: '#f0dfb2', b: '#fbf5e2', sol: '#e9b43c', f: '#cda66f', m: '#939e59', n: '#59713c', p: '#dcc294', s: '#b99663', t: '#85563a', w: '#3a99a8', o: '#3f5429' },
+  cas: { a: '#cdb9ea', b: '#fbe9dc', sol: '#f6b765', f: '#b3a0c4', m: '#cbb375', n: '#8f8a4c', p: '#f0d7a6', s: '#d3ab73', t: '#a65a3a', w: '#5b7fb8', o: '#4c5a34' }
 };
 const mezclaC = (c, d, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - k) + parseInt(d.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
 function paleta(l, noche) {
@@ -57,14 +58,26 @@ const LUGAR = {
     /* torre y casas con chimenea troncocónica */
     R(842, 176, 44, 152, p.p) + R(872, 176, 14, 152, p.s) + `<path fill="${p.s}" d="M838 178v-14h10v7h8v-7h10v7h8v-7h16v14Z"/>` + ventanas(855, 192, 1, 4, 0, 32, p.luz, 12, 16) + R(886, 274, 88, 54, p.p) + `<path fill="${p.t}" d="M882 276h98l-14 -24h-84Z"/>` + ventanas(902, 290, 3, 1, 24, 0, p.luz) +
     [[660, 82, 58], [764, 66, 48], [1000, 80, 62], [1096, 64, 48]].map(([x, w, h]) => casa(x, 330, w, h, p, p.luz) + `<path fill="${p.s}" d="M${x + w * .22} ${330 - h - 6}l4 -30h12l4 30Z"/><path fill="${p.t}" d="M${x + w * .22 + 2} ${330 - h - 35}l8 -10l8 10Z"/>`).join('') +
-    lomas([[0, 320], [240, 296], [460, 328], [760, 326], [1200, 318]], p.n) + [40, 84, 300, 344, 540, 580, 1180].map((x, i) => i % 2 ? arbol(x, 336, 18, p.o, p.t) : abeto(x, 338, 72 + i * 6, p.o)).join('')
+    lomas([[0, 320], [240, 296], [460, 328], [760, 326], [1200, 318]], p.n) + [40, 84, 300, 344, 540, 580, 1180].map((x, i) => i % 2 ? arbol(x, 336, 18, p.o, p.t) : abeto(x, 338, 72 + i * 6, p.o)).join(''),
+  cas: p => lomas([[0, 236], [220, 214], [460, 232], [700, 206], [960, 226], [1200, 204]], p.f) +
+    /* castillo alargado sobre su cerro, a orillas del Duero */
+    `<path fill="${p.m}" d="M560 330C660 318 700 214 760 200H1010C1060 214 1100 312 1200 322V340H560Z"/>` + R(752, 158, 262, 44, p.p) + R(752, 184, 262, 18, p.s) + Array.from({ length: 16 }, (_, i) => R(752 + i * 16.8, 150, 9, 9, p.p)).join('') +
+    [748, 800, 936, 990].map(x => R(x, 144, 26, 58, p.p) + R(x + 17, 144, 9, 58, p.s) + [0, 1, 2].map(k => R(x + k * 10, 137, 6, 8, p.p)).join('')).join('') +
+    R(856, 86, 50, 116, p.p) + R(888, 86, 18, 116, p.s) + `<path fill="${p.p}" d="M850 88v-14h10v7h9v-7h10v7h9v-7h10v7h4v-7h10v14Z"/>` + ventanas(870, 104, 1, 3, 0, 28, p.luz, 10, 16) + ventanas(778, 170, 2, 1, 40, 0, p.luz, 6, 12) + ventanas(916, 170, 1, 1, 0, 0, p.luz, 6, 12) +
+    /* pueblo con espadaña */
+    R(604, 262, 30, 66, p.p) + `<path fill="${p.p}" d="M600 264l19 -26l19 26Z"/>` + `<path fill="${p.luz}" d="M612 292v-16a7 7 0 0 1 14 0v16Z"/>` + casa(640, 330, 72, 44, p, p.luz) + casa(1078, 330, 66, 46, p, p.luz) + casa(1140, 332, 54, 36, p, p.luz) +
+    lomas([[0, 306], [200, 282], [420, 318], [640, 328], [900, 330], [1200, 326]], p.n) +
+    /* viñas en hileras */
+    [0, 1, 2, 3].map(f => Array.from({ length: 11 - f }, (_, i) => { const x = 30 + f * 8 + i * 36, y = 312 + f * 9 - Math.max(0, 14 - Math.abs(i * 36 - 180) * .1); return `<ellipse cx="${x}" cy="${y.toFixed(1)}" rx="11" ry="6" fill="${f % 2 ? p.o : mezclaC(p.o, p.n, .3)}"/>`; }).join('')).join('') +
+    [470, 494, 520, 726, 1040].map((x, i) => `<path fill="${p.o}" d="M${x} ${250 + i % 3 * 6}c9 20 9 60 0 84c-9 -24 -9 -64 0 -84Z"/>`).join('')
 };
 const PUENTE = { /* cada río lo cruza su puente */
   it: p => [0, 1, 2].map(i => `<path fill="${p.s}" d="M${330 + i * 84} 330h88v62h-12c0 -44 -64 -44 -64 0h-12Z"/>`).join('') + R(326, 306, 262, 26, p.p) + [0, 1, 2, 3, 4, 5, 6].map(i => R(330 + i * 36, 288 - i % 2 * 6, 32, 28 + i % 2 * 6, [p.p, p.col, p.s][i % 3]) + R(328 + i * 36, 284 - i % 2 * 6, 36, 6, p.t) + R(341 + i * 36, 298, 8, 10, p.luz)).join(''),
   arn: p => `<path fill="${p.s}" d="M300 338q110 -52 220 0v52h-30c0 -62 -160 -62 -160 0h-30Z"/>`,
   ca: p => `<path fill="none" stroke="${p.t}" stroke-width="6" d="M330 322h258M330 356h258${[0, 1, 2, 3, 4, 5].map(i => `M${330 + i * 43} 322l43 34M${373 + i * 43} 322l-43 34`).join('')}"/>`,
   va: p => `<path fill="${p.o}" d="M396 372h132c-8 20 -26 26 -46 26h-46c-20 0 -34 -8 -40 -26Z"/>${R(458, 262, 5, 112, p.o)}<path fill="${p.p}" d="M414 352L486 236c18 40 24 80 18 116Z"/>`,
-  arg: p => `<path fill="${p.s}" d="M290 350l130 -48l130 48v42h-26c-6 -78 -202 -78 -208 0h-26Z"/>`
+  arg: p => `<path fill="${p.s}" d="M290 350l130 -48l130 48v42h-26c-6 -78 -202 -78 -208 0h-26Z"/>`,
+  cas: p => R(262, 318, 330, 14, p.p) + [0, 1, 2, 3, 4].map(i => `<path fill="${p.s}" d="M${266 + i * 65} 330h65v58h-9c0 -50 -47 -50 -47 0h-9Z"/>`).join('') + R(400, 276, 40, 44, p.p) + `<path fill="${p.t}" d="M396 278l24 -20l24 20Z"/>`
 };
 let nEsc = 0;
 const NUBES = (c, o) => `<g fill="${c}" opacity="${o}">${[[250, 70, 1], [760, 44, .8], [1040, 104, .62]].map(([x, y, k], i) => `<g class="e-nube n${i}"><path transform="translate(${x} ${y}) scale(${k})" d="M-70 18a20 20 0 0 1 14 -36a34 34 0 0 1 62 -10a26 26 0 0 1 42 16a16 16 0 0 1 14 30Z"/></g>`).join('')}</g>`;
@@ -81,7 +94,8 @@ function adorno(n, l, noche) {
     A2: [abeto(26, 96, 64, p.o) + abeto(54, 96, 84, p.n) + abeto(80, 96, 52, p.o), `<path fill="${p.f}" d="M4 96C6 60 10 30 22 22h54c12 8 16 40 20 74Z"/><path fill="${p.m}" d="M4 96C6 60 10 30 22 22h12c-6 24 -8 50 -8 74ZM96 96c-4 -34 -8 -66 -20 -74h-10c6 24 8 50 8 74Z"/><path fill="${p.w}" d="M38 22h24c4 22 6 46 6 64c8 2 12 6 14 10H18c2 -4 6 -8 14 -10c0 -18 2 -42 6 -64Z"/><path fill="none" stroke="${p.nieve}" stroke-width="3" stroke-linecap="round" opacity=".7" d="M46 30c-3 16 -4 32 -4 48M55 38c2 14 3 26 3 38"/>`, casa(18, 96, 62, 40, p, p.luz, 1.4)],
     B1: [arbol(34, 96, 20, p.n, p.t) + arbol(72, 96, 14, p.o, p.t), casa(10, 96, 46, 44, p, p.luz) + R(64, 46, 20, 50, p.p) + T(60, 48, 28, 24, p.t), `<path fill="${p.m}" d="M0 96c20 -34 44 -34 60 -10c10 -16 28 -18 40 10Z"/>` + arbol(50, 80, 13, p.o, p.t)],
     B2: [cipres(24, 96, 70, p.n) + cipres(48, 96, 84, p.o) + cipres(72, 96, 62, p.n), `<path fill="${p.p}" d="M30 96l6 -52h28l6 52Z"/><path fill="${p.t}" d="M32 46l18 -20l18 20Z"/><path stroke="${p.o}" stroke-width="4" d="M50 44L18 16M50 44L84 18M50 44L22 76M50 44L82 74"/>`, casa(8, 96, 40, 52, p, p.luz) + casa(52, 96, 42, 38, p, p.luz)],
-    C1: [`<path fill="${p.o}" d="M14 76h72c-4 14 -14 20 -26 20H36c-12 0 -20 -8 -22 -20Z"/>` + R(48, 14, 4, 62, p.o) + `<path fill="${p.p}" d="M54 16c22 14 28 34 26 54H54ZM46 28v42H20c4 -18 12 -32 26 -42Z"/>`, `<path fill="${p.p}" d="M38 96l5 -64h14l5 64Z"/>` + R(41, 50, 18, 12, p.t) + R(40, 74, 21, 12, p.t) + R(42, 20, 16, 12, p.luz) + T(39, 21, 22, 12, p.t), `<path fill="none" stroke="${p.o}" stroke-width="4" stroke-linecap="round" d="M8 40q12 -14 22 0q10 -14 22 0M50 66q10 -12 18 0q8 -12 18 0"/>`]
+    C1: [`<path fill="${p.o}" d="M14 76h72c-4 14 -14 20 -26 20H36c-12 0 -20 -8 -22 -20Z"/>` + R(48, 14, 4, 62, p.o) + `<path fill="${p.p}" d="M54 16c22 14 28 34 26 54H54ZM46 28v42H20c4 -18 12 -32 26 -42Z"/>`, `<path fill="${p.p}" d="M38 96l5 -64h14l5 64Z"/>` + R(41, 50, 18, 12, p.t) + R(40, 74, 21, 12, p.t) + R(42, 20, 16, 12, p.luz) + T(39, 21, 22, 12, p.t), `<path fill="none" stroke="${p.o}" stroke-width="4" stroke-linecap="round" d="M8 40q12 -14 22 0q10 -14 22 0M50 66q10 -12 18 0q8 -12 18 0"/>`],
+    C2: [`<path fill="${p.w}" d="M0 78q12 -10 25 0t25 0t25 0t25 0v18H0Z"/><path fill="${p.o}" d="M26 70c10 -30 40 -34 54 -8l12 -8l-4 14l6 10l-14 -4c-16 12 -40 10 -54 -4Z"/><circle cx="40" cy="62" r="3" fill="${p.nieve}"/>`, `<path fill="${p.s}" d="M8 96c4 -22 18 -30 34 -28c4 -14 30 -14 36 4c10 2 16 12 16 24Z"/><path fill="${p.o}" d="M48 72c-2 -20 0 -34 6 -46l4 1c-6 14 -7 28 -5 45Z"/><path fill="none" stroke="${p.n}" stroke-width="6" stroke-linecap="round" d="M56 28q-18 -10 -28 4M56 28q-8 -18 -24 -12M56 28q18 -14 30 0M56 28q10 -18 26 -10"/>`, `<circle cx="50" cy="52" r="30" fill="none" stroke="${p.t}" stroke-width="5"/><path fill="${p.t}" d="M50 28l8 24l-8 24l-8 -24Z"/><path fill="${p.p}" d="M50 52h8l-8 24l-8 -24Z"/>`]
   }[n]; return s;
 }
 /* el gato de LinguaViva: su cola es el río de las cinco lenguas */

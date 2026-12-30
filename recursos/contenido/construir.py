@@ -6,7 +6,16 @@ try:
     from piper.phonemize_espeak import EspeakPhonemizer
     PH=EspeakPhonemizer()
 except ImportError: sys.exit('Falta piper-tts: pip install piper-tts')
-L=['it','ca','va','arn','arg']
+L=['it','ca','va','arn','arg'] # lenguas escritas en los .txt; el español (cas) sale de la columna es
+LC=L+['cas']
+# nombres españoles cuyo género no se deduce de la terminación
+FEMX=set('leche carne nieve noche tarde calle llave gente mano fiebre fe ley mujer madre sal clase luz voz flor nube torre fuente suerte muerte sangre paz red vez raíz imagen hambre parte mente frase base crisis síntesis tesis hipótesis vacaciones tos razón lumbre nariz piel labor costumbre miel hacha sed foto serie especie superficie'.split())
+MASX=set('día mapa problema poema clima tema sistema idioma planeta programa dilema fantasma'.split())
+def genero(es):
+    n=es.split()[0].split(',')[0]
+    if n in FEMX: return 'f'
+    if n in MASX: return 'm'
+    return 'f' if re.search('(a|ión|dad|tad|tud|umbre|ez|eza)$',n) and not n in('pez','juez','avión','camión','ajedrez') else 'm'
 def parte(c,k):
     c=c.strip()
     if '{' in c: return re.sub(r'\{([^{}~]*)~([^{}~]*)\}',lambda m:m[k+1],c)
@@ -82,7 +91,7 @@ def ipa(w,c,v):
     if (c,w) in FIJA: return FIJA[c,w]
     if c=='arn': return arn(w,v)
     if c=='arg': w=ESD.get(w,w).replace('óix','óx')
-    s=' '.join(''.join(x) for x in PH.phonemize({'it':'it','ca':'ca','va':'ca-va','arg':'an'}[c],w))
+    s=' '.join(''.join(x) for x in PH.phonemize({'it':'it','ca':'ca','va':'ca-va','arg':'an','cas':'es'}[c],w))
     s=s.replace('ʲ','').replace('ʰ','').strip()
     if c=='arg' and re.search('[eoóu]ix|óx',w): s=s.replace('ks','ʃ')
     if c=='it': s=re.sub('ʊˈɔ','wˈɔ',s).replace('ʊ','u').replace('ɪ','i').replace('ˌ','')
@@ -104,12 +113,27 @@ for f in sorted(glob.glob('u?.txt')):
             c=cols(r); es,cat=c['es'].rsplit(':',1); w=dict(es=es,cat=cat)
             for l in L:
                 p=(c[l]+'::').split(':'); w[l]=[p[0],p[1],ipa(p[0],l,cat=='v')]+([p[2]] if p[2] and l=='it' else [])
-            U['w'].append(w)
+            w['cas']=[es,genero(es) if cat=='n' else '',ipa(es,'cas',cat=='v')]; w['cas'][1]='' if es in('artista','poeta') else w['cas'][1]; U['w'].append(w)
         elif k=='E': U['w'][-1]['e']=cols(r)
         elif k=='D': U['d'].append(cols(r))
-for l in L:
+# las frases de la gramática que ya están en el curso no repiten su traducción
+FR={l:{} for l in LC}
+for u in D['u']:
+    for o in [w['e'] for w in u['w']]+u['d']:
+        for l in L: FR[l][o[l]]=o['es']
+        FR['cas'][o['es']]=o['es']
+for ln in open('l.txt',encoding='utf8'):
+    if ln[0]=='E':
+        o=cols(ln[2:].rstrip('\n')); FR['cas'][o['es']]=o['es']
+        for l in L: FR[l][o[l]]=o['es']
+AVI=[]
+def busca(l,s,n):
+    if s not in FR[l]: AVI.append((l,n,s))
+    return FR[l].get(s,'')
+for l in LC:
     k=1 if l=='va' else 0; T=[]
-    for ln in open(f"g_{'ca' if l=='va' else l}.txt",encoding='utf8'):
+    for ln in open(f"g_{ {'va':'ca','cas':'es'}.get(l,l) }.txt",encoding='utf8'):
+        ln=re.sub(r'^(.*?) ¦ .*$',r'\1',ln.rstrip('\n')) # detrás de ¦ van las traducciones, que lee gramatica.js
         ln=re.sub(r'\{([^{}~]*)~([^{}~]*)\}',lambda m:m[k+1].strip(),ln.rstrip('\n'))
         if not ln: continue
         if ln[:2]=='##':
@@ -120,13 +144,17 @@ for l in L:
             r=ln[3:]
         if c in 'TRCX': G[c].append(r.strip())
         elif c=='B': G['B'].append(r.split(';'))
-        elif c=='E': a,b=r.split(' = '); G['E'].append([a,b])
-        elif c=='Q': G['Q'].append(['q']+r.split('|'))
+        elif c=='E': a,_,b=r.partition(' = '); G['E'].append([a,b or busca(l,a,G['n'])])
+        elif c=='Q':
+            q=r.split('|')
+            if len(q)==2: q.insert(1,busca(l,re.sub(r'\[([^/\]]+)[^\]]*\]',r'\1',q[0]),G['n']))
+            G['Q'].append(['q']+q)
         elif c=='M': G['Q'].append(['m']+r.split('|'))
-    assert len(T)==20,(l,len(T))
+    assert len(T)==24,(l,len(T))
     for g in T:
         assert len(g['Q'])==6,(l,g['n'],len(g['Q'])); w={len(b) for b in g['B']}; assert len(w)==1,(l,g['n'],g['B'])
     D['g'][l]=T
+if AVI: print('SIN FRASE',len(AVI),*AVI,sep='\n')
 for ln in open('l.txt',encoding='utf8'):
     ln=ln.rstrip('\n'); 
     if not ln: continue
@@ -147,15 +175,16 @@ D['p']=json.load(open('pron.json',encoding='utf8'))
 FON={}
 for X in D['b']:
     if not X['f']:
-        for w in X['w']: w['f']={l:ipa(w[l],l,X['id']=='verb') for l in L if l in w}
+        for w in X['w']: w['f']={l:ipa(w[l],l,X['id']=='verb') for l in L if l in w}|{'cas':ipa(w['es'],'cas',False)}
 VOC={l:{w[l][0]:w[l][2] for u in D['u'] for w in u['w']}|{w[l]:w['f'][l] for X in D['b'] if not X['f'] for w in X['w'] if l in w} for l in L}
-for l in L:
+VOC['cas']={w['es']:w['cas'][2] for u in D['u'] for w in u['w']}|{w['es']:w['f']['cas'] for X in D['b'] if not X['f'] for w in X['w']}
+for l in LC:
     for r in D['p'][l]:
         for e in r[3]: assert e in VOC[l],(l,e)
         r[3]=[[e,VOC[l][e]] for e in r[3]]
 D['v']=json.load(open('variedades.json',encoding='utf8')); D['c']=json.load(open('cultura.json',encoding='utf8'))
 # comprobaciones de estructura
-assert len(D['u'])==20
+assert len(D['u'])==24
 for u in D['u']:
     assert len(u['w'])==16 and len(u['d'])==5,(u['n'],len(u['w']),len(u['d']))
     for w in u['w']:
@@ -169,14 +198,15 @@ s=json.dumps(D,ensure_ascii=False,separators=(',',':'))
 open('../datos/datos.js','w',encoding='utf8').write('window.LV='+s+';\n')
 # lista de frases con voz
 aud={}
-for l in ('it','ca','va'):
+for l in ('it','ca','va','cas'):
+    es='es' if l=='cas' else l
     S=[]
     for u in D['u']:
-        for w in u['w']: S+=[w[l][0],w['e'][l]]
-        S+=[d[l] for d in u['d']]
+        for w in u['w']: S+=[w[l][0],w['e'][es]]
+        S+=[d[es] for d in u['d']]
     for g in D['g'][l]: S+=[e[0] for e in g['E']]
-    for x in D['l']: S+=[d[l] for d in x['s']]
-    for X in D['b']: S+=[w[l] for w in X['w'] if l in w]
+    for x in D['l']: S+=[d[es] for d in x['s']]
+    for X in D['b']: S+=[w[es] for w in X['w'] if es in w]
     aud[l]={hashlib.md5(x.encode()).hexdigest()[:8]:x for x in S}
 if len(sys.argv)>1: json.dump(aud,open(sys.argv[1],'w',encoding='utf8'),ensure_ascii=False)
 print(len(s)//1024,'KB',{l:len(v) for l,v in aud.items()})
