@@ -48,7 +48,7 @@ const G = {
   re(l, ks) { const p = ks.map(k => { const w = palabra(k); return [w[l][0], sg(w, l), k]; }); const v = p.filter((x, i) => p.findIndex(y => y[0] === x[0] || y[1] === x[1]) === i); return { t: 're', l, en: Tx('Relaciona cada palabra con su significado'), p: v, d: baraja(v.map(x => x[1])), i: baraja(v.map(x => x[0])) }; },
   vo(l, k) {
     const w = palabra(k), g = w[l][1]; if (w.cat !== 'n' || !'mf'.includes(g) || !g) return null;
-    const otras = CURSOS.filter(x => x !== l && w[x][1] && w[x][1] !== g).map(x => Tx`en ${LG[x].en} «${w[x][0]}» es ${w[x][1] === 'm' ? Tx('masculino') : Tx('femenino')}`);
+    const otras = CURSOS.map(vr).filter(x => cu(x) !== cu(l) && w[x][1] && w[x][1] !== g).map(x => Tx`en ${LG[x].en} «${w[x][0]}» es ${w[x][1] === 'm' ? Tx('masculino') : Tx('femenino')}`);
     return { t: 'op', sub: 'vo', l, k, en: Tx('¿Qué género tiene?'), q: w[l][0], ql: l, nota: sg(w, l), ol: UI, ops: [Tx('masculino'), Tx('femenino')], ok: g === 'm' ? 0 : 1, por: [Tx`«${w[l][0]}» es ${g === 'm' ? Tx('masculino') : Tx('femenino')} en ${LG[l].en}.`, ...(otras.length ? [Tx('Compara: ') + otras.join(' y ') + '.'] : [])] };
   },
   gr(l, g, j) {
@@ -136,7 +136,7 @@ function tandaNivel(l, n) { const us = U.filter(u => u.nivel === n).map(u => u.n
 const pruebaNivel = l => ({ id: 'n', tipo: 'nivel', l, titulo: Tx('Prueba de nivel'), q: tandaNivel(l, 'A1') });
 const lectura = (l, x) => ({ id: 'x' + x, tipo: 'lectura', l, x, titulo: LV.l[x - 1].t, q: [{ t: 'lx', l, x }, ...LV.l[x - 1].p.map((_, j) => G.le(l, x, j)), ...ok1(toma(LV.l[x - 1].s, 5).map(s => G.or(l, null, s))).slice(0, 1)] });
 const verbos = l => ({ id: 'v', tipo: 'verbos', l, titulo: Tx('Práctica de verbos'), q: Array.from({ length: 10 }, () => G.cj(l)) });
-const errores = l => ({ id: 'f', tipo: 'errores', l, titulo: Tx('Repaso de tus errores'), q: baraja(C(l).err).slice(0, 15).map(e => { const x = { ...e }; delete x.parte; delete x.rep; return x; }) });
+const errores = l => ({ id: 'f', tipo: 'errores', l, titulo: Tx('Repaso de tus errores'), q: baraja(fallos(l)).slice(0, 15).map(e => { const x = { ...e }; delete x.parte; delete x.rep; return x; }) });
 
 /* ---------- sesión ---------- */
 window.SES = null;
@@ -171,7 +171,7 @@ const PINTAE = {
   er(e) { return `<div class="fichas error" ${lang(e.l)}>${e.pal.map((f, i) => `<button class="ficha" data-a="err" data-i="${i}">${esc(f)}</button>`).join('')}</div>`; },
   pr(e) { return `${preg(e)}<textarea id="resp" rows="3" ${lang(e.l)} autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="${Tx`Tu frase`}" placeholder="${Tx`Escribe tu frase`}"></textarea>${teclas(e.l)}`; }
 };
-function compara(l, w) { return `<dl class="cinco">${CURSOS.filter(x => x !== l && w[x]).map(x => `<div><dt>${LG[x].n}</dt><dd ${lang(x)}>${esc(w[x][0])}</dd></div>`).join('')}</dl>`; }
+function compara(l, w) { return `<dl class="cinco">${filasL(x => w[x]?.[0], l).map(([x, n]) => `<div><dt>${n}</dt><dd ${lang(x)}>${esc(w[x][0])}</dd></div>`).join('')}</dl>`; }
 function muestra() {
   const s = SES, e = s.q[s.i]; resp = null; juicio = null; fase = 'pregunta';
   const n = s.q.length, pas = !evalua(e) && e.t !== 'pr';

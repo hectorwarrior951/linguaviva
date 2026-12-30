@@ -23,7 +23,7 @@
 352|Confronto|Comparason|Comparació|Comparación
 353|non verificato|sense verificar|sense verificar|sin verificar
 354|Cerca in qualsiasi lingua|Cèrca en quinsevolh lengua|Busca en qualsevol llengua|Busca en cualsiquier luenga
-355|Cerca nelle cinque lingue|Cercar enes cinc lengües|Busca en les cinc llengües|Buscar en as cinco luengas
+355|Cerca in tutte le lingue|Cercar en totes es lengües|Busca en totes les llengües|Buscar en todas las luengas
 356|Tema|Tèma|Tema|Tema
 357|Gioca a «Che lingua è?»|Jogar a «De quina lengua ei?»|Juga a «De quina llengua és?»|Chugar a «De qué luenga ye?»
 358|Temi del corso|Tèmes deth cors|Temes del curs|Temas d'o curso

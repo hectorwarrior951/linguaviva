@@ -76,6 +76,6 @@ const ACCR = {
   imptema: b => fichaTema(+b.dataset.v), impuni: b => { cierraModal(); fichaUni(+b.dataset.v); }, implista: () => { const f = filtradas(); if (!f.length) { aviso(Tx('No hay palabras en esta lista.')); return; } imprime(Tx('Palabras'), Tx`${pl(Math.min(f.length, 200), 'entrada')} de tu vocabulario`, tablaP(S.curso, f.slice(0, 200))); },
   bmeta: b => { S.meta = +b.dataset.v; guardar(); $$('[data-a=bmeta]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); },
   bpaso: b => { const n = $('#anombre'); if (n) S.nombre = n.value.trim(); pasoB = b.dataset.v !== undefined ? +b.dataset.v : pasoB + 1; guardar(); pinta(); scrollTo(0, 0); $('#vista').focus({ preventScroll: true }); },
-  bvolver: () => { S.curso = null; pasoB = 0; guardar(); pinta(); },
+  bvolver: () => { S.curso = null; if (!S.cur.ca?.xp) S.vari = null; pasoB = 0; guardar(); pinta(); },
   bempieza: b => { S.bien = true; pasoB = 0; guardar(); ir('inicio'); pinta(); if (b.dataset.v === 'lec') empieza(leccion(S.curso, 1, 1)); else if (b.dataset.v === 'nivel') empieza(pruebaNivel(S.curso)); }
 };

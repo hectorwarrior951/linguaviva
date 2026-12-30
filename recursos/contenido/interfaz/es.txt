@@ -66,8 +66,8 @@
 65 Aprueba un examen de C1
 66 Dos orillas
 67 Estudia dos idiomas
-68 Cinco ríos
-69 Estudia los cinco idiomas
+68 Cuatro ríos
+69 Estudia los cuatro idiomas
 70 Lector
 71 Completa 10 lecturas de un idioma
 72 Con lo básico
@@ -353,7 +353,7 @@
 352 Comparación
 353 sin verificar
 354 Busca en cualquier lengua
-355 Buscar en las cinco lenguas
+355 Buscar en todas las lenguas
 356 Tema
 357 Jugar a «¿De qué lengua es?»
 358 Temas del curso
@@ -954,12 +954,12 @@
 953 Jueves
 954 Viernes
 955 Sábado
-956 Cinco lenguas, cinco ríos
+956 Cuatro lenguas, cuatro ríos
 957 Aprende desde las primeras palabras hasta el nivel C1. Elige por dónde empezar. Puedes cambiar cuando quieras y cada idioma guarda su propio progreso.
 958 Italiano estándar
 959 Occitano de la Val d’Aran
-960 Estándar central, norma del IEC
-961 Norma de la AVL
+960 Oriental u occidental (valenciano)
+961 Oriental
 962 Ortografía oficial de 2023
 963 Cancelar
 964 en LinguaViva
@@ -988,7 +988,7 @@
 987 Puedes retomarla desde Inicio donde la dejaste.
 988 Ocultar traducción
 989 Copia guardada en tus descargas.
-990 Se borran los cinco idiomas, la racha y las medallas. No se puede deshacer si no tienes una copia.
+990 Se borran todos los idiomas, la racha y las medallas. No se puede deshacer si no tienes una copia.
 991 Borrar todo
 992 La voz del valenciano
 993 El audio se ha generado con Matxa, la voz sintética del proyecto AINA, que incluye un acento valenciano propio. Suena natural, pero es una máquina: puede fallar en alguna palabra.
@@ -1145,3 +1145,11 @@
 1144 frases
 1145 horizontal
 1146 vertical
+1147 Occidental (valenciano)
+1148 Catalán oriental
+1149 Variedad del catalán
+1150 ¿Qué catalán prefieres?
+1151 Como se habla en Barcelona y Girona. Sigue la norma del IEC.
+1152 Como se habla en la Comunitat Valenciana. Sigue la norma de la AVL.
+1153 Es la misma lengua y casi todas las palabras coinciden. Puedes cambiar cuando quieras sin perder tu progreso.
+1154 Variedad cambiada: {0}.

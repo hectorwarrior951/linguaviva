@@ -1,5 +1,5 @@
 LINGUAVIVA
-Italiano, aranés, catalán, valenciano y aragonés, de A1 a C1.
+Italiano, aranés, catalán (oriental o valenciano) y aragonés, de A1 a C1.
 
 VERLA EN ESTE ORDENADOR
 Abre index.html con doble clic. Funciona entera y guarda el progreso en ese navegador.
@@ -34,6 +34,10 @@ Cada palabra vuelve justo antes de que la olvides (algoritmo FSRS 5). En Ajustes
 COMPROBAR LA PRONUNCIACIÓN
 Viene apagado en Ajustes. Usa el reconocimiento de voz del navegador, que puede enviar tu voz a su fabricante.
 Solo italiano y catalán. Grabarte y escucharte no lo necesita y no sale del dispositivo.
+
+CATALÁN ORIENTAL U OCCIDENTAL (VALENCIANO)
+Es un solo curso. Al empezar eliges la variedad y la cambias en Ajustes, «Tu curso», o en «Cambiar de curso».
+El progreso es el mismo para las dos.
 
 IDIOMA DE LA WEB
 Los menús, botones y avisos están en español, italiano, aranés, catalán, valenciano y aragonés.

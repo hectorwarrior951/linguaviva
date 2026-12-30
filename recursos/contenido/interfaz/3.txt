@@ -254,12 +254,12 @@
 953|Giovedì|Dijaus|Dijous|Chueves
 954|Venerdì|Diuendres|Divendres|Viernes
 955|Sabato|Dissabte|Dissabte|Sabado
-956|Cinque lingue, cinque fiumi|Cinc lengües, cinc arrius|Cinc llengües, cinc rius|Cinco luengas, cinco ríos
+956|Quattro lingue, quattro fiumi|Quate lengües, quate arrius|Quatre llengües, quatre rius|Cuatro luengas, cuatro ríos
 957|Impara dalle prime parole fino al livello C1. Scegli da dove cominciare. Puoi cambiare quando vuoi e ogni lingua conserva i propri progressi.|Apren des des prumères paraules enquiath nivèu C1. Escuelh per a on començar. Pòs cambiar quan volgues e cada idiòma sauve eth sòn pròpri progrès.|Aprèn des de les primeres paraules fins al nivell C1. Tria per on començar. Pots canviar quan vulguis i cada idioma guarda el seu propi progrés.|Aprende dende las primeras parolas dica lo nivel C1. Triga por án empezar. Puez cambiar cuan quieras y cada idioma alza lo suyo propio progreso.|Aprén des de les primeres paraules fins al nivell C1. Tria per on començar. Pots canviar quan vulgues i cada idioma guarda el seu propi progrés.
 958|Italiano standard|Italian estandard|Italià estàndard|Italiano estandar
 959|Occitano della Val d’Aran|Occitan dera Val d’Aran|Occità de la Val d’Aran|Occitano d'a Val d’Aran
-960|Standard centrale, norma dell'IEC|Estandard centrau, nòrma der IEC|Estàndard central, norma de l'IEC|Estandar central, norma de l'IEC
-961|Norma dell'AVL|Nòrma dera AVL|Norma de l'AVL|Norma de l'AVL
+960|Orientale o occidentale (valenciano)|Orientau o occidentau (valencian)|Oriental o occidental (valencià)|Oriental u occidental (valenciano)
+961|Orientale|Orientau|Oriental|Oriental
 962|Ortografia ufficiale del 2023|Ortografia oficiau de 2023|Ortografia oficial del 2023|Ortografía oficial de 2023|Ortografia oficial de 2023
 963|Annulla|Anullar|Cancel·la|Cancelar
 964|su LinguaViva|en LinguaViva|a LinguaViva|en LinguaViva|en LinguaViva
@@ -288,7 +288,7 @@
 987|Puoi riprenderla da Inizio dove l'hai lasciata.|La pòs tornar a cuélher des d'Inici a on la deishères.|La pots reprendre des d'Inici on la vas deixar.|La puez tornar a prener dende Inicio an que la deixés.
 988|Nascondi traduzione|Amagar era traduccion|Amaga la traducció|Amagar traducción
 989|Copia salvata nei tuoi download.|Còpia sauvada enes tues descargues.|Còpia desada a les teves descàrregues.|Copia alzada en as tuyas descargas.|Còpia guardada en les teues descàrregues.
-990|Si cancellano le cinque lingue, i giorni di fila e le medaglie. Non si può annullare se non hai una copia.|S'esfacen es cinc idiòmes, era seguida e es medalhes. Non se pòt desfèr se non as ua còpia.|S'esborren els cinc idiomes, la ratxa i les medalles. No es pot desfer si no en tens una còpia.|Se borran los cinco idiomas, la serie y las medallas. No se puede desfer si no tiens una copia.
+990|Si cancellano tutte le lingue, i giorni di fila e le medaglie. Non si può annullare se non hai una copia.|S'esfacen toti es idiòmes, era seguida e es medalhes. Non se pòt desfèr se non as ua còpia.|S'esborren tots els idiomes, la ratxa i les medalles. No es pot desfer si no en tens una còpia.|Se borran todos los idiomas, la serie y las medallas. No se puede desfer si no tiens una copia.
 991|Cancella tutto|Esfaçar tot|Esborra-ho tot|Borrar tot
 992|La voce del valenciano|Era votz deth valencian|La veu del valencià|La voz d'o valenciano
 993|L'audio è stato generato con Matxa, la voce sintetica del progetto AINA, che include un accento valenciano proprio. Suona naturale, ma è una macchina: può sbagliare qualche parola.|Er audio s'a generat damb Matxa, era votz sintetica deth projècte AINA, qu'includís un accent valencian pròpri. Sone naturau, mès ei ua maquina: se pòt enganhar en bèra paraula.|L'àudio s'ha generat amb Matxa, la veu sintètica del projecte AINA, que inclou un accent valencià propi. Sona natural, però és una màquina: pot fallar en alguna paraula.|L'audio s'ha chenerau con Matxa, la voz sintetica d'o prochecto AINA, que incluye un accento valenciano propio. Sona natural, pero ye una maquina: puet fallar en bella parola.
@@ -445,3 +445,11 @@
 1144|frasi|frases|frases|frases
 1145|orizzontale|orizontau|horitzontal|horizontal
 1146|verticale|verticau|vertical|vertical
+1147|Occidentale (valenciano)|Occidentau (valencian)|Occidental (valencià)|Occidental (valenciano)
+1148|Catalano orientale|Catalan orientau|Català oriental|Catalán oriental
+1149|Varietà del catalano|Varietat deth catalan|Varietat del català|Variedat d'o catalán
+1150|Quale catalano preferisci?|Quin catalan preferisses?|Quin català prefereixes?|Qué catalán prefieres?|Quin català preferixes?
+1151|Come si parla a Barcellona e Girona. Segue la norma dell'IEC.|Coma se parle en Barcelona e Girona. Seguís era nòrma der IEC.|Com es parla a Barcelona i Girona. Segueix la norma de l'IEC.|Como se charra en Barcelona y Girona. Sigue la norma de l'IEC.|Com es parla a Barcelona i Girona. Seguix la norma de l'IEC.
+1152|Come si parla nella Comunitat Valenciana. Segue la norma dell'AVL.|Coma se parle ena Comunitat Valenciana. Seguís era nòrma dera AVL.|Com es parla a la Comunitat Valenciana. Segueix la norma de l'AVL.|Como se charra en a Comunitat Valenciana. Sigue la norma de l'AVL.|Com es parla a la Comunitat Valenciana. Seguix la norma de l'AVL.
+1153|È la stessa lingua e quasi tutte le parole coincidono. Puoi cambiare quando vuoi senza perdere i tuoi progressi.|Ei era madeisha lengua e quasi totes es paraules coïncidissen. Pòs cambiar quan volgues sense pèrder eth tòn progrès.|És la mateixa llengua i gairebé totes les paraules coincideixen. Pots canviar quan vulguis sense perdre el teu progrés.|Ye la mesma luenga y cuasi todas las parolas coinciden. Puez cambiar cuan quieras sin perder lo tuyo progreso.|És la mateixa llengua i quasi totes les paraules coincidixen. Pots canviar quan vulgues sense perdre el teu progrés.
+1154|Varietà cambiata: {0}.|Varietat cambiada: {0}.|Varietat canviada: {0}.|Variedat cambiada: {0}.

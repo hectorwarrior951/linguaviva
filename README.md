@@ -1,6 +1,6 @@
 # LinguaViva
 
-Web para aprender italiano, aranés, catalán, valenciano y aragonés, desde las primeras palabras hasta el nivel C1.
+Web para aprender italiano, aranés, catalán (oriental o valenciano) y aragonés, desde las primeras palabras hasta el nivel C1.
 
 **[Abrir LinguaViva](https://hectorwarrior951.github.io/linguaviva/)**
 
@@ -8,10 +8,11 @@ Funciona en ordenador, tablet y móvil. No pide registro ni lleva anuncios, y el
 
 ## Qué tiene
 
-- Cinco cursos separados, con 20 unidades cada uno, exámenes de nivel y prueba para saber por dónde empezar.
+- Cuatro cursos separados, con 20 unidades cada uno, exámenes de nivel y prueba para saber por dónde empezar.
 - Lecturas, conversaciones para representar, gramática, verbos y variedades de cada lengua.
 - Juegos, manos libres, repasos justo antes de que olvides cada palabra y resumen de la semana.
-- Menús, significados y explicaciones en español y en las cinco lenguas de los cursos.
+- En catalán eliges la variedad, oriental u occidental (valenciano), y la cambias sin perder el progreso.
+- Menús, significados y explicaciones en español, italiano, aranés, catalán, valenciano y aragonés.
 - Tema claro y oscuro, tamaño de letra y uso sin conexión.
 
 ## Ponerla en el móvil

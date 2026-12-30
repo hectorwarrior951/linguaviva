@@ -9,8 +9,9 @@ const teclado = (est = {}) => `<div class="kt" role="group" aria-label="${Tx`Tec
 const diaN = (h = hoy()) => { const [a, m, d] = h.split('-').map(Number); return Math.round(Date.UTC(a, m - 1, d) / 864e5); };
 const POZO = {};
 const pozo = l => POZO[l] || (POZO[l] = CLAVES.filter(k => { const t = palabra(k)[l][0]; return suelta(t) && letras(t).length >= 4 && letras(t).length <= 7 && !t.includes('·'); }));
+/* en catalán, solo palabras iguales en las dos variedades: así se puede cambiar a medias */
 function ocultaHoy(l, d = diaN()) { /* nunca la misma palabra en dos lenguas el mismo día */
-  const ya = new Set(); for (const x of CURSOS) { const p = pozo(x); let i = (d * 131 + CURSOS.indexOf(x) * 47) % p.length; while (ya.has(palabra(p[i]).es)) i = (i + 1) % p.length; if (x === l) return p[i]; ya.add(palabra(p[i]).es); }
+  const ya = new Set(); for (const x of CURSOS) { const p = x === 'ca' ? pozo(x).filter(k => palabra(k).ca[0] === palabra(k).va[0]) : pozo(x); let i = (d * 131 + FORMAS.indexOf(x) * 47) % p.length; while (ya.has(palabra(p[i]).es)) i = (i + 1) % p.length; if (x === cu(l)) return p[i]; ya.add(palabra(p[i]).es); }
 }
 const OC = l => C(l).oculta || (C(l).oculta = { d: '', g: [], fin: 0, jug: 0, gan: 0, sr: 0, ult: '', dist: [0, 0, 0, 0, 0, 0] });
 function marcasO(g, s) { const r = Array(s.length).fill('no'), q = [...s]; [...g].forEach((c, i) => { if (s[i] === c) { r[i] = 'bi'; q[i] = 0; } }); [...g].forEach((c, i) => { if (r[i] === 'bi') return; const x = q.indexOf(c); if (x >= 0) { r[i] = 'ca'; q[x] = 0; } }); return r; }

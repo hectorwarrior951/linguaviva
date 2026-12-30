@@ -8,7 +8,16 @@ const LG = {
   arg: { n: Tx('Aragonés'), en: Tx('aragonés'), rio: Tx('el Cinca'), letras: 'áéíóúüñ', art: /^(lo |la |los |las |o |a |os |as |un |una |l')/ },
   es: { n: Tx('Castellano'), en: Tx('castellano'), art: /^(el |la |los |las |un |una )/ }
 };
-const CURSOS = ['it', 'arn', 'ca', 'va', 'arg'];
+/* cuatro cursos y cinco formas: el catalán se estudia en su variedad oriental (ca) u occidental, la valenciana (va), con un solo progreso */
+const CURSOS = ['it', 'arn', 'ca', 'arg'], FORMAS = ['it', 'arn', 'ca', 'va', 'arg'];
+const cu = l => l === 'va' ? 'ca' : l, vr = l => l === 'ca' && S.vari === 'va' ? 'va' : l;
+const VARI = { ca: Tx('Oriental'), va: Tx('Occidental (valenciano)') };
+/* las lenguas de una comparación: el catalán sale una vez y solo se desdobla si las dos variedades difieren */
+const filasL = (f, sin) => CURSOS.flatMap(x => {
+  if (x !== 'ca') return x === sin || !f(x) ? [] : [[x, LG[x].n]];
+  const a = vr('ca'), dos = { ca: Tx('Catalán oriental'), va: LG.va.n }, dif = f('ca') !== f('va');
+  return (dif ? ['ca', 'va'].map(v => [v, dos[v]]) : [[a, LG.ca.n]]).filter(([v]) => f(v) && v !== sin && (dif || cu(v) !== cu(sin)));
+});
 const NIV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const TRAMO = { A1: Tx('Nacimiento'), A2: Tx('Torrente'), B1: Tx('Valle'), B2: Tx('Llanura'), C1: Tx('Desembocadura') };
 const CAT = { n: Tx('sustantivo'), v: Tx('verbo'), adj: Tx('adjetivo'), adv: Tx('adverbio'), i: Tx('expresión'), b: Tx('básico'), f: Tx('frase útil') };
@@ -41,9 +50,23 @@ const CLAVES = U.flatMap(u => u.w.map((_, i) => u.n + '.' + i));
 /* ---------- progreso ---------- */
 const CLAVE = 'linguaviva1';
 const vacioCurso = () => ({ xp: 0, lec: {}, pr: {}, ex: {}, pal: {}, gram: {}, lect: {}, dial: {}, err: [], ult: null, ini: 0, rec: {}, hab: {}, listas: [], notas: {}, oculta: null });
-const vacio = () => ({ v: 1, curso: null, tema: 'auto', meta: 50, xp: 0, cantos: 0, prot: 0, icono: 'sprout', iconos: ['sprout'], dias: {}, cur: {}, med: {}, sem: null, ses: null, sonido: true, vel: 1, auto: true, letra: 'normal', estricto: false, nombre: '', noche: ['21:00', '07:00'], vol: 1, contraste: false, quieto: false, sigue: false, pistas: true, fon: true, otras: true, nrep: 20, vibra: true, ret: .9, ropa: [], puesto: {}, bien: false, dictado: false, compi: true, gotas: true, ui: UI });
+const vacio = () => ({ v: 1, curso: null, tema: 'auto', meta: 50, xp: 0, cantos: 0, prot: 0, icono: 'sprout', iconos: ['sprout'], dias: {}, cur: {}, med: {}, sem: null, ses: null, sonido: true, vel: 1, auto: true, letra: 'normal', estricto: false, nombre: '', vari: null, noche: ['21:00', '07:00'], vol: 1, contraste: false, quieto: false, sigue: false, pistas: true, fon: true, otras: true, nrep: 20, vibra: true, ret: .9, ropa: [], puesto: {}, bien: false, dictado: false, compi: true, gotas: true, ui: UI });
 let S = vacio(), sinGuardar = false;
-function sano(o) { if (!o || typeof o !== 'object' || o.v !== 1 || typeof o.cur !== 'object' || !o.cur) return null; const s = Object.assign(vacio(), o); for (const l in s.cur) { if (!LG[l]) { delete s.cur[l]; continue; } s.cur[l] = Object.assign(vacioCurso(), s.cur[l]); } if (!CURSOS.includes(s.curso)) s.curso = null; if (s.curso && o.bien === undefined) s.bien = true; if (!UIS.some(x => x[0] === o.ui)) s.ui = 'es'; if (!o.ropa && Array.isArray(o.iconos) && o.iconos.length > 1) s.cantos += (o.iconos.length - 1) * 15; /* los iconos antiguos se devuelven en cantos */ if (!Array.isArray(s.ropa)) s.ropa = []; if (!s.puesto || typeof s.puesto !== 'object') s.puesto = {}; if (!(s.ret >= .8 && s.ret <= .97)) s.ret = .9; if (!s.dias || typeof s.dias !== 'object') s.dias = {}; if (!Array.isArray(s.noche) || !s.noche.every(x => /^\d\d:\d\d$/.test(x)) || s.noche.length !== 2) s.noche = vacio().noche; if (!(s.vol >= 0 && s.vol <= 1)) s.vol = 1; return s; }
+/* las copias de cuando catalán y valenciano eran dos cursos: se queda lo mejor de cada uno */
+function uneCatalan(s) {
+  const a = s.cur.ca, b = s.cur.va, usado = c => c && (c.xp > 0 || c.ini > 0);
+  if (s.vari !== 'ca' && s.vari !== 'va') s.vari = cu(s.curso) === 'ca' ? s.curso : usado(a) ? 'ca' : usado(b) ? 'va' : null;
+  if (cu(s.curso) === 'ca') s.vari = s.curso;
+  if (!b) return; delete s.cur.va; b.err.forEach(e => { e.l = e.l || 'va'; });
+  if (b.oculta) b.oculta.d = ''; if (!a) { s.cur.ca = b; return; }
+  const mej = (x, y) => x === undefined ? y : y === undefined ? x : x && typeof x === 'object' ? (y && y.ok && !x.ok ? y : x) : x > y ? x : y, une = (x, y, f = mej) => { for (const k in y) x[k] = f(x[k], y[k]); };
+  a.xp += b.xp; a.ini = Math.max(a.ini, b.ini); a.ult = a.ult || b.ult; for (const k of ['lec', 'pr', 'ex', 'gram', 'lect', 'dial']) une(a[k], b[k]);
+  const men = Object.fromEntries(['memo', 'cruci'].filter(k => a.rec[k] && b.rec[k]).map(k => [k, Math.min(a.rec[k], b.rec[k])])); une(a.rec, b.rec); Object.assign(a.rec, men);
+  une(a.pal, b.pal, (x, y) => { if (!x) return y; const z = y.ok + y.ko > x.ok + x.ko ? y : x; if (x.fav || y.fav) z.fav = x.fav || y.fav; return z; });
+  une(a.hab, b.hab, (x, y) => x ? [x[0] + y[0], x[1] + y[1]] : y); une(a.notas, b.notas, (x, y) => x || y); a.listas.push(...b.listas); a.err = [...a.err, ...b.err].slice(-40);
+  if (a.oculta && b.oculta) { const o = a.oculta, p = b.oculta; o.d = ''; o.jug += p.jug; o.gan += p.gan; o.sr = Math.max(o.sr, p.sr); o.dist = o.dist.map((n, i) => n + p.dist[i]); } else a.oculta = a.oculta || b.oculta;
+}
+function sano(o) { if (!o || typeof o !== 'object' || o.v !== 1 || typeof o.cur !== 'object' || !o.cur) return null; const s = Object.assign(vacio(), o); for (const l in s.cur) { if (!LG[l]) { delete s.cur[l]; continue; } s.cur[l] = Object.assign(vacioCurso(), s.cur[l]); } if (!FORMAS.includes(s.curso)) s.curso = null; uneCatalan(s); if (s.curso && o.bien === undefined) s.bien = true; if (!UIS.some(x => x[0] === o.ui)) s.ui = 'es'; if (!o.ropa && Array.isArray(o.iconos) && o.iconos.length > 1) s.cantos += (o.iconos.length - 1) * 15; /* los iconos antiguos se devuelven en cantos */ if (!Array.isArray(s.ropa)) s.ropa = []; if (!s.puesto || typeof s.puesto !== 'object') s.puesto = {}; if (!(s.ret >= .8 && s.ret <= .97)) s.ret = .9; if (!s.dias || typeof s.dias !== 'object') s.dias = {}; if (!Array.isArray(s.noche) || !s.noche.every(x => /^\d\d:\d\d$/.test(x)) || s.noche.length !== 2) s.noche = vacio().noche; if (!(s.vol >= 0 && s.vol <= 1)) s.vol = 1; return s; }
 function leer() {
   for (const k of [CLAVE, CLAVE + 'copia']) { try { const o = sano(JSON.parse(localStorage.getItem(k))); if (o) return o; } catch (e) { /* se prueba la copia */ } }
   return vacio();
@@ -56,7 +79,9 @@ function guardar() {
 }
 /* si hay otra pestaña abierta, se queda el progreso más reciente */
 addEventListener('storage', e => { if (e.key === CLAVE && e.newValue) { try { const o = sano(JSON.parse(e.newValue)); if (o) { S = o; if (!window.SES) pinta(); } } catch (x) { } } });
-const C = (l = S.curso) => S.cur[l] || (S.cur[l] = vacioCurso());
+const C = (l = S.curso) => S.cur[cu(l)] || (S.cur[cu(l)] = vacioCurso());
+/* los fallos guardan su frase: solo salen los de la variedad que se estudia */
+const fallos = l => C(l).err.filter(e => !e.l || e.l === l);
 const dia = () => S.dias[hoy()] || (S.dias[hoy()] = { xp: 0, seg: 0, ej: 0, ok: 0 });
 function sem() {
   if (!S.sem || S.sem.w !== semana()) S.sem = { w: semana(), xp: 0, pal: 0, rep: 0, lec: 0, per: 0, aud: 0, dia: 0, hecho: {} };
@@ -101,7 +126,7 @@ const MED = [
   ['b1', 'award', Tx('Nivel B1'), Tx('Aprueba un examen de B1'), () => algun(c => aprob(c, 'B1'))],
   ['c1', 'trophy', Tx('Hasta el mar'), Tx('Aprueba un examen de C1'), () => algun(c => aprob(c, 'C1'))],
   ['dos', 'languages', Tx('Dos orillas'), Tx('Estudia dos idiomas'), () => CURSOS.filter(l => S.cur[l] && S.cur[l].xp > 0).length >= 2],
-  ['cinco', 'waves', Tx('Cinco ríos'), Tx('Estudia los cinco idiomas'), () => CURSOS.every(l => S.cur[l] && S.cur[l].xp > 0)],
+  ['cinco', 'waves', Tx('Cuatro ríos'), Tx('Estudia los cuatro idiomas'), () => CURSOS.every(l => S.cur[l] && S.cur[l].xp > 0)],
   ['lee', 'book-open-text', Tx('Lector'), Tx('Completa 10 lecturas de un idioma'), () => algun(c => Object.keys(c.lect).length >= 10)],
   ['bas', 'hash', Tx('Con lo básico'), Tx('Estudia 5 paquetes de básicos enteros'), () => CURSOS.some(l => S.cur[l] && LV.b.filter(b => clavesPack(l, b.id).every(k => S.cur[l].pal[k])).length >= 5)],
   ['rap', 'timer', Tx('Aguas rápidas'), Tx('Acierta 20 en la contrarreloj'), () => algun(c => c.rec.contra >= 20)],
@@ -116,9 +141,9 @@ const aprob = (c, n) => !!(c.ex[n] && c.ex[n].ok);
 function medallas() { for (const [id, , n, , f] of MED) if (!S.med[id] && f()) { S.med[id] = hoy(); aviso(Tx`Medalla nueva: ${n}`); } }
 /* nivel MECR: solo por exámenes, y sin saltarse ninguno */
 /* la prueba de nivel (ini) abre tramos, pero no da ningún nivel por aprobado */
-function nivelDe(l) { let r = null; for (const n of NIV) { if (S.cur[l] && aprob(S.cur[l], n)) r = n; else if (NIV.indexOf(n) >= (S.cur[l]?.ini || 0)) break; } return r; }
+function nivelDe(l) { const c = S.cur[cu(l)]; let r = null; for (const n of NIV) { if (c && aprob(c, n)) r = n; else if (NIV.indexOf(n) >= (c?.ini || 0)) break; } return r; }
 const saltada = (l, u) => NIV.indexOf(unidad(u).nivel) < C(l).ini;
-const nivelAct = l => { const i = NIV.indexOf(nivelDe(l)); return NIV[Math.min(4, Math.max(i + 1, S.cur[l]?.ini || 0))]; };
+const nivelAct = l => { const i = NIV.indexOf(nivelDe(l)); return NIV[Math.min(4, Math.max(i + 1, S.cur[cu(l)]?.ini || 0))]; };
 const abiertoNivel = (l, n) => NIV.indexOf(n) <= NIV.indexOf(nivelAct(l));
 const pasada = (l, u) => (C(l).pr[u] || 0) >= 80;
 function abiertaUnidad(l, u) {
@@ -203,7 +228,7 @@ const huella = t => {
   U.forEach(u => { u.w.forEach(w => { TODAS.forEach(l => { const t = l === 'es' ? w.es : w[l][0]; mete(l, t); AUD[l]?.add(t); }); frase(w.e); }); u.d.forEach(frase); });
   LV.l.forEach(x => x.s.forEach(frase));
   LV.b.forEach(b => b.w.forEach(w => TODAS.forEach(l => { if (w[l]) { mete(l, w[l]); AUD[l]?.add(w[l]); } })));
-  CURSOS.forEach(l => {
+  FORMAS.forEach(l => {
     CONJ[l] = [];
     LV.g[l].forEach(g => {
       g.E.forEach(e => { mete(l, e[0]); mete('es', e[1]); AUD[l]?.add(e[0]); });
@@ -220,7 +245,7 @@ const huella = t => {
 if (UI !== 'es') {
   const D = (window.IDG || {})[UI] || {}, t = s => D[s] ?? s, m = a => a.map(t);
   const COLT = { it: { 3: 1, 20: 1 }, ca: { 3: 2, 5: 1 }, va: { 3: 2, 5: 1 }, arg: { 3: 2, 5: 1, 20: 2 } }, GLO = { arn: 0, arg: 0, ca: 2, va: 2 }, FILARG = [1, 2, 11, 16, 17, 18, 19]; /* columnas en castellano, además de la primera fila y la primera columna */
-  CURSOS.forEach(l => {
+  FORMAS.forEach(l => {
     const s = LS(l) !== 'es';
     LV.g[l].forEach(g => {
       g.T = m(g.T); g.R = m(g.R); g.C = m(g.C); g.X = m(g.X); if (s) g.E = g.E.map(e => [e[0], t(e[1])]); g.Q = g.Q.map(q => [q[0], q[1], s && q[0] === 'q' ? t(q[2]) : q[2], t(q[3])]);

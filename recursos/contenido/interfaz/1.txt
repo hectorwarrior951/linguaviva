@@ -66,8 +66,8 @@
 65|Supera un esame C1|Apròva un examen de C1|Aprova un examen de C1|Apreba un examen de C1
 66|Due rive|Dues ribes|Dues ribes|Dos ribas
 67|Studia due lingue|Estúdia dus idiòmes|Estudia dos idiomes|Estudia dos idiomas
-68|Cinque fiumi|Cinc arrius|Cinc rius|Cinco ríos
-69|Studia le cinque lingue|Estúdia es cinc idiòmes|Estudia els cinc idiomes|Estudia los cinco idiomas
+68|Quattro fiumi|Quate arrius|Quatre rius|Cuatro ríos
+69|Studia le quattro lingue|Estúdia es quate idiòmes|Estudia els quatre idiomes|Estudia los cuatro idiomas
 70|Lettore|Lector|Lector|Lector
 71|Completa 10 letture in una lingua|Complèta 10 lectures d'un idiòma|Completa 10 lectures d'un idioma|Completa 10 lecturas d'un idioma
 72|Con le basi|Damb es bases|Amb els bàsics|Con lo basico
