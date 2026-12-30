@@ -7,7 +7,7 @@ Así no se puede instalar: para eso tiene que estar en una dirección de interne
 
 PONERLA EN INTERNET
 Sube toda la carpeta (index.html, sw.js y recursos) a cualquier alojamiento web estático con https.
-No necesita base de datos ni servidor propio. Ocupa unos 25 MB, casi todo audio.
+No necesita servidor propio: las cuentas y los duelos con amigos usan Supabase (carpeta servidor). Ocupa unos 25 MB, casi todo audio.
 
 INSTALARLA EN ANDROID (Chrome)
 1. Abre la dirección de la web en Chrome.
@@ -22,8 +22,16 @@ INSTALARLA EN EL ORDENADOR (Chrome o Edge)
 Icono de instalar en la barra de direcciones, o Ajustes, «Instalar LinguaViva».
 
 PASAR EL PROGRESO A OTRO DISPOSITIVO
-Ajustes, «Guardar copia». En el otro aparato, «Recuperar copia».
-El progreso vive en cada navegador: si borras los datos del navegador, se pierde salvo que tengas copia.
+Con una cuenta (Perfil, «Cuenta») pasa solo: entra con el mismo usuario en el otro aparato.
+Sin cuenta: Ajustes, «Guardar copia», y en el otro aparato, «Recuperar copia».
+Sin cuenta ni copia, si borras los datos del navegador, el progreso se pierde.
+
+CUENTA
+Pide solo un usuario y una contraseña. Al crearla te da un código: guárdalo, es la única forma de recuperarla.
+
+DUELOS
+Contra el gato se juega sin cuenta. Con cuenta, contra un amigo o en grupos de hasta ocho, en directo o cada cual cuando pueda.
+El servidor cuenta los puntos, pero las preguntas llegan al navegador con su solución: está pensado para jugar entre amigos.
 
 IMPRIMIR
 En la ficha de cada unidad, en cada tema de gramática y en Palabras hay un botón «Imprimir», con ejercicios y soluciones.

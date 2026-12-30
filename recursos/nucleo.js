@@ -56,7 +56,7 @@ const CLAVES = U.flatMap(u => u.w.map((_, i) => u.n + '.' + i));
 /* ---------- progreso ---------- */
 const CLAVE = 'linguaviva1';
 const vacioCurso = () => ({ xp: 0, lec: {}, pr: {}, ex: {}, pal: {}, gram: {}, lect: {}, dial: {}, err: [], ult: null, ini: 0, rec: {}, hab: {}, listas: [], notas: {}, oculta: null });
-const vacio = () => ({ v: 1, curso: null, tema: 'auto', meta: 50, xp: 0, cantos: 0, prot: 0, icono: 'sprout', iconos: ['sprout'], dias: {}, cur: {}, med: {}, sem: null, ses: null, sonido: true, vel: 1, auto: true, letra: 'normal', estricto: false, nombre: '', vari: null, desde: null, noche: ['21:00', '07:00'], vol: 1, contraste: false, quieto: false, sigue: false, pistas: true, fon: true, otras: true, nrep: 20, vibra: true, ret: .9, ropa: [], puesto: {}, bien: false, dictado: false, compi: true, gotas: true, ui: UI });
+const vacio = () => ({ v: 1, curso: null, tema: 'auto', meta: 50, xp: 0, cantos: 0, prot: 0, icono: 'sprout', iconos: ['sprout'], dias: {}, cur: {}, med: {}, sem: null, ses: null, sonido: true, vel: 1, auto: true, letra: 'normal', estricto: false, nombre: '', vari: null, desde: null, noche: ['21:00', '07:00'], vol: 1, contraste: false, quieto: false, sigue: false, pistas: true, fon: true, otras: true, nrep: 20, vibra: true, ret: .9, ropa: [], puesto: {}, bien: false, dictado: false, compi: true, gotas: true, ui: UI, ep: 0, du: {} });
 let S = vacio(), sinGuardar = false;
 /* las copias de cuando catalán y valenciano eran dos cursos: se queda lo mejor de cada uno */
 function uneCatalan(s) {
@@ -79,12 +79,12 @@ function leer() {
 }
 S = leer(); if (!S.curso) S.ui = UI;
 if (S.ui !== UI) { const de = S.ui; cargaIdi(de).then(() => { pasaEstado(S, de, UI); S.ui = UI; guardar(); }, () => { }); }
-function guardar() {
-  try { const t = JSON.stringify(S); localStorage.setItem(CLAVE, t); localStorage.setItem(CLAVE + 'copia', t); sinGuardar = false; }
+function guardar(sube = true) {
+  try { const t = JSON.stringify(S); localStorage.setItem(CLAVE, t); localStorage.setItem(CLAVE + 'copia', t); sinGuardar = false; if (sube && typeof alGuardar === 'function') alGuardar(); }
   catch (e) { if (!sinGuardar) { sinGuardar = true; aviso(Tx('El navegador no deja guardar el progreso. Sal del modo privado o libera espacio.')); } }
 }
 /* si hay otra pestaña abierta, se queda el progreso más reciente */
-addEventListener('storage', e => { if (e.key === CLAVE && e.newValue) { try { const o = sano(JSON.parse(e.newValue)); if (o) { S = o; if (!window.SES) pinta(); } } catch (x) { } } });
+addEventListener('storage', e => { if (e.key === CLAVE && e.newValue) { try { const o = sano(JSON.parse(e.newValue)); if (o) { S = o; if (!window.SES && !JG) pinta(); } } catch (x) { } } });
 const C = (l = S.curso) => S.cur[cu(l)] || (S.cur[cu(l)] = vacioCurso());
 /* los fallos guardan su frase: solo salen los de la variedad que se estudia */
 const fallos = l => C(l).err.filter(e => !e.l || e.l === l);
@@ -142,6 +142,9 @@ const MED = [
   ['tea', 'drama', Tx('En escena'), Tx('Representa 10 conversaciones de un idioma'), () => algun(c => U.filter(u => c.dial[u.n]).length >= 10)],
   ['ocu', 'scan-eye', Tx('Buen olfato'), Tx('Descubre 7 palabras ocultas'), () => algun(c => c.oculta && c.oculta.gan >= 7)],
   ['cru', 'columns', Tx('Todo encaja'), Tx('Completa un crucigrama'), () => algun(c => c.rec.cruci)],
+  ['du1', 'swords', Tx('Primer asalto'), Tx('Juega un duelo'), () => ['g', 'p', 'e', 'gato'].some(k => S.du?.[k])],
+  ['du10', 'crown', Tx('Rey del río'), Tx('Gana 10 duelos a otras personas'), () => (S.du?.g || 0) >= 10],
+  ['lin', 'swords', Tx('Más listo que un lince'), Tx('Gana un duelo al Lince'), () => (S.du?.vlince || 0) >= 1],
   ['xp5', 'star', Tx('5.000 puntos'), Tx('Suma 5.000 puntos'), () => S.xp >= 5000]];
 const algun = f => CURSOS.some(l => S.cur[l] && f(S.cur[l]));
 const aprob = (c, n) => !!(c.ex[n] && c.ex[n].ok);

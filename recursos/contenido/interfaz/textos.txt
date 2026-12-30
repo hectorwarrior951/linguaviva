@@ -72,3 +72,218 @@ Ya hablo español: quiero palabras cultas|Parlo già spagnolo: voglio parole col
 el Duero|il Duero|eth Duero|el Duero|lo Duero
 {0} de {1} representadas|{0} su {1} rappresentate|{0} de {1} representades|{0} de {1} representades|{0} de {1} representadas
 {0} de {1} temas dominados.|{0} argomenti su {1} padroneggiati.|{0} de {1} tèmes dominats.|{0} de {1} temes dominats.|{0} de {1} temas dominaus.
+Tu progreso ya se guarda en tu cuenta. La copia es por si quieres tenerlo también en un archivo.|I tuoi progressi si salvano già nel tuo account. La copia serve se vuoi averli anche in un file.|Eth tòn progrès ja se sauve en tòn compde. Era còpia ei per se lo vòs auer tanben en un fichèr.|El teu progrés ja es desa al teu compte. La còpia és per si el vols tenir també en un fitxer.|Lo tuyo progreso ya s'alza en a tuya cuenta. La copia ye por si lo quiers tener tamién en un fichero.|El teu progrés ja es guarda en el teu compte. La còpia és per si el vols tindre també en un fitxer.
+Aquí ya hay progreso|Qui ci sono già dei progressi|Ací ja i a progrès|Aquí ja hi ha progrés|Aquí ya bi ha progreso|Ací ja hi ha progrés
+En este aparato tienes {0} puntos y en tu cuenta, {1}. ¿Qué hacemos con lo de aquí?|Su questo dispositivo hai {0} punti e nel tuo account {1}. Che facciamo con quelli di qui?|En aguest dispositiu as {0} punts e en tòn compde, {1}. Qué hèm damb çò d'ací?|En aquest dispositiu tens {0} punts i al teu compte, {1}. Què fem amb això d'aquí?|En iste dispositivo tiens {0} puntos y en a tuya cuenta, {1}. Qué femos con lo d'aquí?|En este dispositiu tens {0} punts i en el teu compte, {1}. Què fem amb això d'ací?
+Sumarlo a mi cuenta|Sommarli al mio account|Amassar-lo ath mèn compde|Sumar-lo al meu compte|Sumar-lo a la mía cuenta|Sumar-lo al meu compte
+Se juntan los puntos y se queda lo mejor de cada curso|I punti si sommano e resta il meglio di ogni corso|S'amassen es punts e se quede çò de mielhor de cada cors|S'ajunten els punts i es queda el millor de cada curs|S'achuntan los puntos y se queda lo millor de cada curso|S'ajunten els punts i es queda el millor de cada curs
+Usar solo el de mi cuenta|Usare solo quelli del mio account|Emplegar sonque eth deth mèn compde|Fer servir només el del meu compte|Fer servir nomás lo d'a mía cuenta|Usar només el del meu compte
+El progreso de este aparato se borra|I progressi di questo dispositivo si cancellano|Eth progrès d'aguest dispositiu s'esfàce|El progrés d'aquest dispositiu s'esborra|Lo progreso d'iste dispositivo se borra|El progrés d'este dispositiu s'esborra
+Ver la contraseña|Mostrare la password|Veir era contrasenha|Veure la contrasenya|Veyer la contrasenya|Veure la contrasenya
+Ya tengo cuenta|Ho già un account|Ja è compde|Ja tinc compte|Ya tiengo cuenta|Ja tinc compte
+Crear una cuenta|Creare un account|Crear un compde|Crear un compte|Creyar una cuenta|Crear un compte
+He olvidado la contraseña|Ho dimenticato la password|È desbrembat era contrasenha|He oblidat la contrasenya|He ixuplidau la contrasenya|He oblidat la contrasenya
+Volver|Indietro|Tornar|Tornar|Tornar|Tornar
+Escribe «{0}» para confirmarlo|Scrivi «{0}» per confermare|Escriu «{0}» entà confirmar-ac|Escriu «{0}» per confirmar-ho|Escribe «{0}» ta confirmar-lo|Escriu «{0}» per a confirmar-ho
+Guarda este código|Conserva questo codice|Sauva aguest còdi|Desa aquest codi|Alza iste codigo|Guarda este codi
+Es la única forma de recuperar la cuenta si olvidas la contraseña. No lo volveremos a enseñar.|È l'unico modo di recuperare l'account se dimentichi la password. Non lo mostreremo più.|Ei era soleta manèra de recuperar eth compde se desbrembes era contrasenha. Non lo tornaram a mostrar.|És l'única manera de recuperar el compte si oblides la contrasenya. No el tornarem a ensenyar.|Ye la sola manera de recuperar la cuenta si ixuplidas la contrasenya. No lo tornaremos a amostrar.|És l'única manera de recuperar el compte si oblides la contrasenya. No el tornarem a mostrar.
+Copiar|Copia|Copiar|Copiar|Copiar|Copiar
+Descargar|Scarica|Descargar|Descarregar|Descargar|Descarregar
+Ya lo he guardado|L'ho conservato|Ja l'è sauvat|Ja l'he desat|Ya lo he alzau|Ja l'he guardat
+Usuario|Nome utente|Usatgèr|Usuari|Usuario|Usuari
+Código de recuperación|Codice di recupero|Còdi de recuperacion|Codi de recuperació|Codigo de recuperación|Codi de recuperació
+Hola, {0}. Tu progreso se guarda en tu cuenta.|Ciao, {0}. I tuoi progressi si salvano nel tuo account.|Adiu, {0}. Eth tòn progrès se sauve en tòn compde.|Hola, {0}. El teu progrés es desa al teu compte.|Ola, {0}. Lo tuyo progreso s'alza en a tuya cuenta.|Hola, {0}. El teu progrés es guarda en el teu compte.
+Guardado hace {0} min|Salvato {0} min fa|Sauvat hè {0} min|Desat fa {0} min|Alzau fa {0} min|Guardat fa {0} min
+Guardado el {0}|Salvato il {0}|Sauvat eth {0}|Desat el {0}|Alzau lo {0}|Guardat el {0}
+Tu progreso, en todos tus aparatos|I tuoi progressi su tutti i tuoi dispositivi|Eth tòn progrès, en toti es tòns dispositius|El teu progrés, a tots els teus dispositius|Lo tuyo progreso, en toz los tuyos dispositivos|El teu progrés, en tots els teus dispositius
+Con una cuenta, lo que estudias en el móvil aparece en el ordenador, y puedes retar a tus amigos. Es gratis y opcional.|Con un account, ciò che studi sul telefono appare sul computer, e puoi sfidare i tuoi amici. È gratis e facoltativo.|Damb un compde, çò qu'estúdies en telefòn apareish en ordinador, e pòs reptar as tòns amics. Ei gratis e opcionau.|Amb un compte, el que estudies al mòbil surt a l'ordinador, i pots reptar els teus amics. És gratis i opcional.|Con una cuenta, lo que estudias en o mobil amaneixe en l'ordinador, y puez retar a los tuyos amigos. Ye de baldes y opcional.|Amb un compte, el que estudies en el mòbil apareix en l'ordinador, i pots reptar els teus amics. És gratis i opcional.
+Volver a entrar|Accedi di nuovo|Tornar a entrar|Tornar a entrar|Tornar a dentrar|Tornar a entrar
+Guardar ahora|Salva ora|Sauvar ara|Desar ara|Alzar agora|Guardar ara
+Invitar a un amigo|Invita un amico|Convidar a un amic|Convidar un amic|Convidar a un amigo|Convidar un amic
+Tus duelos|I tuoi duelli|Es tòns duèls|Els teus duels|Los tuyos duelos|Els teus duels
+Ir a los duelos|Vai ai duelli|Anar as duèls|Anar als duels|Ir ta los duelos|Anar als duels
+Seguridad|Sicurezza|Seguretat|Seguretat|Seguranza|Seguretat
+Cambiar la contraseña|Cambia la password|Cambiar era contrasenha|Canviar la contrasenya|Cambiar la contrasenya|Canviar la contrasenya
+Cerrar sesión|Esci dall'account|Barrar era session|Tancar la sessió|Zarrar la sesión|Tancar la sessió
+Al cerrar sesión, este aparato se queda limpio y tu progreso sigue en la cuenta.|Quando esci, questo dispositivo resta pulito e i tuoi progressi rimangono nell'account.|En barrar era session, aguest dispositiu se quede net e eth tòn progrès contunhe en compde.|En tancar la sessió, aquest dispositiu queda net i el teu progrés continua al compte.|En zarrar la sesión, iste dispositivo se queda limpio y lo tuyo progreso contina en a cuenta.|En tancar la sessió, este dispositiu queda net i el teu progrés continua en el compte.
+Borrar la cuenta|Elimina l'account|Esfaçar eth compde|Esborrar el compte|Borrar la cuenta|Esborrar el compte
+Qué se guarda|Che cosa si salva|Qué se sauve|Què es desa|Qué s'alza|Què es guarda
+Tu usuario, la contraseña cifrada, el nombre que elijas, tu progreso y tus duelos. No pedimos correo ni ponemos publicidad.|Il nome utente, la password cifrata, il nome che scegli, i tuoi progressi e i tuoi duelli. Non chiediamo l'email e non mettiamo pubblicità.|Eth tòn usatgèr, era contrasenha chifrada, eth nòm que tries, eth tòn progrès e es tòns duèls. Non demanam corrèu ne metem publicitat.|El teu usuari, la contrasenya xifrada, el nom que triïs, el teu progrés i els teus duels. No demanem correu ni posem publicitat.|Lo tuyo usuario, la contrasenya cifrada, lo nombre que trigues, lo tuyo progreso y los tuyos duelos. No demandamos correu ni metemos publicidat.|El teu usuari, la contrasenya xifrada, el nom que tries, el teu progrés i els teus duels. No demanem correu ni posem publicitat.
+Tus amigos ven tu nombre, tu gato, tus puntos, tu racha y tu nivel. Nadie más.|I tuoi amici vedono il tuo nome, il tuo gatto, i punti, i giorni di fila e il livello. Nessun altro.|Es tòns amics ven eth tòn nòm, eth tòn gat, es tòns punts, es dies seguidi e eth tòn nivèu. Degun mès.|Els teus amics veuen el teu nom, el teu gat, els punts, els dies seguits i el nivell. Ningú més.|Los tuyos amigos veyen lo tuyo nombre, lo tuyo gato, los puntos, los días seguius y lo nivel. Dengún mas.|Els teus amics veuen el teu nom, el teu gat, els punts, els dies seguits i el nivell. Ningú més.
+Aprende lenguas conmigo en LinguaViva. Mi usuario es {0}|Impara le lingue con me su LinguaViva. Il mio nome utente è {0}|Apren lengües damb jo en LinguaViva. Eth mèn usatgèr ei {0}|Aprèn llengües amb mi a LinguaViva. El meu usuari és {0}|Aprende luengas con yo en LinguaViva. Lo mío usuario ye {0}|Aprén llengües amb mi en LinguaViva. El meu usuari és {0}
+No hay conexión con el servidor. Comprueba internet y vuelve a intentarlo.|Non c'è connessione con il server. Controlla internet e riprova.|Non i a connexion damb eth servidor. Verifica internet e torna a sajar.|No hi ha connexió amb el servidor. Comprova internet i torna-ho a provar.|No bi ha connexión con o servidor. Compreba internet y torna a prebar.|No hi ha connexió amb el servidor. Comprova internet i torna a provar-ho.
+El servidor no responde bien. Prueba dentro de un rato.|Il server non risponde bene. Riprova tra un po'.|Eth servidor non respon ben. Saja laguens d'ua estona.|El servidor no respon bé. Prova-ho d'aquí a una estona.|Lo servidor no responde bien. Preba dentro d'un ratet.|El servidor no respon bé. Prova-ho d'ací a una estona.
+Tu sesión ha caducado. Vuelve a entrar.|La sessione è scaduta. Accedi di nuovo.|Era tua session a caducat. Torna a entrar.|La teva sessió ha caducat. Torna a entrar.|La tuya sesión ha caducau. Torna a dentrar.|La teua sessió ha caducat. Torna a entrar.
+El usuario o la contraseña no coinciden.|Il nome utente o la password non corrispondono.|Er usatgèr o era contrasenha non coincidissen.|L'usuari o la contrasenya no coincideixen.|L'usuario u la contrasenya no coinciden.|L'usuari o la contrasenya no coincideixen.
+El usuario lleva de 3 a 20 letras sin tildes, números o guiones bajos.|Il nome utente ha da 3 a 20 lettere senza accento, numeri o trattini bassi.|Er usatgèr a de 3 a 20 letres sense accents, numeros o guions baishi.|L'usuari porta de 3 a 20 lletres sense accents, números o guions baixos.|L'usuario leva de 3 a 20 letras sin accentos, numeros u guions baixos.|L'usuari porta de 3 a 20 lletres sense accents, números o guions baixos.
+La contraseña necesita al menos 8 caracteres y no puede ser de las más usadas.|La password deve avere almeno 8 caratteri e non può essere una delle più usate.|Era contrasenha a besonh aumens de 8 caractèrs e non pòt èster des mès emplegades.|La contrasenya necessita almenys 8 caràcters i no pot ser de les més usades.|La contrasenya precisa a lo menos 8 caracters y no puet estar d'as mas usadas.|La contrasenya necessita almenys 8 caràcters i no pot ser de les més usades.
+Ese usuario ya existe. Prueba con otro.|Questo nome utente esiste già. Provane un altro.|Aguest usatgèr ja existís. Saja damb un aute.|Aquest usuari ja existeix. Prova'n un altre.|Ixe usuario ya existe. Preba con unatro.|Eixe usuari ja existix. Prova'n un altre.
+El usuario o el código no coinciden.|Il nome utente o il codice non corrispondono.|Er usatgèr o eth còdi non coincidissen.|L'usuari o el codi no coincideixen.|L'usuario u lo codigo no coinciden.|L'usuari o el codi no coincideixen.
+Demasiados intentos seguidos. Espera un rato y vuelve a probar.|Troppi tentativi di fila. Aspetta un po' e riprova.|Massa sagi seguidi. Demora ua estona e torna a sajar.|Massa intents seguits. Espera una estona i torna-ho a provar.|Masiaus intentos seguius. Aspera un ratet y torna a prebar.|Massa intents seguits. Espera una estona i torna a provar-ho.
+No lo encontramos. Comprueba que está bien escrito.|Non lo troviamo. Controlla che sia scritto bene.|Non lo trapam. Verifica que sigue ben escrit.|No ho trobem. Comprova que estigui ben escrit.|No lo trobamos. Compreba que siga bien escrito.|No ho trobem. Comprova que estiga ben escrit.
+Ese usuario eres tú.|Questo utente sei tu.|Aguest usatgèr ès tu.|Aquest usuari ets tu.|Ixe usuario yes tu.|Eixe usuari eres tu.
+Solo puedes retar directamente a tus amigos.|Puoi sfidare direttamente solo i tuoi amici.|Sonque pòs reptar dirèctament as tòns amics.|Només pots reptar directament els teus amics.|Nomás puez retar directament a los tuyos amigos.|Només pots reptar directament els teus amics.
+Ya no queda sitio en ese duelo.|In questo duello non c'è più posto.|Ja non quede lòc en aguest duèl.|Ja no queda lloc en aquest duel.|Ya no queda puesto en ixe duelo.|Ja no queda lloc en eixe duel.
+Ese duelo ya ha empezado o ha terminado.|Questo duello è già iniziato o finito.|Aguest duèl ja a començat o a acabat.|Aquest duel ja ha començat o s'ha acabat.|Ixe duelo ya ha prencipiau u ha rematau.|Eixe duel ja ha començat o s'ha acabat.
+Hace falta alguien más para empezar.|Serve qualcun altro per iniziare.|Cau quauquarrés mès entà començar.|Cal algú més per començar.|Cal belún mas ta prencipiar.|Fa falta algú més per a començar.
+Por equipos hacen falta cuatro jugadores.|A squadre servono quattro giocatori.|Per equips cau quate jogadors.|Per equips calen quatre jugadors.|Por equipos calen cuatro chugadors.|Per equips fan falta quatre jugadors.
+Hay cambios sin guardar|Ci sono modifiche non salvate|I a cambis sense sauvar|Hi ha canvis sense desar|Bi ha cambios sin alzar|Hi ha canvis sense guardar
+No hemos podido guardar lo último en tu cuenta. Si sales ahora, se pierde.|Non siamo riusciti a salvare le ultime modifiche nel tuo account. Se esci ora, si perdono.|Non auem pogut sauvar çò darrèr en tòn compde. Se ges ara, se pèrd.|No hem pogut desar l'última part al teu compte. Si surts ara, es perd.|No hemos puesto alzar lo zaguer en a tuya cuenta. Si sales agora, se pierde.|No hem pogut guardar l'última part en el teu compte. Si ixes ara, es perd.
+Salir igualmente|Esci lo stesso|Gésser totun|Sortir igualment|Salir igualment|Eixir igualment
+Has salido. Tu progreso sigue en tu cuenta.|Sei uscito dall'account. I tuoi progressi restano lì.|As gessut. Eth tòn progrès contunhe en tòn compde.|Has sortit. El teu progrés continua al teu compte.|Has saliu. Lo tuyo progreso contina en a tuya cuenta.|Has eixit. El teu progrés continua en el teu compte.
+Guarda tu progreso, llévalo a otros aparatos y rétate con amigos. No pedimos correo.|Salva i tuoi progressi, portali su altri dispositivi e sfida gli amici. Non chiediamo l'email.|Sauva eth tòn progrès, pòrta-lo en d'auti dispositius e repta as tòns amics. Non demanam corrèu.|Desa el teu progrés, porta'l a altres dispositius i repta els amics. No demanem correu.|Alza lo tuyo progreso, leva-lo a atros dispositivos y reta a los amigos. No demandamos correu.|Guarda el teu progrés, porta'l a altres dispositius i repta els amics. No demanem correu.
+Con él te encuentran tus amigos. Letras sin tildes, números y guion bajo.|Con questo ti trovano gli amici. Lettere senza accento, numeri e trattino basso.|Damb eth te trapen es tòns amics. Letres sense accents, numeros e guion baish.|Amb ell et troben els amics. Lletres sense accents, números i guió baix.|Con ell te troban los tuyos amigos. Letras sin accentos, numeros y guion baixo.|Amb ell et troben els amics. Lletres sense accents, números i guió baix.
+Nombre que verán tus amigos|Nome che vedranno i tuoi amici|Nòm que veiran es tòns amics|Nom que veuran els teus amics|Nombre que veyerán los tuyos amigos|Nom que voran els teus amics
+Contraseña|Password|Contrasenha|Contrasenya|Contrasenya|Contrasenya
+Al menos 8 caracteres.|Almeno 8 caratteri.|Aumens 8 caractèrs.|Almenys 8 caràcters.|A lo menos 8 caracters.|Almenys 8 caràcters.
+Crear cuenta|Crea l'account|Crear compde|Crear el compte|Creyar cuenta|Crear el compte
+Entrar en tu cuenta|Accedi al tuo account|Entrar en tòn compde|Entrar al teu compte|Dentrar en a tuya cuenta|Entrar en el teu compte
+Entrar|Accedi|Entrar|Entrar|Dentrar|Entrar
+Recuperar la cuenta|Recupera l'account|Recuperar eth compde|Recuperar el compte|Recuperar la cuenta|Recuperar el compte
+Escribe el código que te dimos al crear la cuenta y elige otra contraseña.|Scrivi il codice che ti abbiamo dato creando l'account e scegli un'altra password.|Escriu eth còdi que te dèrem en crear eth compde e tria ua auta contrasenha.|Escriu el codi que et vam donar en crear el compte i tria una altra contrasenya.|Escribe lo codigo que te demos en creyar la cuenta y triga unatra contrasenya.|Escriu el codi que et vam donar en crear el compte i tria una altra contrasenya.
+Contraseña nueva|Nuova password|Contrasenha naua|Contrasenya nova|Contrasenya nueva|Contrasenya nova
+Contraseña actual|Password attuale|Contrasenha actuau|Contrasenya actual|Contrasenya actual|Contrasenya actual
+Se borran del servidor tu usuario, tu progreso, tus amigos y tus duelos. No se puede deshacer. Lo que hay en este aparato se queda aquí.|Dal server si cancellano nome utente, progressi, amici e duelli. Non si può annullare. Ciò che c'è su questo dispositivo resta qui.|S'esfàcen deth servidor eth tòn usatgèr, eth tòn progrès, es tòns amics e es tòns duèls. Non se pòt deshèr. Çò que i a en aguest dispositiu se quede ací.|S'esborren del servidor el teu usuari, el teu progrés, els teus amics i els teus duels. No es pot desfer. El que hi ha en aquest dispositiu es queda aquí.|Se borran d'o servidor lo tuyo usuario, lo tuyo progreso, los tuyos amigos y los tuyos duelos. No se puet desfer. Lo que bi ha en iste dispositivo se queda aquí.|S'esborren del servidor el teu usuari, el teu progrés, els teus amics i els teus duels. No es pot desfer. El que hi ha en este dispositiu es queda ací.
+Copiado.|Copiato.|Copiat.|Copiat.|Copiau.|Copiat.
+Contraseña cambiada.|Password cambiata.|Contrasenha cambiada.|Contrasenya canviada.|Contrasenya cambiada.|Contrasenya canviada.
+Cuenta borrada.|Account eliminato.|Compde esfaçat.|Compte esborrat.|Cuenta borrada.|Compte esborrat.
+Todavía sin guardar|Non ancora salvato|Encara sense sauvar|Encara sense desar|Encara sin alzar|Encara sense guardar
+Guardado hace un momento|Salvato poco fa|Sauvat hè un moment|Desat fa un moment|Alzau fa un momento|Guardat fa un moment
+Sin conexión. Se guardará en cuanto vuelva.|Senza connessione. Si salverà appena torna.|Sense connexion. Se sauvarà tanlèu coma torne.|Sense connexió. Es desarà quan torni.|Sin connexión. S'alzará en que torne.|Sense connexió. Es guardarà quan torne.
+ganados|vinti|guanhadi|guanyats|ganaus|guanyats
+empatados|pareggiati|empatadi|empatats|empataus|empatats
+perdidos|persi|perdudi|perduts|perdius|perduts
+Progreso guardado en tu cuenta.|Progressi salvati nel tuo account.|Progrès sauvat en tòn compde.|Progrés desat al teu compte.|Progreso alzau en a tuya cuenta.|Progrés guardat en el teu compte.
+Este aparato se queda limpio. Tu progreso sigue en tu cuenta.|Questo dispositivo resta pulito. I tuoi progressi rimangono nel tuo account.|Aguest dispositiu se quede net. Eth tòn progrès contunhe en tòn compde.|Aquest dispositiu queda net. El teu progrés continua al teu compte.|Iste dispositivo se queda limpio. Lo tuyo progreso contina en a tuya cuenta.|Este dispositiu queda net. El teu progrés continua en el teu compte.
+Por equipos|A squadre|Per equips|Per equips|Por equipos|Per equips
+¿Preparado?|Pronti?|A punt?|A punt?|A punto?|A punt?
+{0} de {1} en la sala|{0} di {1} nella sala|{0} de {1} ena sala|{0} de {1} a la sala|{0} de {1} en a sala|{0} de {1} en la sala
+Empieza cuando lo diga quien ha creado el duelo. No cierres esta pantalla.|Inizia quando lo dice chi ha creato il duello. Non chiudere questa schermata.|Comence quan ac digue qui a creat eth duèl. Non barres aguesta pantalha.|Comença quan ho digui qui ha creat el duel. No tanquis aquesta pantalla.|Empieza cuan lo diga qui ha creyau lo duelo. No zarres ista pantalla.|Comença quan ho diga qui ha creat el duel. No tanques esta pantalla.
+Código del duelo|Codice del duello|Còdi deth duèl|Codi del duel|Codigo d'o duelo|Codi del duel
+Enviar el enlace|Invia il link|Enviar er enlaç|Enviar l'enllaç|Ninviar l'enlace|Enviar l'enllaç
+Vas {0} a {1}|Sei {0} a {1}|Vas {0} a {1}|Vas {0} a {1}|Vas {0} a {1}|Vas {0} a {1}
+Pregunta {0}|Domanda {0}|Pregunta {0}|Pregunta {0}|Pregunta {0}|Pregunta {0}
+Esperando a {0}|In attesa di {0}|Demorant a {0}|Esperant {0}|Asperando a {0}|Esperant {0}
+Terminar ya|Finisci ora|Acabar ja|Acabar ja|Rematar ya|Acabar ja
+Revancha|Rivincita|Revenja|Revenja|Revencha|Revenja
+Enlace|Link|Enlaç|Enllaç|Enlace|Enllaç
+Nuevo duelo|Nuovo duello|Duèl nau|Duel nou|Nuevo duelo|Duel nou
+Cómo se juega|Come si gioca|Com se jògue|Com es juga|Cómo se chuga|Com es juga
+Te toca. {0}|Tocca a te. {0}|Te tòque. {0}|Et toca. {0}|Te toca. {0}|Et toca. {0}
+Quedan {0} días|Restano {0} giorni|Queden {0} dies|Queden {0} dies|Quedan {0} días|Queden {0} dies
+Quedan {0} horas|Restano {0} ore|Queden {0} ores|Queden {0} hores|Quedan {0} horas|Queden {0} hores
+Cancelar el duelo|Annulla il duello|Anullar eth duèl|Cancel·lar el duel|Cancelar lo duelo|Cancel·lar el duel
+Rechazar el duelo|Rifiuta il duello|Refusar eth duèl|Rebutjar el duel|Refusar lo duelo|Rebutjar el duel
+Reta a tus amigos|Sfida i tuoi amici|Repta as tòns amics|Repta els teus amics|Reta a los tuyos amigos|Repta els teus amics
+Con una cuenta puedes jugar uno contra uno o en grupos de hasta ocho, en directo o cuando os venga bien. Contra el gato puedes jugar ya.|Con un account puoi giocare uno contro uno o in gruppi fino a otto, in diretta o quando vi va bene. Contro il gatto puoi giocare subito.|Damb un compde pòs jogar un contra un o en grops de fins a ueit, en dirècte o quan vos vengue ben. Contra eth gat ja pòs jogar.|Amb un compte pots jugar un contra un o en grups de fins a vuit, en directe o quan us vagi bé. Contra el gat ja hi pots jugar.|Con una cuenta puez chugar uno contra uno u en grupos de dica ueito, en directo u cuan tos venga bien. Contra lo gato ya puez chugar.|Amb un compte pots jugar un contra un o en grups de fins a huit, en directe o quan vos vinga bé. Contra el gat ja hi pots jugar.
+Secciones de Duelos|Sezioni di Duelli|Seccions de Duèls|Seccions de Duels|Seccions de Duelos|Seccions de Duels
+¿Te han pasado un código?|Ti hanno dato un codice?|T'an passat un còdi?|T'han passat un codi?|T'han pasau un codigo?|T'han passat un codi?
+Entrar en el duelo|Entra nel duello|Entrar en duèl|Entrar al duel|Dentrar en o duelo|Entrar en el duel
+Puntos de esta semana|Punti di questa settimana|Punts d'aguesta setmana|Punts d'aquesta setmana|Puntos d'ista semana|Punts d'esta setmana
+Cuenta todo lo que estudias. El lunes se empieza de cero.|Conta tutto quello che studi. Il lunedì si riparte da zero.|Compde tot çò qu'estúdies. Eth deluns se comence de zèro.|Compta tot el que estudies. Dilluns es comença de zero.|Cuenta tot lo que estudias. Lo luns se prencipia de zero.|Compta tot el que estudies. Dilluns es comença de zero.
+Añadir a un amigo|Aggiungi un amico|Ahíger a un amic|Afegir un amic|Adhibir a un amigo|Afegir un amic
+Usuario de tu amigo|Nome utente del tuo amico|Usatgèr deth tòn amic|Usuari del teu amic|Usuario d'o tuyo amigo|Usuari del teu amic
+Enviar solicitud|Invia richiesta|Enviar sollicitud|Enviar sol·licitud|Ninviar solicitut|Enviar sol·licitud
+Tu usuario es|Il tuo nome utente è|Eth tòn usatgèr ei|El teu usuari és|Lo tuyo usuario ye|El teu usuari és
+Enviar mi enlace|Invia il mio link|Enviar eth mèn enlaç|Enviar el meu enllaç|Ninviar lo mío enlace|Enviar el meu enllaç
+Quieren ser tus amigos|Vogliono essere tuoi amici|Vòlen èster amics tòns|Volen ser amics teus|Quieren estar amigos tuyos|Volen ser amics teus
+Tus amigos|I tuoi amici|Es tòns amics|Els teus amics|Los tuyos amigos|Els teus amics
+Cargando|Caricamento|Cargant|S'està carregant|Cargando|S'està carregant
+Vais {0} a {1}|Siete {0} a {1}|Anatz {0} a {1}|Aneu {0} a {1}|Itz {0} a {1}|Aneu {0} a {1}
+Todavía no tienes amigos aquí. Envíales tu enlace o búscalos por su usuario.|Non hai ancora amici qui. Invia il tuo link o cercali per nome utente.|Encara non as amics ací. Envia-les eth tòn enlaç o cerca-les peth sòn usatgèr.|Encara no tens amics aquí. Envia'ls el teu enllaç o busca'ls pel seu usuari.|Encara no tiens amigos aquí. Ninvia-les lo tuyo enlace u busca-los por lo suyo usuario.|Encara no tens amics ací. Envia'ls el teu enllaç o busca'ls pel seu usuari.
+Esperando respuesta|In attesa di risposta|Demorant responsa|Esperant resposta|Asperando respuesta|Esperant resposta
+Bloqueados|Bloccati|Blocadi|Bloquejats|Blocaus|Bloquejats
+Te han invitado a un duelo|Ti hanno invitato a un duello|T'an convidat a un duèl|T'han convidat a un duel|T'han convidau a un duelo|T'han convidat a un duel
+Te han invitado a LinguaViva|Ti hanno invitato su LinguaViva|T'an convidat a LinguaViva|T'han convidat a LinguaViva|T'han convidau a LinguaViva|T'han convidat a LinguaViva
+Crea una cuenta o entra en la tuya para seguir. Solo hacen falta un usuario y una contraseña.|Crea un account o accedi al tuo per continuare. Bastano un nome utente e una password.|Crea un compde o entra en tòn entà contunhar. Sonque cau un usatgèr e ua contrasenha.|Crea un compte o entra al teu per continuar. Només calen un usuari i una contrasenya.|Creya una cuenta u dentra en a tuya ta continar. Nomás calen un usuario y una contrasenya.|Crea un compte o entra en el teu per a continuar. Només fan falta un usuari i una contrasenya.
+Código: {0}|Codice: {0}|Còdi: {0}|Codi: {0}|Codigo: {0}|Codi: {0}
+¿Enviar una solicitud a «{0}»?|Inviare una richiesta a «{0}»?|Enviar ua sollicitud a «{0}»?|Vols enviar una sol·licitud a «{0}»?|Ninviar una solicitut a «{0}»?|Vols enviar una sol·licitud a «{0}»?
+Duelos entre vosotros|Duelli tra voi|Duèls entre vosati|Duels entre vosaltres|Duelos entre vusatros|Duels entre vosaltres
+Niveles|Livelli|Nivèus|Nivells|Nivels|Nivells
+Retar|Sfida|Reptar|Reptar|Retar|Reptar
+Quitar de amigos|Togli dagli amici|Trèir d'amics|Treure d'amics|Sacar d'amigos|Llevar d'amics
+Bloquear|Blocca|Blocar|Bloquejar|Blocar|Bloquejar
+Te reto en LinguaViva. Código: {0}|Ti sfido su LinguaViva. Codice: {0}|Te repti en LinguaViva. Còdi: {0}|Et repto a LinguaViva. Codi: {0}|Te reto en LinguaViva. Codigo: {0}|Et repte en LinguaViva. Codi: {0}
+«{0}» dejará de ver tu progreso y tú el suyo.|«{0}» non vedrà più i tuoi progressi e tu non vedrai i suoi.|«{0}» deisharà de veir eth tòn progrès e tu eth sòn.|«{0}» deixarà de veure el teu progrés i tu el seu.|«{0}» deixará de veyer lo tuyo progreso y tu lo suyo.|«{0}» deixarà de veure el teu progrés i tu el seu.
+«{0}» no podrá enviarte solicitudes ni entrar en tus duelos.|«{0}» non potrà inviarti richieste né entrare nei tuoi duelli.|«{0}» non poirà enviar-te sollicituds ne entrar enes tòns duèls.|«{0}» no podrà enviar-te sol·licituds ni entrar als teus duels.|«{0}» no podrá ninviar-te solicituz ni dentrar en os tuyos duelos.|«{0}» no podrà enviar-te sol·licituds ni entrar en els teus duels.
+Duelos|Duelli|Duèls|Duels|Duelos|Duels
+Tienes {0}|Hai {0}|As {0}|Tens {0}|Tiens {0}|Tens {0}
+Relámpago|Lampo|Eslambrec|Llampec|Relampago|Llampec
+Diez preguntas. Cuanto antes aciertas, más puntos|Dieci domande. Prima rispondi bene, più punti fai|Dètz preguntes. Com mès lèu respones ben, mès punts|Deu preguntes. Com més aviat l'encertes, més punts|Diez preguntas. Cuanto antes respondes bien, mas puntos|Deu preguntes. Com més prompte encertes, més punts
+Un minuto|Un minuto|Ua menuta|Un minut|Un menuto|Un minut
+Todas las que puedas en 60 segundos. Fallar resta|Tutte quelle che riesci in 60 secondi. Gli errori tolgono punti|Totes es que posques en 60 segondes. Es errors tren punts|Totes les que puguis en 60 segons. Els errors resten|Todas las que puedas en 60 segundos. Las errors restan|Totes les que pugues en 60 segons. Els errors resten
+Tres vidas|Tre vite|Tres vides|Tres vides|Tres vidas|Tres vides
+Aguanta más que nadie sin fallar tres veces|Resisti più di tutti senza sbagliare tre volte|Aguanta mès que degun sense enganhar-te tres còps|Aguanta més que ningú sense fallar tres vegades|Aguanta mas que dengún sin errar tres vegadas|Aguanta més que ningú sense fallar tres vegades
+Tira de la barca|Tira la barca|Tira dera barca|Estira la barca|Tira d'a barca|Estira la barca
+Cada acierto la acerca a tu orilla. Gana quien saque cinco de ventaja|Ogni risposta giusta la avvicina alla tua riva. Vince chi arriva a cinque di vantaggio|Cada responsa corrècta la hè vier de cap ara tua riba. Guanhe qui age cinc d'auantatge|Cada encert l'acosta a la teva riba. Guanya qui tregui cinc d'avantatge|Cada respuesta correcta l'amana ta la tuya ribera. Gana qui saque cinco d'aventache|Cada encert l'acosta a la teua riba. Guanya qui traga cinc d'avantatge
+De todo|Di tutto|De tot|De tot|De tot|De tot
+Gatito|Gattino|Gatet|Gatet|Gatet|Gatet
+Gato de río|Gatto di fiume|Gat d'arriu|Gat de riu|Gato de río|Gat de riu
+Lince|Lince|Linx|Linx|Lince|Linx
+Tú|Tu|Tu|Tu|Tu|Tu
+El duelo se ha cancelado.|Il duello è stato annullato.|Eth duèl s'a anullat.|El duel s'ha cancel·lat.|Lo duelo s'ha cancelau.|El duel s'ha cancel·lat.
+Duelo|Duello|Duèl|Duel|Duelo|Duel
+Sala de espera|Sala d'attesa|Sala de demora|Sala d'espera|Sala d'aspera|Sala d'espera
+Esperando a los demás|In attesa degli altri|Demorant as auti|Esperant els altres|Asperando a los atros|Esperant els altres
+En la sala|Nella sala|Ena sala|A la sala|En a sala|En la sala
+Invitado|Invitato|Convidat|Convidat|Convidau|Convidat
+Ha terminado|Ha finito|A acabat|Ha acabat|Ha rematau|Ha acabat
+Este duelo usa palabras de una versión más nueva. Recarga la web.|Questo duello usa parole di una versione più nuova. Ricarica il sito.|Aguest duèl emplegue paraules d'ua version mès naua. Torna a cargar era web.|Aquest duel fa servir paraules d'una versió més nova. Torna a carregar la web.|Iste duelo fa servir parolas d'una versión mas nueva. Torna a cargar la web.|Este duel usa paraules d'una versió més nova. Torna a carregar la web.
+La conexión va mal. Seguimos intentándolo.|La connessione non va bene. Continuiamo a provare.|Era connexion va mau. Contunham de sajar.|La connexió va malament. Ho continuem provant.|La connexión va mal. Continamos prebando.|La connexió va malament. Continuem provant-ho.
+Has terminado|Hai finito|As acabat|Has acabat|Has rematau|Has acabat
+Te avisaremos aquí cuando terminen los demás.|Ti avviseremo qui quando finiranno gli altri.|T'avisaram ací quan acaben es auti.|T'avisarem aquí quan acabin els altres.|T'avisaremos aquí cuan rematen los atros.|T'avisarem ací quan acaben els altres.
+Ha ganado tu equipo|Ha vinto la tua squadra|A guanhat eth tòn equip|Ha guanyat el teu equip|Ha ganau lo tuyo equipo|Ha guanyat el teu equip
+Has ganado|Hai vinto|As guanhat|Has guanyat|Has ganau|Has guanyat
+Empate|Pareggio|Empat|Empat|Empate|Empat
+Esta vez no|Stavolta no|Aguest còp non|Aquesta vegada no|Ista vegada no|Esta vegada no
+Enlace copiado. Pégalo donde quieras.|Link copiato. Incollalo dove vuoi.|Enlaç copiat. Mete-lo a on volgues.|Enllaç copiat. Enganxa'l on vulguis.|Enlace copiau. Apega-lo an que quieras.|Enllaç copiat. Apega'l on vulgues.
+El gato|Il gatto|Eth gat|El gat|Lo gato|El gat
+Alguien con enlace|Qualcuno con il link|Quauquarrés damb enlaç|Algú amb enllaç|Belún con enlace|Algú amb enllaç
+Un grupo|Un gruppo|Un grop|Un grup|Un grupo|Un grup
+Contra quién|Contro chi|Contra qui|Contra qui|Contra qui|Contra qui
+Qué gato|Quale gatto|Quin gat|Quin gat|Qué gato|Quin gat
+De qué|Su che cosa|De qué|De què|De qué|De què
+A la vez, en directo|Insieme, in diretta|Ath còp, en dirècte|Alhora, en directe|A l'encop, en directo|Alhora, en directe
+Cada cual cuando pueda, en tres días|Ognuno quando può, in tre giorni|Cadun quan posque, en tres dies|Cadascú quan pugui, en tres dies|Cadagún cuan pueda, en tres días|Cadascú quan puga, en tres dies
+Cuándo|Quando|Quan|Quan|Cuán|Quan
+Cuántos, como mucho|Quanti, al massimo|Guairi, coma maxim|Quants, com a màxim|Cuántos, como muito|Quants, com a màxim
+Todos contra todos|Tutti contro tutti|Toti contra toti|Tots contra tots|Toz contra toz|Tots contra tots
+Dos equipos|Due squadre|Dus equips|Dos equips|Dos equipos|Dos equips
+Bandos|Schieramenti|Bandes|Bàndols|Bandos|Bàndols
+Jugar|Gioca|Jogar|Jugar|Chugar|Jugar
+Crear el duelo|Crea il duello|Crear eth duèl|Crear el duel|Creyar lo duelo|Crear el duel
+Ganado|Vinto|Guanhat|Guanyat|Ganau|Guanyat
+Perdido|Perso|Perdut|Perdut|Perdiu|Perdut
+Nadie todavía|Ancora nessuno|Encara degun|Encara ningú|Encara dengún|Encara ningú
+No jugaste|Non hai giocato|Non i joguères|No hi vas jugar|No bi chugués|No hi vas jugar
+En la sala de espera|Nella sala d'attesa|Ena sala de demora|A la sala d'espera|En a sala d'aspera|En la sala d'espera
+Te está esperando en directo|Ti aspetta in diretta|T'ei demorant en dirècte|T'està esperant en directe|T'ye asperando en directo|T'està esperant en directe
+Ver|Vedi|Veir|Veure|Veyer|Veure
+Juega con lo que aprendes.|Gioca con quello che impari.|Jòga damb çò qu'aprenes.|Juga amb el que aprens.|Chuga con o que aprendes.|Juga amb el que aprens.
+Amigos|Amici|Amics|Amics|Amigos|Amics
+Clasificación|Classifica|Classificacion|Classificació|Clasificación|Classificació
+Te toca|Tocca a te|Te tòque|Et toca|Te toca|Et toca
+En marcha|In corso|En marcha|En marxa|En marcha|En marxa
+Los últimos|Gli ultimi|Es darrèri|Els últims|Los zaguers|Els últims
+de racha|di fila|seguidi|de ratxa|de seguida|de ratxa
+Rechazar|Rifiuta|Refusar|Rebutjar|Refusar|Rebutjar
+Aceptar|Accetta|Acceptar|Acceptar|Acceptar|Acceptar
+Aún no habéis jugado|Non avete ancora giocato|Encara non auetz jogat|Encara no heu jugat|Encara no hetz chugau|Encara no heu jugat
+Desbloquear|Sblocca|Desblocar|Desbloquejar|Desblocar|Desbloquejar
+Solicitud enviada.|Richiesta inviata.|Sollicitud enviada.|Sol·licitud enviada.|Solicitut ninviada.|Sol·licitud enviada.
+Ya sois amigos.|Ora siete amici.|Ja ètz amics.|Ja sou amics.|Ya sotz amigos.|Ja sou amics.
+Ya erais amigos.|Eravate già amici.|Ja èretz amics.|Ja éreu amics.|Ya yeraz amigos.|Ja éreu amics.
+Ninguno aún|Ancora nessuno|Encara cap|Encara cap|Encara garra|Encara cap
+Contra el gato, un amigo o un grupo|Contro il gatto, un amico o un gruppo|Contra eth gat, un amic o un grop|Contra el gat, un amic o un grup|Contra lo gato, un amigo u un grupo|Contra el gat, un amic o un grup
+Primer asalto|Primo round|Prumèr assaut|Primer assalt|Primer asalto|Primer assalt
+Juega un duelo|Gioca un duello|Jòga un duèl|Juga un duel|Chuga un duelo|Juga un duel
+Rey del río|Re del fiume|Rei der arriu|Rei del riu|Rei d'o río|Rei del riu
+Gana 10 duelos a otras personas|Vinci 10 duelli contro altre persone|Guanha 10 duèls a d'autes persones|Guanya 10 duels a altres persones|Gana 10 duelos a atras personas|Guanya 10 duels a altres persones
+Más listo que un lince|Più furbo di una lince|Mès viu qu'un linx|Més viu que un linx|Mas vivo que un lince|Més viu que un linx
+Gana un duelo al Lince|Vinci un duello contro la Lince|Guanha un duèl ath Linx|Guanya un duel al Linx|Gana un duelo a lo Lince|Guanya un duel al Linx
+Es para saludarte y para tus diplomas.|Serve per salutarti e per i tuoi diplomi.|Ei entà saludar-te e entàs tòns diplòmes.|És per saludar-te i per als teus diplomes.|Ye ta saludar-te y ta los tuyos diplomas.|És per a saludar-te i per als teus diplomes.
+Cuenta|Account|Compde|Compte|Cuenta|Compte
+También se borran de tu cuenta.|Si cancellano anche dal tuo account.|Tanben s'esfàcen deth tòn compde.|També s'esborren del teu compte.|Tamién se borran d'a tuya cuenta.|També s'esborren del teu compte.
+cosa pendiente|cosa in sospeso|causa pendenta|cosa pendent|cosa pendient|cosa pendent
+cosas pendientes|cose in sospeso|causes pendentes|coses pendents|cosas pendients|coses pendents
+punto|punto|punt|punt|punto|punt
