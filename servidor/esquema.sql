@@ -330,6 +330,14 @@ $$ select jsonb_build_object('id', id, 'codigo', codigo) from privado.perfiles w
 create function public.srv_codigo(p_id uuid, p_codigo text) returns void language sql security definer set search_path = '' as
 $$ update privado.perfiles set codigo = p_codigo where id = p_id $$;
 
+-- un duelo del que ya no queda nadie (cuentas borradas) no se guarda
+create function privado.sin_nadie() returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  delete from privado.duelos d where d.id = old.duelo and not exists (select 1 from privado.jugadores j where j.duelo = d.id);
+  return null;
+end $$;
+create trigger sin_nadie after delete on privado.jugadores for each row execute function privado.sin_nadie();
+
 -- ---------- permisos ----------
 revoke execute on all functions in schema privado from public, anon, authenticated;
 revoke execute on all functions in schema public from public, anon, authenticated;
