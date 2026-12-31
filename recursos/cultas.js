@@ -39,7 +39,7 @@ function sesionC(l, t = '', m = '') {
     for (let i = 0; i < w.length; i += 3) { const a = w.slice(i, i + 3); q.push(...a.filter(k => !pal[k]).map(k => ({ t: 'ta', l, k })), ...a.map((k, j) => (j % 2 ? GC.si : GC.cs)(l, k))); }
     if (w.length > 3) q.push(GC.re(l, w)); q.push(...baraja(w).map((k, i) => i % 2 ? GC.cf(l, k) : GC.es(l, k)));
   }
-  return { id: 'cu' + t + m, tipo: 'cultas', l, titulo: t ? Tx`Palabras cultas: ${LV.k.find(x => x.id === t).t.toLowerCase()}` : Tx('Palabras cultas'), q };
+  return { id: 'cu' + t + m, tipo: 'cultas', l, titulo: t ? Tx`Palabras cultas: ${Tx(LV.k.find(x => x.id === t).t).toLowerCase()}` : Tx('Palabras cultas'), q };
 }
 /* ---- ficha ---- */
 function cuerpoC(l, k) {
@@ -51,7 +51,7 @@ function cuerpoC(l, k) {
 const cartaC = (l, k) => `<div class="tarjeta culta"><span class="cat">${Tx`Palabra culta`}</span>${cuerpoC(l, k).replace('%FAV%', '')}</div>`;
 function fichaCulta(k) {
   const l = S.curso, w = BAS[k], p = C(l).pal[k], e = estado(l, k), fila = filasL(x => w[x]?.[0], l);
-  return `<div class="tarjeta culta"><span class="cat">${TIPOC[w.t]}, ${esc(LV.k.find(x => x.id === w.tema).t.toLowerCase())}</span>${cuerpoC(l, k).replace('%FAV%', () => `<button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita`}">${estrella(p && p.fav)}</button>`)}
+  return `<div class="tarjeta culta"><span class="cat">${TIPOC[w.t]}, ${esc(Tx(LV.k.find(x => x.id === w.tema).t).toLowerCase())}</span>${cuerpoC(l, k).replace('%FAV%', () => `<button class="bt-fav ${p && p.fav ? 'on' : ''}" data-a="fav" data-k="${k}" aria-pressed="${!!(p && p.fav)}" aria-label="${Tx`Favorita`}">${estrella(p && p.fav)}</button>`)}
   ${fila.length ? `<dl class="cinco">${fila.map(([x, n]) => `<div><dt>${n}</dt><dd ${lang(x)}>${esc(w[x][0])}</dd></div>`).join('')}</dl>` : ''}
   <p class="est"><i class="pt ${e}"></i><span>${NEST[e]}${p && p.ok + p.ko ? Tx`. ${pl(p.ok, 'acierto')} y ${pl(p.ko, 'fallo')}. Próximo repaso: ${p.d <= hoy() ? Tx('hoy') : p.d.split('-').reverse().slice(0, 2).join('/')}` : ''}</span></p>
   <label class="nota-l"><span>${Tx`Mi nota`}</span><textarea id="nota" data-k="${k}" rows="2" maxlength="300" placeholder="${Tx`Un truco para recordarla`}">${esc(C(l).notas[k] || '')}</textarea></label></div>`;
@@ -68,6 +68,6 @@ function vCultas(l) {
   const M = [['cambia', 'repeat', Tx('Cambiar'), Tx('La corriente por la culta')], ['formal', 'pencil', Tx('Carta formal'), Tx('La frase que mejor encaja')], ['une', 'layers', Tx('Parejas'), Tx('Une cada culta con la corriente')]];
   return `<section class="intel cul-i"><div><h2>${Tx`Hablar y escribir con más cuidado`}</h2><p>${Tx`Cada palabra culta va junto a la corriente, con su origen y un ejemplo. Son de nivel avanzado, pero puedes empezar cuando quieras. Has visto ${v} de ${n}.`}</p></div><div class="s-acc iz"><button class="bt inv" data-a="cultas">${ic('play')}${v ? Tx('Aprender más') : Tx('Empezar')}</button></div></section>
   <ul class="modos cul-m">${M.map(([k, i, t, d]) => `<li><button data-a="cultas" data-m="${k}">${ic(i)}<span><b>${t}</b><small>${d}</small></span></button></li>`).join('')}</ul>
-  ${LV.k.map(t => { const ks = ksCultas(l, t.id); return ks.length ? `<section class="cul-t"><header><h2>${ic(t.ic)}${esc(t.t)}</h2><button class="bt sec" data-a="cultas" data-v="${t.id}">${ic('play')}${Tx`Practicar`}</button></header><ul class="pals">${ks.map(k => `<li><button class="pal" data-a="pal" data-k="${k}"><i class="pt ${estado(l, k)}" title="${NEST[estado(l, k)]}"></i><span><b ${lang(l)}>${esc(BAS[k][l][0])}</b><small>${esc(enL(BAS[k], UI))}</small></span></button>${btAudio(l, BAS[k][l][0])}</li>`).join('')}</ul></section>` : ''; }).join('')}
+  ${LV.k.map(t => { const ks = ksCultas(l, t.id); return ks.length ? `<section class="cul-t"><header><h2>${ic(t.ic)}${esc(Tx(t.t))}</h2><button class="bt sec" data-a="cultas" data-v="${t.id}">${ic('play')}${Tx`Practicar`}</button></header><ul class="pals">${ks.map(k => `<li><button class="pal" data-a="pal" data-k="${k}"><i class="pt ${estado(l, k)}" title="${NEST[estado(l, k)]}"></i><span><b ${lang(l)}>${esc(BAS[k][l][0])}</b><small>${esc(enL(BAS[k], UI))}</small></span></button>${btAudio(l, BAS[k][l][0])}</li>`).join('')}</ul></section>` : ''; }).join('')}
   ${n < 60 ? `<p class="tr nota-p">${Tx`En ${LG[l].en} solo están las que aparecen en un diccionario o en textos oficiales.`}</p>` : ''}`;
 }
